@@ -1,0 +1,626 @@
+fileFormatVersion: 2
+guid: 6449b551de9dbdc48be2f0695c4005c3
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable:
+  - first:
+      74: -4242770638496548399
+    second: Goblin_Tpose
+  - first:
+      74: -5898373705553893505
+    second: Goblin_Idle
+  - first:
+      74: 1146306148947283012
+    second: Goblin_Idle_long
+  - first:
+      74: 7096679013083633022
+    second: Goblin_Run
+  - first:
+      74: -6743030546805379443
+    second: Goblin_Attack_1
+  - first:
+      74: 8923950038817142564
+    second: Goblin_Attack_2
+  - first:
+      74: 5168923487271375169
+    second: Goblin_Damage
+  - first:
+      74: -7113614714534445376
+    second: Goblin_Death
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Goblin_M
+    second: {fileID: 2100000, guid: 96c82e7cbfccd394ba714a8af25172a5, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: "\nClip 'Goblin_Idle' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'bones' has translation animation that will
+      be discarded.\n\t'bones' is inbetween humanoid transforms and has rotation
+      animation that will be discarded.\n\t'chest' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\t'chain' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\t'balda'
+      has translation animation that will be discarded.\n\nClip 'Goblin_Idle_long'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'bones'
+      has translation animation that will be discarded.\n\t'bones' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\t'chest' is
+      inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'chain'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'balda'
+      has translation animation that will be discarded.\n\nClip 'Goblin_Run' has
+      import animation warnings that might lower retargeting quality:\nNote: Activate
+      translation DOF on avatar to improve retargeting quality.\n\t'bones' has translation
+      animation that will be discarded.\n\t'bones' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\t'chest' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\t'chain'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'toes_R'
+      has translation animation that will be discarded.\n\nClip 'Goblin_Attack_1'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'bones'
+      has translation animation that will be discarded.\n\t'bones' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\t'chest' is
+      inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'head'
+      has translation animation that will be discarded.\n\t'chain' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\t'balda' has
+      translation animation that will be discarded.\n\nClip 'Goblin_Attack_2' has
+      import animation warnings that might lower retargeting quality:\nNote: Activate
+      translation DOF on avatar to improve retargeting quality.\n\t'bones' has translation
+      animation that will be discarded.\n\t'bones' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\t'chest' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\t'kuvalda'
+      has scale animation that will be discarded.\n\t'chain' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\t'balda' has
+      translation animation that will be discarded.\n\nClip 'Goblin_Damage' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'bones' has translation animation
+      that will be discarded.\n\t'bones' is inbetween humanoid transforms and has
+      rotation animation that will be discarded.\n\t'chest' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\t'chain' is
+      inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'balda'
+      has translation animation that will be discarded.\n\nClip 'Goblin_Death' has
+      import animation warnings that might lower retargeting quality:\nNote: Activate
+      translation DOF on avatar to improve retargeting quality.\n\t'bones' has translation
+      animation that will be discarded.\n\t'bones' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\t'chest' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\t'kuvalda'
+      has translation animation that will be discarded.\n\t'kuvalda' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\t'chain'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'balda'
+      has translation animation that will be discarded.\n"
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Goblin_Tpose
+      takeName: Goblin_Tpose
+      internalID: -4242770638496548399
+      firstFrame: 500
+      lastFrame: 510
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Goblin_Idle
+      takeName: Goblin_Idle
+      internalID: -5898373705553893505
+      firstFrame: 1
+      lastFrame: 65
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 1
+    - serializedVersion: 16
+      name: Goblin_Idle_long
+      takeName: Goblin_Idle_long
+      internalID: 1146306148947283012
+      firstFrame: 80
+      lastFrame: 175
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 80
+    - serializedVersion: 16
+      name: Goblin_Run
+      takeName: Goblin_Run
+      internalID: 7096679013083633022
+      firstFrame: 190
+      lastFrame: 214
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 190
+    - serializedVersion: 16
+      name: Goblin_Attack_1
+      takeName: Goblin_Attack_1
+      internalID: -6743030546805379443
+      firstFrame: 230
+      lastFrame: 280
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 230
+    - serializedVersion: 16
+      name: Goblin_Attack_2
+      takeName: Goblin_Attack_2
+      internalID: 8923950038817142564
+      firstFrame: 290
+      lastFrame: 360
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 290
+    - serializedVersion: 16
+      name: Goblin_Damage
+      takeName: Goblin_Damage
+      internalID: 5168923487271375169
+      firstFrame: 370
+      lastFrame: 425
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 370
+    - serializedVersion: 16
+      name: Goblin_Death
+      takeName: Goblin_Death
+      internalID: -7113614714534445376
+      firstFrame: 440
+      lastFrame: 491
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Goblin(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Goblin
+      parentName: Goblin(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: root
+      parentName: Goblin(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: bones
+      parentName: root
+      position: {x: -0, y: 0.33642823, z: -0.018156225}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: back
+      parentName: bones
+      position: {x: -0, y: 0.06883294, z: -0.0014703652}
+      rotation: {x: -0.0034989158, y: 0, z: -0, w: 0.9999939}
+      scale: {x: 1, y: 1, z: 1}
+    - name: bag
+      parentName: back
+      position: {x: -0.11943967, y: -0.030809108, z: -0.03698908}
+      rotation: {x: 0.0021831237, y: -0.122390516, z: 0.49700817, w: 0.8590685}
+      scale: {x: 1, y: 1, z: 1}
+    - name: chest
+      parentName: back
+      position: {x: -0, y: 0.096407324, z: -0.029841824}
+      rotation: {x: -0.08959618, y: 0, z: -0, w: 0.9959782}
+      scale: {x: 1, y: 1, z: 1}
+    - name: neck
+      parentName: chest
+      position: {x: -0, y: 0.0970264, z: 0.08870961}
+      rotation: {x: 0.14081328, y: -0, z: -0, w: 0.99003613}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head
+      parentName: neck
+      position: {x: -0, y: 0.062696196, z: 0.023514766}
+      rotation: {x: -0.48555928, y: 0, z: -0, w: 0.8742038}
+      scale: {x: 1, y: 1, z: 1}
+    - name: belt_L_1
+      parentName: head
+      position: {x: -0.07447277, y: -0.014613158, z: 0.0065491735}
+      rotation: {x: 0.08067011, y: -0.010678549, z: 0.0019715352, w: 0.9966817}
+      scale: {x: 1, y: 1, z: 1}
+    - name: belt_L_2
+      parentName: belt_L_1
+      position: {x: -0.008133953, y: -0.08733463, z: 0.0074076355}
+      rotation: {x: -0.06784471, y: -0.0023318473, z: -0.022482116, w: 0.99743986}
+      scale: {x: 1, y: 1, z: 1}
+    - name: belt_R_1
+      parentName: head
+      position: {x: 0.0744728, y: -0.014612736, z: 0.0065491754}
+      rotation: {x: 0.9966817, y: -0.0019715359, z: -0.010678549, w: -0.08067017}
+      scale: {x: 1, y: 1, z: 1}
+    - name: belt_R_2
+      parentName: belt_R_1
+      position: {x: 0.008133886, y: 0.08733492, z: -0.0074076313}
+      rotation: {x: -0.067844704, y: -0.0023318483, z: -0.022482114, w: 0.99743986}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ear_L
+      parentName: head
+      position: {x: -0.081312254, y: 0.01940691, z: -0.025792383}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ear_R
+      parentName: head
+      position: {x: 0.0813123, y: 0.019407263, z: -0.025792424}
+      rotation: {x: 1, y: 0, z: 0, w: -6.123234e-17}
+      scale: {x: 1, y: 1, z: 1}
+    - name: remen_back
+      parentName: chest
+      position: {x: -0.019307261, y: 0.03126989, z: -0.08715924}
+      rotation: {x: 0.018386357, y: -0.015400519, z: 0.47999105, w: 0.8769455}
+      scale: {x: 1, y: 1, z: 1}
+    - name: remen_front
+      parentName: chest
+      position: {x: 0.09548733, y: 0.09671112, z: 0.07219122}
+      rotation: {x: -0.04349952, y: 0.12960723, z: 0.59449935, w: 0.79238904}
+      scale: {x: 1, y: 1, z: 1}
+    - name: shoulder_L
+      parentName: chest
+      position: {x: -0.03907127, y: 0.06405167, z: 0.01706012}
+      rotation: {x: 0.09308048, y: -0, z: -0, w: 0.99565864}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm_L_1
+      parentName: shoulder_L
+      position: {x: -0.08907789, y: 0.023214944, z: -0.00847366}
+      rotation: {x: 0.0033486108, y: -0.0063636475, z: 0.0389148, w: 0.99921674}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm_L_2
+      parentName: arm_L_1
+      position: {x: -0.17234974, y: 0, z: 0}
+      rotation: {x: -0.00082122633, y: 0.038401753, z: -0.014356787, w: 0.999159}
+      scale: {x: 1, y: 1, z: 1}
+    - name: hand_L
+      parentName: arm_L_2
+      position: {x: -0.17234974, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: finger_L
+      parentName: hand_L
+      position: {x: -0.11939522, y: 0.00022789527, z: 0.013437825}
+      rotation: {x: 0.17382924, y: -0.6183871, z: 0.06228542, w: 0.76387256}
+      scale: {x: 1, y: 1, z: 1}
+    - name: finger_b_L
+      parentName: hand_L
+      position: {x: -0.05820105, y: -0.018960746, z: 0.051662914}
+      rotation: {x: 0.22719218, y: -0.10269593, z: -0.11548597, w: 0.96150935}
+      scale: {x: 1, y: 1, z: 1}
+    - name: shoulder_R
+      parentName: chest
+      position: {x: 0.0390713, y: 0.06405144, z: 0.017060049}
+      rotation: {x: 0.99565864, y: 0, z: 0, w: -0.093080506}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm_R_1
+      parentName: shoulder_R
+      position: {x: 0.089077696, y: -0.023215, z: 0.0084736}
+      rotation: {x: 0.0033486257, y: -0.0063638487, z: 0.03891688, w: 0.9992167}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm_R_2
+      parentName: arm_R_1
+      position: {x: 0.1723496, y: -0.00000059503066, z: -0.000000006074268}
+      rotation: {x: -0.000821294, y: 0.038400706, z: -0.014359115, w: 0.9991589}
+      scale: {x: 1, y: 1, z: 1}
+    - name: hand_R
+      parentName: arm_R_2
+      position: {x: 0.17235002, y: 0.00000065859973, z: 0.000000045220435}
+      rotation: {x: 0.34960538, y: -0.12803943, z: 0.9279672, w: -0.01609287}
+      scale: {x: 1, y: 1, z: 1}
+    - name: finger_R
+      parentName: hand_R
+      position: {x: -0.0953666, y: 0.0146832345, z: 0.0715917}
+      rotation: {x: 0.17382924, y: -0.6183871, z: 0.06228542, w: 0.76387256}
+      scale: {x: 1, y: 1, z: 1}
+    - name: finger_b_R
+      parentName: hand_R
+      position: {x: -0.0800992, y: -5.113909e-17, z: -4.46292e-18}
+      rotation: {x: 0.22719218, y: -0.10269593, z: -0.11548597, w: 0.96150935}
+      scale: {x: 1, y: 1, z: 1}
+    - name: kuvalda
+      parentName: hand_R
+      position: {x: -0.18172699, y: -0.15994713, z: 0.101711206}
+      rotation: {x: 0.9956308, y: -0.08265603, z: 0.04342222, w: -0.0013831883}
+      scale: {x: 1, y: 1, z: 1}
+    - name: chain
+      parentName: kuvalda
+      position: {x: -7.105427e-17, y: -1.4210854e-16, z: 0.20541392}
+      rotation: {x: 0, y: 0, z: 1.2246469e-16, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: balda
+      parentName: chain
+      position: {x: -0, y: 0, z: 0.23575129}
+      rotation: {x: -1.2246469e-16, y: -1.4997598e-32, z: 1.2246469e-16, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cloth_front
+      parentName: bones
+      position: {x: -0, y: -0.030398192, z: 0.07688718}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg_L_1
+      parentName: bones
+      position: {x: -0.04918635, y: -0.021252267, z: 0.00052955095}
+      rotation: {x: -0.23601525, y: -0.030645192, z: 0.6024778, w: 0.7618256}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg_L_2
+      parentName: leg_L_1
+      position: {x: -0.12991124, y: 0, z: -0.014706252}
+      rotation: {x: -0.0077039003, y: -0.3738192, z: 0.012928888, w: 0.9273794}
+      scale: {x: 1, y: 1, z: 1}
+    - name: foot_L
+      parentName: leg_L_2
+      position: {x: -0.12990999, y: 0, z: 0}
+      rotation: {x: -0.06362608, y: 0.0017984209, z: -0.077853285, w: 0.9949308}
+      scale: {x: 1, y: 1, z: 1}
+    - name: toes_L
+      parentName: foot_L
+      position: {x: -0.013326813, y: -0.03874875, z: 0.10838097}
+      rotation: {x: -0.12179656, y: 0.30905506, z: -0.5596526, w: 0.75923616}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg_R_1
+      parentName: bones
+      position: {x: 0.0491863, y: -0.021252219, z: 0.0005295255}
+      rotation: {x: 0.7618258, y: -0.6024774, z: -0.030644717, w: 0.2360158}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg_R_2
+      parentName: leg_R_1
+      position: {x: 0.12991174, y: 0.000000049194803, z: 0.014706515}
+      rotation: {x: -0.0077040633, y: -0.3738188, z: 0.0129286945, w: 0.9273796}
+      scale: {x: 1, y: 1, z: 1}
+    - name: foot_R
+      parentName: leg_R_2
+      position: {x: 0.12990957, y: 0.00000015732643, z: 0.00000032958715}
+      rotation: {x: -0.0636255, y: 0.0017972882, z: -0.07785302, w: 0.9949309}
+      scale: {x: 1, y: 1, z: 1}
+    - name: toes_R
+      parentName: foot_R
+      position: {x: 0.013326765, y: 0.038748734, z: -0.10838097}
+      rotation: {x: -0.12179656, y: 0.30905506, z: -0.5596526, w: 0.75923616}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

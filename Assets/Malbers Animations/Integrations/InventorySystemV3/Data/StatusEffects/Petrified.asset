@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Petrified
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.petrified
+  displayName: Petrified
+  icon: {fileID: 21300000, guid: 790ca26d712cdcd4c8a398cb070bd06a, type: 3}
+  color: {r: 0.68, g: 0.66, b: 0.62, a: 1}
+  description: 'Turned to stone for a moment: cannot move, but takes less damage.'
+  tooltipNote: 
+  category: 0
+  duration: 3
+  reapply: 2
+  maxStacks: 1
+  modifiers:
+  - kind: 6
+    value: 0
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+    tag: 
+    recharge: 0
+    timing: 0
+  - kind: 4
+    value: -50
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+    tag: 
+    recharge: 0
+    timing: 0
+  damageType: 
+  tags:
+  - Stone
+  - Control
+  activeEffect: {fileID: 8524219929166944838, guid: db3d19626ea4e0345a57852c5be009ba, type: 3}
+  appliedEffect: {fileID: 1755442355835135436, guid: 201c7f1d283baab44a26c6ab0f49b54a, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 0
+  endsAfter: 0
+  endsAfterHits: 1
+  curesOnApply: []
+  spreadOnDeath: 0
+  spreadRadius: 4

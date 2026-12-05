@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Bloodlust
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.bloodlust
+  displayName: Bloodlust
+  icon: {fileID: 21300000, guid: 79ccd9923f9e4734c9cfb935250097d5, type: 3}
+  color: {r: 0.86, g: 0.22, b: 0.24, a: 1}
+  description: 'Bloodlust: every hit makes the next one harder. Stacks.'
+  tooltipNote: 
+  category: 1
+  duration: 4
+  reapply: 1
+  maxStacks: 5
+  modifiers:
+  - kind: 3
+    value: 5
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+    tag: 
+    recharge: 0
+    timing: 0
+  damageType: 
+  tags:
+  - Rage
+  activeEffect: {fileID: 2924751411699187218, guid: f75cdc91a2866144c9f7554af5b863c6, type: 3}
+  appliedEffect: {fileID: 219186091993785147, guid: ee01d059c76c43d49a4618fb20ec0e82, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 1
+  endsAfter: 0
+  endsAfterHits: 1
+  curesOnApply: []
+  spreadOnDeath: 0
+  spreadRadius: 4

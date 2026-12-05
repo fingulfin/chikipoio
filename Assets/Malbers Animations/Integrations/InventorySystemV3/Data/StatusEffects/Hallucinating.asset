@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Hallucinating
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.hallucinating
+  displayName: Hallucinating
+  icon: {fileID: 21300000, guid: c22cb67db35c52641ba884ab6e03159c, type: 3}
+  color: {r: 0.8, g: 0.48, b: 0.96, a: 1}
+  description: 'Seeing things: colours shift across the view.'
+  category: 0
+  duration: 10
+  reapply: 0
+  maxStacks: 1
+  modifiers:
+  - kind: 8
+    value: 50
+    statId: Health
+    screenStyle: 1
+    inputMode: 0
+    dropIntoWorld: 0
+  damageType: 
+  tags:
+  - Mind
+  activeEffect: {fileID: 6370216315885487812, guid: c93ebe4dff30e764ca6ea8e5c0622738, type: 3}
+  appliedEffect: {fileID: 759513134265596782, guid: b80e4987c1781e34cbcaa8da47354499, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 0

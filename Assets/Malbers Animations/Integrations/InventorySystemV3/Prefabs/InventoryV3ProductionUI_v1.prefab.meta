@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0eda1a54eb46dc6418d8a936e17ab276
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/InventoryV3ProductionUI_v1.prefab
+  uploadId: 1017690

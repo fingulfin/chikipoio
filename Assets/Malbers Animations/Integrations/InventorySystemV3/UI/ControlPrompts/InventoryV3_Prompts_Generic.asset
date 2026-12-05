@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a059d47dd3f28f489d7a860ee890c10, type: 3}
+  m_Name: InventoryV3_Prompts_Generic
+  m_EditorClassIdentifier: 
+  gamepadFamily: 0
+  fallbackSprite: {fileID: 0}
+  entries:
+  - controlPath: <Gamepad>/buttonSouth
+    label: A
+    sprite: {fileID: 21300000, guid: 08e2b49ed4e4ee242ac501b4f6056e76, type: 3}
+  - controlPath: <Gamepad>/buttonEast
+    label: B
+    sprite: {fileID: 21300000, guid: 049ff9b447bd82641924e3fae9450267, type: 3}
+  - controlPath: <Gamepad>/buttonWest
+    label: X
+    sprite: {fileID: 21300000, guid: f60d62342cecd2b478b697e5fa86660f, type: 3}
+  - controlPath: <Gamepad>/buttonNorth
+    label: Y
+    sprite: {fileID: 21300000, guid: fe40ed72e33e77341bcc457093bd95c8, type: 3}
+  - controlPath: <Gamepad>/dpad
+    label: D-Pad
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/dpad/up
+    label: Up
+    sprite: {fileID: 21300000, guid: badcaf3b9094a3042a26d361470e6fab, type: 3}
+  - controlPath: <Gamepad>/dpad/down
+    label: Down
+    sprite: {fileID: 21300000, guid: 5e2f256af56350045871ceb15dde225d, type: 3}
+  - controlPath: <Gamepad>/dpad/left
+    label: Left
+    sprite: {fileID: 21300000, guid: 21ffa5ea3d452084f9342140bfec9ab3, type: 3}
+  - controlPath: <Gamepad>/dpad/right
+    label: Right
+    sprite: {fileID: 21300000, guid: 17502d1b7d0deb34592d4da3546cce66, type: 3}
+  - controlPath: <Gamepad>/leftShoulder
+    label: LB
+    sprite: {fileID: 21300000, guid: 9df3bae2b7df8934daab4540a77b775c, type: 3}
+  - controlPath: <Gamepad>/rightShoulder
+    label: RB
+    sprite: {fileID: 21300000, guid: b791283bd0ca9f44b98e8ec03a982100, type: 3}
+  - controlPath: <Gamepad>/leftTrigger
+    label: LT
+    sprite: {fileID: 21300000, guid: 0205c5fa67bc5a743a3fdb23744297b2, type: 3}
+  - controlPath: <Gamepad>/rightTrigger
+    label: RT
+    sprite: {fileID: 21300000, guid: 9db9650ceab1a944896777c735ff4433, type: 3}
+  - controlPath: <Gamepad>/leftStick
+    label: LS
+    sprite: {fileID: 21300000, guid: dc2eca07852a0ca499d363c29a756110, type: 3}
+  - controlPath: <Gamepad>/rightStick
+    label: RS
+    sprite: {fileID: 21300000, guid: aa4b85fa14972f94e8739077687d224c, type: 3}
+  - controlPath: <Gamepad>/leftStickPress
+    label: L3
+    sprite: {fileID: 21300000, guid: 33c833fcc8024b346b2019cb17bc4349, type: 3}
+  - controlPath: <Gamepad>/rightStickPress
+    label: R3
+    sprite: {fileID: 21300000, guid: dcbc7b5c920c79e408612be426b186f9, type: 3}
+  - controlPath: <Gamepad>/select
+    label: View
+    sprite: {fileID: 21300000, guid: 872e72dff624f7047a44cbe06bb6c93e, type: 3}
+  - controlPath: <Gamepad>/start
+    label: Menu
+    sprite: {fileID: 21300000, guid: b9876e5021e9bf340a1f279c4316bd7f, type: 3}

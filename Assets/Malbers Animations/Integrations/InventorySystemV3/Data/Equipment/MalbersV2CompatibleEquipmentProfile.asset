@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e2dd077ac3210a46a2e736c6716a118, type: 3}
+  m_Name: MalbersV2CompatibleEquipmentProfile
+  m_EditorClassIdentifier: 
+  slots:
+  - {fileID: 11400000, guid: e135e1b06abf29f498e0470a6577aa04, type: 2}
+  - {fileID: 11400000, guid: 3f1502eb5986cb542ae86fd4588c3016, type: 2}
+  - {fileID: 11400000, guid: ee0799e549031164a871e6e306fe41c1, type: 2}
+  - {fileID: 11400000, guid: ceb5b68eff870244593f49b34abdaa3d, type: 2}
+  - {fileID: 11400000, guid: 11ade5948159dcf4db12bf0a3a8653e2, type: 2}
+  - {fileID: 11400000, guid: affc21d709a513c4696ab94ec5d7024c, type: 2}
+  - {fileID: 11400000, guid: f4584ff07d43ae64c86db5f3801a7ab5, type: 2}
+  - {fileID: 11400000, guid: 9001ffdc6240f304c9ecbb2de23c48ca, type: 2}
+  - {fileID: 11400000, guid: 25e7f0dbad9c9024980eb86b9324a6fc, type: 2}
+  - {fileID: 11400000, guid: 8eaeb8a82b679664182d830448cf1cc0, type: 2}
+  - {fileID: 11400000, guid: 4b219d14ebb57f4408bc1f646a4b69e8, type: 2}
+  - {fileID: 11400000, guid: 9acdcc195d0f609409103a8640a9f0d1, type: 2}
+  - {fileID: 11400000, guid: bfdaa92027764a84fac39e890cb01e6f, type: 2}
+  - {fileID: 11400000, guid: 03e91eae9c4c29f4ab16c57d3bd0f33b, type: 2}
+  - {fileID: 11400000, guid: b562b1d27a5967644962380fca947485, type: 2}
+  - {fileID: 11400000, guid: b074d1b29424ecc4e89af29bd2f0c1ae, type: 2}
+  - {fileID: 11400000, guid: 2e8f5be74b33074408149eed3190df55, type: 2}
+  - {fileID: 11400000, guid: 5600588fc32b78440bd8706a034b855a, type: 2}
+  - {fileID: 11400000, guid: 4ddbf4509330aac409bd0424c1831393, type: 2}
+  - {fileID: 11400000, guid: c1d9ab3dad4770b41be035e68221e973, type: 2}
+  - {fileID: 11400000, guid: 791297f5ab8e2d349b0fd042aba27fc0, type: 2}
+  - {fileID: 11400000, guid: 2d1c51f4ae6205f44af6508959166fc4, type: 2}

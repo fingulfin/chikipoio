@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0363daf59bd7f3f4e94da31496106342
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Items/ScoutPauldron.asset
+  uploadId: 1017690

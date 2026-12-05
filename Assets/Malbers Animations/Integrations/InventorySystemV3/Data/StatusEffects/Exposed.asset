@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Exposed
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.exposed
+  displayName: Exposed
+  icon: {fileID: 21300000, guid: db1a5d03781fd9948a4b0c1c7baae15b, type: 3}
+  color: {r: 0.96, g: 0.6, b: 0.3, a: 1}
+  description: 'Guard down: the next hit taken deals much more damage.'
+  tooltipNote: 
+  category: 0
+  duration: 6
+  reapply: 0
+  maxStacks: 1
+  modifiers:
+  - kind: 4
+    value: 75
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+    tag: 
+    recharge: 0
+    timing: 0
+  damageType: 
+  tags:
+  - Mark
+  activeEffect: {fileID: 4026099318310842113, guid: 60a10df0f5f6b9649a17bcd2e7f58a74, type: 3}
+  appliedEffect: {fileID: 259269676290268610, guid: d70b60aed55d6664e8f4b1dbf5dfddfd, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 0
+  endsAfter: 1
+  endsAfterHits: 1
+  curesOnApply: []
+  spreadOnDeath: 0
+  spreadRadius: 4

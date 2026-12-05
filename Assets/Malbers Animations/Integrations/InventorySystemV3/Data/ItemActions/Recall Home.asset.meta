@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 768794816ce0eff4ea76399c452facba
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/ItemActions/Recall Home.asset
+  uploadId: 1017690

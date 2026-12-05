@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 641d063fcf240d147a66cda03b1527b8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Commerce/DefaultSellValueProfile.asset
+  uploadId: 1017690

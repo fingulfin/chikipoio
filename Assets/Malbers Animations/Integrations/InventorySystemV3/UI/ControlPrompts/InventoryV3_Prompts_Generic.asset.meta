@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 68ee9224388759e4494c164021959974
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/UI/ControlPrompts/InventoryV3_Prompts_Generic.asset
+  uploadId: 1017690

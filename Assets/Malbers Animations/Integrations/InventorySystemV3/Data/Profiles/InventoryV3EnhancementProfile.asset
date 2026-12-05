@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34e3492de4a384140984af88af0a599f, type: 3}
+  m_Name: InventoryV3EnhancementProfile
+  m_EditorClassIdentifier: 
+  currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+  steps:
+  - level: 1
+    successChance: 1
+    failure: 0
+    cost: 10
+    materials:
+    - item: {fileID: 11400000, guid: 3bbf76d4ca13d7a4182c1b5514a0b125, type: 2}
+      quantity: 1
+  - level: 2
+    successChance: 0.95
+    failure: 0
+    cost: 20
+    materials:
+    - item: {fileID: 11400000, guid: 3bbf76d4ca13d7a4182c1b5514a0b125, type: 2}
+      quantity: 1
+  - level: 3
+    successChance: 0.9
+    failure: 0
+    cost: 30
+    materials:
+    - item: {fileID: 11400000, guid: 3bbf76d4ca13d7a4182c1b5514a0b125, type: 2}
+      quantity: 2
+  - level: 4
+    successChance: 0.85
+    failure: 0
+    cost: 40
+    materials:
+    - item: {fileID: 11400000, guid: 3bbf76d4ca13d7a4182c1b5514a0b125, type: 2}
+      quantity: 2
+  - level: 5
+    successChance: 0.8
+    failure: 0
+    cost: 50
+    materials:
+    - item: {fileID: 11400000, guid: 3bbf76d4ca13d7a4182c1b5514a0b125, type: 2}
+      quantity: 3
+  - level: 6
+    successChance: 0.7
+    failure: 1
+    cost: 60
+    materials:
+    - item: {fileID: 11400000, guid: 3bbf76d4ca13d7a4182c1b5514a0b125, type: 2}
+      quantity: 3
+  - level: 7
+    successChance: 0.6
+    failure: 1
+    cost: 70
+    materials:
+    - item: {fileID: 11400000, guid: 3bbf76d4ca13d7a4182c1b5514a0b125, type: 2}
+      quantity: 4
+  - level: 8
+    successChance: 0.5
+    failure: 1
+    cost: 80
+    materials:
+    - item: {fileID: 11400000, guid: 3bbf76d4ca13d7a4182c1b5514a0b125, type: 2}
+      quantity: 4
+  - level: 9
+    successChance: 0.4
+    failure: 1
+    cost: 90
+    materials:
+    - item: {fileID: 11400000, guid: 3bbf76d4ca13d7a4182c1b5514a0b125, type: 2}
+      quantity: 5
+  - level: 10
+    successChance: 0.3
+    failure: 1
+    cost: 100
+    materials:
+    - item: {fileID: 11400000, guid: 3bbf76d4ca13d7a4182c1b5514a0b125, type: 2}
+      quantity: 5
+  statMultiplierPerLevel: 0.1
+  milestoneLevels: 030000000600000009000000
+  milestoneMultiplier: 0.05
+  flatBonusPerLevel:
+    stats: []
+    combat:
+    - modifier: 0
+      value: 1
+  protectionItem: {fileID: 11400000, guid: b0f5b471492fa2242afe528f1bdf61c7, type: 2}

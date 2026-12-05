@@ -1,0 +1,29 @@
+{
+  "name": "MalbersAnimations.InventoryV3.PlayModeTests",
+  "rootNamespace": "MalbersAnimations.InventorySystem.V3.Tests",
+  "references": [
+    "MalbersAnimations.InventoryV3",
+    "MalbersAnimations.InventoryV3.Malbers",
+    "MalbersAnimations",
+    "Unity.InputSystem",
+    "Unity.TextMeshPro",
+    "MalbersAnimations.ControlPrompts",
+    "MalbersAnimations.Controls",
+    "MalbersAnimations.Controls.Malbers",
+    "MalbersAnimations.Controls.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

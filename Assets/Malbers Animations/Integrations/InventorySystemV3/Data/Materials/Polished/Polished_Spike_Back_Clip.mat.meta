@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: fca4deb3f0d59e04194a8622961241ab
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Materials/Polished/Polished_Spike_Back_Clip.mat
+  uploadId: 1017690

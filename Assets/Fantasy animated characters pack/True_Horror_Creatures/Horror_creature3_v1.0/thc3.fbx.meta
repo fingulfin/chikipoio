@@ -1,0 +1,2928 @@
+fileFormatVersion: 2
+guid: eb0b949bb674a0449a967e8513d0bc3c
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: arm_bot.L
+  - first:
+      1: 100002
+    second: arm_bot.R
+  - first:
+      1: 100004
+    second: arm_IK.L
+  - first:
+      1: 100006
+    second: arm_IK.R
+  - first:
+      1: 100008
+    second: arm_up.L
+  - first:
+      1: 100010
+    second: arm_up.R
+  - first:
+      1: 100012
+    second: elbow_IK.L
+  - first:
+      1: 100014
+    second: elbow_IK.L_end
+  - first:
+      1: 100016
+    second: elbow_IK.R
+  - first:
+      1: 100018
+    second: elbow_IK.R_end
+  - first:
+      1: 100020
+    second: Fing1_1.L
+  - first:
+      1: 100022
+    second: Fing1_1.R
+  - first:
+      1: 100024
+    second: Fing1_2.L
+  - first:
+      1: 100026
+    second: Fing1_2.R
+  - first:
+      1: 100028
+    second: Fing1_3.L
+  - first:
+      1: 100030
+    second: Fing1_3.L_end
+  - first:
+      1: 100032
+    second: Fing1_3.R
+  - first:
+      1: 100034
+    second: Fing1_3.R_end
+  - first:
+      1: 100036
+    second: Fing2_1.L
+  - first:
+      1: 100038
+    second: Fing2_1.R
+  - first:
+      1: 100040
+    second: Fing2_2.L
+  - first:
+      1: 100042
+    second: Fing2_2.R
+  - first:
+      1: 100044
+    second: Fing2_3.L
+  - first:
+      1: 100046
+    second: Fing2_3.L_end
+  - first:
+      1: 100048
+    second: Fing2_3.R
+  - first:
+      1: 100050
+    second: Fing2_3.R_end
+  - first:
+      1: 100052
+    second: Fing3_1.L
+  - first:
+      1: 100054
+    second: Fing3_1.R
+  - first:
+      1: 100056
+    second: Fing3_2.L
+  - first:
+      1: 100058
+    second: Fing3_2.R
+  - first:
+      1: 100060
+    second: Fing3_3.L
+  - first:
+      1: 100062
+    second: Fing3_3.L_end
+  - first:
+      1: 100064
+    second: Fing3_3.R
+  - first:
+      1: 100066
+    second: Fing3_3.R_end
+  - first:
+      1: 100068
+    second: FingT_1.L
+  - first:
+      1: 100070
+    second: FingT_1.R
+  - first:
+      1: 100072
+    second: FingT_2.L
+  - first:
+      1: 100074
+    second: FingT_2.R
+  - first:
+      1: 100076
+    second: FingT_3.L
+  - first:
+      1: 100078
+    second: FingT_3.L_end
+  - first:
+      1: 100080
+    second: FingT_3.R
+  - first:
+      1: 100082
+    second: FingT_3.R_end
+  - first:
+      1: 100084
+    second: hair
+  - first:
+      1: 100086
+    second: hair_end
+  - first:
+      1: 100088
+    second: hand.L
+  - first:
+      1: 100090
+    second: hand.R
+  - first:
+      1: 100092
+    second: Hand_LP.002
+  - first:
+      1: 100094
+    second: Hand_LP.131
+  - first:
+      1: 100096
+    second: Hand_LP.133
+  - first:
+      1: 100098
+    second: Hand_LP.134
+  - first:
+      1: 100100
+    second: head
+  - first:
+      1: 100102
+    second: jaw
+  - first:
+      1: 100104
+    second: jaw_end
+  - first:
+      1: 100106
+    second: neck
+  - first:
+      1: 100108
+    second: root_bone
+  - first:
+      1: 100110
+    second: shest
+  - first:
+      1: 100112
+    second: shoulder.L
+  - first:
+      1: 100114
+    second: shoulder.R
+  - first:
+      1: 100116
+    second: shroud1.L
+  - first:
+      1: 100118
+    second: shroud1.R
+  - first:
+      1: 100120
+    second: shroud2.L
+  - first:
+      1: 100122
+    second: shroud2.L_end
+  - first:
+      1: 100124
+    second: shroud2.R
+  - first:
+      1: 100126
+    second: shroud2.R_end
+  - first:
+      1: 100128
+    second: tail1
+  - first:
+      1: 100130
+    second: tail2
+  - first:
+      1: 100132
+    second: tail2_end
+  - first:
+      1: 100134
+    second: //RootNode
+  - first:
+      1: 100136
+    second: thc3_arma
+  - first:
+      4: 400000
+    second: arm_bot.L
+  - first:
+      4: 400002
+    second: arm_bot.R
+  - first:
+      4: 400004
+    second: arm_IK.L
+  - first:
+      4: 400006
+    second: arm_IK.R
+  - first:
+      4: 400008
+    second: arm_up.L
+  - first:
+      4: 400010
+    second: arm_up.R
+  - first:
+      4: 400012
+    second: elbow_IK.L
+  - first:
+      4: 400014
+    second: elbow_IK.L_end
+  - first:
+      4: 400016
+    second: elbow_IK.R
+  - first:
+      4: 400018
+    second: elbow_IK.R_end
+  - first:
+      4: 400020
+    second: Fing1_1.L
+  - first:
+      4: 400022
+    second: Fing1_1.R
+  - first:
+      4: 400024
+    second: Fing1_2.L
+  - first:
+      4: 400026
+    second: Fing1_2.R
+  - first:
+      4: 400028
+    second: Fing1_3.L
+  - first:
+      4: 400030
+    second: Fing1_3.L_end
+  - first:
+      4: 400032
+    second: Fing1_3.R
+  - first:
+      4: 400034
+    second: Fing1_3.R_end
+  - first:
+      4: 400036
+    second: Fing2_1.L
+  - first:
+      4: 400038
+    second: Fing2_1.R
+  - first:
+      4: 400040
+    second: Fing2_2.L
+  - first:
+      4: 400042
+    second: Fing2_2.R
+  - first:
+      4: 400044
+    second: Fing2_3.L
+  - first:
+      4: 400046
+    second: Fing2_3.L_end
+  - first:
+      4: 400048
+    second: Fing2_3.R
+  - first:
+      4: 400050
+    second: Fing2_3.R_end
+  - first:
+      4: 400052
+    second: Fing3_1.L
+  - first:
+      4: 400054
+    second: Fing3_1.R
+  - first:
+      4: 400056
+    second: Fing3_2.L
+  - first:
+      4: 400058
+    second: Fing3_2.R
+  - first:
+      4: 400060
+    second: Fing3_3.L
+  - first:
+      4: 400062
+    second: Fing3_3.L_end
+  - first:
+      4: 400064
+    second: Fing3_3.R
+  - first:
+      4: 400066
+    second: Fing3_3.R_end
+  - first:
+      4: 400068
+    second: FingT_1.L
+  - first:
+      4: 400070
+    second: FingT_1.R
+  - first:
+      4: 400072
+    second: FingT_2.L
+  - first:
+      4: 400074
+    second: FingT_2.R
+  - first:
+      4: 400076
+    second: FingT_3.L
+  - first:
+      4: 400078
+    second: FingT_3.L_end
+  - first:
+      4: 400080
+    second: FingT_3.R
+  - first:
+      4: 400082
+    second: FingT_3.R_end
+  - first:
+      4: 400084
+    second: hair
+  - first:
+      4: 400086
+    second: hair_end
+  - first:
+      4: 400088
+    second: hand.L
+  - first:
+      4: 400090
+    second: hand.R
+  - first:
+      4: 400092
+    second: Hand_LP.002
+  - first:
+      4: 400094
+    second: Hand_LP.131
+  - first:
+      4: 400096
+    second: Hand_LP.133
+  - first:
+      4: 400098
+    second: Hand_LP.134
+  - first:
+      4: 400100
+    second: head
+  - first:
+      4: 400102
+    second: jaw
+  - first:
+      4: 400104
+    second: jaw_end
+  - first:
+      4: 400106
+    second: neck
+  - first:
+      4: 400108
+    second: root_bone
+  - first:
+      4: 400110
+    second: shest
+  - first:
+      4: 400112
+    second: shoulder.L
+  - first:
+      4: 400114
+    second: shoulder.R
+  - first:
+      4: 400116
+    second: shroud1.L
+  - first:
+      4: 400118
+    second: shroud1.R
+  - first:
+      4: 400120
+    second: shroud2.L
+  - first:
+      4: 400122
+    second: shroud2.L_end
+  - first:
+      4: 400124
+    second: shroud2.R
+  - first:
+      4: 400126
+    second: shroud2.R_end
+  - first:
+      4: 400128
+    second: tail1
+  - first:
+      4: 400130
+    second: tail2
+  - first:
+      4: 400132
+    second: tail2_end
+  - first:
+      4: 400134
+    second: //RootNode
+  - first:
+      4: 400136
+    second: thc3_arma
+  - first:
+      43: 4300000
+    second: Hand_LP.134
+  - first:
+      43: 4300002
+    second: Hand_LP.133
+  - first:
+      43: 4300004
+    second: Hand_LP.131
+  - first:
+      43: 4300006
+    second: Hand_LP.002
+  - first:
+      74: 7400000
+    second: thc3_arma|attack1
+  - first:
+      74: 7400002
+    second: thc3_arma|attack2
+  - first:
+      74: 7400004
+    second: thc3_arma|attack3
+  - first:
+      74: 7400006
+    second: thc3_arma|battle_idle
+  - first:
+      74: 7400008
+    second: thc3_arma|die1
+  - first:
+      74: 7400010
+    second: thc3_arma|die2
+  - first:
+      74: 7400012
+    second: thc3_arma|hit1
+  - first:
+      74: 7400014
+    second: thc3_arma|hit2
+  - first:
+      74: 7400016
+    second: thc3_arma|howl
+  - first:
+      74: 7400018
+    second: thc3_arma|idle
+  - first:
+      74: 7400020
+    second: thc3_arma|run_backward
+  - first:
+      74: 7400022
+    second: thc3_arma|run_forward
+  - first:
+      74: 7400024
+    second: thc3_arma|walk_backward
+  - first:
+      74: 7400026
+    second: thc3_arma|walk_forward
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      137: 13700000
+    second: Hand_LP.002
+  - first:
+      137: 13700002
+    second: Hand_LP.131
+  - first:
+      137: 13700004
+    second: Hand_LP.133
+  - first:
+      137: 13700006
+    second: Hand_LP.134
+  externalObjects: {}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: thc3_arma|attack1
+      takeName: thc3_arma|attack1
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 28
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Hand_LP.002
+        weight: 1
+      - path: Hand_LP.131
+        weight: 1
+      - path: Hand_LP.133
+        weight: 1
+      - path: Hand_LP.134
+        weight: 1
+      - path: thc3_arma
+        weight: 1
+      - path: thc3_arma/root_bone
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair/hair_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw/jaw_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L/Fing1_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L/Fing2_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L/Fing3_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L/FingT_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L/shroud2.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R/Fing1_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R/Fing2_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R/Fing3_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R/FingT_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R/shroud2.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2/tail2_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc3_arma|attack2
+      takeName: thc3_arma|attack2
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 33
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Hand_LP.002
+        weight: 1
+      - path: Hand_LP.131
+        weight: 1
+      - path: Hand_LP.133
+        weight: 1
+      - path: Hand_LP.134
+        weight: 1
+      - path: thc3_arma
+        weight: 1
+      - path: thc3_arma/root_bone
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair/hair_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw/jaw_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L/Fing1_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L/Fing2_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L/Fing3_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L/FingT_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L/shroud2.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R/Fing1_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R/Fing2_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R/Fing3_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R/FingT_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R/shroud2.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2/tail2_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc3_arma|attack3
+      takeName: thc3_arma|attack3
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 35
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Hand_LP.002
+        weight: 1
+      - path: Hand_LP.131
+        weight: 1
+      - path: Hand_LP.133
+        weight: 1
+      - path: Hand_LP.134
+        weight: 1
+      - path: thc3_arma
+        weight: 1
+      - path: thc3_arma/root_bone
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair/hair_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw/jaw_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L/Fing1_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L/Fing2_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L/Fing3_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L/FingT_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L/shroud2.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R/Fing1_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R/Fing2_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R/Fing3_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R/FingT_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R/shroud2.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2/tail2_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc3_arma|battle_idle
+      takeName: thc3_arma|battle_idle
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 40
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Hand_LP.002
+        weight: 1
+      - path: Hand_LP.131
+        weight: 1
+      - path: Hand_LP.133
+        weight: 1
+      - path: Hand_LP.134
+        weight: 1
+      - path: thc3_arma
+        weight: 1
+      - path: thc3_arma/root_bone
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair/hair_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw/jaw_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L/Fing1_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L/Fing2_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L/Fing3_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L/FingT_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L/shroud2.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R/Fing1_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R/Fing2_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R/Fing3_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R/FingT_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R/shroud2.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2/tail2_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc3_arma|die1
+      takeName: thc3_arma|die1
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 39
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Hand_LP.002
+        weight: 1
+      - path: Hand_LP.131
+        weight: 1
+      - path: Hand_LP.133
+        weight: 1
+      - path: Hand_LP.134
+        weight: 1
+      - path: thc3_arma
+        weight: 1
+      - path: thc3_arma/root_bone
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair/hair_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw/jaw_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L/Fing1_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L/Fing2_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L/Fing3_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L/FingT_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L/shroud2.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R/Fing1_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R/Fing2_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R/Fing3_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R/FingT_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R/shroud2.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2/tail2_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc3_arma|die2
+      takeName: thc3_arma|die2
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 37
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Hand_LP.002
+        weight: 1
+      - path: Hand_LP.131
+        weight: 1
+      - path: Hand_LP.133
+        weight: 1
+      - path: Hand_LP.134
+        weight: 1
+      - path: thc3_arma
+        weight: 1
+      - path: thc3_arma/root_bone
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair/hair_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw/jaw_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L/Fing1_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L/Fing2_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L/Fing3_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L/FingT_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L/shroud2.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R/Fing1_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R/Fing2_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R/Fing3_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R/FingT_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R/shroud2.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2/tail2_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc3_arma|hit1
+      takeName: thc3_arma|hit1
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 15
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Hand_LP.002
+        weight: 1
+      - path: Hand_LP.131
+        weight: 1
+      - path: Hand_LP.133
+        weight: 1
+      - path: Hand_LP.134
+        weight: 1
+      - path: thc3_arma
+        weight: 1
+      - path: thc3_arma/root_bone
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair/hair_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw/jaw_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L/Fing1_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L/Fing2_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L/Fing3_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L/FingT_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L/shroud2.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R/Fing1_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R/Fing2_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R/Fing3_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R/FingT_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R/shroud2.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2/tail2_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc3_arma|hit2
+      takeName: thc3_arma|hit2
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 15
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Hand_LP.002
+        weight: 1
+      - path: Hand_LP.131
+        weight: 1
+      - path: Hand_LP.133
+        weight: 1
+      - path: Hand_LP.134
+        weight: 1
+      - path: thc3_arma
+        weight: 1
+      - path: thc3_arma/root_bone
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair/hair_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw/jaw_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L/Fing1_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L/Fing2_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L/Fing3_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L/FingT_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L/shroud2.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R/Fing1_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R/Fing2_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R/Fing3_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R/FingT_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R/shroud2.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2/tail2_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc3_arma|howl
+      takeName: thc3_arma|howl
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 80
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Hand_LP.002
+        weight: 1
+      - path: Hand_LP.131
+        weight: 1
+      - path: Hand_LP.133
+        weight: 1
+      - path: Hand_LP.134
+        weight: 1
+      - path: thc3_arma
+        weight: 1
+      - path: thc3_arma/root_bone
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair/hair_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw/jaw_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L/Fing1_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L/Fing2_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L/Fing3_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L/FingT_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L/shroud2.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R/Fing1_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R/Fing2_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R/Fing3_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R/FingT_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R/shroud2.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2/tail2_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc3_arma|idle
+      takeName: thc3_arma|idle
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 80
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Hand_LP.002
+        weight: 1
+      - path: Hand_LP.131
+        weight: 1
+      - path: Hand_LP.133
+        weight: 1
+      - path: Hand_LP.134
+        weight: 1
+      - path: thc3_arma
+        weight: 1
+      - path: thc3_arma/root_bone
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair/hair_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw/jaw_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L/Fing1_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L/Fing2_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L/Fing3_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L/FingT_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L/shroud2.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R/Fing1_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R/Fing2_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R/Fing3_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R/FingT_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R/shroud2.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2/tail2_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc3_arma|run_backward
+      takeName: thc3_arma|run_backward
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 30
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Hand_LP.002
+        weight: 1
+      - path: Hand_LP.131
+        weight: 1
+      - path: Hand_LP.133
+        weight: 1
+      - path: Hand_LP.134
+        weight: 1
+      - path: thc3_arma
+        weight: 1
+      - path: thc3_arma/root_bone
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair/hair_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw/jaw_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L/Fing1_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L/Fing2_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L/Fing3_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L/FingT_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L/shroud2.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R/Fing1_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R/Fing2_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R/Fing3_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R/FingT_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R/shroud2.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2/tail2_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc3_arma|run_forward
+      takeName: thc3_arma|run_forward
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 30
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Hand_LP.002
+        weight: 1
+      - path: Hand_LP.131
+        weight: 1
+      - path: Hand_LP.133
+        weight: 1
+      - path: Hand_LP.134
+        weight: 1
+      - path: thc3_arma
+        weight: 1
+      - path: thc3_arma/root_bone
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair/hair_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw/jaw_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L/Fing1_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L/Fing2_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L/Fing3_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L/FingT_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L/shroud2.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R/Fing1_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R/Fing2_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R/Fing3_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R/FingT_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R/shroud2.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2/tail2_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc3_arma|walk_backward
+      takeName: thc3_arma|walk_backward
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 81
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Hand_LP.002
+        weight: 1
+      - path: Hand_LP.131
+        weight: 1
+      - path: Hand_LP.133
+        weight: 1
+      - path: Hand_LP.134
+        weight: 1
+      - path: thc3_arma
+        weight: 1
+      - path: thc3_arma/root_bone
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair/hair_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw/jaw_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L/Fing1_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L/Fing2_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L/Fing3_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L/FingT_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L/shroud2.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R/Fing1_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R/Fing2_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R/Fing3_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R/FingT_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R/shroud2.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2/tail2_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc3_arma|walk_forward
+      takeName: thc3_arma|walk_forward
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 81
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Hand_LP.002
+        weight: 1
+      - path: Hand_LP.131
+        weight: 1
+      - path: Hand_LP.133
+        weight: 1
+      - path: Hand_LP.134
+        weight: 1
+      - path: thc3_arma
+        weight: 1
+      - path: thc3_arma/root_bone
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R
+        weight: 1
+      - path: thc3_arma/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/hair/hair_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw
+        weight: 1
+      - path: thc3_arma/root_bone/shest/neck/head/jaw/jaw_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing1_1.L/Fing1_2.L/Fing1_3.L/Fing1_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing2_1.L/Fing2_2.L/Fing2_3.L/Fing2_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/Fing3_1.L/Fing3_2.L/Fing3_3.L/Fing3_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/arm_up.L/arm_bot.L/hand.L/FingT_1.L/FingT_2.L/FingT_3.L/FingT_3.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.L/shroud1.L/shroud2.L/shroud2.L_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing1_1.R/Fing1_2.R/Fing1_3.R/Fing1_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing2_1.R/Fing2_2.R/Fing2_3.R/Fing2_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/Fing3_1.R/Fing3_2.R/Fing3_3.R/Fing3_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/arm_up.R/arm_bot.R/hand.R/FingT_1.R/FingT_2.R/FingT_3.R/FingT_3.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R
+        weight: 1
+      - path: thc3_arma/root_bone/shest/shoulder.R/shroud1.R/shroud2.R/shroud2.R_end
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2
+        weight: 1
+      - path: thc3_arma/root_bone/shest/tail1/tail2/tail2_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 0
+    importVisibility: 0
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 0
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 4
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 0
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

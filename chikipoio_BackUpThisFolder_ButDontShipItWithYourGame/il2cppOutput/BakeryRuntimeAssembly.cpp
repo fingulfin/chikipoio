@@ -1,0 +1,10845 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*,const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+
+struct List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73;
+struct List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7;
+struct List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6;
+struct List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4;
+struct List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93;
+struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD;
+struct List_1_tD2AD001A66810CB968E98D9E635A799408554017;
+struct List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4;
+struct List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D;
+struct List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317;
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E;
+struct List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A;
+struct List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1;
+struct UnityAction_2_t3E619780AA870611658EC8B01DA6EA2EC42B13CE;
+struct BakeryVolumeU5BU5D_t29908BADA33EE55DAABFDAA99A4CADE2A64F9ED7;
+struct BakeryVolumeTriggerU5BU5D_tBA1561DC91FAAEA7829C85F6F234577EE8AEE352;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct LightU5BU5D_tDA7C763E668D91E53318509D94BC0CF10B8AB990;
+struct LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB;
+struct MeshU5BU5D_t178CA36422FC397211E68FB7E39C5B2F95619689;
+struct RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE;
+struct Texture2DU5BU5D_t05332F1E3F7D4493E304C702201F9BE4F9236191;
+struct TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD;
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979;
+struct __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC;
+struct CachedTransformU5BU5D_tCCF4A992A675F4CD01F6C63BB6C6C67C143AB94D;
+struct FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44;
+struct LightmapAdditionalDataU5BU5D_tF9060661A3196E2658778EB4607EB2717FE0993C;
+struct BakeryAlwaysRender_t85C4EFE3B035FC25BCABF4062018FED10553E5CD;
+struct BakeryDirectLight_tA71937FCE1A55E9736F8AE66F5565F452A2CB29B;
+struct BakeryLightFilter_t00900532FDA31915A3BFFDEF15C160E12796261F;
+struct BakeryLightMesh_t2DA178D3B1C3DC1E8AD48184C2E67EFD3C66AF4F;
+struct BakeryLightmapGroup_t7695AEDDB4A3BD41159AA21C88E698D4659ACD8A;
+struct BakeryLightmapGroupSelector_t5A5A0E160F2C37CD1A0F7EE132D3D7F935842CB6;
+struct BakeryLightmappedPrefab_tA1CE2E5FCE5A1CA2D06C8E4DBAFF3C422BA68470;
+struct BakeryMultiVolume_t0961ACF15A9DE8612696DFF3D90DDBD2658BD03A;
+struct BakeryNamedSection_t785473EABEF8389ABF02E05963A7AD3733AB9486;
+struct BakeryNamedSectionSelector_t0DFC360BB2FCA7B15006E1B480F103ED4DD59185;
+struct BakeryPackAsSingleSquare_t93481F590B391789FAEA129BE920716300EFC256;
+struct BakeryPointLight_t17210B8A499F9363E72890EBFCC69ED02724EC9B;
+struct BakerySector_tD588AAD794E434F510F4BAB7C60FF1EAEAA2168D;
+struct BakerySectorCapture_tB2FE5B1CF773436FD23BCDA25A04D3542B1C6467;
+struct BakerySharedLodUv_tBFFBEE994205A51F9E21FCAE72339640CADF2752;
+struct BakerySkyLight_tB55B6829A579A3744751A5A30F8161245FB508ED;
+struct BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF;
+struct BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C;
+struct BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct Cubemap_t4F2DFF70696A5CB5C1695DF8947CC60D718C4A1C;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3;
+struct LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA;
+struct MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D;
+struct Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4;
+struct MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE;
+struct MethodInfo_t;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF;
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A;
+struct String_t;
+struct Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667;
+struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700;
+struct Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4;
+struct Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct VolumeTestScene2_t09C6598A02757C272E29278F4FFF5348A4A9E839;
+struct ftGlobalStorage_tB97BF7B29530AE3285B2172BB3C9791D58E0C258;
+struct ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55;
+struct ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388;
+struct ftLocalStorage_tBB575FA65FC48CED08B9669D7D0F628232BB4613;
+struct ftStorageAsset_t43372FE06B539BBAA44895C692F7BF5CC5CEC1C1;
+
+IL2CPP_EXTERN_C RuntimeClass* BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CachedTransformU5BU5D_tCCF4A992A675F4CD01F6C63BB6C6C67C143AB94D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Input_t47D83E2A50E6AF7F8A47AA06FBEF9EBE6BBC22BB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tD2AD001A66810CB968E98D9E635A799408554017_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UnityAction_2_t3E619780AA870611658EC8B01DA6EA2EC42B13CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A____rnm0_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral2345806C69F922A441711DDBDA787FB1D2DFFD6A;
+IL2CPP_EXTERN_C String_t* _stringLiteral27CCA99850F3D68978C6CE28F09B5B8ED663E50E;
+IL2CPP_EXTERN_C String_t* _stringLiteral2CD585474EF830998A6D75BCD8D403B0D3CD2342;
+IL2CPP_EXTERN_C String_t* _stringLiteral2FF4E40F202F43C0B724EB916DC4FB814E089165;
+IL2CPP_EXTERN_C String_t* _stringLiteral336D1D53A76F77523CAA07248BCA46F0E2E942AF;
+IL2CPP_EXTERN_C String_t* _stringLiteral422EEF4CBB815C88B218A8CD1B8717CB6581269A;
+IL2CPP_EXTERN_C String_t* _stringLiteral4245E76AED249887AD6F41552D45C74882EFE686;
+IL2CPP_EXTERN_C String_t* _stringLiteral4E53339977B4F5A76239C361BA531BDDAB7F9B09;
+IL2CPP_EXTERN_C String_t* _stringLiteral53AAE555D9CD383319CBBBB83BD06A9FDAC6F1E4;
+IL2CPP_EXTERN_C String_t* _stringLiteral5C486873E576CC9A3D59857745A58D0D0DF06735;
+IL2CPP_EXTERN_C String_t* _stringLiteral60A5C52D06BC8BCD0BF3D6D3720BAB6FFA45E0D3;
+IL2CPP_EXTERN_C String_t* _stringLiteral616932268E6E4AC6D26608A8F6CC5A228263F294;
+IL2CPP_EXTERN_C String_t* _stringLiteral632C2ED04CF968C2672570C6FA91294FFD81B66A;
+IL2CPP_EXTERN_C String_t* _stringLiteral694BF28E56B65BD67C9FEF475F7964A67B7E8ED5;
+IL2CPP_EXTERN_C String_t* _stringLiteral6A12B05E4029B0DB3AA26CA2639888DD4B54AF99;
+IL2CPP_EXTERN_C String_t* _stringLiteral7137AA891069C3D35A2B37399F2D8F1862E45C31;
+IL2CPP_EXTERN_C String_t* _stringLiteral79C9E87D683AD5F9F14F725241ED36D61098320A;
+IL2CPP_EXTERN_C String_t* _stringLiteral7A46BCF79F7E4B79FDD5F7F268A56270774CEB1C;
+IL2CPP_EXTERN_C String_t* _stringLiteral7F0590865BF5DDCF2EACCD72FB3AEA816CAD5F73;
+IL2CPP_EXTERN_C String_t* _stringLiteral84D6C32BC99A215DEF6814CEF7E9144F3F665CC7;
+IL2CPP_EXTERN_C String_t* _stringLiteral851BC9297AD55C35A0857D717AEB950489811150;
+IL2CPP_EXTERN_C String_t* _stringLiteral857129B84BD40B134A248720C80F4A71C32944A4;
+IL2CPP_EXTERN_C String_t* _stringLiteral90A2924995BCA42C7EF10FC70B7C538930D0BF5F;
+IL2CPP_EXTERN_C String_t* _stringLiteral96E54F968520169B5C441FA679265EA6335AE295;
+IL2CPP_EXTERN_C String_t* _stringLiteralA71FA7D08D4F18C9F9B78CE342B88A86913B8ECC;
+IL2CPP_EXTERN_C String_t* _stringLiteralAAABE66C2EB102369F7FD27D6204DAC9467B3F63;
+IL2CPP_EXTERN_C String_t* _stringLiteralAE0CB91A146D46F2D06CD434762583C0DB944406;
+IL2CPP_EXTERN_C String_t* _stringLiteralB44582175C3C8EBE67BC91BFC28F585E71B59F33;
+IL2CPP_EXTERN_C String_t* _stringLiteralB9BBE6B230D55388C1A13C2DBB6C2DB07FAC026D;
+IL2CPP_EXTERN_C String_t* _stringLiteralC024B51F017CB22989F5A9B4ACC8E2175272F189;
+IL2CPP_EXTERN_C String_t* _stringLiteralC0FAD75B04D4B9678A2375C6DBC3D2EFF613E69F;
+IL2CPP_EXTERN_C String_t* _stringLiteralC49DE851C8292BE610DBEFC47DC12E13A127AD4C;
+IL2CPP_EXTERN_C String_t* _stringLiteralC4B82A8C5035C1B8D9B1E9535C83CF3D285AFC69;
+IL2CPP_EXTERN_C String_t* _stringLiteralD9BA47AEE38EDDC21B2E8108D65C464004AC0C2D;
+IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+IL2CPP_EXTERN_C String_t* _stringLiteralF05D4D398F390F14A7A1FD3A275E2B7847F5FA99;
+IL2CPP_EXTERN_C String_t* _stringLiteralF367430FDE32F574B5D2EC49C6551CF85827C458;
+IL2CPP_EXTERN_C String_t* _stringLiteralF95078446E41BAE186A4299792C2C2DF18D4C4D5;
+IL2CPP_EXTERN_C String_t* _stringLiteralFF0C0023B88D7541961C82A806C311070B8B2AFE;
+IL2CPP_EXTERN_C const RuntimeMethod* Array_IndexOf_TisBakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_mC6DEB3A012A9BBFEC018C788F17A1DF212BF5A0C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisBakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C_m44168DB5E0E2E12FFD1B48E82E8B5A6E71ED63B7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisBakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_m4BC75D952FF781379C0E75D4397FCBD552135E25_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponentsInChildren_TisRenderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF_m35AC34F858BD2F34770712CD020AA0518D9409C7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m7FF948365C38BC39333D82B235A7C4EAD219960D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_GetComponent_TisftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388_mE415AA1553903617DAA85CB4F4E8ABFAC19FD7BF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m4CA8C4F0AA13B2B2FB366FB3346AB62EEB3C137D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_ToArray_m3CD017212548CF45EBBF55A519ECE37BF6F5940F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m2DF8C7B29133475D2411423563029F97D7E3C069_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m44F543CD5D65FC0C6BE2DCD0E299687E6F40E3C5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m7A5FFB71CC0B9A11A8FF0FC535B7D700EF76ED20_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m803E10F7A50EB22BF82C0C1AB251D5407B4496DE_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mC732E270647BD045A7B665862EFDD7E240CBCF26_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mCE9A346DD934EB013274F9CABE1C5B887A7B7D47_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mD5CCD4E22744DE0821F01168455BDE7DAC9055BA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mDC3E95DC5C927A867B9B42EDE1945F909B894268_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ftLightmaps_OnSceneChangedPlay_mA87049BC977AE17B344CF33B1BB087EC82393262_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeType* LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_0_0_0_var;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+
+struct BakeryVolumeU5BU5D_t29908BADA33EE55DAABFDAA99A4CADE2A64F9ED7;
+struct BakeryVolumeTriggerU5BU5D_tBA1561DC91FAAEA7829C85F6F234577EE8AEE352;
+struct GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB;
+struct RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A;
+struct TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD;
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979;
+struct CachedTransformU5BU5D_tCCF4A992A675F4CD01F6C63BB6C6C67C143AB94D;
+struct FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44;
+struct LightmapAdditionalDataU5BU5D_tF9060661A3196E2658778EB4607EB2717FE0993C;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CModuleU3E_tFA84B744705E16CA575E222FCBB2EF23FFC89344 
+{
+};
+struct List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7  : public RuntimeObject
+{
+	LightU5BU5D_tDA7C763E668D91E53318509D94BC0CF10B8AB990* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6  : public RuntimeObject
+{
+	LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4  : public RuntimeObject
+{
+	MeshU5BU5D_t178CA36422FC397211E68FB7E39C5B2F95619689* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93  : public RuntimeObject
+{
+	RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD  : public RuntimeObject
+{
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tD2AD001A66810CB968E98D9E635A799408554017  : public RuntimeObject
+{
+	TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4  : public RuntimeObject
+{
+	Texture2DU5BU5D_t05332F1E3F7D4493E304C702201F9BE4F9236191* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D  : public RuntimeObject
+{
+	TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317  : public RuntimeObject
+{
+	Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E  : public RuntimeObject
+{
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A  : public RuntimeObject
+{
+	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1  : public RuntimeObject
+{
+	LightmapAdditionalDataU5BU5D_tF9060661A3196E2658778EB4607EB2717FE0993C* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA  : public RuntimeObject
+{
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___m_Light;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___m_Dir;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___m_ShadowMask;
+};
+struct LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA_marshaled_pinvoke
+{
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___m_Light;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___m_Dir;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___m_ShadowMask;
+};
+struct LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA_marshaled_com
+{
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___m_Light;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___m_Dir;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___m_ShadowMask;
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55  : public RuntimeObject
+{
+};
+struct BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E 
+{
+	String_t* ___name;
+	int32_t ___resolution;
+	int32_t ___id;
+	int32_t ___renderMode;
+	int32_t ___renderDirMode;
+	int32_t ___atlasPacker;
+	bool ___vertexBake;
+	bool ___containsTerrains;
+	bool ___probes;
+	bool ___isImplicit;
+	bool ___computeSSS;
+	int32_t ___sssSamples;
+	float ___sssDensity;
+	float ___sssR;
+	float ___sssG;
+	float ___sssB;
+	float ___fakeShadowBias;
+	bool ___transparentSelfShadow;
+	bool ___flipNormal;
+	String_t* ___parentName;
+	int32_t ___sceneLodLevel;
+	bool ___autoResolution;
+	int32_t ___holeFilling;
+	int32_t ___vertexSamplingDensity;
+};
+struct BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E_marshaled_pinvoke
+{
+	char* ___name;
+	int32_t ___resolution;
+	int32_t ___id;
+	int32_t ___renderMode;
+	int32_t ___renderDirMode;
+	int32_t ___atlasPacker;
+	int32_t ___vertexBake;
+	int32_t ___containsTerrains;
+	int32_t ___probes;
+	int32_t ___isImplicit;
+	int32_t ___computeSSS;
+	int32_t ___sssSamples;
+	float ___sssDensity;
+	float ___sssR;
+	float ___sssG;
+	float ___sssB;
+	float ___fakeShadowBias;
+	int32_t ___transparentSelfShadow;
+	int32_t ___flipNormal;
+	char* ___parentName;
+	int32_t ___sceneLodLevel;
+	int32_t ___autoResolution;
+	int32_t ___holeFilling;
+	int32_t ___vertexSamplingDensity;
+};
+struct BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E_marshaled_com
+{
+	Il2CppChar* ___name;
+	int32_t ___resolution;
+	int32_t ___id;
+	int32_t ___renderMode;
+	int32_t ___renderDirMode;
+	int32_t ___atlasPacker;
+	int32_t ___vertexBake;
+	int32_t ___containsTerrains;
+	int32_t ___probes;
+	int32_t ___isImplicit;
+	int32_t ___computeSSS;
+	int32_t ___sssSamples;
+	float ___sssDensity;
+	float ___sssR;
+	float ___sssG;
+	float ___sssB;
+	float ___fakeShadowBias;
+	int32_t ___transparentSelfShadow;
+	int32_t ___flipNormal;
+	Il2CppChar* ___parentName;
+	int32_t ___sceneLodLevel;
+	int32_t ___autoResolution;
+	int32_t ___holeFilling;
+	int32_t ___vertexSamplingDensity;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
+{
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+};
+struct EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 
+{
+	union
+	{
+		struct
+		{
+			uint64_t ___m_rawData;
+		};
+		uint8_t EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8__padding[8];
+	};
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 
+{
+	float ___m00;
+	float ___m10;
+	float ___m20;
+	float ___m30;
+	float ___m01;
+	float ___m11;
+	float ___m21;
+	float ___m31;
+	float ___m02;
+	float ___m12;
+	float ___m22;
+	float ___m32;
+	float ___m03;
+	float ___m13;
+	float ___m23;
+	float ___m33;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct SphericalHarmonicsL2_tCBFB646455D2069E738976E5B745C6DF023B6BA2 
+{
+	float ___shr0;
+	float ___shr1;
+	float ___shr2;
+	float ___shr3;
+	float ___shr4;
+	float ___shr5;
+	float ___shr6;
+	float ___shr7;
+	float ___shr8;
+	float ___shg0;
+	float ___shg1;
+	float ___shg2;
+	float ___shg3;
+	float ___shg4;
+	float ___shg5;
+	float ___shg6;
+	float ___shg7;
+	float ___shg8;
+	float ___shb0;
+	float ___shb1;
+	float ___shb2;
+	float ___shb3;
+	float ___shb4;
+	float ___shb5;
+	float ___shb6;
+	float ___shb7;
+	float ___shb8;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct FloatInt_tB0C020ED56DCCF243C8E7BD0E3A8CD3C68E14A73 
+{
+	union
+	{
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			float ___f;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			float ___f_forAlignmentOnly;
+		};
+		#pragma pack(push, tp, 1)
+		struct
+		{
+			int32_t ___i;
+		};
+		#pragma pack(pop, tp)
+		struct
+		{
+			int32_t ___i_forAlignmentOnly;
+		};
+	};
+};
+struct LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A 
+{
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___rnm0;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___rnm1;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___rnm2;
+	int32_t ___mode;
+};
+struct LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_marshaled_pinvoke
+{
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___rnm0;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___rnm1;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___rnm2;
+	int32_t ___mode;
+};
+struct LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_marshaled_com
+{
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___rnm0;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___rnm1;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___rnm2;
+	int32_t ___mode;
+};
+struct AmbientMode_tD34D80BFF7FD58AABB7BF9640B68FEF732C187E2 
+{
+	int32_t ___value__;
+};
+struct Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Center;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Extents;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct GraphicsDeviceType_t65150C9055D1BC1E377E894972629BF22BA2CBF5 
+{
+	int32_t ___value__;
+};
+struct KeyCode_t75B9ECCC26D858F55040DDFF9523681E996D17E9 
+{
+	int32_t ___value__;
+};
+struct LightmapBakeType_tD6FF28E59BAAD80648796C2835AB8DC0B0F8B232 
+{
+	int32_t ___value__;
+};
+struct LightmapsMode_tFD829E8DA87775D1630F2CADF2D52C758DDA4EBC 
+{
+	int32_t ___value__;
+};
+struct MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D  : public RuntimeObject
+{
+	intptr_t ___m_Ptr;
+};
+struct MixedLightingMode_t6B7F0DC1BB531DDE85B2FF98C8BD122840060061 
+{
+	int32_t ___value__;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct SceneHandle_t4C3B517546B91EF78A6ED15DDC6C54AB5E03D8A3 
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___m_Value;
+};
+struct AtlasPacker_tEA7184C7C8EE4A0257F4947D042EFEDB7D9DE3B7 
+{
+	int32_t ___value__;
+};
+struct HoleFilling_t5989DF750C7759FD8E253C457D073683363C983B 
+{
+	int32_t ___value__;
+};
+struct RenderDirMode_tB16F350065749DFD667DED76B5A6F8398938479C 
+{
+	int32_t ___value__;
+};
+struct RenderMode_tB83300E3C0699A83F5E2C8214D7F33E1F9AC1BED 
+{
+	int32_t ___value__;
+};
+struct ftLMGroupMode_t2C9479B6159CAE91A4D70076C2040CB749F18232 
+{
+	int32_t ___value__;
+};
+struct CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C 
+{
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___wminmax;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___min;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___invSize;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___max;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___ry;
+};
+struct Direction_tC2B4ACA2F2C85F64714133E6147B8368B59DE482 
+{
+	int32_t ___value__;
+};
+struct ftLightProjectionMode_t17E77F823986896E4EF5D897E47A97E34EAB81C0 
+{
+	int32_t ___value__;
+};
+struct CaptureMode_t6104519085786C9373AC6CEFE66B09513E0D45FE 
+{
+	int32_t ___value__;
+};
+struct Encoding_tD5E5C619EF8E86BAF3F79575ADF14517B1E9DD1B 
+{
+	int32_t ___value__;
+};
+struct ShadowmaskEncoding_tA2424F0DBA5834B38C3D2263B872CA52ACABCFD0 
+{
+	int32_t ___value__;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90 
+{
+	int32_t ___probeOcclusionLightIndex;
+	int32_t ___occlusionMaskChannel;
+	int32_t ___lightmapBakeType;
+	int32_t ___mixedLightingMode;
+	bool ___isBaked;
+};
+struct LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90_marshaled_pinvoke
+{
+	int32_t ___probeOcclusionLightIndex;
+	int32_t ___occlusionMaskChannel;
+	int32_t ___lightmapBakeType;
+	int32_t ___mixedLightingMode;
+	int32_t ___isBaked;
+};
+struct LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90_marshaled_com
+{
+	int32_t ___probeOcclusionLightIndex;
+	int32_t ___occlusionMaskChannel;
+	int32_t ___lightmapBakeType;
+	int32_t ___mixedLightingMode;
+	int32_t ___isBaked;
+};
+struct Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct Scene_tA1DC762B79745EB5140F054C884855B922318356 
+{
+	SceneHandle_t4C3B517546B91EF78A6ED15DDC6C54AB5E03D8A3 ___m_Handle;
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_pinvoke : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+};
+struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct UnityAction_2_t3E619780AA870611658EC8B01DA6EA2EC42B13CE  : public MulticastDelegate_t
+{
+};
+struct BakeryLightmapGroup_t7695AEDDB4A3BD41159AA21C88E698D4659ACD8A  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	int32_t ___resolution;
+	int32_t ___bitmask;
+	int32_t ___id;
+	int32_t ___sortingID;
+	bool ___isImplicit;
+	float ___area;
+	int32_t ___totalVertexCount;
+	int32_t ___vertexCounter;
+	int32_t ___sceneLodLevel;
+	bool ___autoResolution;
+	String_t* ___sceneName;
+	int32_t ___tag;
+	bool ___containsTerrains;
+	bool ___probes;
+	int32_t ___mode;
+	int32_t ___renderMode;
+	int32_t ___renderDirMode;
+	int32_t ___atlasPacker;
+	int32_t ___holeFilling;
+	int32_t ___vertexSamplingDensity;
+	bool ___computeSSS;
+	int32_t ___sssSamples;
+	float ___sssDensity;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___sssColor;
+	float ___sssScale;
+	float ___fakeShadowBias;
+	bool ___transparentSelfShadow;
+	bool ___flipNormal;
+	String_t* ___parentName;
+	String_t* ___overridePath;
+	bool ___fixPos3D;
+	bool ___disableFixPos;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___voxelSize;
+	int32_t ___passedFilter;
+};
+struct BakeryNamedSection_t785473EABEF8389ABF02E05963A7AD3733AB9486  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	float ___texelsPerUnitScale;
+};
+struct BakerySectorCapture_tB2FE5B1CF773436FD23BCDA25A04D3542B1C6467  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4  : public Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700
+{
+};
+struct Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1  : public Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700
+{
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct ftGlobalStorage_tB97BF7B29530AE3285B2172BB3C9791D58E0C258  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+};
+struct ftLocalStorage_tBB575FA65FC48CED08B9669D7D0F628232BB4613  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___modifiedAssetPathList;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___modifiedAssetPaddingHash;
+};
+struct ftStorageAsset_t43372FE06B539BBAA44895C692F7BF5CC5CEC1C1  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* ___maps;
+	List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* ___masks;
+	List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* ___dirMaps;
+	List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* ___rnmMaps0;
+	List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* ___rnmMaps1;
+	List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* ___rnmMaps2;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___mapsMode;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___bakedIDs;
+	List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317* ___bakedScaleOffset;
+	List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4* ___bakedVertexColorMesh;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___bakedLightChannels;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___bakedIDsTerrain;
+	List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317* ___bakedScaleOffsetTerrain;
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___assetList;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___uvOverlapAssetList;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___idremap;
+};
+struct Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE  : public Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF
+{
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct BakeryAlwaysRender_t85C4EFE3B035FC25BCABF4062018FED10553E5CD  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	bool ___alwaysCastShadows;
+};
+struct BakeryDirectLight_tA71937FCE1A55E9736F8AE66F5565F452A2CB29B  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color;
+	float ___intensity;
+	float ___shadowSpread;
+	int32_t ___samples;
+	int32_t ___bitmask;
+	bool ___bakeToIndirect;
+	bool ___shadowmask;
+	bool ___shadowmaskDenoise;
+	float ___indirectIntensity;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___cloudShadow;
+	float ___cloudShadowTilingX;
+	float ___cloudShadowTilingY;
+	float ___cloudShadowOffsetX;
+	float ___cloudShadowOffsetY;
+	bool ___supersample;
+	int32_t ___UID;
+};
+struct BakeryLightFilter_t00900532FDA31915A3BFFDEF15C160E12796261F  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___texture;
+	int32_t ___lmid;
+};
+struct BakeryLightMesh_t2DA178D3B1C3DC1E8AD48184C2E67EFD3C66AF4F  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	int32_t ___UID;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color;
+	float ___intensity;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___texture;
+	float ___cutoff;
+	int32_t ___samples;
+	int32_t ___samples2;
+	int32_t ___samples2_previous;
+	int32_t ___bitmask;
+	bool ___selfShadow;
+	bool ___bakeToIndirect;
+	bool ___shadowmask;
+	float ___indirectIntensity;
+	bool ___shadowmaskFalloff;
+	int32_t ___maskChannel;
+	int32_t ___lmid;
+	float ___lastDensity;
+};
+struct BakeryLightmapGroupSelector_t5A5A0E160F2C37CD1A0F7EE132D3D7F935842CB6  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	bool ___active;
+	Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___lmgroupAsset;
+	bool ___instanceResolutionOverride;
+	int32_t ___instanceResolution;
+};
+struct BakeryLightmappedPrefab_tA1CE2E5FCE5A1CA2D06C8E4DBAFF3C422BA68470  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct BakeryMultiVolume_t0961ACF15A9DE8612696DFF3D90DDBD2658BD03A  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	bool ___dynamicUpdate;
+	int32_t ___maxActiveVolumes;
+	Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* ___bakedTexture0;
+	Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* ___bakedTexture1;
+	Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* ___bakedTexture2;
+	Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* ___bakedTexture3;
+	Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* ___bakedMask;
+	BakeryVolumeU5BU5D_t29908BADA33EE55DAABFDAA99A4CADE2A64F9ED7* ___volumes;
+	TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* ___volumesT;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___boundsMin;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___boundsMax;
+	float ___gridMinX;
+	float ___gridMinY;
+	float ___gridMinZ;
+	float ___gridMaxX;
+	float ___gridMaxY;
+	float ___gridMaxZ;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___implicitGridX;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___implicitGridZ;
+	Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* ___implicitGridXv;
+	Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* ___implicitGridZv;
+	Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* ___uvwBounds;
+	Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* ___bounds;
+	int32_t ___numVolumes;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___isVolumeUpToDate;
+	int32_t ___pMultiVolume0;
+	int32_t ___pMultiVolume1;
+	int32_t ___pMultiVolume2;
+	int32_t ___pMultiVolume3;
+	int32_t ___pMultiVolumeMask;
+	int32_t ___pMultiVolumeCount;
+	int32_t ___pMultiVolumeBounds;
+	int32_t ___pMultiVolumeUVWBounds;
+	int32_t ___pMultiVolumeGridBounds;
+	int32_t ___pMultiVolumeGridX;
+	int32_t ___pMultiVolumeGridZ;
+	bool ___init;
+	CachedTransformU5BU5D_tCCF4A992A675F4CD01F6C63BB6C6C67C143AB94D* ___cached;
+	CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C ___vdata;
+	FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44* ___fi;
+};
+struct BakeryNamedSectionSelector_t0DFC360BB2FCA7B15006E1B480F103ED4DD59185  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___sectionAsset;
+};
+struct BakeryPackAsSingleSquare_t93481F590B391789FAEA129BE920716300EFC256  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct BakeryPointLight_t17210B8A499F9363E72890EBFCC69ED02724EC9B  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	int32_t ___UID;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color;
+	float ___intensity;
+	float ___shadowSpread;
+	float ___cutoff;
+	bool ___realisticFalloff;
+	bool ___legacySampling;
+	int32_t ___samples;
+	int32_t ___projMode;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___cookie;
+	float ___angle;
+	float ___innerAngle;
+	Cubemap_t4F2DFF70696A5CB5C1695DF8947CC60D718C4A1C* ___cubemap;
+	Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___iesFile;
+	int32_t ___bitmask;
+	bool ___bakeToIndirect;
+	bool ___shadowmask;
+	bool ___shadowmaskFalloff;
+	float ___indirectIntensity;
+	float ___falloffMinRadius;
+	int32_t ___shadowmaskGroupID;
+	bool ___correctCookieDistortion;
+	int32_t ___directionMode;
+	int32_t ___maskChannel;
+};
+struct BakerySector_tD588AAD794E434F510F4BAB7C60FF1EAEAA2168D  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	int32_t ___captureMode;
+	String_t* ___captureAssetName;
+	BakerySectorCapture_tB2FE5B1CF773436FD23BCDA25A04D3542B1C6467* ___captureAsset;
+	bool ___allowUVPaddingAdjustment;
+	List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* ___tforms;
+	List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* ___cpoints;
+};
+struct BakerySharedLodUv_tBFFBEE994205A51F9E21FCAE72339640CADF2752  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct BakerySkyLight_tB55B6829A579A3744751A5A30F8161245FB508ED  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	String_t* ___texName;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color;
+	float ___intensity;
+	int32_t ___samples;
+	bool ___hemispherical;
+	int32_t ___bitmask;
+	bool ___bakeToIndirect;
+	float ___indirectIntensity;
+	bool ___tangentSH;
+	bool ___correctRotation;
+	Cubemap_t4F2DFF70696A5CB5C1695DF8947CC60D718C4A1C* ___cubemap;
+	int32_t ___UID;
+};
+struct BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	bool ___enableBaking;
+	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ___bounds;
+	bool ___adaptiveRes;
+	float ___voxelsPerUnit;
+	int32_t ___resolutionX;
+	int32_t ___resolutionY;
+	int32_t ___resolutionZ;
+	int32_t ___encoding;
+	int32_t ___shadowmaskEncoding;
+	bool ___firstLightIsAlwaysAlpha;
+	bool ___denoise;
+	bool ___isGlobal;
+	Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* ___bakedTexture0;
+	Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* ___bakedTexture1;
+	Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* ___bakedTexture2;
+	Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* ___bakedTexture3;
+	Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* ___bakedMask;
+	bool ___supportRotationAfterBake;
+	bool ___rotateAroundY;
+	bool ____rotateAroundXYZ;
+	int32_t ___multiVolumePriority;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___tform;
+};
+struct BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	bool ___forceUsage;
+	int32_t ___enterCounter;
+	BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* ___movableTrigger;
+	RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* ___renderers;
+	MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___current;
+};
+struct BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	bool ___movable;
+	BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* ___vol;
+	MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___mb;
+};
+struct VolumeTestScene2_t09C6598A02757C272E29278F4FFF5348A4A9E839  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___secondFloor;
+	BakeryVolumeTriggerU5BU5D_tBA1561DC91FAAEA7829C85F6F234577EE8AEE352* ___secondFloorVolumes;
+	float ___secondFloorHeight;
+	bool ___randomizeLastRoom;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___baseRoom;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___alternativeRoom;
+};
+struct ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93* ___bakedRenderers;
+	List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93* ___nonBakedRenderers;
+	List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7* ___bakedLights;
+	List_1_tD2AD001A66810CB968E98D9E635A799408554017* ___bakedRenderersTerrain;
+	List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* ___maps;
+	List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* ___masks;
+	List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* ___dirMaps;
+	List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* ___rnmMaps0;
+	List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* ___rnmMaps1;
+	List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* ___rnmMaps2;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___mapsMode;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___bakedIDs;
+	List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317* ___bakedScaleOffset;
+	List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4* ___bakedVertexColorMesh;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___bakedLightChannels;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___bakedIDsTerrain;
+	List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317* ___bakedScaleOffsetTerrain;
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___assetList;
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___uvOverlapAssetList;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___idremap;
+	bool ___usesRealtimeGI;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___emptyDirectionTex;
+	bool ___anyVolumes;
+	bool ___compressedVolumes;
+	bool ___multiVolumes;
+	bool ___tripleSH;
+	bool ___applyViaLightingDataAsset;
+	bool ___refreshOnAwakeAndStart;
+};
+struct List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_StaticFields
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_emptyArray;
+};
+struct List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7_StaticFields
+{
+	LightU5BU5D_tDA7C763E668D91E53318509D94BC0CF10B8AB990* ___s_emptyArray;
+};
+struct List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6_StaticFields
+{
+	LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* ___s_emptyArray;
+};
+struct List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4_StaticFields
+{
+	MeshU5BU5D_t178CA36422FC397211E68FB7E39C5B2F95619689* ___s_emptyArray;
+};
+struct List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93_StaticFields
+{
+	RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* ___s_emptyArray;
+};
+struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_StaticFields
+{
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___s_emptyArray;
+};
+struct List_1_tD2AD001A66810CB968E98D9E635A799408554017_StaticFields
+{
+	TerrainU5BU5D_t89E2F0565563C3D9005990300ADEDD183F1823FE* ___s_emptyArray;
+};
+struct List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_StaticFields
+{
+	Texture2DU5BU5D_t05332F1E3F7D4493E304C702201F9BE4F9236191* ___s_emptyArray;
+};
+struct List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D_StaticFields
+{
+	TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* ___s_emptyArray;
+};
+struct List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317_StaticFields
+{
+	Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* ___s_emptyArray;
+};
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E_StaticFields
+{
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___s_emptyArray;
+};
+struct List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A_StaticFields
+{
+	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___s_emptyArray;
+};
+struct List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1_StaticFields
+{
+	LightmapAdditionalDataU5BU5D_tF9060661A3196E2658778EB4607EB2717FE0993C* ___s_emptyArray;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields
+{
+	List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* ___lightmapRefCount;
+	List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* ___globalMapsAdditional;
+	int32_t ___directionalMode;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_StaticFields
+{
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___zeroMatrix;
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___identityMatrix;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___identityQuaternion;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___zeroVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___oneVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___upVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___downVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___leftVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___rightVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___positiveInfinityVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___negativeInfinityVector;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_StaticFields
+{
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___zeroVector;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___oneVector;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___positiveInfinityVector;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___negativeInfinityVector;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700_StaticFields
+{
+	int32_t ___GenerateAllMips;
+};
+struct BakeryDirectLight_tA71937FCE1A55E9736F8AE66F5565F452A2CB29B_StaticFields
+{
+	int32_t ___lightsChanged;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___objShownError;
+};
+struct BakeryLightMesh_t2DA178D3B1C3DC1E8AD48184C2E67EFD3C66AF4F_StaticFields
+{
+	int32_t ___lightsChanged;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___objShownError;
+};
+struct BakeryPointLight_t17210B8A499F9363E72890EBFCC69ED02724EC9B_StaticFields
+{
+	int32_t ___lightsChanged;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___objShownError;
+};
+struct BakerySkyLight_tB55B6829A579A3744751A5A30F8161245FB508ED_StaticFields
+{
+	int32_t ___lightsChanged;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___objShownError;
+};
+struct BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_StaticFields
+{
+	BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* ___globalVolume;
+	bool ___showAll;
+};
+struct BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_StaticFields
+{
+	MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___mbEmpty;
+	int32_t ___mVolumeMin;
+	int32_t ___mVolumeInvSize;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct BakeryVolumeU5BU5D_t29908BADA33EE55DAABFDAA99A4CADE2A64F9ED7  : public RuntimeArray
+{
+	ALIGN_FIELD (8) BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* m_Items[1];
+
+	inline BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) int32_t m_Items[1];
+
+	inline int32_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline int32_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, int32_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline int32_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline int32_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, int32_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct CachedTransformU5BU5D_tCCF4A992A675F4CD01F6C63BB6C6C67C143AB94D  : public RuntimeArray
+{
+	ALIGN_FIELD (8) CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C m_Items[1];
+
+	inline CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 m_Items[1];
+
+	inline Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* m_Items[1];
+
+	inline Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 m_Items[1];
+
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44  : public RuntimeArray
+{
+	ALIGN_FIELD (8) FloatInt_tB0C020ED56DCCF243C8E7BD0E3A8CD3C68E14A73 m_Items[1];
+
+	inline FloatInt_tB0C020ED56DCCF243C8E7BD0E3A8CD3C68E14A73 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline FloatInt_tB0C020ED56DCCF243C8E7BD0E3A8CD3C68E14A73* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, FloatInt_tB0C020ED56DCCF243C8E7BD0E3A8CD3C68E14A73 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline FloatInt_tB0C020ED56DCCF243C8E7BD0E3A8CD3C68E14A73 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline FloatInt_tB0C020ED56DCCF243C8E7BD0E3A8CD3C68E14A73* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, FloatInt_tB0C020ED56DCCF243C8E7BD0E3A8CD3C68E14A73 value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* m_Items[1];
+
+	inline Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct BakeryVolumeTriggerU5BU5D_tBA1561DC91FAAEA7829C85F6F234577EE8AEE352  : public RuntimeArray
+{
+	ALIGN_FIELD (8) BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* m_Items[1];
+
+	inline BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB  : public RuntimeArray
+{
+	ALIGN_FIELD (8) LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* m_Items[1];
+
+	inline LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF  : public RuntimeArray
+{
+	ALIGN_FIELD (8) GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* m_Items[1];
+
+	inline GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline GameObject_t76FEDD663AB33C991A9C9A23129337651094216F** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline GameObject_t76FEDD663AB33C991A9C9A23129337651094216F** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Il2CppSharedGenericObject* m_Items[1];
+
+	inline Il2CppSharedGenericObject* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Il2CppSharedGenericObject** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Il2CppSharedGenericObject* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Il2CppSharedGenericObject* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Il2CppSharedGenericObject** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Il2CppSharedGenericObject* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct LightmapAdditionalDataU5BU5D_tF9060661A3196E2658778EB4607EB2717FE0993C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A m_Items[1];
+
+	inline LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___rnm0), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___rnm1), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___rnm2), (void*)NULL);
+		#endif
+	}
+	inline LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___rnm0), (void*)NULL);
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___rnm1), (void*)NULL);
+		#endif
+		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___rnm2), (void*)NULL);
+		#endif
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* GameObject_GetComponent_TisIl2CppSharedGenericObject_m2326F15B03AC79F0FF91C22873C9679752F372D0_gshared (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Array_IndexOf_TisIl2CppSharedGenericObject_m76E18FF47A02779D14D7794DD3DCD9F59036D217_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, Il2CppSharedGenericObject* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* Component_GetComponentsInChildren_TisIl2CppSharedGenericObject_mE68164CC057EC29B2387657744ED7A12F5F9A33D_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Component_GetComponent_TisIl2CppSharedGenericObject_mB7566A31421DEE164644EC1F96FB5EE487B96CC2_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityAction_2__ctor_m0C555E922D7495D9C81347C4CC01080514601692 (UnityAction_2_t3E619780AA870611658EC8B01DA6EA2EC42B13CE* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mD5CCD4E22744DE0821F01168455BDE7DAC9055BA (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A List_1_get_Item_m35CDA548455AAA35EFDDA79F2AD0A24B9808F06D (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_inline (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* __this, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m7A03E5673524764D17205902968FF0701F24BCFB (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* __this, int32_t ___0_index, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_mCD8F7775F9C4842958A7188EBC0EBF1BE03101EF_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, int32_t ___0_index, Il2CppSharedGenericObject* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* List_1_ToArray_m90E6D9E57256EC0FB6B36FDC40F65B0F59D7B671_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 List_1_get_Item_mF5D504FB09F98DB07ABEF3D064237C0BCBD8EDC4 (List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8 (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m95629806F31CF369D937590912E0B6A53FF7C587 (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_index, int32_t ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7A5FFB71CC0B9A11A8FF0FC535B7D700EF76ED20 (List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m7D750686BDE7A22F6773E6E11587719033A8DF6C (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* __this, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m378B392086AAB6F400944FA9839516326B3F7BB8 (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_item, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_yellow_m66637FA14383E8D74F24AE256B577CE1D55D469F_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gizmos_set_color_m53927A2741937484180B20B55F7F20F8F60C5797 (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+inline MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* GameObject_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m7FF948365C38BC39333D82B235A7C4EAD219960D (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_GetComponent_TisIl2CppSharedGenericObject_m2326F15B03AC79F0FF91C22873C9679752F372D0_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 Renderer_get_bounds_m390CF334730C3C34E45CE59F1D08C3B9F3109C7C (Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gizmos_DrawWireSphere_m12C01EC9334C32425074A214C5B876271B3DDBA1 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_center, float ___1_radius, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF (ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryMultiVolume_SetGlobalParams_mE6804C734B9CB2DDF020CDA8B48903F66BA7A794 (BakeryMultiVolume_t0961ACF15A9DE8612696DFF3D90DDBD2658BD03A* __this, const RuntimeMethod* method) ;
+inline int32_t Array_IndexOf_TisBakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_mC6DEB3A012A9BBFEC018C788F17A1DF212BF5A0C (BakeryVolumeU5BU5D_t29908BADA33EE55DAABFDAA99A4CADE2A64F9ED7* ___0_array, BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* ___1_value, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (BakeryVolumeU5BU5D_t29908BADA33EE55DAABFDAA99A4CADE2A64F9ED7*, BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF*, const RuntimeMethod*))Array_IndexOf_TisIl2CppSharedGenericObject_m76E18FF47A02779D14D7794DD3DCD9F59036D217_gshared)(___0_array, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA (String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 BakeryVolume_GetMin_mB84D308CEFE428543552DBAFBC45178D1A87D7D2 (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 BakeryVolume_GetInvSize_m43ED9016AC7325ED7F301099CC5595AB373754C9 (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 BakeryVolume_GetMax_m3FF0C3536B8D918D930CC3FC76CAE2D387850760 (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 BakeryVolume_GetRotationY_mF81A779508793BA7FDF5DEB1946AB6B2B52453DF (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 BakeryVolume_GetWorldXZMinMax_mB2F400F0156F6890BA37BA193E2C6BBA394FCA59 (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shader_SetGlobalTexture_m6DAEF0F184187427D0B7EE64827BD95A482CC09C (int32_t ___0_nameID, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shader_SetGlobalFloat_mE7D0DA2B0A62925E093B318785AF82A173794AFC (int32_t ___0_nameID, float ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shader_SetGlobalVectorArray_mE4515CB579465C8CFA2880F0031A5250C6A63AC3 (int32_t ___0_nameID, Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* ___1_values, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shader_SetGlobalVector_mDC5F45B008D44A2C8BF6D450CFE8B58B847C8190 (int32_t ___0_nameID, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Transform_get_hasChanged_m570B3328E80AA338FF074A5C208500E98E440795 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_set_center_m891869DD5B1BEEE2D17907BBFB7EB79AAE44884B_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryMultiVolume_MarkVolumeDirty_mFBB424826AF47FCAA02A01BE59819421D2649F14 (BakeryMultiVolume_t0961ACF15A9DE8612696DFF3D90DDBD2658BD03A* __this, int32_t ___0_volumeIndex, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gizmos_DrawWireCube_m343533B3955A2D04A8638280D0EF537274A1FD8B (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_center, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_size, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline (const RuntimeMethod* method) ;
+inline Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* List_1_get_Item_m8EAA91B4CE37CBB6C720FD238E4505097B29FFDA (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* (*) (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D*, int32_t, const RuntimeMethod*))List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared)(__this, ___0_index, method);
+}
+inline int32_t List_1_get_Count_mB5E64608D47703A98476E026480AE38671047C87_inline (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+inline void List_1__ctor_mDC3E95DC5C927A867B9B42EDE1945F909B894268 (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 BakeryVolume_TransformPoint_m2E2FD33025F37B3F4F6BBA49953D7F52DC75419E (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_p, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_center, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___2_sc, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_pos, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_q, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_s, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_get_inverse_m4F4A881CD789281EA90EB68CFD39F36C8A81E6BD_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_eulerAngles_mCAAF48EFCF628F1ED91C2FFE75A4FD19C039DD6A (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shader_SetGlobalTexture_m9ECF95F30982225B918E7521B5F2C395CDC3DF16 (String_t* ___0_name, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4_op_Implicit_m2ECA73F345A7AD84144133E9E51657204002B12D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shader_SetGlobalVector_m13180CF1D1C0E886F225BB5A727072CFE970B2B0 (String_t* ___0_name, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 BakeryVolume_GetMatrix_m56E6B9563579560CB2CBFCF504C11FF43E13E6CD (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shader_SetGlobalMatrix_m0C090D490EFE899D81C19D4BC7BF36CFFB721C18 (String_t* ___0_name, Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___1_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4_op_Implicit_mB193CD8DA20DEB9E9F95CFEB5A2B1B9B3B7ECFEB_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_v, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Texture3D_get_depth_m08A40112C90FB3346068195C2B83FEB544313169 (Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_center, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_size, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolume_SetGlobalParams_m4E86C5E080638C64A7C8C4424E49B1E7B216D613 (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Quaternion_op_Multiply_mE1EBA73F9173432B50F8F17CE8190C5A7986FB8C (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_rotation, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_point, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gizmos_set_matrix_m100B4ACA7FBDFF65CE1BD0000E9E0D7566147A15 (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) ;
+inline RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* Component_GetComponentsInChildren_TisRenderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF_m35AC34F858BD2F34770712CD020AA0518D9409C7 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponentsInChildren_TisIl2CppSharedGenericObject_mE68164CC057EC29B2387657744ED7A12F5F9A33D_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialPropertyBlock__ctor_m14C3432585F7BB65028BCD64A0FD6607A1B490FB (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolumeReceiver_SetPropertyBlock_mB36EE8CE397208089198B93D87A5623B3FDB183C (BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* __this, MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___0_mb, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Renderer_SetPropertyBlock_mF565698782FE54580B17CC0BFF9B0C4F0D68DF50 (Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* __this, MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___0_properties, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolumeTrigger_UpdateBounds_m936936D014CE35AEEC2A7FDA99DD6DA09D1FF53F (BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* __this, const RuntimeMethod* method) ;
+inline BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* Component_GetComponent_TisBakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_m4BC75D952FF781379C0E75D4397FCBD552135E25 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisIl2CppSharedGenericObject_mB7566A31421DEE164644EC1F96FB5EE487B96CC2_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialPropertyBlock_SetTexture_mB802D9FA760800EA0AB78F5CE229F5F8108F7178 (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* __this, String_t* ___0_name, Texture_t791CBB51219779964E0E8A2ED7C1AA5F92A4A700* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialPropertyBlock_SetVector_m22B010D99231EF5684063F4A07F5948854D590B3 (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* __this, int32_t ___0_nameID, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialPropertyBlock_SetMatrix_mB07C5C1539AACE5683720A013B1A44C0D1895910 (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* __this, String_t* ___0_name, Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialPropertyBlock_SetVector_mB3D0FFCCDFF9D78447719F25DB8C1AFCB12B8BD5 (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* __this, String_t* ___0_name, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___1_value, const RuntimeMethod* method) ;
+inline BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* Component_GetComponent_TisBakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C_m44168DB5E0E2E12FFD1B48E82E8B5A6E71ED63B7 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisIl2CppSharedGenericObject_mB7566A31421DEE164644EC1F96FB5EE487B96CC2_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolume_UpdateBounds_mDF1FE6FAE4351E92DF0EC29444AA062B1F2C518C (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Random_Range_m6763D9767F033357F88B6637F048F4ACA4123B68 (int32_t ___0_minInclusive, int32_t ___1_maxExclusive, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeTestScene2_SwapRooms_m1B6040FC3EDF5CDA91C8126A10A0FBBC24361963 (VolumeTestScene2_t09C6598A02757C272E29278F4FFF5348A4A9E839* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeTestScene2_UpdateRooms_m1075DD642AD842EE8D82D94BE3BE45FF2858F164 (VolumeTestScene2_t09C6598A02757C272E29278F4FFF5348A4A9E839* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Input_GetKeyDown_mB237DEA6244132670D38990BAB77D813FBB028D2 (int32_t ___0_key, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityAction_2__ctor_m0C555E922D7495D9C81347C4CC01080514601692 (UnityAction_2_t3E619780AA870611658EC8B01DA6EA2EC42B13CE* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneManager_remove_activeSceneChanged_mBE21520FD15EA3703D39FF77BDD724039F01A7FF (UnityAction_2_t3E619780AA870611658EC8B01DA6EA2EC42B13CE* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneManager_add_activeSceneChanged_mF9188C7241E600EA483BCB12E4F70975303D0FFA (UnityAction_2_t3E619780AA870611658EC8B01DA6EA2EC42B13CE* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightmapSettings_set_lightmapsMode_mD0D0CE372FC59666DA1444C79A16CCE47B5AC095 (int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmaps_SetDirectionalMode_m6DEACE1130C80E638FACE8AD892594E6229A8623 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Scene_tA1DC762B79745EB5140F054C884855B922318356 SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SceneManager_get_sceneCount_m6BB8A635EB8933BB91747EFE1F1113ED8594EFBF (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Scene_tA1DC762B79745EB5140F054C884855B922318356 SceneManager_GetSceneAt_m716F9BAC0C25737577B21569CC210869B22A73DE (int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Scene_get_isLoaded_m5BC54CEB27330040A0BC69E66E94EE97E87298BC (Scene_tA1DC762B79745EB5140F054C884855B922318356* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Scene_get_isSubScene_m266674C5BE73D076978F321BA93ECABCCD5CC5CF (Scene_tA1DC762B79745EB5140F054C884855B922318356* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SceneManager_SetActiveScene_mA1DDACFD5A52B38B4B386EB51D467D0BC4E92A30 (Scene_tA1DC762B79745EB5140F054C884855B922318356 ___0_scene, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ftLightmaps_FindInScene_m0AFA596FD0666D8FEA711728B0FD2BABFE1DF789 (String_t* ___0_nm, Scene_tA1DC762B79745EB5140F054C884855B922318356 ___1_scn, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_exists, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightmapSettings_set_lightmaps_m4B97688A04B01576793839D412E8E0CE17B70FD0 (LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmaps_RefreshScene_mE78D574E2A6500D19327104E0AF31A129306313F (Scene_tA1DC762B79745EB5140F054C884855B922318356 ___0_scene, ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* ___1_storage, bool ___2_updateNonBaked, bool ___3_incrementRefcount, bool ___4_forceManual, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* Scene_GetRootGameObjects_mFDE0BF9EA926F30EC9AE71F33E0AE4D5D4EC5C5B (Scene_tA1DC762B79745EB5140F054C884855B922318356* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, String_t* ___0_n, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mD5CCD4E22744DE0821F01168455BDE7DAC9055BA (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* __this, const RuntimeMethod* method) ;
+inline void List_1__ctor_mC732E270647BD045A7B665862EFDD7E240CBCF26 (List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* LightmapSettings_get_lightmaps_mC9913EE34D4AB3F094E6F8DC24EBB030BC406DE0 (const RuntimeMethod* method) ;
+inline ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* GameObject_GetComponent_TisftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388_mE415AA1553903617DAA85CB4F4E8ABFAC19FD7BF (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_GetComponent_TisIl2CppSharedGenericObject_m2326F15B03AC79F0FF91C22873C9679752F372D0_gshared)(__this, method);
+}
+inline int32_t List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* LightmapData_get_lightmapDir_m9E349B401F432BFB310A3B3AE5DFE6CD671788EE_inline (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ftLightmaps_GetEmptyDirectionTex_m72863FBD771ADEAF729A240F8522A36797812BFB_inline (ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* ___0_storage, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LightmapData_set_lightmapDir_m10B679DA5AD7E71DA8937E35591744CBB265D032_inline (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* LightmapData_get_lightmapColor_m6EEE214501A4BFB69354556F3A688F06AB24E996_inline (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* __this, const RuntimeMethod* method) ;
+inline Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* List_1_get_Item_m41F9D0682DC2DEC45DFE466C6AFE6D89379BC9A3 (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* (*) (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*, int32_t, const RuntimeMethod*))List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared)(__this, ___0_index, method);
+}
+inline int32_t List_1_get_Count_m9548492A0D2DF5031967E7A21D63487B727FEA86_inline (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A List_1_get_Item_m35CDA548455AAA35EFDDA79F2AD0A24B9808F06D (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* LightmapData_get_shadowMask_m8E7EB0F1DEE2E097DDB6D8DBA94FC73F558DB6C5_inline (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* __this, const RuntimeMethod* method) ;
+inline void List_1_Add_m4CA8C4F0AA13B2B2FB366FB3346AB62EEB3C137D_inline (List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* __this, LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6*, LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA*, const RuntimeMethod*))List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline)(__this, ___0_item, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_inline (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* __this, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+inline LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* List_1_get_Item_m1AD12A68210E0D0CFEC9DF8FCA993A5AEE1A98D2 (List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* (*) (List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6*, int32_t, const RuntimeMethod*))List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared)(__this, ___0_index, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m7A03E5673524764D17205902968FF0701F24BCFB (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* __this, int32_t ___0_index, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A ___1_value, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_m452F2FE1023411CB87CC31F0590D765FB19DBC9C_inline (List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightmapData__ctor_m8004AC71CA0D146EC08488E6C66F24DFFF392855 (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LightmapData_set_lightmapColor_m69777CEA66A36B27ABF687D5A3AB2372052448C3_inline (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LightmapData_set_shadowMask_m57F539C5FAA27A20F883B7D6B2F7C7B11D0D41A5_inline (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_value, const RuntimeMethod* method) ;
+inline void List_1_set_Item_m8F9BB548F43901D6EDF47EF6939DFD6E7C5B08A9 (List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* __this, int32_t ___0_index, LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6*, int32_t, LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA*, const RuntimeMethod*))List_1_set_Item_mCD8F7775F9C4842958A7188EBC0EBF1BE03101EF_gshared)(__this, ___0_index, ___1_value, method);
+}
+inline LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* List_1_ToArray_m3CD017212548CF45EBBF55A519ECE37BF6F5940F (List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* __this, const RuntimeMethod* method)
+{
+	return ((  LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* (*) (List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6*, const RuntimeMethod*))List_1_ToArray_m90E6D9E57256EC0FB6B36FDC40F65B0F59D7B671_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t RenderSettings_get_ambientMode_mFED8379FD1B07CB9EF02CBFC8EE08F5CE77BEB95 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SphericalHarmonicsL2_tCBFB646455D2069E738976E5B745C6DF023B6BA2 RenderSettings_get_ambientProbe_m5C2414022D3D759F89B4B0ECCB76F8E0B78C085C (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SphericalHarmonicsL2_get_Item_m4B9EF62E01AA7FD8A5DEB222618CDA17A7AE5901 (SphericalHarmonicsL2_tCBFB646455D2069E738976E5B745C6DF023B6BA2* __this, int32_t ___0_rgb, int32_t ___1_coefficient, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SystemInfo_get_graphicsDeviceType_m2D54A0B94D138727041B29B127D8837165686545 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DynamicGI_UpdateEnvironment_m70AC224196548AC7A7FD7E6182591F692E98CF06 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+inline Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* List_1_get_Item_m2A866E5FF9CD642C76D27133D3FCEC2F15033DA2 (List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* (*) (List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93*, int32_t, const RuntimeMethod*))List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared)(__this, ___0_index, method);
+}
+inline int32_t List_1_get_Count_m6536F496993F98391DCF9D74A9EFC620FDE476CD_inline (List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+inline Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* List_1_get_Item_mAE6B44C3127586ED9DF5B88833C3148B546AA39B (List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* (*) (List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4*, int32_t, const RuntimeMethod*))List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared)(__this, ___0_index, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MeshRenderer_set_additionalVertexStreams_m868D054ACBD5ECCE2B5B43781F7932F886B86379 (MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* __this, Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Renderer_set_lightmapIndex_mB6F2202FEC2ECBA3538EBDAEE17B073CEF2B5AB8 (Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaterialPropertyBlock_SetFloat_m49458EDC57C2B431D765FE7414F18918AD619888 (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* __this, String_t* ___0_name, float ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Renderer_get_isPartOfStaticBatch_m53CAB216927C6A8D61AC1529132AE7966D9443E0 (Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 List_1_get_Item_mF5D504FB09F98DB07ABEF3D064237C0BCBD8EDC4 (List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Renderer_set_lightmapScaleOffset_m1F7EB461298380CCD8EE337F9AAAE40BE5B732A2 (Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Renderer_get_lightmapIndex_m54938EF40D6EC5F3673C52C99DCA8109C8211147 (Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* __this, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_mEDD6D3CBA7B18AB7F0E8E301BF83BF3C114E5C70_inline (List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+inline Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* List_1_get_Item_m1D50707B7869E38E3941E478BEA8545954BD2A80 (List_1_tD2AD001A66810CB968E98D9E635A799408554017* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* (*) (List_1_tD2AD001A66810CB968E98D9E635A799408554017*, int32_t, const RuntimeMethod*))List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared)(__this, ___0_index, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Terrain_set_lightmapIndex_m771ADCC6B582144408D4736C93E97EFFE21319C4 (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Terrain_set_lightmapScaleOffset_m5ABDFF3AAA8BC1243B976AD50A89AA864C8D218D (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Terrain_get_lightmapIndex_m79CF88EEEA60C4FACBA6D568C10A769D9654803E (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Terrain_SetSplatMaterialPropertyBlock_mF7D441C25CA04812F7A95D5CDBAA6F4ACA6D7F0E (Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* __this, MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___0_properties, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_m80115F46E315F9C46D7A08286877B3AD8B050950_inline (List_1_tD2AD001A66810CB968E98D9E635A799408554017* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tD2AD001A66810CB968E98D9E635A799408554017*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+inline Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3* List_1_get_Item_mFB973F0066C167530EB9F795F74CFBA07F3F9ADA (List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3* (*) (List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7*, int32_t, const RuntimeMethod*))List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared)(__this, ___0_index, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90 Light_get_bakingOutput_mF383DB97CFD32D65DA468329E18DD2DD61521CED (Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Light_set_bakingOutput_m263CE3ACCD7147D5F745B81A4949DAC80593F4DB (Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3* __this, LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90 ___0_value, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_m40C8E38B2A07FB2AF6227F573FABE19A6A5627E6_inline (List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8 (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_item, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_mF590592E32D421DE2C6E2F0D5C2F62FB14CCEFDF_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_set_Item_m95629806F31CF369D937590912E0B6A53FF7C587 (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_index, int32_t ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shader_EnableKeyword_m2449D6D86962FA7F5D1ED2B165EF63B019CBCCF1 (String_t* ___0_keyword, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Shader_DisableKeyword_m20FCB3643CD53D86E46DA431DA971E59D49DAF88 (String_t* ___0_keyword, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Scene_tA1DC762B79745EB5140F054C884855B922318356 GameObject_get_scene_m747D45E8CECC56DD47D1E103F9E51D5FBEDA4B01 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmaps_RefreshScene2_mCD84BCD5747349DBC486D4D22B487C4017EAA39C (Scene_tA1DC762B79745EB5140F054C884855B922318356 ___0_scene, ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* ___1_storage, bool ___2_forceManual, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmaps_UnloadScene_m207FABA842258BEFF01D820FDDCEE0A28B03C841 (ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* ___0_storage, const RuntimeMethod* method) ;
+inline void List_1__ctor_m803E10F7A50EB22BF82C0C1AB251D5407B4496DE (List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+inline void List_1__ctor_m44F543CD5D65FC0C6BE2DCD0E299687E6F40E3C5 (List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+inline void List_1__ctor_m2DF8C7B29133475D2411423563029F97D7E3C069 (List_1_tD2AD001A66810CB968E98D9E635A799408554017* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tD2AD001A66810CB968E98D9E635A799408554017*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+inline void List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28 (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7A5FFB71CC0B9A11A8FF0FC535B7D700EF76ED20 (List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317* __this, const RuntimeMethod* method) ;
+inline void List_1__ctor_mCE9A346DD934EB013274F9CABE1C5B887A7B7D47 (List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+inline void List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_Internal_TRS_m39AB7D4719528E75EAEC127019A36907AABE52B4 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_pos, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___1_q, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___2_s, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_Internal_Inverse_mD301299DCEF2139ADCA20FFE4222D065FAE582F1 (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* ___0_m, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Internal_FromEulerRad_mD0C4C0EFE1D70EC0EA4A92B11F1A4D5B0A134E49 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_euler, const RuntimeMethod* method) ;
+inline void List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81 (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E*, Il2CppSharedGenericObject*, const RuntimeMethod*))List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81_gshared)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m7D750686BDE7A22F6773E6E11587719033A8DF6C (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* __this, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m378B392086AAB6F400944FA9839516326B3F7BB8 (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_item, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121910
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryAlwaysRender__ctor_m129639C6D896178734A69B68B252BCF224E11B3F (BakeryAlwaysRender_t85C4EFE3B035FC25BCABF4062018FED10553E5CD* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121911
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryDirectLight__ctor_m7736CE3A080D830EDD7A4A1808F36C6646F49A9F (BakeryDirectLight_tA71937FCE1A55E9736F8AE66F5565F452A2CB29B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryDirectLight.cs:16>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		L_0 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
+		__this->___color = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryDirectLight.cs:17>
+		__this->___intensity = (1.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryDirectLight.cs:18>
+		__this->___shadowSpread = (0.00999999978f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryDirectLight.cs:19>
+		__this->___samples = ((int32_t)16);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryDirectLight.cs:21>
+		__this->___bitmask = 1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryDirectLight.cs:25>
+		__this->___indirectIntensity = (1.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryDirectLight.cs:27>
+		__this->___cloudShadowTilingX = (0.00999999978f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryDirectLight.cs:28>
+		__this->___cloudShadowTilingY = (0.00999999978f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121912
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryLightFilter__ctor_m672CDDEAC4ABBF7AE32B898C3CB47B85A005F188 (BakeryLightFilter_t00900532FDA31915A3BFFDEF15C160E12796261F* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121913
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryLightMesh_OnDrawGizmosSelected_m942FBFBB5817F4FDD5D50130A5B9D510436CCB08 (BakeryLightMesh_t2DA178D3B1C3DC1E8AD48184C2E67EFD3C66AF4F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m7FF948365C38BC39333D82B235A7C4EAD219960D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* V_0 = NULL;
+	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:81>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		L_0 = Color_get_yellow_m66637FA14383E8D74F24AE256B577CE1D55D469F_inline(NULL);
+		Gizmos_set_color_m53927A2741937484180B20B55F7F20F8F60C5797(L_0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:82>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1;
+		L_1 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		NullCheck(L_1);
+		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_2;
+		L_2 = GameObject_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m7FF948365C38BC39333D82B235A7C4EAD219960D(L_1, GameObject_GetComponent_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m7FF948365C38BC39333D82B235A7C4EAD219960D_RuntimeMethod_var);
+		V_0 = L_2;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:83>
+		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_3 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:83>
+		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_5 = V_0;
+		NullCheck(L_5);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_6;
+		L_6 = Renderer_get_bounds_m390CF334730C3C34E45CE59F1D08C3B9F3109C7C(L_5, NULL);
+		V_1 = L_6;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline((&V_1), NULL);
+		float L_8 = __this->___cutoff;
+		Gizmos_DrawWireSphere_m12C01EC9334C32425074A214C5B876271B3DDBA1(L_7, L_8, NULL);
+	}
+
+IL_0038:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:84>
+		return;
+	}
+}
+// Method Definition Index: 121914
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryLightMesh__ctor_mC3BDAAC8B8CA2C93E45AD84DD75313876A6F509D (BakeryLightMesh_t2DA178D3B1C3DC1E8AD48184C2E67EFD3C66AF4F* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:18>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		L_0 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
+		__this->___color = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:19>
+		__this->___intensity = (1.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:23>
+		__this->___cutoff = (100.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:24>
+		__this->___samples = ((int32_t)256);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:25>
+		__this->___samples2 = ((int32_t)16);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:26>
+		__this->___samples2_previous = ((int32_t)16);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:27>
+		__this->___bitmask = 1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:28>
+		__this->___selfShadow = (bool)1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:29>
+		__this->___bakeToIndirect = (bool)1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:31>
+		__this->___indirectIntensity = (1.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightMesh.cs:35>
+		__this->___lmid = ((int32_t)-2);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E_marshal_pinvoke(const BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E& unmarshaled, BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E_marshaled_pinvoke& marshaled)
+{
+	marshaled.___name = il2cpp_codegen_marshal_string(unmarshaled.___name);
+	marshaled.___resolution = unmarshaled.___resolution;
+	marshaled.___id = unmarshaled.___id;
+	marshaled.___renderMode = unmarshaled.___renderMode;
+	marshaled.___renderDirMode = unmarshaled.___renderDirMode;
+	marshaled.___atlasPacker = unmarshaled.___atlasPacker;
+	marshaled.___vertexBake = static_cast<int32_t>(unmarshaled.___vertexBake);
+	marshaled.___containsTerrains = static_cast<int32_t>(unmarshaled.___containsTerrains);
+	marshaled.___probes = static_cast<int32_t>(unmarshaled.___probes);
+	marshaled.___isImplicit = static_cast<int32_t>(unmarshaled.___isImplicit);
+	marshaled.___computeSSS = static_cast<int32_t>(unmarshaled.___computeSSS);
+	marshaled.___sssSamples = unmarshaled.___sssSamples;
+	marshaled.___sssDensity = unmarshaled.___sssDensity;
+	marshaled.___sssR = unmarshaled.___sssR;
+	marshaled.___sssG = unmarshaled.___sssG;
+	marshaled.___sssB = unmarshaled.___sssB;
+	marshaled.___fakeShadowBias = unmarshaled.___fakeShadowBias;
+	marshaled.___transparentSelfShadow = static_cast<int32_t>(unmarshaled.___transparentSelfShadow);
+	marshaled.___flipNormal = static_cast<int32_t>(unmarshaled.___flipNormal);
+	marshaled.___parentName = il2cpp_codegen_marshal_string(unmarshaled.___parentName);
+	marshaled.___sceneLodLevel = unmarshaled.___sceneLodLevel;
+	marshaled.___autoResolution = static_cast<int32_t>(unmarshaled.___autoResolution);
+	marshaled.___holeFilling = unmarshaled.___holeFilling;
+	marshaled.___vertexSamplingDensity = unmarshaled.___vertexSamplingDensity;
+}
+IL2CPP_EXTERN_C void BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E_marshal_pinvoke_back(const BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E_marshaled_pinvoke& marshaled, BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E& unmarshaled)
+{
+	unmarshaled.___name = il2cpp_codegen_marshal_string_result(marshaled.___name);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___name), (void*)il2cpp_codegen_marshal_string_result(marshaled.___name));
+	int32_t unmarshaledresolution_temp_1 = 0;
+	unmarshaledresolution_temp_1 = marshaled.___resolution;
+	unmarshaled.___resolution = unmarshaledresolution_temp_1;
+	int32_t unmarshaledid_temp_2 = 0;
+	unmarshaledid_temp_2 = marshaled.___id;
+	unmarshaled.___id = unmarshaledid_temp_2;
+	int32_t unmarshaledrenderMode_temp_3 = 0;
+	unmarshaledrenderMode_temp_3 = marshaled.___renderMode;
+	unmarshaled.___renderMode = unmarshaledrenderMode_temp_3;
+	int32_t unmarshaledrenderDirMode_temp_4 = 0;
+	unmarshaledrenderDirMode_temp_4 = marshaled.___renderDirMode;
+	unmarshaled.___renderDirMode = unmarshaledrenderDirMode_temp_4;
+	int32_t unmarshaledatlasPacker_temp_5 = 0;
+	unmarshaledatlasPacker_temp_5 = marshaled.___atlasPacker;
+	unmarshaled.___atlasPacker = unmarshaledatlasPacker_temp_5;
+	bool unmarshaledvertexBake_temp_6 = false;
+	unmarshaledvertexBake_temp_6 = static_cast<bool>(marshaled.___vertexBake);
+	unmarshaled.___vertexBake = unmarshaledvertexBake_temp_6;
+	bool unmarshaledcontainsTerrains_temp_7 = false;
+	unmarshaledcontainsTerrains_temp_7 = static_cast<bool>(marshaled.___containsTerrains);
+	unmarshaled.___containsTerrains = unmarshaledcontainsTerrains_temp_7;
+	bool unmarshaledprobes_temp_8 = false;
+	unmarshaledprobes_temp_8 = static_cast<bool>(marshaled.___probes);
+	unmarshaled.___probes = unmarshaledprobes_temp_8;
+	bool unmarshaledisImplicit_temp_9 = false;
+	unmarshaledisImplicit_temp_9 = static_cast<bool>(marshaled.___isImplicit);
+	unmarshaled.___isImplicit = unmarshaledisImplicit_temp_9;
+	bool unmarshaledcomputeSSS_temp_10 = false;
+	unmarshaledcomputeSSS_temp_10 = static_cast<bool>(marshaled.___computeSSS);
+	unmarshaled.___computeSSS = unmarshaledcomputeSSS_temp_10;
+	int32_t unmarshaledsssSamples_temp_11 = 0;
+	unmarshaledsssSamples_temp_11 = marshaled.___sssSamples;
+	unmarshaled.___sssSamples = unmarshaledsssSamples_temp_11;
+	float unmarshaledsssDensity_temp_12 = 0.0f;
+	unmarshaledsssDensity_temp_12 = marshaled.___sssDensity;
+	unmarshaled.___sssDensity = unmarshaledsssDensity_temp_12;
+	float unmarshaledsssR_temp_13 = 0.0f;
+	unmarshaledsssR_temp_13 = marshaled.___sssR;
+	unmarshaled.___sssR = unmarshaledsssR_temp_13;
+	float unmarshaledsssG_temp_14 = 0.0f;
+	unmarshaledsssG_temp_14 = marshaled.___sssG;
+	unmarshaled.___sssG = unmarshaledsssG_temp_14;
+	float unmarshaledsssB_temp_15 = 0.0f;
+	unmarshaledsssB_temp_15 = marshaled.___sssB;
+	unmarshaled.___sssB = unmarshaledsssB_temp_15;
+	float unmarshaledfakeShadowBias_temp_16 = 0.0f;
+	unmarshaledfakeShadowBias_temp_16 = marshaled.___fakeShadowBias;
+	unmarshaled.___fakeShadowBias = unmarshaledfakeShadowBias_temp_16;
+	bool unmarshaledtransparentSelfShadow_temp_17 = false;
+	unmarshaledtransparentSelfShadow_temp_17 = static_cast<bool>(marshaled.___transparentSelfShadow);
+	unmarshaled.___transparentSelfShadow = unmarshaledtransparentSelfShadow_temp_17;
+	bool unmarshaledflipNormal_temp_18 = false;
+	unmarshaledflipNormal_temp_18 = static_cast<bool>(marshaled.___flipNormal);
+	unmarshaled.___flipNormal = unmarshaledflipNormal_temp_18;
+	unmarshaled.___parentName = il2cpp_codegen_marshal_string_result(marshaled.___parentName);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___parentName), (void*)il2cpp_codegen_marshal_string_result(marshaled.___parentName));
+	int32_t unmarshaledsceneLodLevel_temp_20 = 0;
+	unmarshaledsceneLodLevel_temp_20 = marshaled.___sceneLodLevel;
+	unmarshaled.___sceneLodLevel = unmarshaledsceneLodLevel_temp_20;
+	bool unmarshaledautoResolution_temp_21 = false;
+	unmarshaledautoResolution_temp_21 = static_cast<bool>(marshaled.___autoResolution);
+	unmarshaled.___autoResolution = unmarshaledautoResolution_temp_21;
+	int32_t unmarshaledholeFilling_temp_22 = 0;
+	unmarshaledholeFilling_temp_22 = marshaled.___holeFilling;
+	unmarshaled.___holeFilling = unmarshaledholeFilling_temp_22;
+	int32_t unmarshaledvertexSamplingDensity_temp_23 = 0;
+	unmarshaledvertexSamplingDensity_temp_23 = marshaled.___vertexSamplingDensity;
+	unmarshaled.___vertexSamplingDensity = unmarshaledvertexSamplingDensity_temp_23;
+}
+IL2CPP_EXTERN_C void BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E_marshal_pinvoke_cleanup(BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E_marshaled_pinvoke& marshaled)
+{
+	il2cpp_codegen_marshal_free(marshaled.___name);
+	marshaled.___name = NULL;
+	il2cpp_codegen_marshal_free(marshaled.___parentName);
+	marshaled.___parentName = NULL;
+}
+IL2CPP_EXTERN_C void BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E_marshal_com(const BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E& unmarshaled, BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E_marshaled_com& marshaled)
+{
+	marshaled.___name = il2cpp_codegen_marshal_bstring(unmarshaled.___name);
+	marshaled.___resolution = unmarshaled.___resolution;
+	marshaled.___id = unmarshaled.___id;
+	marshaled.___renderMode = unmarshaled.___renderMode;
+	marshaled.___renderDirMode = unmarshaled.___renderDirMode;
+	marshaled.___atlasPacker = unmarshaled.___atlasPacker;
+	marshaled.___vertexBake = static_cast<int32_t>(unmarshaled.___vertexBake);
+	marshaled.___containsTerrains = static_cast<int32_t>(unmarshaled.___containsTerrains);
+	marshaled.___probes = static_cast<int32_t>(unmarshaled.___probes);
+	marshaled.___isImplicit = static_cast<int32_t>(unmarshaled.___isImplicit);
+	marshaled.___computeSSS = static_cast<int32_t>(unmarshaled.___computeSSS);
+	marshaled.___sssSamples = unmarshaled.___sssSamples;
+	marshaled.___sssDensity = unmarshaled.___sssDensity;
+	marshaled.___sssR = unmarshaled.___sssR;
+	marshaled.___sssG = unmarshaled.___sssG;
+	marshaled.___sssB = unmarshaled.___sssB;
+	marshaled.___fakeShadowBias = unmarshaled.___fakeShadowBias;
+	marshaled.___transparentSelfShadow = static_cast<int32_t>(unmarshaled.___transparentSelfShadow);
+	marshaled.___flipNormal = static_cast<int32_t>(unmarshaled.___flipNormal);
+	marshaled.___parentName = il2cpp_codegen_marshal_bstring(unmarshaled.___parentName);
+	marshaled.___sceneLodLevel = unmarshaled.___sceneLodLevel;
+	marshaled.___autoResolution = static_cast<int32_t>(unmarshaled.___autoResolution);
+	marshaled.___holeFilling = unmarshaled.___holeFilling;
+	marshaled.___vertexSamplingDensity = unmarshaled.___vertexSamplingDensity;
+}
+IL2CPP_EXTERN_C void BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E_marshal_com_back(const BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E_marshaled_com& marshaled, BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E& unmarshaled)
+{
+	unmarshaled.___name = il2cpp_codegen_marshal_bstring_result(marshaled.___name);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___name), (void*)il2cpp_codegen_marshal_bstring_result(marshaled.___name));
+	int32_t unmarshaledresolution_temp_1 = 0;
+	unmarshaledresolution_temp_1 = marshaled.___resolution;
+	unmarshaled.___resolution = unmarshaledresolution_temp_1;
+	int32_t unmarshaledid_temp_2 = 0;
+	unmarshaledid_temp_2 = marshaled.___id;
+	unmarshaled.___id = unmarshaledid_temp_2;
+	int32_t unmarshaledrenderMode_temp_3 = 0;
+	unmarshaledrenderMode_temp_3 = marshaled.___renderMode;
+	unmarshaled.___renderMode = unmarshaledrenderMode_temp_3;
+	int32_t unmarshaledrenderDirMode_temp_4 = 0;
+	unmarshaledrenderDirMode_temp_4 = marshaled.___renderDirMode;
+	unmarshaled.___renderDirMode = unmarshaledrenderDirMode_temp_4;
+	int32_t unmarshaledatlasPacker_temp_5 = 0;
+	unmarshaledatlasPacker_temp_5 = marshaled.___atlasPacker;
+	unmarshaled.___atlasPacker = unmarshaledatlasPacker_temp_5;
+	bool unmarshaledvertexBake_temp_6 = false;
+	unmarshaledvertexBake_temp_6 = static_cast<bool>(marshaled.___vertexBake);
+	unmarshaled.___vertexBake = unmarshaledvertexBake_temp_6;
+	bool unmarshaledcontainsTerrains_temp_7 = false;
+	unmarshaledcontainsTerrains_temp_7 = static_cast<bool>(marshaled.___containsTerrains);
+	unmarshaled.___containsTerrains = unmarshaledcontainsTerrains_temp_7;
+	bool unmarshaledprobes_temp_8 = false;
+	unmarshaledprobes_temp_8 = static_cast<bool>(marshaled.___probes);
+	unmarshaled.___probes = unmarshaledprobes_temp_8;
+	bool unmarshaledisImplicit_temp_9 = false;
+	unmarshaledisImplicit_temp_9 = static_cast<bool>(marshaled.___isImplicit);
+	unmarshaled.___isImplicit = unmarshaledisImplicit_temp_9;
+	bool unmarshaledcomputeSSS_temp_10 = false;
+	unmarshaledcomputeSSS_temp_10 = static_cast<bool>(marshaled.___computeSSS);
+	unmarshaled.___computeSSS = unmarshaledcomputeSSS_temp_10;
+	int32_t unmarshaledsssSamples_temp_11 = 0;
+	unmarshaledsssSamples_temp_11 = marshaled.___sssSamples;
+	unmarshaled.___sssSamples = unmarshaledsssSamples_temp_11;
+	float unmarshaledsssDensity_temp_12 = 0.0f;
+	unmarshaledsssDensity_temp_12 = marshaled.___sssDensity;
+	unmarshaled.___sssDensity = unmarshaledsssDensity_temp_12;
+	float unmarshaledsssR_temp_13 = 0.0f;
+	unmarshaledsssR_temp_13 = marshaled.___sssR;
+	unmarshaled.___sssR = unmarshaledsssR_temp_13;
+	float unmarshaledsssG_temp_14 = 0.0f;
+	unmarshaledsssG_temp_14 = marshaled.___sssG;
+	unmarshaled.___sssG = unmarshaledsssG_temp_14;
+	float unmarshaledsssB_temp_15 = 0.0f;
+	unmarshaledsssB_temp_15 = marshaled.___sssB;
+	unmarshaled.___sssB = unmarshaledsssB_temp_15;
+	float unmarshaledfakeShadowBias_temp_16 = 0.0f;
+	unmarshaledfakeShadowBias_temp_16 = marshaled.___fakeShadowBias;
+	unmarshaled.___fakeShadowBias = unmarshaledfakeShadowBias_temp_16;
+	bool unmarshaledtransparentSelfShadow_temp_17 = false;
+	unmarshaledtransparentSelfShadow_temp_17 = static_cast<bool>(marshaled.___transparentSelfShadow);
+	unmarshaled.___transparentSelfShadow = unmarshaledtransparentSelfShadow_temp_17;
+	bool unmarshaledflipNormal_temp_18 = false;
+	unmarshaledflipNormal_temp_18 = static_cast<bool>(marshaled.___flipNormal);
+	unmarshaled.___flipNormal = unmarshaledflipNormal_temp_18;
+	unmarshaled.___parentName = il2cpp_codegen_marshal_bstring_result(marshaled.___parentName);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___parentName), (void*)il2cpp_codegen_marshal_bstring_result(marshaled.___parentName));
+	int32_t unmarshaledsceneLodLevel_temp_20 = 0;
+	unmarshaledsceneLodLevel_temp_20 = marshaled.___sceneLodLevel;
+	unmarshaled.___sceneLodLevel = unmarshaledsceneLodLevel_temp_20;
+	bool unmarshaledautoResolution_temp_21 = false;
+	unmarshaledautoResolution_temp_21 = static_cast<bool>(marshaled.___autoResolution);
+	unmarshaled.___autoResolution = unmarshaledautoResolution_temp_21;
+	int32_t unmarshaledholeFilling_temp_22 = 0;
+	unmarshaledholeFilling_temp_22 = marshaled.___holeFilling;
+	unmarshaled.___holeFilling = unmarshaledholeFilling_temp_22;
+	int32_t unmarshaledvertexSamplingDensity_temp_23 = 0;
+	unmarshaledvertexSamplingDensity_temp_23 = marshaled.___vertexSamplingDensity;
+	unmarshaled.___vertexSamplingDensity = unmarshaledvertexSamplingDensity_temp_23;
+}
+IL2CPP_EXTERN_C void BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E_marshal_com_cleanup(BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E_marshaled_com& marshaled)
+{
+	il2cpp_codegen_marshal_free_bstring(marshaled.___name);
+	marshaled.___name = NULL;
+	il2cpp_codegen_marshal_free_bstring(marshaled.___parentName);
+	marshaled.___parentName = NULL;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121915
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E BakeryLightmapGroup_GetPlainStruct_mD0872E953EF5966B3741654B474D19DB7CC3ECF8 (BakeryLightmapGroup_t7695AEDDB4A3BD41159AA21C88E698D4659ACD8A* __this, const RuntimeMethod* method) 
+{
+	BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:186>
+		String_t* L_0;
+		L_0 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(__this, NULL);
+		(&V_0)->___name = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___name), (void*)L_0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:187>
+		int32_t L_1 = __this->___id;
+		(&V_0)->___id = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:188>
+		int32_t L_2 = __this->___resolution;
+		(&V_0)->___resolution = L_2;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:189>
+		int32_t L_3 = __this->___mode;
+		(&V_0)->___vertexBake = (bool)((((int32_t)L_3) == ((int32_t)2))? 1 : 0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:190>
+		bool L_4 = __this->___isImplicit;
+		(&V_0)->___isImplicit = L_4;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:191>
+		int32_t L_5 = __this->___renderMode;
+		(&V_0)->___renderMode = L_5;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:192>
+		int32_t L_6 = __this->___renderDirMode;
+		(&V_0)->___renderDirMode = L_6;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:193>
+		int32_t L_7 = __this->___atlasPacker;
+		(&V_0)->___atlasPacker = L_7;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:194>
+		int32_t L_8 = __this->___holeFilling;
+		(&V_0)->___holeFilling = L_8;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:195>
+		int32_t L_9 = __this->___vertexSamplingDensity;
+		(&V_0)->___vertexSamplingDensity = L_9;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:197>
+		bool L_10 = __this->___computeSSS;
+		(&V_0)->___computeSSS = L_10;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:198>
+		int32_t L_11 = __this->___sssSamples;
+		(&V_0)->___sssSamples = L_11;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:199>
+		float L_12 = __this->___sssDensity;
+		(&V_0)->___sssDensity = L_12;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:200>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_13 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&__this->___sssColor);
+		float L_14 = L_13->___r;
+		float L_15 = __this->___sssScale;
+		(&V_0)->___sssR = ((float)il2cpp_codegen_multiply(L_14, L_15));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:201>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_16 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&__this->___sssColor);
+		float L_17 = L_16->___g;
+		float L_18 = __this->___sssScale;
+		(&V_0)->___sssG = ((float)il2cpp_codegen_multiply(L_17, L_18));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:202>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* L_19 = (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F*)(&__this->___sssColor);
+		float L_20 = L_19->___b;
+		float L_21 = __this->___sssScale;
+		(&V_0)->___sssB = ((float)il2cpp_codegen_multiply(L_20, L_21));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:203>
+		bool L_22 = __this->___containsTerrains;
+		(&V_0)->___containsTerrains = L_22;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:204>
+		bool L_23 = __this->___probes;
+		(&V_0)->___probes = L_23;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:205>
+		float L_24 = __this->___fakeShadowBias;
+		(&V_0)->___fakeShadowBias = L_24;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:206>
+		bool L_25 = __this->___transparentSelfShadow;
+		(&V_0)->___transparentSelfShadow = L_25;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:207>
+		bool L_26 = __this->___flipNormal;
+		(&V_0)->___flipNormal = L_26;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:208>
+		String_t* L_27 = __this->___parentName;
+		(&V_0)->___parentName = L_27;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___parentName), (void*)L_27);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:209>
+		int32_t L_28 = __this->___sceneLodLevel;
+		(&V_0)->___sceneLodLevel = L_28;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:210>
+		bool L_29 = __this->___autoResolution;
+		(&V_0)->___autoResolution = L_29;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:211>
+		BakeryLightmapGroupPlain_t1D9E0BE54959A575E886EAC620725F82AEB9757E L_30 = V_0;
+		return L_30;
+	}
+}
+// Method Definition Index: 121916
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryLightmapGroup__ctor_m0E15810058BD22F9D5CB174105FCA2C5EBF70074 (BakeryLightmapGroup_t7695AEDDB4A3BD41159AA21C88E698D4659ACD8A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:78>
+		__this->___resolution = ((int32_t)512);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:81>
+		__this->___bitmask = 1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:84>
+		__this->___id = (-1);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:86>
+		__this->___sortingID = (-1);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:101>
+		__this->___sceneLodLevel = (-1);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:110>
+		__this->___tag = (-1);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:119>
+		__this->___mode = 1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:122>
+		__this->___renderMode = ((int32_t)1000);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:125>
+		__this->___renderDirMode = ((int32_t)1000);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:128>
+		__this->___atlasPacker = ((int32_t)1000);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:146>
+		__this->___sssSamples = ((int32_t)16);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:149>
+		__this->___sssDensity = (10.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:152>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		L_0 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
+		__this->___sssColor = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:155>
+		__this->___sssScale = (1.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:170>
+		__this->___overridePath = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___overridePath), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroup.cs:179>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+		__this->___voxelSize = L_1;
+		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121917
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryLightmapGroupSelector__ctor_m674093072769BF30FB198A66ECF9573DE1942886 (BakeryLightmapGroupSelector_t5A5A0E160F2C37CD1A0F7EE132D3D7F935842CB6* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroupSelector.cs:7>
+		__this->___active = (bool)1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryLightmapGroupSelector.cs:10>
+		__this->___instanceResolution = ((int32_t)256);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121918
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryLightmappedPrefab__ctor_mCEADF06A94E7D1012BD29BDFAB3D0287DA0CC8A0 (BakeryLightmappedPrefab_tA1CE2E5FCE5A1CA2D06C8E4DBAFF3C422BA68470* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121919
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryMultiVolume_OnEnable_m6E1BDFB27DDED21B0D3B926E9CF82FCB81722B96 (BakeryMultiVolume_t0961ACF15A9DE8612696DFF3D90DDBD2658BD03A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:102>
+		BakeryMultiVolume_SetGlobalParams_mE6804C734B9CB2DDF020CDA8B48903F66BA7A794(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:103>
+		return;
+	}
+}
+// Method Definition Index: 121920
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t BakeryMultiVolume_GetVolumeIndex_mA73AB7F9A830D3FF5174EEB4F1A310624D869B89 (BakeryMultiVolume_t0961ACF15A9DE8612696DFF3D90DDBD2658BD03A* __this, BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* ___0_vol, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_IndexOf_TisBakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_mC6DEB3A012A9BBFEC018C788F17A1DF212BF5A0C_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:117>
+		BakeryVolumeU5BU5D_t29908BADA33EE55DAABFDAA99A4CADE2A64F9ED7* L_0 = __this->___volumes;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_1 = ___0_vol;
+		int32_t L_2;
+		L_2 = Array_IndexOf_TisBakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_mC6DEB3A012A9BBFEC018C788F17A1DF212BF5A0C(L_0, L_1, Array_IndexOf_TisBakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_mC6DEB3A012A9BBFEC018C788F17A1DF212BF5A0C_RuntimeMethod_var);
+		return L_2;
+	}
+}
+// Method Definition Index: 121921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryMultiVolume_MarkVolumeDirty_mFBB424826AF47FCAA02A01BE59819421D2649F14 (BakeryMultiVolume_t0961ACF15A9DE8612696DFF3D90DDBD2658BD03A* __this, int32_t ___0_volumeIndex, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:122>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_0 = __this->___isVolumeUpToDate;
+		int32_t L_1 = ___0_volumeIndex;
+		NullCheck(L_0);
+		int32_t* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)(L_1>>5)))));
+		int32_t L_3 = *(L_2);
+		int32_t L_4 = ___0_volumeIndex;
+		*(L_2) = ((int32_t)(L_3&((~((int32_t)(1<<((int32_t)(((int32_t)(L_4&((int32_t)31)))&((int32_t)31)))))))));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:123>
+		return;
+	}
+}
+// Method Definition Index: 121922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryMultiVolume_RefreshFull_m3D9FFA3E8F19CF6873CC65B6B1D2264D2B65D4C1 (BakeryMultiVolume_t0961ACF15A9DE8612696DFF3D90DDBD2658BD03A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:127>
+		__this->___init = (bool)0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:128>
+		return;
+	}
+}
+// Method Definition Index: 121923
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryMultiVolume_SetGlobalParams_mE6804C734B9CB2DDF020CDA8B48903F66BA7A794 (BakeryMultiVolume_t0961ACF15A9DE8612696DFF3D90DDBD2658BD03A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CachedTransformU5BU5D_tCCF4A992A675F4CD01F6C63BB6C6C67C143AB94D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2345806C69F922A441711DDBDA787FB1D2DFFD6A);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral336D1D53A76F77523CAA07248BCA46F0E2E942AF);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4245E76AED249887AD6F41552D45C74882EFE686);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral53AAE555D9CD383319CBBBB83BD06A9FDAC6F1E4);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral616932268E6E4AC6D26608A8F6CC5A228263F294);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6A12B05E4029B0DB3AA26CA2639888DD4B54AF99);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7A46BCF79F7E4B79FDD5F7F268A56270774CEB1C);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral84D6C32BC99A215DEF6814CEF7E9144F3F665CC7);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral851BC9297AD55C35A0857D717AEB950489811150);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA71FA7D08D4F18C9F9B78CE342B88A86913B8ECC);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF05D4D398F390F14A7A1FD3A275E2B7847F5FA99);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* V_0 = NULL;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	float V_3 = 0.0f;
+	float V_4 = 0.0f;
+	int32_t V_5 = 0;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	int32_t V_8 = 0;
+	float V_9 = 0.0f;
+	float V_10 = 0.0f;
+	float V_11 = 0.0f;
+	float V_12 = 0.0f;
+	int32_t V_13 = 0;
+	int32_t V_14 = 0;
+	int32_t V_15 = 0;
+	float V_16 = 0.0f;
+	float V_17 = 0.0f;
+	int32_t V_18 = 0;
+	int32_t V_19 = 0;
+	int32_t V_20 = 0;
+	int32_t V_21 = 0;
+	int32_t V_22 = 0;
+	int32_t V_23 = 0;
+	int32_t V_24 = 0;
+	int32_t V_25 = 0;
+	int32_t V_26 = 0;
+	int32_t V_27 = 0;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:141>
+		BakeryVolumeU5BU5D_t29908BADA33EE55DAABFDAA99A4CADE2A64F9ED7* L_0 = __this->___volumes;
+		if (L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:141>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:142>
+		bool L_1 = __this->___init;
+		if (!L_1)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		CachedTransformU5BU5D_tCCF4A992A675F4CD01F6C63BB6C6C67C143AB94D* L_2 = __this->___cached;
+		if (L_2)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:142>
+		__this->___init = (bool)0;
+	}
+
+IL_0020:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:143>
+		bool L_3 = __this->___init;
+		if (L_3)
+		{
+			goto IL_0258;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:145>
+		int32_t L_4;
+		L_4 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral6A12B05E4029B0DB3AA26CA2639888DD4B54AF99, NULL);
+		__this->___pMultiVolume0 = L_4;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:146>
+		int32_t L_5;
+		L_5 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral851BC9297AD55C35A0857D717AEB950489811150, NULL);
+		__this->___pMultiVolume1 = L_5;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:147>
+		int32_t L_6;
+		L_6 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral84D6C32BC99A215DEF6814CEF7E9144F3F665CC7, NULL);
+		__this->___pMultiVolume2 = L_6;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:148>
+		int32_t L_7;
+		L_7 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral2345806C69F922A441711DDBDA787FB1D2DFFD6A, NULL);
+		__this->___pMultiVolume3 = L_7;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:149>
+		int32_t L_8;
+		L_8 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral336D1D53A76F77523CAA07248BCA46F0E2E942AF, NULL);
+		__this->___pMultiVolumeMask = L_8;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:150>
+		int32_t L_9;
+		L_9 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteralF05D4D398F390F14A7A1FD3A275E2B7847F5FA99, NULL);
+		__this->___pMultiVolumeCount = L_9;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:151>
+		int32_t L_10;
+		L_10 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteralA71FA7D08D4F18C9F9B78CE342B88A86913B8ECC, NULL);
+		__this->___pMultiVolumeBounds = L_10;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:152>
+		int32_t L_11;
+		L_11 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral53AAE555D9CD383319CBBBB83BD06A9FDAC6F1E4, NULL);
+		__this->___pMultiVolumeUVWBounds = L_11;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:153>
+		int32_t L_12;
+		L_12 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral4245E76AED249887AD6F41552D45C74882EFE686, NULL);
+		__this->___pMultiVolumeGridBounds = L_12;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:154>
+		int32_t L_13;
+		L_13 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral7A46BCF79F7E4B79FDD5F7F268A56270774CEB1C, NULL);
+		__this->___pMultiVolumeGridX = L_13;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:155>
+		int32_t L_14;
+		L_14 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral616932268E6E4AC6D26608A8F6CC5A228263F294, NULL);
+		__this->___pMultiVolumeGridZ = L_14;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:157>
+		int32_t L_15 = __this->___maxActiveVolumes;
+		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_16 = (Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD*)(Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD*)SZArrayNew(Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(L_15, 2)));
+		__this->___bounds = L_16;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bounds), (void*)L_16);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:158>
+		int32_t L_17 = __this->___maxActiveVolumes;
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_18 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_add(((int32_t)(L_17/((int32_t)32))), 1)));
+		__this->___isVolumeUpToDate = L_18;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___isVolumeUpToDate), (void*)L_18);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:160>
+		int32_t L_19 = __this->___maxActiveVolumes;
+		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_20 = (Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD*)(Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD*)SZArrayNew(Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(L_19, 2)));
+		__this->___uvwBounds = L_20;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___uvwBounds), (void*)L_20);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:178>
+		BakeryVolumeU5BU5D_t29908BADA33EE55DAABFDAA99A4CADE2A64F9ED7* L_21 = __this->___volumes;
+		NullCheck(L_21);
+		int32_t L_22 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_21)->max_length),NULL));
+		__this->___numVolumes = L_22;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:179>
+		int32_t L_23 = __this->___numVolumes;
+		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_24 = (TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24*)(TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24*)SZArrayNew(TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24_il2cpp_TypeInfo_var, (uint32_t)L_23);
+		__this->___volumesT = L_24;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___volumesT), (void*)L_24);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:181>
+		V_5 = 0;
+		goto IL_01e9;
+	}
+
+IL_013e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:183>
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_25 = __this->___boundsMin;
+		int32_t L_26 = V_5;
+		NullCheck(L_25);
+		int32_t L_27 = L_26;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28 = (L_25)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
+		V_6 = L_28;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:184>
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_29 = __this->___boundsMax;
+		int32_t L_30 = V_5;
+		NullCheck(L_29);
+		int32_t L_31 = L_30;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32 = (L_29)->GetAt(static_cast<il2cpp_array_size_t>(L_31));
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_33 = __this->___boundsMin;
+		int32_t L_34 = V_5;
+		NullCheck(L_33);
+		int32_t L_35 = L_34;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36 = (L_33)->GetAt(static_cast<il2cpp_array_size_t>(L_35));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_37;
+		L_37 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_32, L_36, NULL);
+		V_7 = L_37;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:185>
+		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_38 = __this->___uvwBounds;
+		int32_t L_39 = V_5;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40 = V_6;
+		float L_41 = L_40.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_42 = V_6;
+		float L_43 = L_42.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_44 = V_6;
+		float L_45 = L_44.___z;
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_46;
+		memset((&L_46), 0, sizeof(L_46));
+		Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline((&L_46), L_41, L_43, L_45, (1.0f), NULL);
+		NullCheck(L_38);
+		(L_38)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_multiply(L_39, 2))), (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3)L_46);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:186>
+		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_47 = __this->___uvwBounds;
+		int32_t L_48 = V_5;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_49 = V_7;
+		float L_50 = L_49.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_51 = V_7;
+		float L_52 = L_51.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_53 = V_7;
+		float L_54 = L_53.___z;
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_55;
+		memset((&L_55), 0, sizeof(L_55));
+		Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline((&L_55), L_50, L_52, L_54, (1.0f), NULL);
+		NullCheck(L_47);
+		(L_47)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_48, 2)), 1))), (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3)L_55);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:188>
+		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_56 = __this->___volumesT;
+		int32_t L_57 = V_5;
+		BakeryVolumeU5BU5D_t29908BADA33EE55DAABFDAA99A4CADE2A64F9ED7* L_58 = __this->___volumes;
+		int32_t L_59 = V_5;
+		NullCheck(L_58);
+		int32_t L_60 = L_59;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_61 = (L_58)->GetAt(static_cast<il2cpp_array_size_t>(L_60));
+		NullCheck(L_61);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_62;
+		L_62 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_61, NULL);
+		NullCheck(L_56);
+		ArrayElementTypeCheck (L_56, L_62);
+		(L_56)->SetAt(static_cast<il2cpp_array_size_t>(L_57), (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)L_62);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:181>
+		int32_t L_63 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_63, 1));
+	}
+
+IL_01e9:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:181>
+		int32_t L_64 = V_5;
+		int32_t L_65 = __this->___numVolumes;
+		if ((((int32_t)L_64) < ((int32_t)L_65)))
+		{
+			goto IL_013e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:192>
+		int32_t L_66 = __this->___numVolumes;
+		CachedTransformU5BU5D_tCCF4A992A675F4CD01F6C63BB6C6C67C143AB94D* L_67 = (CachedTransformU5BU5D_tCCF4A992A675F4CD01F6C63BB6C6C67C143AB94D*)(CachedTransformU5BU5D_tCCF4A992A675F4CD01F6C63BB6C6C67C143AB94D*)SZArrayNew(CachedTransformU5BU5D_tCCF4A992A675F4CD01F6C63BB6C6C67C143AB94D_il2cpp_TypeInfo_var, (uint32_t)L_66);
+		__this->___cached = L_67;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cached), (void*)L_67);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:193>
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_68 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		il2cpp_codegen_initobj(L_68, sizeof(CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:195>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_69 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___implicitGridX = L_69;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___implicitGridX), (void*)L_69);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:196>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_70 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___implicitGridZ = L_70;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___implicitGridZ), (void*)L_70);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:198>
+		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_71 = (Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD*)(Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD*)SZArrayNew(Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD_il2cpp_TypeInfo_var, (uint32_t)4);
+		__this->___implicitGridXv = L_71;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___implicitGridXv), (void*)L_71);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:199>
+		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_72 = (Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD*)(Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD*)SZArrayNew(Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD_il2cpp_TypeInfo_var, (uint32_t)4);
+		__this->___implicitGridZv = L_72;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___implicitGridZv), (void*)L_72);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:200>
+		FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44* L_73 = (FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44*)(FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44*)SZArrayNew(FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44_il2cpp_TypeInfo_var, (uint32_t)4);
+		__this->___fi = L_73;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___fi), (void*)L_73);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:202>
+		__this->___init = (bool)1;
+	}
+
+IL_0258:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:205>
+		__this->___gridMinX = ((std::numeric_limits<float>::max)());
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:206>
+		__this->___gridMinZ = ((std::numeric_limits<float>::max)());
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:208>
+		__this->___gridMaxX = (-(std::numeric_limits<float>::max)());
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:209>
+		__this->___gridMaxZ = (-(std::numeric_limits<float>::max)());
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:213>
+		V_8 = 0;
+		goto IL_048e;
+	}
+
+IL_028c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:215>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_74 = __this->___isVolumeUpToDate;
+		int32_t L_75 = V_8;
+		NullCheck(L_74);
+		int32_t L_76 = ((int32_t)(L_75>>5));
+		int32_t L_77 = (L_74)->GetAt(static_cast<il2cpp_array_size_t>(L_76));
+		int32_t L_78 = V_8;
+		if (((int32_t)(L_77&((int32_t)(1<<((int32_t)(((int32_t)(L_78&((int32_t)31)))&((int32_t)31))))))))
+		{
+			goto IL_0338;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:224>
+		BakeryVolumeU5BU5D_t29908BADA33EE55DAABFDAA99A4CADE2A64F9ED7* L_79 = __this->___volumes;
+		int32_t L_80 = V_8;
+		NullCheck(L_79);
+		int32_t L_81 = L_80;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_82 = (L_79)->GetAt(static_cast<il2cpp_array_size_t>(L_81));
+		V_0 = L_82;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:227>
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_83 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_84 = V_0;
+		NullCheck(L_84);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_85;
+		L_85 = BakeryVolume_GetMin_mB84D308CEFE428543552DBAFBC45178D1A87D7D2(L_84, NULL);
+		L_83->___min = L_85;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:228>
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_86 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_87 = V_0;
+		NullCheck(L_87);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_88;
+		L_88 = BakeryVolume_GetInvSize_m43ED9016AC7325ED7F301099CC5595AB373754C9(L_87, NULL);
+		L_86->___invSize = L_88;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:229>
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_89 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_90 = V_0;
+		NullCheck(L_90);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_91;
+		L_91 = BakeryVolume_GetMax_m3FF0C3536B8D918D930CC3FC76CAE2D387850760(L_90, NULL);
+		L_89->___max = L_91;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:230>
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_92 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_93 = V_0;
+		NullCheck(L_93);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_94;
+		L_94 = BakeryVolume_GetRotationY_mF81A779508793BA7FDF5DEB1946AB6B2B52453DF(L_93, NULL);
+		L_92->___ry = L_94;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:231>
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_95 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_96 = V_0;
+		NullCheck(L_96);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_97;
+		L_97 = BakeryVolume_GetWorldXZMinMax_mB2F400F0156F6890BA37BA193E2C6BBA394FCA59(L_96, NULL);
+		L_95->___wminmax = L_97;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:233>
+		CachedTransformU5BU5D_tCCF4A992A675F4CD01F6C63BB6C6C67C143AB94D* L_98 = __this->___cached;
+		int32_t L_99 = V_8;
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C L_100 = __this->___vdata;
+		NullCheck(L_98);
+		(L_98)->SetAt(static_cast<il2cpp_array_size_t>(L_99), (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C)L_100);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:234>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_101 = __this->___isVolumeUpToDate;
+		int32_t L_102 = V_8;
+		NullCheck(L_101);
+		int32_t* L_103 = ((L_101)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)(L_102>>5)))));
+		int32_t L_104 = *(L_103);
+		int32_t L_105 = V_8;
+		*(L_103) = ((int32_t)(L_104|((int32_t)(1<<((int32_t)(((int32_t)(L_105&((int32_t)31)))&((int32_t)31)))))));
+		goto IL_034b;
+	}
+
+IL_0338:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:238>
+		CachedTransformU5BU5D_tCCF4A992A675F4CD01F6C63BB6C6C67C143AB94D* L_106 = __this->___cached;
+		int32_t L_107 = V_8;
+		NullCheck(L_106);
+		int32_t L_108 = L_107;
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C L_109 = (L_106)->GetAt(static_cast<il2cpp_array_size_t>(L_108));
+		__this->___vdata = L_109;
+	}
+
+IL_034b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:241>
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_110 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_111 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_110->___wminmax);
+		float L_112 = L_111->___x;
+		V_9 = L_112;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:242>
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_113 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_114 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_113->___wminmax);
+		float L_115 = L_114->___y;
+		V_10 = L_115;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:243>
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_116 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_117 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_116->___wminmax);
+		float L_118 = L_117->___z;
+		V_11 = L_118;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:244>
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_119 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_120 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_119->___wminmax);
+		float L_121 = L_120->___w;
+		V_12 = L_121;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:246>
+		float L_122 = V_9;
+		float L_123 = __this->___gridMinX;
+		if ((!(((float)L_122) < ((float)L_123))))
+		{
+			goto IL_03a5;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:246>
+		float L_124 = V_9;
+		__this->___gridMinX = L_124;
+	}
+
+IL_03a5:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:247>
+		float L_125 = V_10;
+		float L_126 = __this->___gridMinZ;
+		if ((!(((float)L_125) < ((float)L_126))))
+		{
+			goto IL_03b7;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:247>
+		float L_127 = V_10;
+		__this->___gridMinZ = L_127;
+	}
+
+IL_03b7:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:249>
+		float L_128 = V_11;
+		float L_129 = __this->___gridMaxX;
+		if ((!(((float)L_128) > ((float)L_129))))
+		{
+			goto IL_03c9;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:249>
+		float L_130 = V_11;
+		__this->___gridMaxX = L_130;
+	}
+
+IL_03c9:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:250>
+		float L_131 = V_12;
+		float L_132 = __this->___gridMaxZ;
+		if ((!(((float)L_131) > ((float)L_132))))
+		{
+			goto IL_03db;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:250>
+		float L_133 = V_12;
+		__this->___gridMaxZ = L_133;
+	}
+
+IL_03db:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:252>
+		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_134 = __this->___bounds;
+		int32_t L_135 = V_8;
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_136 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_137 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&L_136->___min);
+		float L_138 = L_137->___x;
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_139 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_140 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&L_139->___min);
+		float L_141 = L_140->___y;
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_142 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_143 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&L_142->___min);
+		float L_144 = L_143->___z;
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_145 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_146 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_145->___ry);
+		float L_147 = L_146->___x;
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_148;
+		memset((&L_148), 0, sizeof(L_148));
+		Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline((&L_148), ((-L_138)), ((-L_141)), ((-L_144)), L_147, NULL);
+		NullCheck(L_134);
+		(L_134)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_multiply(L_135, 2))), (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3)L_148);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:253>
+		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_149 = __this->___bounds;
+		int32_t L_150 = V_8;
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_151 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_152 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&L_151->___invSize);
+		float L_153 = L_152->___x;
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_154 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_155 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&L_154->___invSize);
+		float L_156 = L_155->___y;
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_157 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_158 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&L_157->___invSize);
+		float L_159 = L_158->___z;
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_160 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_161 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_160->___ry);
+		float L_162 = L_161->___y;
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_163;
+		memset((&L_163), 0, sizeof(L_163));
+		Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline((&L_163), L_153, L_156, L_159, L_162, NULL);
+		NullCheck(L_149);
+		(L_149)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_150, 2)), 1))), (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3)L_163);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:213>
+		int32_t L_164 = V_8;
+		V_8 = ((int32_t)il2cpp_codegen_add(L_164, 1));
+	}
+
+IL_048e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:213>
+		int32_t L_165 = V_8;
+		int32_t L_166 = __this->___numVolumes;
+		if ((((int32_t)L_165) < ((int32_t)L_166)))
+		{
+			goto IL_028c;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:256>
+		float L_167 = __this->___gridMaxX;
+		float L_168 = __this->___gridMinX;
+		V_1 = ((float)((16.0f)/((float)il2cpp_codegen_subtract(L_167, L_168))));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:257>
+		float L_169 = __this->___gridMaxZ;
+		float L_170 = __this->___gridMinZ;
+		V_2 = ((float)((16.0f)/((float)il2cpp_codegen_subtract(L_169, L_170))));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:259>
+		V_13 = 0;
+		goto IL_04d8;
+	}
+
+IL_04c8:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:259>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_171 = __this->___implicitGridX;
+		int32_t L_172 = V_13;
+		NullCheck(L_171);
+		(L_171)->SetAt(static_cast<il2cpp_array_size_t>(L_172), (int32_t)0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:259>
+		int32_t L_173 = V_13;
+		V_13 = ((int32_t)il2cpp_codegen_add(L_173, 1));
+	}
+
+IL_04d8:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:259>
+		int32_t L_174 = V_13;
+		if ((((int32_t)L_174) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_04c8;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:260>
+		V_14 = 0;
+		goto IL_04f3;
+	}
+
+IL_04e3:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:260>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_175 = __this->___implicitGridZ;
+		int32_t L_176 = V_14;
+		NullCheck(L_175);
+		(L_175)->SetAt(static_cast<il2cpp_array_size_t>(L_176), (int32_t)0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:260>
+		int32_t L_177 = V_14;
+		V_14 = ((int32_t)il2cpp_codegen_add(L_177, 1));
+	}
+
+IL_04f3:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:260>
+		int32_t L_178 = V_14;
+		if ((((int32_t)L_178) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_04e3;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:268>
+		V_15 = 0;
+		goto IL_060e;
+	}
+
+IL_0501:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:270>
+		CachedTransformU5BU5D_tCCF4A992A675F4CD01F6C63BB6C6C67C143AB94D* L_179 = __this->___cached;
+		int32_t L_180 = V_15;
+		NullCheck(L_179);
+		int32_t L_181 = L_180;
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C L_182 = (L_179)->GetAt(static_cast<il2cpp_array_size_t>(L_181));
+		__this->___vdata = L_182;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:272>
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_183 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_184 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_183->___wminmax);
+		float L_185 = L_184->___x;
+		V_16 = L_185;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:273>
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_186 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_187 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_186->___wminmax);
+		float L_188 = L_187->___y;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:274>
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_189 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_190 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_189->___wminmax);
+		float L_191 = L_190->___z;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:275>
+		CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C* L_192 = (CachedTransform_t326263713B6BE62AFE7FBD9EF2B1A1B9E85FB65C*)(&__this->___vdata);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_193 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_192->___wminmax);
+		float L_194 = L_193->___w;
+		V_17 = L_194;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:277>
+		float L_195 = V_16;
+		float L_196 = __this->___gridMinX;
+		float L_197 = V_1;
+		int32_t L_198 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_195, L_196)), L_197)),NULL));
+		V_18 = L_198;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:278>
+		float L_199 = __this->___gridMinX;
+		float L_200 = V_1;
+		int32_t L_201 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_191, L_199)), L_200)),NULL));
+		V_19 = L_201;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:280>
+		float L_202 = __this->___gridMinZ;
+		float L_203 = V_2;
+		int32_t L_204 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_188, L_202)), L_203)),NULL));
+		V_20 = L_204;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:281>
+		float L_205 = V_17;
+		float L_206 = __this->___gridMinZ;
+		float L_207 = V_2;
+		int32_t L_208 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_205, L_206)), L_207)),NULL));
+		V_21 = L_208;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:283>
+		int32_t L_209 = V_18;
+		if ((((int32_t)L_209) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_0596;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:283>
+		V_18 = ((int32_t)15);
+	}
+
+IL_0596:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:284>
+		int32_t L_210 = V_19;
+		if ((((int32_t)L_210) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_05a0;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:284>
+		V_19 = ((int32_t)15);
+	}
+
+IL_05a0:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:286>
+		int32_t L_211 = V_20;
+		if ((((int32_t)L_211) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_05aa;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:286>
+		V_20 = ((int32_t)15);
+	}
+
+IL_05aa:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:287>
+		int32_t L_212 = V_21;
+		if ((((int32_t)L_212) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_05b4;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:287>
+		V_21 = ((int32_t)15);
+	}
+
+IL_05b4:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:293>
+		int32_t L_213 = V_18;
+		V_22 = L_213;
+		goto IL_05d8;
+	}
+
+IL_05ba:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:293>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_214 = __this->___implicitGridX;
+		int32_t L_215 = V_22;
+		NullCheck(L_214);
+		int32_t* L_216 = ((L_214)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_215)));
+		int32_t L_217 = *(L_216);
+		int32_t L_218 = V_15;
+		*(L_216) = ((int32_t)(L_217|((int32_t)(1<<((int32_t)(L_218&((int32_t)31)))))));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:293>
+		int32_t L_219 = V_22;
+		V_22 = ((int32_t)il2cpp_codegen_add(L_219, 1));
+	}
+
+IL_05d8:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:293>
+		int32_t L_220 = V_22;
+		int32_t L_221 = V_19;
+		if ((((int32_t)L_220) <= ((int32_t)L_221)))
+		{
+			goto IL_05ba;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:294>
+		int32_t L_222 = V_20;
+		V_23 = L_222;
+		goto IL_0602;
+	}
+
+IL_05e4:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:294>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_223 = __this->___implicitGridZ;
+		int32_t L_224 = V_23;
+		NullCheck(L_223);
+		int32_t* L_225 = ((L_223)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_224)));
+		int32_t L_226 = *(L_225);
+		int32_t L_227 = V_15;
+		*(L_225) = ((int32_t)(L_226|((int32_t)(1<<((int32_t)(L_227&((int32_t)31)))))));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:294>
+		int32_t L_228 = V_23;
+		V_23 = ((int32_t)il2cpp_codegen_add(L_228, 1));
+	}
+
+IL_0602:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:294>
+		int32_t L_229 = V_23;
+		int32_t L_230 = V_21;
+		if ((((int32_t)L_229) <= ((int32_t)L_230)))
+		{
+			goto IL_05e4;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:268>
+		int32_t L_231 = V_15;
+		V_15 = ((int32_t)il2cpp_codegen_add(L_231, 1));
+	}
+
+IL_060e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:268>
+		int32_t L_232 = V_15;
+		int32_t L_233 = __this->___numVolumes;
+		if ((((int32_t)L_232) < ((int32_t)L_233)))
+		{
+			goto IL_0501;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:337>
+		V_24 = 0;
+		goto IL_06af;
+	}
+
+IL_0623:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:339>
+		V_25 = 0;
+		goto IL_064c;
+	}
+
+IL_0628:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:339>
+		FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44* L_234 = __this->___fi;
+		int32_t L_235 = V_25;
+		NullCheck(L_234);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_236 = __this->___implicitGridX;
+		int32_t L_237 = V_24;
+		int32_t L_238 = V_25;
+		NullCheck(L_236);
+		int32_t L_239 = ((int32_t)il2cpp_codegen_add(L_237, L_238));
+		int32_t L_240 = (L_236)->GetAt(static_cast<il2cpp_array_size_t>(L_239));
+		((L_234)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_235)))->___i = L_240;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:339>
+		int32_t L_241 = V_25;
+		V_25 = ((int32_t)il2cpp_codegen_add(L_241, 1));
+	}
+
+IL_064c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:339>
+		int32_t L_242 = V_25;
+		if ((((int32_t)L_242) < ((int32_t)4)))
+		{
+			goto IL_0628;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:340>
+		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_243 = __this->___implicitGridXv;
+		int32_t L_244 = V_24;
+		FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44* L_245 = __this->___fi;
+		NullCheck(L_245);
+		float L_246 = ((L_245)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___f;
+		FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44* L_247 = __this->___fi;
+		NullCheck(L_247);
+		float L_248 = ((L_247)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___f;
+		FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44* L_249 = __this->___fi;
+		NullCheck(L_249);
+		float L_250 = ((L_249)->GetAddressAt(static_cast<il2cpp_array_size_t>(2)))->___f;
+		FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44* L_251 = __this->___fi;
+		NullCheck(L_251);
+		float L_252 = ((L_251)->GetAddressAt(static_cast<il2cpp_array_size_t>(3)))->___f;
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_253;
+		memset((&L_253), 0, sizeof(L_253));
+		Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline((&L_253), L_246, L_248, L_250, L_252, NULL);
+		NullCheck(L_243);
+		(L_243)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)(L_244/4))), (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3)L_253);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:337>
+		int32_t L_254 = V_24;
+		V_24 = ((int32_t)il2cpp_codegen_add(L_254, 4));
+	}
+
+IL_06af:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:337>
+		int32_t L_255 = V_24;
+		if ((((int32_t)L_255) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_0623;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:342>
+		V_26 = 0;
+		goto IL_074c;
+	}
+
+IL_06c0:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:344>
+		V_27 = 0;
+		goto IL_06e9;
+	}
+
+IL_06c5:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:344>
+		FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44* L_256 = __this->___fi;
+		int32_t L_257 = V_27;
+		NullCheck(L_256);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_258 = __this->___implicitGridZ;
+		int32_t L_259 = V_26;
+		int32_t L_260 = V_27;
+		NullCheck(L_258);
+		int32_t L_261 = ((int32_t)il2cpp_codegen_add(L_259, L_260));
+		int32_t L_262 = (L_258)->GetAt(static_cast<il2cpp_array_size_t>(L_261));
+		((L_256)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_257)))->___i = L_262;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:344>
+		int32_t L_263 = V_27;
+		V_27 = ((int32_t)il2cpp_codegen_add(L_263, 1));
+	}
+
+IL_06e9:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:344>
+		int32_t L_264 = V_27;
+		if ((((int32_t)L_264) < ((int32_t)4)))
+		{
+			goto IL_06c5;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:345>
+		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_265 = __this->___implicitGridZv;
+		int32_t L_266 = V_26;
+		FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44* L_267 = __this->___fi;
+		NullCheck(L_267);
+		float L_268 = ((L_267)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___f;
+		FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44* L_269 = __this->___fi;
+		NullCheck(L_269);
+		float L_270 = ((L_269)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___f;
+		FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44* L_271 = __this->___fi;
+		NullCheck(L_271);
+		float L_272 = ((L_271)->GetAddressAt(static_cast<il2cpp_array_size_t>(2)))->___f;
+		FloatIntU5BU5D_tAF4D29DE47996DE45D85991F4CE7040D44C3AC44* L_273 = __this->___fi;
+		NullCheck(L_273);
+		float L_274 = ((L_273)->GetAddressAt(static_cast<il2cpp_array_size_t>(3)))->___f;
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_275;
+		memset((&L_275), 0, sizeof(L_275));
+		Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline((&L_275), L_268, L_270, L_272, L_274, NULL);
+		NullCheck(L_265);
+		(L_265)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)(L_266/4))), (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3)L_275);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:342>
+		int32_t L_276 = V_26;
+		V_26 = ((int32_t)il2cpp_codegen_add(L_276, 4));
+	}
+
+IL_074c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:342>
+		int32_t L_277 = V_26;
+		if ((((int32_t)L_277) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_06c0;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:348>
+		int32_t L_278 = __this->___pMultiVolume0;
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_279 = __this->___bakedTexture0;
+		Shader_SetGlobalTexture_m6DAEF0F184187427D0B7EE64827BD95A482CC09C(L_278, L_279, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:349>
+		int32_t L_280 = __this->___pMultiVolume1;
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_281 = __this->___bakedTexture1;
+		Shader_SetGlobalTexture_m6DAEF0F184187427D0B7EE64827BD95A482CC09C(L_280, L_281, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:350>
+		int32_t L_282 = __this->___pMultiVolume2;
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_283 = __this->___bakedTexture2;
+		Shader_SetGlobalTexture_m6DAEF0F184187427D0B7EE64827BD95A482CC09C(L_282, L_283, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:351>
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_284 = __this->___bakedTexture3;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_285;
+		L_285 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_284, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_285)
+		{
+			goto IL_07a7;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:351>
+		int32_t L_286 = __this->___pMultiVolume3;
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_287 = __this->___bakedTexture3;
+		Shader_SetGlobalTexture_m6DAEF0F184187427D0B7EE64827BD95A482CC09C(L_286, L_287, NULL);
+	}
+
+IL_07a7:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:352>
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_288 = __this->___bakedMask;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_289;
+		L_289 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_288, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_289)
+		{
+			goto IL_07c6;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:352>
+		int32_t L_290 = __this->___pMultiVolumeMask;
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_291 = __this->___bakedMask;
+		Shader_SetGlobalTexture_m6DAEF0F184187427D0B7EE64827BD95A482CC09C(L_290, L_291, NULL);
+	}
+
+IL_07c6:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:354>
+		int32_t L_292 = __this->___pMultiVolumeCount;
+		int32_t L_293 = __this->___numVolumes;
+		float L_294 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_293,NULL));
+		Shader_SetGlobalFloat_mE7D0DA2B0A62925E093B318785AF82A173794AFC(L_292, L_294, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:355>
+		int32_t L_295 = __this->___pMultiVolumeBounds;
+		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_296 = __this->___bounds;
+		Shader_SetGlobalVectorArray_mE4515CB579465C8CFA2880F0031A5250C6A63AC3(L_295, L_296, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:356>
+		int32_t L_297 = __this->___pMultiVolumeUVWBounds;
+		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_298 = __this->___uvwBounds;
+		Shader_SetGlobalVectorArray_mE4515CB579465C8CFA2880F0031A5250C6A63AC3(L_297, L_298, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:358>
+		float L_299 = __this->___gridMaxX;
+		float L_300 = __this->___gridMinX;
+		V_3 = ((float)((1.0f)/((float)il2cpp_codegen_subtract(L_299, L_300))));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:359>
+		float L_301 = __this->___gridMaxZ;
+		float L_302 = __this->___gridMinZ;
+		V_4 = ((float)((1.0f)/((float)il2cpp_codegen_subtract(L_301, L_302))));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:360>
+		int32_t L_303 = __this->___pMultiVolumeGridBounds;
+		float L_304 = V_3;
+		float L_305 = V_4;
+		float L_306 = __this->___gridMinX;
+		float L_307 = V_3;
+		float L_308 = __this->___gridMinZ;
+		float L_309 = V_4;
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_310;
+		memset((&L_310), 0, sizeof(L_310));
+		Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline((&L_310), L_304, L_305, ((float)il2cpp_codegen_multiply(((-L_306)), L_307)), ((float)il2cpp_codegen_multiply(((-L_308)), L_309)), NULL);
+		Shader_SetGlobalVector_mDC5F45B008D44A2C8BF6D450CFE8B58B847C8190(L_303, L_310, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:361>
+		int32_t L_311 = __this->___pMultiVolumeGridX;
+		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_312 = __this->___implicitGridXv;
+		Shader_SetGlobalVectorArray_mE4515CB579465C8CFA2880F0031A5250C6A63AC3(L_311, L_312, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:362>
+		int32_t L_313 = __this->___pMultiVolumeGridZ;
+		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_314 = __this->___implicitGridZv;
+		Shader_SetGlobalVectorArray_mE4515CB579465C8CFA2880F0031A5250C6A63AC3(L_313, L_314, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:363>
+		return;
+	}
+}
+// Method Definition Index: 121924
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryMultiVolume_Update_mFB547C0FE99D7D8E9609BF4BEEC889EC74B27CFA (BakeryMultiVolume_t0961ACF15A9DE8612696DFF3D90DDBD2658BD03A* __this, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	int32_t V_1 = 0;
+	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:367>
+		bool L_0 = __this->___dynamicUpdate;
+		if (L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:367>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:368>
+		V_0 = (bool)0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:369>
+		V_1 = 0;
+		goto IL_005b;
+	}
+
+IL_000f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:371>
+		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_1 = __this->___volumesT;
+		int32_t L_2 = V_1;
+		NullCheck(L_1);
+		int32_t L_3 = L_2;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
+		NullCheck(L_4);
+		bool L_5;
+		L_5 = Transform_get_hasChanged_m570B3328E80AA338FF074A5C208500E98E440795(L_4, NULL);
+		if (!L_5)
+		{
+			goto IL_0057;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:374>
+		BakeryVolumeU5BU5D_t29908BADA33EE55DAABFDAA99A4CADE2A64F9ED7* L_6 = __this->___volumes;
+		int32_t L_7 = V_1;
+		NullCheck(L_6);
+		int32_t L_8 = L_7;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
+		NullCheck(L_9);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_10 = L_9->___bounds;
+		V_2 = L_10;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:375>
+		TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* L_11 = __this->___volumesT;
+		int32_t L_12 = V_1;
+		NullCheck(L_11);
+		int32_t L_13 = L_12;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = (L_11)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
+		NullCheck(L_14);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
+		L_15 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_14, NULL);
+		Bounds_set_center_m891869DD5B1BEEE2D17907BBFB7EB79AAE44884B_inline((&V_2), L_15, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:376>
+		BakeryVolumeU5BU5D_t29908BADA33EE55DAABFDAA99A4CADE2A64F9ED7* L_16 = __this->___volumes;
+		int32_t L_17 = V_1;
+		NullCheck(L_16);
+		int32_t L_18 = L_17;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_19 = (L_16)->GetAt(static_cast<il2cpp_array_size_t>(L_18));
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_20 = V_2;
+		NullCheck(L_19);
+		L_19->___bounds = L_20;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:378>
+		int32_t L_21 = V_1;
+		BakeryMultiVolume_MarkVolumeDirty_mFBB424826AF47FCAA02A01BE59819421D2649F14(__this, L_21, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:379>
+		V_0 = (bool)1;
+	}
+
+IL_0057:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:369>
+		int32_t L_22 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_22, 1));
+	}
+
+IL_005b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:369>
+		int32_t L_23 = V_1;
+		int32_t L_24 = __this->___numVolumes;
+		if ((((int32_t)L_23) < ((int32_t)L_24)))
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:382>
+		bool L_25 = V_0;
+		if (!L_25)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:382>
+		BakeryMultiVolume_SetGlobalParams_mE6804C734B9CB2DDF020CDA8B48903F66BA7A794(__this, NULL);
+	}
+
+IL_006d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:383>
+		return;
+	}
+}
+// Method Definition Index: 121925
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryMultiVolume_OnDrawGizmosSelected_m88153655AFAC69DF0DE56A7AE621D40884EEB1B5 (BakeryMultiVolume_t0961ACF15A9DE8612696DFF3D90DDBD2658BD03A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:387>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		L_0 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
+		Gizmos_set_color_m53927A2741937484180B20B55F7F20F8F60C5797(L_0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:388>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:389>
+		float L_1 = __this->___gridMinX;
+		float L_2 = __this->___gridMaxX;
+		float L_3 = __this->___gridMinY;
+		float L_4 = __this->___gridMaxY;
+		float L_5 = __this->___gridMinZ;
+		float L_6 = __this->___gridMaxZ;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		memset((&L_7), 0, sizeof(L_7));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_7), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_1, L_2)), (0.5f))), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_3, L_4)), (0.5f))), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_5, L_6)), (0.5f))), NULL);
+		float L_8 = __this->___gridMaxX;
+		float L_9 = __this->___gridMinX;
+		float L_10 = __this->___gridMaxY;
+		float L_11 = __this->___gridMinY;
+		float L_12 = __this->___gridMaxZ;
+		float L_13 = __this->___gridMinZ;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		memset((&L_14), 0, sizeof(L_14));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_14), ((float)il2cpp_codegen_subtract(L_8, L_9)), ((float)il2cpp_codegen_subtract(L_10, L_11)), ((float)il2cpp_codegen_subtract(L_12, L_13)), NULL);
+		Gizmos_DrawWireCube_m343533B3955A2D04A8638280D0EF537274A1FD8B(L_7, L_14, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:390>
+		return;
+	}
+}
+// Method Definition Index: 121926
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryMultiVolume__ctor_m0C55ADB8A1D95DEDAD230B7BE31D9467E2011C03 (BakeryMultiVolume_t0961ACF15A9DE8612696DFF3D90DDBD2658BD03A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:15>
+		__this->___maxActiveVolumes = ((int32_t)64);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:52>
+		__this->___gridMinY = (-10.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryMultiVolume.cs:55>
+		__this->___gridMaxY = (10.0f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121927
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryNamedSection__ctor_m8C81B12784BFB664E996EA8DAA9C0BFC42DE77E1 (BakeryNamedSection_t785473EABEF8389ABF02E05963A7AD3733AB9486* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryNamedSection.cs:10>
+		__this->___texelsPerUnitScale = (1.0f);
+		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121928
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryNamedSectionSelector__ctor_m7D2F667A963864508ACB0FF9CE5180BBBE825792 (BakeryNamedSectionSelector_t0DFC360BB2FCA7B15006E1B480F103ED4DD59185* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121929
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryPackAsSingleSquare__ctor_m304C904D9B2BB02A7C72E2257040185E4FC433D2 (BakeryPackAsSingleSquare_t93481F590B391789FAEA129BE920716300EFC256* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121930
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryPointLight__ctor_m7A5ECA7CC3DAD82FFB2FA8E496D5BE47E1392433 (BakeryPointLight_t17210B8A499F9363E72890EBFCC69ED02724EC9B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryPointLight.cs:32>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		L_0 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
+		__this->___color = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryPointLight.cs:33>
+		__this->___intensity = (1.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryPointLight.cs:34>
+		__this->___shadowSpread = (0.0500000007f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryPointLight.cs:35>
+		__this->___cutoff = (10.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryPointLight.cs:37>
+		__this->___legacySampling = (bool)1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryPointLight.cs:38>
+		__this->___samples = 8;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryPointLight.cs:41>
+		__this->___angle = (30.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryPointLight.cs:45>
+		__this->___bitmask = 1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryPointLight.cs:49>
+		__this->___indirectIntensity = (1.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryPointLight.cs:50>
+		__this->___falloffMinRadius = (1.0f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121931
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakerySector_OnDrawGizmosSelected_m4C12D80D2E86919A5DCAEB05708E29F553C0FA41 (BakerySector_tD588AAD794E434F510F4BAB7C60FF1EAEAA2168D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	int32_t V_0 = 0;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySector.cs:32>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		L_0 = Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline(NULL);
+		Gizmos_set_color_m53927A2741937484180B20B55F7F20F8F60C5797(L_0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySector.cs:33>
+		V_0 = 0;
+		goto IL_0041;
+	}
+
+IL_000e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySector.cs:35>
+		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_1 = __this->___cpoints;
+		int32_t L_2 = V_0;
+		NullCheck(L_1);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
+		L_3 = List_1_get_Item_m8EAA91B4CE37CBB6C720FD238E4505097B29FFDA(L_1, L_2, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
+		{
+			goto IL_003d;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySector.cs:35>
+		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_5 = __this->___cpoints;
+		int32_t L_6 = V_0;
+		NullCheck(L_5);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
+		L_7 = List_1_get_Item_m8EAA91B4CE37CBB6C720FD238E4505097B29FFDA(L_5, L_6, NULL);
+		NullCheck(L_7);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_7, NULL);
+		Gizmos_DrawWireSphere_m12C01EC9334C32425074A214C5B876271B3DDBA1(L_8, (1.0f), NULL);
+	}
+
+IL_003d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySector.cs:33>
+		int32_t L_9 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_9, 1));
+	}
+
+IL_0041:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySector.cs:33>
+		int32_t L_10 = V_0;
+		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_11 = __this->___cpoints;
+		NullCheck(L_11);
+		int32_t L_12;
+		L_12 = List_1_get_Count_mB5E64608D47703A98476E026480AE38671047C87_inline(L_11, NULL);
+		if ((((int32_t)L_10) < ((int32_t)L_12)))
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySector.cs:37>
+		return;
+	}
+}
+// Method Definition Index: 121932
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakerySector__ctor_m9ED8E476FBF8468799D7D6C589C5029D4BAD541A (BakerySector_tD588AAD794E434F510F4BAB7C60FF1EAEAA2168D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mDC3E95DC5C927A867B9B42EDE1945F909B894268_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySector.cs:17>
+		__this->___captureAssetName = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___captureAssetName), (void*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySector.cs:20>
+		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_0 = (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D*)il2cpp_codegen_object_new(List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D_il2cpp_TypeInfo_var);
+		List_1__ctor_mDC3E95DC5C927A867B9B42EDE1945F909B894268(L_0, List_1__ctor_mDC3E95DC5C927A867B9B42EDE1945F909B894268_RuntimeMethod_var);
+		__this->___tforms = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___tforms), (void*)L_0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySector.cs:21>
+		List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D* L_1 = (List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D*)il2cpp_codegen_object_new(List_1_t991BBC5A1D51F59A450367DF944DAA207F22D06D_il2cpp_TypeInfo_var);
+		List_1__ctor_mDC3E95DC5C927A867B9B42EDE1945F909B894268(L_1, List_1__ctor_mDC3E95DC5C927A867B9B42EDE1945F909B894268_RuntimeMethod_var);
+		__this->___cpoints = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cpoints), (void*)L_1);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121933
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakerySectorCapture__ctor_m7647142B521D087BE1B69E28B540F3EC546B3825 (BakerySectorCapture_tB2FE5B1CF773436FD23BCDA25A04D3542B1C6467* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121934
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakerySharedLodUv__ctor_m1AC7736DCAD94C88B77239D10A225E0210894C86 (BakerySharedLodUv_tBFFBEE994205A51F9E21FCAE72339640CADF2752* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121935
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakerySkyLight__ctor_m592E613E0F54EDB9A7FB64C74A1768574F4871EC (BakerySkyLight_tB55B6829A579A3744751A5A30F8161245FB508ED* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral632C2ED04CF968C2672570C6FA91294FFD81B66A);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySkyLight.cs:16>
+		__this->___texName = _stringLiteral632C2ED04CF968C2672570C6FA91294FFD81B66A;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___texName), (void*)_stringLiteral632C2ED04CF968C2672570C6FA91294FFD81B66A);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySkyLight.cs:17>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		L_0 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
+		__this->___color = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySkyLight.cs:18>
+		__this->___intensity = (1.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySkyLight.cs:19>
+		__this->___samples = ((int32_t)32);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySkyLight.cs:21>
+		__this->___bitmask = 1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySkyLight.cs:22>
+		__this->___bakeToIndirect = (bool)1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakerySkyLight.cs:23>
+		__this->___indirectIntensity = (1.0f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121936
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 BakeryVolume_GetMin_mB84D308CEFE428543552DBAFBC45178D1A87D7D2 (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:94>
+		bool L_0 = __this->___rotateAroundY;
+		if (!L_0)
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:96>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
+		L_1 = BakeryVolume_GetRotationY_mF81A779508793BA7FDF5DEB1946AB6B2B52453DF(__this, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:97>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_2 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline(L_2, NULL);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_4 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline(L_4, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_3, L_5, NULL);
+		V_1 = L_6;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:98>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:99>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:100>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = V_1;
+		float L_8 = L_7.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = V_0;
+		float L_10 = L_9.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = V_1;
+		float L_12 = L_11.___z;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_13 = V_0;
+		float L_14 = L_13.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = V_1;
+		float L_16 = L_15.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17 = V_1;
+		float L_18 = L_17.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_19 = V_0;
+		float L_20 = L_19.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21 = V_1;
+		float L_22 = L_21.___z;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_23 = V_0;
+		float L_24 = L_23.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25;
+		memset((&L_25), 0, sizeof(L_25));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_25), ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_8, L_10)), ((float)il2cpp_codegen_multiply(L_12, L_14)))), L_16, ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_18, ((-L_20)))), ((float)il2cpp_codegen_multiply(L_22, L_24)))), NULL);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_26 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
+		L_27 = Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline(L_26, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28;
+		L_28 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_25, L_27, NULL);
+		return L_28;
+	}
+
+IL_007e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:102>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_29 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_30;
+		L_30 = Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline(L_29, NULL);
+		return L_30;
+	}
+}
+// Method Definition Index: 121937
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 BakeryVolume_GetMax_m3FF0C3536B8D918D930CC3FC76CAE2D387850760 (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:107>
+		bool L_0 = __this->___rotateAroundY;
+		if (!L_0)
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:109>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
+		L_1 = BakeryVolume_GetRotationY_mF81A779508793BA7FDF5DEB1946AB6B2B52453DF(__this, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:110>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_2 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline(L_2, NULL);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_4 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline(L_4, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_3, L_5, NULL);
+		V_1 = L_6;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:111>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:112>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:113>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = V_1;
+		float L_8 = L_7.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = V_0;
+		float L_10 = L_9.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = V_1;
+		float L_12 = L_11.___z;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_13 = V_0;
+		float L_14 = L_13.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = V_1;
+		float L_16 = L_15.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17 = V_1;
+		float L_18 = L_17.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_19 = V_0;
+		float L_20 = L_19.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21 = V_1;
+		float L_22 = L_21.___z;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_23 = V_0;
+		float L_24 = L_23.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25;
+		memset((&L_25), 0, sizeof(L_25));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_25), ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_8, L_10)), ((float)il2cpp_codegen_multiply(L_12, L_14)))), L_16, ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_18, ((-L_20)))), ((float)il2cpp_codegen_multiply(L_22, L_24)))), NULL);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_26 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
+		L_27 = Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline(L_26, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28;
+		L_28 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_25, L_27, NULL);
+		return L_28;
+	}
+
+IL_007e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:115>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_29 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_30;
+		L_30 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline(L_29, NULL);
+		return L_30;
+	}
+}
+// Method Definition Index: 121938
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 BakeryVolume_TransformPoint_m2E2FD33025F37B3F4F6BBA49953D7F52DC75419E (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_p, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_center, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___2_sc, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:120>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_p;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___1_center;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_0, L_1, NULL);
+		___0_p = L_2;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:121>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:122>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:123>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_p;
+		float L_4 = L_3.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_5 = ___2_sc;
+		float L_6 = L_5.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = ___0_p;
+		float L_8 = L_7.___z;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = ___2_sc;
+		float L_10 = L_9.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = ___0_p;
+		float L_12 = L_11.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = ___0_p;
+		float L_14 = L_13.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_15 = ___2_sc;
+		float L_16 = L_15.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17 = ___0_p;
+		float L_18 = L_17.___z;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_19 = ___2_sc;
+		float L_20 = L_19.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
+		memset((&L_21), 0, sizeof(L_21));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_21), ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_4, L_6)), ((float)il2cpp_codegen_multiply(L_8, L_10)))), L_12, ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_14, ((-L_16)))), ((float)il2cpp_codegen_multiply(L_18, L_20)))), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = ___1_center;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
+		L_23 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_21, L_22, NULL);
+		return L_23;
+	}
+}
+// Method Definition Index: 121939
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 BakeryVolume_GetWorldXZMinMax_mB2F400F0156F6890BA37BA193E2C6BBA394FCA59 (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	float V_8 = 0.0f;
+	float V_9 = 0.0f;
+	float V_10 = 0.0f;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:128>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_0 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:129>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_2 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline(L_2, NULL);
+		V_1 = L_3;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:130>
+		bool L_4 = __this->___rotateAroundY;
+		if (!L_4)
+		{
+			goto IL_0196;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:132>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_5;
+		L_5 = BakeryVolume_GetRotationY_mF81A779508793BA7FDF5DEB1946AB6B2B52453DF(__this, NULL);
+		V_2 = L_5;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:133>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_6 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline(L_6, NULL);
+		V_3 = L_7;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:134>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_8 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline(L_8, NULL);
+		V_4 = L_9;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:135>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_10 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline(L_10, NULL);
+		float L_12 = L_11.___x;
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_13 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline(L_13, NULL);
+		float L_15 = L_14.___z;
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_5), L_12, (0.0f), L_15, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:136>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_16 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline(L_16, NULL);
+		V_6 = L_17;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:137>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_18 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline(L_18, NULL);
+		float L_20 = L_19.___x;
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_21 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		L_22 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline(L_21, NULL);
+		float L_23 = L_22.___z;
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_7), L_20, (0.0f), L_23, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:139>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24 = V_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = V_3;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_26 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
+		L_27 = BakeryVolume_TransformPoint_m2E2FD33025F37B3F4F6BBA49953D7F52DC75419E(__this, L_24, L_25, L_26, NULL);
+		V_4 = L_27;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:140>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28 = V_5;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29 = V_3;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_30 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31;
+		L_31 = BakeryVolume_TransformPoint_m2E2FD33025F37B3F4F6BBA49953D7F52DC75419E(__this, L_28, L_29, L_30, NULL);
+		V_5 = L_31;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:141>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32 = V_6;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33 = V_3;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_34 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_35;
+		L_35 = BakeryVolume_TransformPoint_m2E2FD33025F37B3F4F6BBA49953D7F52DC75419E(__this, L_32, L_33, L_34, NULL);
+		V_6 = L_35;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:142>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36 = V_7;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_37 = V_3;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_38 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_39;
+		L_39 = BakeryVolume_TransformPoint_m2E2FD33025F37B3F4F6BBA49953D7F52DC75419E(__this, L_36, L_37, L_38, NULL);
+		V_7 = L_39;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:144>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40 = V_4;
+		float L_41 = L_40.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_42 = V_5;
+		float L_43 = L_42.___x;
+		float L_44;
+		L_44 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_41, L_43, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_45 = V_6;
+		float L_46 = L_45.___x;
+		float L_47;
+		L_47 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_44, L_46, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_48 = V_7;
+		float L_49 = L_48.___x;
+		float L_50;
+		L_50 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_47, L_49, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:145>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_51 = V_4;
+		float L_52 = L_51.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_53 = V_5;
+		float L_54 = L_53.___z;
+		float L_55;
+		L_55 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_52, L_54, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_56 = V_6;
+		float L_57 = L_56.___z;
+		float L_58;
+		L_58 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_55, L_57, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_59 = V_7;
+		float L_60 = L_59.___z;
+		float L_61;
+		L_61 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_58, L_60, NULL);
+		V_8 = L_61;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:147>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_62 = V_4;
+		float L_63 = L_62.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_64 = V_5;
+		float L_65 = L_64.___x;
+		float L_66;
+		L_66 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_63, L_65, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_67 = V_6;
+		float L_68 = L_67.___x;
+		float L_69;
+		L_69 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_66, L_68, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_70 = V_7;
+		float L_71 = L_70.___x;
+		float L_72;
+		L_72 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_69, L_71, NULL);
+		V_9 = L_72;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:148>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_73 = V_4;
+		float L_74 = L_73.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_75 = V_5;
+		float L_76 = L_75.___z;
+		float L_77;
+		L_77 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_74, L_76, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_78 = V_6;
+		float L_79 = L_78.___z;
+		float L_80;
+		L_80 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_77, L_79, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_81 = V_7;
+		float L_82 = L_81.___z;
+		float L_83;
+		L_83 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_80, L_82, NULL);
+		V_10 = L_83;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:150>
+		float L_84 = V_8;
+		float L_85 = V_9;
+		float L_86 = V_10;
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_87;
+		memset((&L_87), 0, sizeof(L_87));
+		Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline((&L_87), L_50, L_84, L_85, L_86, NULL);
+		return L_87;
+	}
+
+IL_0196:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:152>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_88 = V_0;
+		float L_89 = L_88.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_90 = V_0;
+		float L_91 = L_90.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_92 = V_1;
+		float L_93 = L_92.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_94 = V_1;
+		float L_95 = L_94.___z;
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_96;
+		memset((&L_96), 0, sizeof(L_96));
+		Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline((&L_96), L_89, L_91, L_93, L_95, NULL);
+		return L_96;
+	}
+}
+// Method Definition Index: 121940
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 BakeryVolume_GetMaxXMinZ_mF625622852E1E64EA8036B812D14F7EAFA878E1E (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:157>
+		bool L_0 = __this->___rotateAroundY;
+		if (!L_0)
+		{
+			goto IL_00a0;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:159>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
+		L_1 = BakeryVolume_GetRotationY_mF81A779508793BA7FDF5DEB1946AB6B2B52453DF(__this, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:160>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_2 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline(L_2, NULL);
+		float L_4 = L_3.___x;
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_5 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline(L_5, NULL);
+		float L_7 = L_6.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_8), L_4, (0.0f), L_7, NULL);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_9 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
+		L_10 = Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline(L_9, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_8, L_10, NULL);
+		V_1 = L_11;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:161>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:162>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:163>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_1;
+		float L_13 = L_12.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14 = V_0;
+		float L_15 = L_14.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = V_1;
+		float L_17 = L_16.___z;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18 = V_0;
+		float L_19 = L_18.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = V_1;
+		float L_21 = L_20.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = V_1;
+		float L_23 = L_22.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_24 = V_0;
+		float L_25 = L_24.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26 = V_1;
+		float L_27 = L_26.___z;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_28 = V_0;
+		float L_29 = L_28.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_30;
+		memset((&L_30), 0, sizeof(L_30));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_30), ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_13, L_15)), ((float)il2cpp_codegen_multiply(L_17, L_19)))), L_21, ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_23, ((-L_25)))), ((float)il2cpp_codegen_multiply(L_27, L_29)))), NULL);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_31 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32;
+		L_32 = Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline(L_31, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33;
+		L_33 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_30, L_32, NULL);
+		return L_33;
+	}
+
+IL_00a0:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:165>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_34 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_35;
+		L_35 = Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline(L_34, NULL);
+		return L_35;
+	}
+}
+// Method Definition Index: 121941
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 BakeryVolume_GetInvSize_m43ED9016AC7325ED7F301099CC5595AB373754C9 (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) 
+{
+	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:170>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_0 = __this->___bounds;
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:171>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline((&V_0), NULL);
+		float L_2 = L_1.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline((&V_0), NULL);
+		float L_4 = L_3.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline((&V_0), NULL);
+		float L_6 = L_5.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		memset((&L_7), 0, sizeof(L_7));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_7), ((float)((1.0f)/L_2)), ((float)((1.0f)/L_4)), ((float)((1.0f)/L_6)), NULL);
+		return L_7;
+	}
+}
+// Method Definition Index: 121942
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 BakeryVolume_GetMatrix_m56E6B9563579560CB2CBFCF504C11FF43E13E6CD (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:176>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___tform;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:176>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
+		L_2 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		__this->___tform = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___tform), (void*)L_2);
+	}
+
+IL_001a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:177>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___tform;
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_3, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = __this->___tform;
+		NullCheck(L_5);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_6;
+		L_6 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_5, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_8;
+		L_8 = Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline(L_4, L_6, L_7, NULL);
+		V_0 = L_8;
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_9;
+		L_9 = Matrix4x4_get_inverse_m4F4A881CD789281EA90EB68CFD39F36C8A81E6BD_inline((&V_0), NULL);
+		return L_9;
+	}
+}
+// Method Definition Index: 121943
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 BakeryVolume_GetRotationY_mF81A779508793BA7FDF5DEB1946AB6B2B52453DF (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	float V_0 = 0.0f;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:182>
+		bool L_0 = __this->___rotateAroundY;
+		if (L_0)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:182>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_1), (0.0f), (1.0f), NULL);
+		return L_1;
+	}
+
+IL_0018:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:183>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___tform;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:183>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		__this->___tform = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___tform), (void*)L_4);
+	}
+
+IL_0032:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:184>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = __this->___tform;
+		NullCheck(L_5);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Transform_get_eulerAngles_mCAAF48EFCF628F1ED91C2FFE75A4FD19C039DD6A(L_5, NULL);
+		float L_7 = L_6.___y;
+		V_0 = ((float)il2cpp_codegen_multiply(L_7, (0.0174532924f)));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:185>
+		float L_8 = V_0;
+		float L_9;
+		L_9 = sinf(L_8);
+		float L_10 = V_0;
+		float L_11;
+		L_11 = cosf(L_10);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12;
+		memset((&L_12), 0, sizeof(L_12));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_12), L_9, L_11, NULL);
+		return L_12;
+	}
+}
+// Method Definition Index: 121944
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolume_SetGlobalParams_m4E86C5E080638C64A7C8C4424E49B1E7B216D613 (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral27CCA99850F3D68978C6CE28F09B5B8ED663E50E);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4E53339977B4F5A76239C361BA531BDDAB7F9B09);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral60A5C52D06BC8BCD0BF3D6D3720BAB6FFA45E0D3);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral694BF28E56B65BD67C9FEF475F7964A67B7E8ED5);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral96E54F968520169B5C441FA679265EA6335AE295);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAAABE66C2EB102369F7FD27D6204DAC9467B3F63);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB44582175C3C8EBE67BC91BFC28F585E71B59F33);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC49DE851C8292BE610DBEFC47DC12E13A127AD4C);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF367430FDE32F574B5D2EC49C6551CF85827C458);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF95078446E41BAE186A4299792C2C2DF18D4C4D5);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:190>
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_0 = __this->___bakedTexture0;
+		Shader_SetGlobalTexture_m9ECF95F30982225B918E7521B5F2C395CDC3DF16(_stringLiteralF95078446E41BAE186A4299792C2C2DF18D4C4D5, L_0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:191>
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_1 = __this->___bakedTexture1;
+		Shader_SetGlobalTexture_m9ECF95F30982225B918E7521B5F2C395CDC3DF16(_stringLiteralF367430FDE32F574B5D2EC49C6551CF85827C458, L_1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:192>
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_2 = __this->___bakedTexture2;
+		Shader_SetGlobalTexture_m9ECF95F30982225B918E7521B5F2C395CDC3DF16(_stringLiteralAAABE66C2EB102369F7FD27D6204DAC9467B3F63, L_2, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:193>
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_3 = __this->___bakedTexture3;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
+		{
+			goto IL_004e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:193>
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_5 = __this->___bakedTexture3;
+		Shader_SetGlobalTexture_m9ECF95F30982225B918E7521B5F2C395CDC3DF16(_stringLiteral60A5C52D06BC8BCD0BF3D6D3720BAB6FFA45E0D3, L_5, NULL);
+	}
+
+IL_004e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:194>
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_6 = __this->___bakedMask;
+		Shader_SetGlobalTexture_m9ECF95F30982225B918E7521B5F2C395CDC3DF16(_stringLiteral694BF28E56B65BD67C9FEF475F7964A67B7E8ED5, L_6, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:195>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = BakeryVolume_GetMin_mB84D308CEFE428543552DBAFBC45178D1A87D7D2(__this, NULL);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_8;
+		L_8 = Vector4_op_Implicit_m2ECA73F345A7AD84144133E9E51657204002B12D_inline(L_7, NULL);
+		Shader_SetGlobalVector_m13180CF1D1C0E886F225BB5A727072CFE970B2B0(_stringLiteral4E53339977B4F5A76239C361BA531BDDAB7F9B09, L_8, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:196>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = BakeryVolume_GetInvSize_m43ED9016AC7325ED7F301099CC5595AB373754C9(__this, NULL);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_10;
+		L_10 = Vector4_op_Implicit_m2ECA73F345A7AD84144133E9E51657204002B12D_inline(L_9, NULL);
+		Shader_SetGlobalVector_m13180CF1D1C0E886F225BB5A727072CFE970B2B0(_stringLiteral96E54F968520169B5C441FA679265EA6335AE295, L_10, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:197>
+		bool L_11 = __this->___supportRotationAfterBake;
+		if (!L_11)
+		{
+			goto IL_00a0;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:197>
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_12;
+		L_12 = BakeryVolume_GetMatrix_m56E6B9563579560CB2CBFCF504C11FF43E13E6CD(__this, NULL);
+		Shader_SetGlobalMatrix_m0C090D490EFE899D81C19D4BC7BF36CFFB721C18(_stringLiteral27CCA99850F3D68978C6CE28F09B5B8ED663E50E, L_12, NULL);
+	}
+
+IL_00a0:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:198>
+		bool L_13 = __this->___rotateAroundY;
+		if (!L_13)
+		{
+			goto IL_00bd;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:198>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14;
+		L_14 = BakeryVolume_GetRotationY_mF81A779508793BA7FDF5DEB1946AB6B2B52453DF(__this, NULL);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_15;
+		L_15 = Vector4_op_Implicit_mB193CD8DA20DEB9E9F95CFEB5A2B1B9B3B7ECFEB_inline(L_14, NULL);
+		Shader_SetGlobalVector_m13180CF1D1C0E886F225BB5A727072CFE970B2B0(_stringLiteralC49DE851C8292BE610DBEFC47DC12E13A127AD4C, L_15, NULL);
+	}
+
+IL_00bd:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:199>
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_16 = __this->___bakedTexture0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_17;
+		L_17 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_16, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_17)
+		{
+			goto IL_0115;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:199>
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_18 = __this->___bakedTexture0;
+		NullCheck(L_18);
+		int32_t L_19;
+		L_19 = VirtualFuncInvoker0< int32_t >::Invoke(5, L_18);
+		float L_20 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_19,NULL));
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_21 = __this->___bakedTexture0;
+		NullCheck(L_21);
+		int32_t L_22;
+		L_22 = VirtualFuncInvoker0< int32_t >::Invoke(7, L_21);
+		float L_23 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_22,NULL));
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_24 = __this->___bakedTexture0;
+		NullCheck(L_24);
+		int32_t L_25;
+		L_25 = Texture3D_get_depth_m08A40112C90FB3346068195C2B83FEB544313169(L_24, NULL);
+		float L_26 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_25,NULL));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
+		memset((&L_27), 0, sizeof(L_27));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_27), ((float)((1.0f)/L_20)), ((float)((1.0f)/L_23)), ((float)((1.0f)/L_26)), NULL);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_28;
+		L_28 = Vector4_op_Implicit_m2ECA73F345A7AD84144133E9E51657204002B12D_inline(L_27, NULL);
+		Shader_SetGlobalVector_m13180CF1D1C0E886F225BB5A727072CFE970B2B0(_stringLiteralB44582175C3C8EBE67BC91BFC28F585E71B59F33, L_28, NULL);
+	}
+
+IL_0115:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:200>
+		return;
+	}
+}
+// Method Definition Index: 121945
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolume_UpdateBounds_mDF1FE6FAE4351E92DF0EC29444AA062B1F2C518C (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:204>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
+		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:205>
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_2 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline(L_2, NULL);
+		V_1 = L_3;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:206>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5 = V_1;
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_6;
+		memset((&L_6), 0, sizeof(L_6));
+		Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline((&L_6), L_4, L_5, NULL);
+		__this->___bounds = L_6;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:207>
+		return;
+	}
+}
+// Method Definition Index: 121946
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolume_OnEnable_mD5774D816F96A65E80A4980F11DD13C3C15275B4 (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:211>
+		bool L_0 = __this->___isGlobal;
+		if (!L_0)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:213>
+		((BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_il2cpp_TypeInfo_var))->___globalVolume = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&((BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_il2cpp_TypeInfo_var))->___globalVolume), (void*)__this);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:214>
+		BakeryVolume_SetGlobalParams_m4E86C5E080638C64A7C8C4424E49B1E7B216D613(__this, NULL);
+	}
+
+IL_0014:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:216>
+		return;
+	}
+}
+// Method Definition Index: 121947
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolume_OnDrawGizmos_m429C70F9BBB46D0AD8DE2E5F47145F19988E2BCA (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_0 = NULL;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:412>
+		bool L_0 = ((BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_il2cpp_TypeInfo_var))->___showAll;
+		if (L_0)
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:412>
+		return;
+	}
+
+IL_0008:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:414>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_1), (1.0f), (1.0f), (1.0f), (0.349999994f), NULL);
+		Gizmos_set_color_m53927A2741937484180B20B55F7F20F8F60C5797(L_1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:416>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
+		L_2 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		V_0 = L_2;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:417>
+		bool L_3 = __this->___rotateAroundY;
+		if (!L_3)
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:419>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = V_0;
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_eulerAngles_mCAAF48EFCF628F1ED91C2FFE75A4FD19C039DD6A(L_4, NULL);
+		V_1 = L_5;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:420>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = V_1;
+		float L_7 = L_6.___y;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_8;
+		L_8 = Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline((0.0f), L_7, (0.0f), NULL);
+		V_2 = L_8;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:421>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_9 = V_2;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = V_0;
+		NullCheck(L_10);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_10, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915_inline(L_11, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Quaternion_op_Multiply_mE1EBA73F9173432B50F8F17CE8190C5A7986FB8C(L_9, L_12, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = V_0;
+		NullCheck(L_14);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
+		L_15 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_14, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_13, L_15, NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_17 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_19;
+		L_19 = Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline(L_16, L_17, L_18, NULL);
+		Gizmos_set_matrix_m100B4ACA7FBDFF65CE1BD0000E9E0D7566147A15(L_19, NULL);
+	}
+
+IL_007e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:424>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20 = V_0;
+		NullCheck(L_20);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
+		L_21 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_20, NULL);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* L_22 = (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3*)(&__this->___bounds);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
+		L_23 = Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline(L_22, NULL);
+		Gizmos_DrawWireCube_m343533B3955A2D04A8638280D0EF537274A1FD8B(L_21, L_23, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:425>
+		return;
+	}
+}
+// Method Definition Index: 121948
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolume__ctor_m00F2AECF3C3AE79B7A48AC6D575C34B44DD29F96 (BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:38>
+		__this->___enableBaking = (bool)1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:39>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		L_0 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline((&L_2), L_0, L_1, NULL);
+		__this->___bounds = L_2;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:40>
+		__this->___adaptiveRes = (bool)1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:41>
+		__this->___voxelsPerUnit = (0.5f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:42>
+		__this->___resolutionX = ((int32_t)16);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:43>
+		__this->___resolutionY = ((int32_t)16);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/BakeryVolume.cs:44>
+		__this->___resolutionZ = ((int32_t)16);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121949
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolumeReceiver_Awake_mDE14C5B92BE48DBD39AF16F4174CA4379AB77772 (BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponentsInChildren_TisRenderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF_m35AC34F858BD2F34770712CD020AA0518D9409C7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:21>
+		RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* L_0 = __this->___renderers;
+		if (L_0)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:21>
+		RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* L_1;
+		L_1 = Component_GetComponentsInChildren_TisRenderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF_m35AC34F858BD2F34770712CD020AA0518D9409C7(__this, Component_GetComponentsInChildren_TisRenderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF_m35AC34F858BD2F34770712CD020AA0518D9409C7_RuntimeMethod_var);
+		__this->___renderers = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___renderers), (void*)L_1);
+	}
+
+IL_0014:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:22>
+		bool L_2 = __this->___forceUsage;
+		if (!L_2)
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:25>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_3 = (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)il2cpp_codegen_object_new(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var);
+		MaterialPropertyBlock__ctor_m14C3432585F7BB65028BCD64A0FD6607A1B490FB(L_3, NULL);
+		BakeryVolumeReceiver_SetPropertyBlock_mB36EE8CE397208089198B93D87A5623B3FDB183C(__this, L_3, NULL);
+	}
+
+IL_0027:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 121950
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolumeReceiver_SetPropertyBlock_mB36EE8CE397208089198B93D87A5623B3FDB183C (BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* __this, MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ___0_mb, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponentsInChildren_TisRenderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF_m35AC34F858BD2F34770712CD020AA0518D9409C7_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:32>
+		RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* L_0 = __this->___renderers;
+		if (L_0)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:32>
+		RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* L_1;
+		L_1 = Component_GetComponentsInChildren_TisRenderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF_m35AC34F858BD2F34770712CD020AA0518D9409C7(__this, Component_GetComponentsInChildren_TisRenderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF_m35AC34F858BD2F34770712CD020AA0518D9409C7_RuntimeMethod_var);
+		__this->___renderers = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___renderers), (void*)L_1);
+	}
+
+IL_0014:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:33>
+		V_0 = 0;
+		goto IL_002a;
+	}
+
+IL_0018:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:35>
+		RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* L_2 = __this->___renderers;
+		int32_t L_3 = V_0;
+		NullCheck(L_2);
+		int32_t L_4 = L_3;
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_6 = ___0_mb;
+		NullCheck(L_5);
+		Renderer_SetPropertyBlock_mF565698782FE54580B17CC0BFF9B0C4F0D68DF50(L_5, L_6, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:33>
+		int32_t L_7 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+	}
+
+IL_002a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:33>
+		int32_t L_8 = V_0;
+		RendererU5BU5D_t32FDD782F67917B2291EA4FF242719877440A02A* L_9 = __this->___renderers;
+		NullCheck(L_9);
+		int32_t L_10 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_9)->max_length),NULL));
+		if ((((int32_t)L_8) < ((int32_t)L_10)))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:37>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_11 = ___0_mb;
+		__this->___current = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___current), (void*)L_11);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:38>
+		return;
+	}
+}
+// Method Definition Index: 121951
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolumeReceiver_LateUpdate_mE18900639A08BA79FDDBDA4E194DB399CE88D342 (BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:43>
+		BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* L_0 = __this->___movableTrigger;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:43>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:45>
+		BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* L_2 = __this->___movableTrigger;
+		NullCheck(L_2);
+		BakeryVolumeTrigger_UpdateBounds_m936936D014CE35AEEC2A7FDA99DD6DA09D1FF53F(L_2, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:46>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_3 = __this->___current;
+		BakeryVolumeReceiver_SetPropertyBlock_mB36EE8CE397208089198B93D87A5623B3FDB183C(__this, L_3, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeReceiver.cs:47>
+		return;
+	}
+}
+// Method Definition Index: 121952
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolumeReceiver__ctor_m9275039325304F4C45BE2D41A88594218BD6E4C6 (BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121953
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolumeTrigger_Awake_m7C00178628C181C51B52E612DCFC41A575D40A4B (BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisBakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_m4BC75D952FF781379C0E75D4397FCBD552135E25_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2FF4E40F202F43C0B724EB916DC4FB814E089165);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral60A5C52D06BC8BCD0BF3D6D3720BAB6FFA45E0D3);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral694BF28E56B65BD67C9FEF475F7964A67B7E8ED5);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral79C9E87D683AD5F9F14F725241ED36D61098320A);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral857129B84BD40B134A248720C80F4A71C32944A4);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAAABE66C2EB102369F7FD27D6204DAC9467B3F63);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB9BBE6B230D55388C1A13C2DBB6C2DB07FAC026D);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD9BA47AEE38EDDC21B2E8108D65C464004AC0C2D);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF367430FDE32F574B5D2EC49C6551CF85827C458);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF95078446E41BAE186A4299792C2C2DF18D4C4D5);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:26>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_0 = ((BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var))->___mbEmpty;
+		if (L_0)
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:26>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_1 = (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)il2cpp_codegen_object_new(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var);
+		MaterialPropertyBlock__ctor_m14C3432585F7BB65028BCD64A0FD6607A1B490FB(L_1, NULL);
+		((BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var))->___mbEmpty = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&((BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var))->___mbEmpty), (void*)L_1);
+	}
+
+IL_0011:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:29>
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_2;
+		L_2 = Component_GetComponent_TisBakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_m4BC75D952FF781379C0E75D4397FCBD552135E25(__this, Component_GetComponent_TisBakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF_m4BC75D952FF781379C0E75D4397FCBD552135E25_RuntimeMethod_var);
+		__this->___vol = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___vol), (void*)L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:30>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_3 = (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)il2cpp_codegen_object_new(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var);
+		MaterialPropertyBlock__ctor_m14C3432585F7BB65028BCD64A0FD6607A1B490FB(L_3, NULL);
+		__this->___mb = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___mb), (void*)L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:31>
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_4 = __this->___vol;
+		NullCheck(L_4);
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_5 = L_4->___bakedTexture0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_6;
+		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_6)
+		{
+			goto IL_00ba;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:33>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_7 = __this->___mb;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_8 = __this->___vol;
+		NullCheck(L_8);
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_9 = L_8->___bakedTexture0;
+		NullCheck(L_7);
+		MaterialPropertyBlock_SetTexture_mB802D9FA760800EA0AB78F5CE229F5F8108F7178(L_7, _stringLiteralF95078446E41BAE186A4299792C2C2DF18D4C4D5, L_9, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:34>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_10 = __this->___mb;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_11 = __this->___vol;
+		NullCheck(L_11);
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_12 = L_11->___bakedTexture1;
+		NullCheck(L_10);
+		MaterialPropertyBlock_SetTexture_mB802D9FA760800EA0AB78F5CE229F5F8108F7178(L_10, _stringLiteralF367430FDE32F574B5D2EC49C6551CF85827C458, L_12, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:35>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_13 = __this->___mb;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_14 = __this->___vol;
+		NullCheck(L_14);
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_15 = L_14->___bakedTexture2;
+		NullCheck(L_13);
+		MaterialPropertyBlock_SetTexture_mB802D9FA760800EA0AB78F5CE229F5F8108F7178(L_13, _stringLiteralAAABE66C2EB102369F7FD27D6204DAC9467B3F63, L_15, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:36>
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_16 = __this->___vol;
+		NullCheck(L_16);
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_17 = L_16->___bakedTexture3;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_18;
+		L_18 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_17, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_18)
+		{
+			goto IL_00ba;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:36>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_19 = __this->___mb;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_20 = __this->___vol;
+		NullCheck(L_20);
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_21 = L_20->___bakedTexture3;
+		NullCheck(L_19);
+		MaterialPropertyBlock_SetTexture_mB802D9FA760800EA0AB78F5CE229F5F8108F7178(L_19, _stringLiteral60A5C52D06BC8BCD0BF3D6D3720BAB6FFA45E0D3, L_21, NULL);
+	}
+
+IL_00ba:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:38>
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_22 = __this->___vol;
+		NullCheck(L_22);
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_23 = L_22->___bakedMask;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_24;
+		L_24 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_23, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_24)
+		{
+			goto IL_00e8;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:38>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_25 = __this->___mb;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_26 = __this->___vol;
+		NullCheck(L_26);
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_27 = L_26->___bakedMask;
+		NullCheck(L_25);
+		MaterialPropertyBlock_SetTexture_mB802D9FA760800EA0AB78F5CE229F5F8108F7178(L_25, _stringLiteral694BF28E56B65BD67C9FEF475F7964A67B7E8ED5, L_27, NULL);
+	}
+
+IL_00e8:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:39>
+		int32_t L_28 = ((BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var))->___mVolumeMin;
+		if (L_28)
+		{
+			goto IL_00fe;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:39>
+		int32_t L_29;
+		L_29 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteralD9BA47AEE38EDDC21B2E8108D65C464004AC0C2D, NULL);
+		((BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var))->___mVolumeMin = L_29;
+	}
+
+IL_00fe:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:40>
+		int32_t L_30 = ((BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var))->___mVolumeInvSize;
+		if (L_30)
+		{
+			goto IL_0114;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:40>
+		int32_t L_31;
+		L_31 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral2FF4E40F202F43C0B724EB916DC4FB814E089165, NULL);
+		((BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var))->___mVolumeInvSize = L_31;
+	}
+
+IL_0114:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:41>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_32 = __this->___mb;
+		int32_t L_33 = ((BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var))->___mVolumeMin;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_34 = __this->___vol;
+		NullCheck(L_34);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_35;
+		L_35 = BakeryVolume_GetMin_mB84D308CEFE428543552DBAFBC45178D1A87D7D2(L_34, NULL);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_36;
+		L_36 = Vector4_op_Implicit_m2ECA73F345A7AD84144133E9E51657204002B12D_inline(L_35, NULL);
+		NullCheck(L_32);
+		MaterialPropertyBlock_SetVector_m22B010D99231EF5684063F4A07F5948854D590B3(L_32, L_33, L_36, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:42>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_37 = __this->___mb;
+		int32_t L_38 = ((BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var))->___mVolumeInvSize;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_39 = __this->___vol;
+		NullCheck(L_39);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40;
+		L_40 = BakeryVolume_GetInvSize_m43ED9016AC7325ED7F301099CC5595AB373754C9(L_39, NULL);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_41;
+		L_41 = Vector4_op_Implicit_m2ECA73F345A7AD84144133E9E51657204002B12D_inline(L_40, NULL);
+		NullCheck(L_37);
+		MaterialPropertyBlock_SetVector_m22B010D99231EF5684063F4A07F5948854D590B3(L_37, L_38, L_41, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:43>
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_42 = __this->___vol;
+		NullCheck(L_42);
+		bool L_43 = L_42->___supportRotationAfterBake;
+		if (!L_43)
+		{
+			goto IL_017c;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:43>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_44 = __this->___mb;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_45 = __this->___vol;
+		NullCheck(L_45);
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_46;
+		L_46 = BakeryVolume_GetMatrix_m56E6B9563579560CB2CBFCF504C11FF43E13E6CD(L_45, NULL);
+		NullCheck(L_44);
+		MaterialPropertyBlock_SetMatrix_mB07C5C1539AACE5683720A013B1A44C0D1895910(L_44, _stringLiteral857129B84BD40B134A248720C80F4A71C32944A4, L_46, NULL);
+	}
+
+IL_017c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:44>
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_47 = __this->___vol;
+		NullCheck(L_47);
+		bool L_48 = L_47->___rotateAroundY;
+		if (!L_48)
+		{
+			goto IL_01a9;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:44>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_49 = __this->___mb;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_50 = __this->___vol;
+		NullCheck(L_50);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_51;
+		L_51 = BakeryVolume_GetRotationY_mF81A779508793BA7FDF5DEB1946AB6B2B52453DF(L_50, NULL);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_52;
+		L_52 = Vector4_op_Implicit_mB193CD8DA20DEB9E9F95CFEB5A2B1B9B3B7ECFEB_inline(L_51, NULL);
+		NullCheck(L_49);
+		MaterialPropertyBlock_SetVector_mB3D0FFCCDFF9D78447719F25DB8C1AFCB12B8BD5(L_49, _stringLiteralB9BBE6B230D55388C1A13C2DBB6C2DB07FAC026D, L_52, NULL);
+	}
+
+IL_01a9:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:45>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_53 = __this->___mb;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_54 = __this->___vol;
+		NullCheck(L_54);
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_55 = L_54->___bakedTexture0;
+		NullCheck(L_55);
+		int32_t L_56;
+		L_56 = VirtualFuncInvoker0< int32_t >::Invoke(5, L_55);
+		float L_57 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_56,NULL));
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_58 = __this->___vol;
+		NullCheck(L_58);
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_59 = L_58->___bakedTexture0;
+		NullCheck(L_59);
+		int32_t L_60;
+		L_60 = VirtualFuncInvoker0< int32_t >::Invoke(7, L_59);
+		float L_61 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_60,NULL));
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_62 = __this->___vol;
+		NullCheck(L_62);
+		Texture3D_tDC30A0F19B6055086859D1ABC098D6E6762000E1* L_63 = L_62->___bakedTexture0;
+		NullCheck(L_63);
+		int32_t L_64;
+		L_64 = Texture3D_get_depth_m08A40112C90FB3346068195C2B83FEB544313169(L_63, NULL);
+		float L_65 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_64,NULL));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_66;
+		memset((&L_66), 0, sizeof(L_66));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_66), ((float)((1.0f)/L_57)), ((float)((1.0f)/L_61)), ((float)((1.0f)/L_65)), NULL);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_67;
+		L_67 = Vector4_op_Implicit_m2ECA73F345A7AD84144133E9E51657204002B12D_inline(L_66, NULL);
+		NullCheck(L_53);
+		MaterialPropertyBlock_SetVector_mB3D0FFCCDFF9D78447719F25DB8C1AFCB12B8BD5(L_53, _stringLiteral79C9E87D683AD5F9F14F725241ED36D61098320A, L_67, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:46>
+		return;
+	}
+}
+// Method Definition Index: 121954
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolumeTrigger_OnTriggerEnter_mCEE12AEA1C8246B9AC38F57C54AD7656E48E09CC (BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* __this, Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___0_c, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisBakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C_m44168DB5E0E2E12FFD1B48E82E8B5A6E71ED63B7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral90A2924995BCA42C7EF10FC70B7C538930D0BF5F);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* V_0 = NULL;
+	BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* G_B4_0 = NULL;
+	BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* G_B3_0 = NULL;
+	BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* G_B5_0 = NULL;
+	BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* G_B5_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:51>
+		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_0 = ___0_c;
+		NullCheck(L_0);
+		BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* L_1;
+		L_1 = Component_GetComponent_TisBakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C_m44168DB5E0E2E12FFD1B48E82E8B5A6E71ED63B7(L_0, Component_GetComponent_TisBakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C_m44168DB5E0E2E12FFD1B48E82E8B5A6E71ED63B7_RuntimeMethod_var);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:52>
+		BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* L_2 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:52>
+		return;
+	}
+
+IL_0011:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:54>
+		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_4 = ___0_c;
+		NullCheck(L_4);
+		String_t* L_5;
+		L_5 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_4, NULL);
+		String_t* L_6;
+		L_6 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(__this, NULL);
+		String_t* L_7;
+		L_7 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_5, _stringLiteral90A2924995BCA42C7EF10FC70B7C538930D0BF5F, L_6, NULL);
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_7, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:56>
+		BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* L_8 = V_0;
+		BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* L_9 = L_8;
+		NullCheck(L_9);
+		int32_t L_10 = L_9->___enterCounter;
+		NullCheck(L_9);
+		L_9->___enterCounter = ((int32_t)il2cpp_codegen_add(L_10, 1));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:57>
+		BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* L_11 = V_0;
+		bool L_12 = __this->___movable;
+		if (L_12)
+		{
+			G_B4_0 = L_11;
+			goto IL_0046;
+		}
+		G_B3_0 = L_11;
+	}
+	{
+		G_B5_0 = ((BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7*)(NULL));
+		G_B5_1 = G_B3_0;
+		goto IL_0047;
+	}
+
+IL_0046:
+	{
+		G_B5_0 = __this;
+		G_B5_1 = G_B4_0;
+	}
+
+IL_0047:
+	{
+		NullCheck(G_B5_1);
+		G_B5_1->___movableTrigger = G_B5_0;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B5_1->___movableTrigger), (void*)G_B5_0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:58>
+		BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* L_13 = V_0;
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_14 = __this->___mb;
+		NullCheck(L_13);
+		BakeryVolumeReceiver_SetPropertyBlock_mB36EE8CE397208089198B93D87A5623B3FDB183C(L_13, L_14, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:59>
+		return;
+	}
+}
+// Method Definition Index: 121955
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolumeTrigger_OnTriggerExit_m07D9C91F47C63885A6F34A2C059FBA856A96406B (BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* __this, Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___0_c, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisBakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C_m44168DB5E0E2E12FFD1B48E82E8B5A6E71ED63B7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7137AA891069C3D35A2B37399F2D8F1862E45C31);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:64>
+		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_0 = ___0_c;
+		NullCheck(L_0);
+		BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* L_1;
+		L_1 = Component_GetComponent_TisBakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C_m44168DB5E0E2E12FFD1B48E82E8B5A6E71ED63B7(L_0, Component_GetComponent_TisBakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C_m44168DB5E0E2E12FFD1B48E82E8B5A6E71ED63B7_RuntimeMethod_var);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:65>
+		BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* L_2 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:65>
+		return;
+	}
+
+IL_0011:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:67>
+		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_4 = ___0_c;
+		NullCheck(L_4);
+		String_t* L_5;
+		L_5 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_4, NULL);
+		String_t* L_6;
+		L_6 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(__this, NULL);
+		String_t* L_7;
+		L_7 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_5, _stringLiteral7137AA891069C3D35A2B37399F2D8F1862E45C31, L_6, NULL);
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_7, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:70>
+		BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* L_8 = V_0;
+		BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* L_9 = L_8;
+		NullCheck(L_9);
+		int32_t L_10 = L_9->___enterCounter;
+		NullCheck(L_9);
+		L_9->___enterCounter = ((int32_t)il2cpp_codegen_subtract(L_10, 1));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:71>
+		BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* L_11 = V_0;
+		NullCheck(L_11);
+		int32_t L_12 = L_11->___enterCounter;
+		if (L_12)
+		{
+			goto IL_004d;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:71>
+		BakeryVolumeReceiver_t085EAB44D085F3522E90C086A19D3CED02DDA48C* L_13 = V_0;
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_14 = ((BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var))->___mbEmpty;
+		NullCheck(L_13);
+		BakeryVolumeReceiver_SetPropertyBlock_mB36EE8CE397208089198B93D87A5623B3FDB183C(L_13, L_14, NULL);
+	}
+
+IL_004d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:72>
+		return;
+	}
+}
+// Method Definition Index: 121956
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolumeTrigger_UpdateBounds_m936936D014CE35AEEC2A7FDA99DD6DA09D1FF53F (BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:76>
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_0 = __this->___vol;
+		NullCheck(L_0);
+		BakeryVolume_UpdateBounds_mDF1FE6FAE4351E92DF0EC29444AA062B1F2C518C(L_0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:77>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_1 = __this->___mb;
+		int32_t L_2 = ((BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var))->___mVolumeMin;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_3 = __this->___vol;
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = BakeryVolume_GetMin_mB84D308CEFE428543552DBAFBC45178D1A87D7D2(L_3, NULL);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_5;
+		L_5 = Vector4_op_Implicit_m2ECA73F345A7AD84144133E9E51657204002B12D_inline(L_4, NULL);
+		NullCheck(L_1);
+		MaterialPropertyBlock_SetVector_m22B010D99231EF5684063F4A07F5948854D590B3(L_1, L_2, L_5, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:78>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_6 = __this->___mb;
+		int32_t L_7 = ((BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_StaticFields*)il2cpp_codegen_static_fields_for(BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7_il2cpp_TypeInfo_var))->___mVolumeInvSize;
+		BakeryVolume_tDE0DE1275A32E412B9FD3F56DAB92CB862C1B9BF* L_8 = __this->___vol;
+		NullCheck(L_8);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = BakeryVolume_GetInvSize_m43ED9016AC7325ED7F301099CC5595AB373754C9(L_8, NULL);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_10;
+		L_10 = Vector4_op_Implicit_m2ECA73F345A7AD84144133E9E51657204002B12D_inline(L_9, NULL);
+		NullCheck(L_6);
+		MaterialPropertyBlock_SetVector_m22B010D99231EF5684063F4A07F5948854D590B3(L_6, L_7, L_10, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/BakeryVolumeTrigger.cs:79>
+		return;
+	}
+}
+// Method Definition Index: 121957
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BakeryVolumeTrigger__ctor_mB502DEB0A598DF2BFE41377CDF30DCF54564B077 (BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121958
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeTestScene2_SwapRooms_m1B6040FC3EDF5CDA91C8126A10A0FBBC24361963 (VolumeTestScene2_t09C6598A02757C272E29278F4FFF5348A4A9E839* __this, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:16>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___alternativeRoom;
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:17>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___alternativeRoom;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___baseRoom;
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_3, NULL);
+		NullCheck(L_2);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_2, L_4, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:18>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = __this->___baseRoom;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = V_0;
+		NullCheck(L_5);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_5, L_6, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 121959
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeTestScene2_UpdateRooms_m1075DD642AD842EE8D82D94BE3BE45FF2858F164 (VolumeTestScene2_t09C6598A02757C272E29278F4FFF5348A4A9E839* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:23>
+		V_0 = 0;
+		goto IL_0015;
+	}
+
+IL_0004:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:25>
+		BakeryVolumeTriggerU5BU5D_tBA1561DC91FAAEA7829C85F6F234577EE8AEE352* L_0 = __this->___secondFloorVolumes;
+		int32_t L_1 = V_0;
+		NullCheck(L_0);
+		int32_t L_2 = L_1;
+		BakeryVolumeTrigger_t4E4F38BF913006D9EE3D9C3387B9055BDBBA4DA7* L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
+		NullCheck(L_3);
+		BakeryVolumeTrigger_UpdateBounds_m936936D014CE35AEEC2A7FDA99DD6DA09D1FF53F(L_3, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:23>
+		int32_t L_4 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_4, 1));
+	}
+
+IL_0015:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:23>
+		int32_t L_5 = V_0;
+		BakeryVolumeTriggerU5BU5D_tBA1561DC91FAAEA7829C85F6F234577EE8AEE352* L_6 = __this->___secondFloorVolumes;
+		NullCheck(L_6);
+		int32_t L_7 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_6)->max_length),NULL));
+		if ((((int32_t)L_5) < ((int32_t)L_7)))
+		{
+			goto IL_0004;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 121960
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeTestScene2_Start_mD314B2F6722A9A395939D0A908C89D98D2D72CD8 (VolumeTestScene2_t09C6598A02757C272E29278F4FFF5348A4A9E839* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:31>
+		bool L_0 = __this->___randomizeLastRoom;
+		if (!L_0)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:33>
+		int32_t L_1;
+		L_1 = Random_Range_m6763D9767F033357F88B6637F048F4ACA4123B68(0, 2, NULL);
+		if ((!(((uint32_t)L_1) == ((uint32_t)1))))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:35>
+		VolumeTestScene2_SwapRooms_m1B6040FC3EDF5CDA91C8126A10A0FBBC24361963(__this, NULL);
+	}
+
+IL_0018:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:39>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___secondFloor;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = L_2;
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_3, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		float L_6 = __this->___secondFloorHeight;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_5, L_6, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_4, L_7, NULL);
+		NullCheck(L_3);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_3, L_8, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:41>
+		VolumeTestScene2_UpdateRooms_m1075DD642AD842EE8D82D94BE3BE45FF2858F164(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:42>
+		return;
+	}
+}
+// Method Definition Index: 121961
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeTestScene2_Update_m04713EB9D650976B87E9C0E9383CA10D25A56330 (VolumeTestScene2_t09C6598A02757C272E29278F4FFF5348A4A9E839* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Input_t47D83E2A50E6AF7F8A47AA06FBEF9EBE6BBC22BB_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Input_t47D83E2A50E6AF7F8A47AA06FBEF9EBE6BBC22BB_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:46>
+		CHECKED_LOCAL_INIT(Input_t47D83E2A50E6AF7F8A47AA06FBEF9EBE6BBC22BB_StaticInit,(Input_t47D83E2A50E6AF7F8A47AA06FBEF9EBE6BBC22BB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_0;
+		L_0 = Input_GetKeyDown_mB237DEA6244132670D38990BAB77D813FBB028D2(((int32_t)32), NULL);
+		if (!L_0)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:48>
+		VolumeTestScene2_SwapRooms_m1B6040FC3EDF5CDA91C8126A10A0FBBC24361963(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:49>
+		VolumeTestScene2_UpdateRooms_m1075DD642AD842EE8D82D94BE3BE45FF2858F164(__this, NULL);
+	}
+
+IL_0015:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/examples/scripts/VolumeTestScene2.cs:51>
+		return;
+	}
+}
+// Method Definition Index: 121962
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VolumeTestScene2__ctor_m8C55C2EB026A40B9CB9F7B76843F8569EAB5672A (VolumeTestScene2_t09C6598A02757C272E29278F4FFF5348A4A9E839* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121963
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftGlobalStorage__ctor_m1EDC15E1DDF998C70CC522E2E8B0641E4D04514F (ftGlobalStorage_tB97BF7B29530AE3285B2172BB3C9791D58E0C258* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121964
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmaps__cctor_m61B393542D4F6B164A9246283DF8EF5C94B795BF (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_2_t3E619780AA870611658EC8B01DA6EA2EC42B13CE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ftLightmaps_OnSceneChangedPlay_mA87049BC977AE17B344CF33B1BB087EC82393262_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:33>
+		((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___directionalMode = (-1);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:338>
+		UnityAction_2_t3E619780AA870611658EC8B01DA6EA2EC42B13CE* L_0 = (UnityAction_2_t3E619780AA870611658EC8B01DA6EA2EC42B13CE*)il2cpp_codegen_object_new(UnityAction_2_t3E619780AA870611658EC8B01DA6EA2EC42B13CE_il2cpp_TypeInfo_var);
+		UnityAction_2__ctor_m0C555E922D7495D9C81347C4CC01080514601692(L_0, NULL, (intptr_t)((void*)ftLightmaps_OnSceneChangedPlay_mA87049BC977AE17B344CF33B1BB087EC82393262_RuntimeMethod_var), NULL);
+		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		SceneManager_remove_activeSceneChanged_mBE21520FD15EA3703D39FF77BDD724039F01A7FF(L_0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:339>
+		UnityAction_2_t3E619780AA870611658EC8B01DA6EA2EC42B13CE* L_1 = (UnityAction_2_t3E619780AA870611658EC8B01DA6EA2EC42B13CE*)il2cpp_codegen_object_new(UnityAction_2_t3E619780AA870611658EC8B01DA6EA2EC42B13CE_il2cpp_TypeInfo_var);
+		UnityAction_2__ctor_m0C555E922D7495D9C81347C4CC01080514601692(L_1, NULL, (intptr_t)((void*)ftLightmaps_OnSceneChangedPlay_mA87049BC977AE17B344CF33B1BB087EC82393262_RuntimeMethod_var), NULL);
+		SceneManager_add_activeSceneChanged_mF9188C7241E600EA483BCB12E4F70975303D0FFA(L_1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:340>
+		return;
+	}
+}
+// Method Definition Index: 121965
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmaps_SetDirectionalMode_m6DEACE1130C80E638FACE8AD892594E6229A8623 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit);
+	int32_t G_B4_0 = 0;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:354>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_0 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___directionalMode;
+		if ((((int32_t)L_0) < ((int32_t)0)))
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:354>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_1 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___directionalMode;
+		if ((((int32_t)L_1) == ((int32_t)1)))
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		G_B4_0 = 0;
+		goto IL_0014;
+	}
+
+IL_0013:
+	{
+		G_B4_0 = 1;
+	}
+
+IL_0014:
+	{
+		LightmapSettings_set_lightmapsMode_mD0D0CE372FC59666DA1444C79A16CCE47B5AC095(G_B4_0, NULL);
+	}
+
+IL_0019:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:355>
+		return;
+	}
+}
+// Method Definition Index: 121966
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmaps_OnSceneChangedPlay_mA87049BC977AE17B344CF33B1BB087EC82393262 (Scene_tA1DC762B79745EB5140F054C884855B922318356 ___0_prev, Scene_tA1DC762B79745EB5140F054C884855B922318356 ___1_next, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:359>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ftLightmaps_SetDirectionalMode_m6DEACE1130C80E638FACE8AD892594E6229A8623(NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:361>
+		return;
+	}
+}
+// Method Definition Index: 121967
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmaps_RefreshFull_m57C4E752B2277B18A3F9CC517816D54B3E02A1FC (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC4B82A8C5035C1B8D9B1E9535C83CF3D285AFC69);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit);
+	CHECKED_LOCAL(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	int32_t V_4 = 0;
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:390>
+		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_0;
+		L_0 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:391>
+		int32_t L_1;
+		L_1 = SceneManager_get_sceneCount_m6BB8A635EB8933BB91747EFE1F1113ED8594EFBF(NULL);
+		V_1 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:393>
+		V_2 = 0;
+		goto IL_0051;
+	}
+
+IL_0010:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:395>
+		int32_t L_2 = V_2;
+		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_3;
+		L_3 = SceneManager_GetSceneAt_m716F9BAC0C25737577B21569CC210869B22A73DE(L_2, NULL);
+		V_3 = L_3;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:396>
+		bool L_4;
+		L_4 = Scene_get_isLoaded_m5BC54CEB27330040A0BC69E66E94EE97E87298BC((&V_3), NULL);
+		if (!L_4)
+		{
+			goto IL_004d;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:398>
+		bool L_5;
+		L_5 = Scene_get_isSubScene_m266674C5BE73D076978F321BA93ECABCCD5CC5CF((&V_3), NULL);
+		if (L_5)
+		{
+			goto IL_004d;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:400>
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_6 = V_3;
+		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_7;
+		L_7 = SceneManager_SetActiveScene_mA1DDACFD5A52B38B4B386EB51D467D0BC4E92A30(L_6, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:401>
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_8 = V_3;
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9;
+		L_9 = ftLightmaps_FindInScene_m0AFA596FD0666D8FEA711728B0FD2BABFE1DF789(_stringLiteralC4B82A8C5035C1B8D9B1E9535C83CF3D285AFC69, L_8, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_10;
+		L_10 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_9, NULL);
+		if (!L_10)
+		{
+			goto IL_004d;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:402>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_11 = (LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB*)(LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB*)SZArrayNew(LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB_il2cpp_TypeInfo_var, (uint32_t)0);
+		LightmapSettings_set_lightmaps_m4B97688A04B01576793839D412E8E0CE17B70FD0(L_11, NULL);
+	}
+
+IL_004d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:393>
+		int32_t L_12 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_12, 1));
+	}
+
+IL_0051:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:393>
+		int32_t L_13 = V_2;
+		int32_t L_14 = V_1;
+		if ((((int32_t)L_13) < ((int32_t)L_14)))
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:405>
+		V_4 = 0;
+		goto IL_007d;
+	}
+
+IL_005a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:407>
+		int32_t L_15 = V_4;
+		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_16;
+		L_16 = SceneManager_GetSceneAt_m716F9BAC0C25737577B21569CC210869B22A73DE(L_15, NULL);
+		V_5 = L_16;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:409>
+		bool L_17;
+		L_17 = Scene_get_isSubScene_m266674C5BE73D076978F321BA93ECABCCD5CC5CF((&V_5), NULL);
+		if (L_17)
+		{
+			goto IL_0077;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:411>
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_18 = V_5;
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ftLightmaps_RefreshScene_mE78D574E2A6500D19327104E0AF31A129306313F(L_18, (ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388*)NULL, (bool)1, (bool)0, (bool)1, NULL);
+	}
+
+IL_0077:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:405>
+		int32_t L_19 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+	}
+
+IL_007d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:405>
+		int32_t L_20 = V_4;
+		int32_t L_21 = V_1;
+		if ((((int32_t)L_20) < ((int32_t)L_21)))
+		{
+			goto IL_005a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:413>
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_22 = V_0;
+		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_23;
+		L_23 = SceneManager_SetActiveScene_mA1DDACFD5A52B38B4B386EB51D467D0BC4E92A30(L_22, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:414>
+		return;
+	}
+}
+// Method Definition Index: 121968
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ftLightmaps_FindInScene_m0AFA596FD0666D8FEA711728B0FD2BABFE1DF789 (String_t* ___0_nm, Scene_tA1DC762B79745EB5140F054C884855B922318356 ___1_scn, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* V_0 = NULL;
+	int32_t V_1 = 0;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_2 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:418>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_0;
+		L_0 = Scene_GetRootGameObjects_mFDE0BF9EA926F30EC9AE71F33E0AE4D5D4EC5C5B((&___1_scn), NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:419>
+		V_1 = 0;
+		goto IL_0043;
+	}
+
+IL_000c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:421>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_1 = V_0;
+		int32_t L_2 = V_1;
+		NullCheck(L_1);
+		int32_t L_3 = L_2;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
+		NullCheck(L_4);
+		String_t* L_5;
+		L_5 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_4, NULL);
+		String_t* L_6 = ___0_nm;
+		bool L_7;
+		L_7 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_5, L_6, NULL);
+		if (!L_7)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:421>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_8 = V_0;
+		int32_t L_9 = V_1;
+		NullCheck(L_8);
+		int32_t L_10 = L_9;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		return L_11;
+	}
+
+IL_0020:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:422>
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_12 = V_0;
+		int32_t L_13 = V_1;
+		NullCheck(L_12);
+		int32_t L_14 = L_13;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_15 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_14));
+		NullCheck(L_15);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16;
+		L_16 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_15, NULL);
+		String_t* L_17 = ___0_nm;
+		NullCheck(L_16);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18;
+		L_18 = Transform_Find_m3087032B0E1C5B96A2D2C27020BAEAE2DA08F932(L_16, L_17, NULL);
+		V_2 = L_18;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:423>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19 = V_2;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_20;
+		L_20 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_19, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_20)
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:423>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21 = V_2;
+		NullCheck(L_21);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_22;
+		L_22 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_21, NULL);
+		return L_22;
+	}
+
+IL_003f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:419>
+		int32_t L_23 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_23, 1));
+	}
+
+IL_0043:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:419>
+		int32_t L_24 = V_1;
+		GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_25 = V_0;
+		NullCheck(L_25);
+		int32_t L_26 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_25)->max_length),NULL));
+		if ((((int32_t)L_24) < ((int32_t)L_26)))
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:425>
+		return (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL;
+	}
+}
+// Method Definition Index: 121969
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ftLightmaps_GetEmptyDirectionTex_m72863FBD771ADEAF729A240F8522A36797812BFB (ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* ___0_storage, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:441>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_0 = ___0_storage;
+		NullCheck(L_0);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_1 = L_0->___emptyDirectionTex;
+		return L_1;
+	}
+}
+// Method Definition Index: 121970
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmaps_RefreshScene_mE78D574E2A6500D19327104E0AF31A129306313F (Scene_tA1DC762B79745EB5140F054C884855B922318356 ___0_scene, ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* ___1_storage, bool ___2_updateNonBaked, bool ___3_incrementRefcount, bool ___4_forceManual, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388_mE415AA1553903617DAA85CB4F4E8ABFAC19FD7BF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m4CA8C4F0AA13B2B2FB366FB3346AB62EEB3C137D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_ToArray_m3CD017212548CF45EBBF55A519ECE37BF6F5940F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mC732E270647BD045A7B665862EFDD7E240CBCF26_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mD5CCD4E22744DE0821F01168455BDE7DAC9055BA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2CD585474EF830998A6D75BCD8D403B0D3CD2342);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5C486873E576CC9A3D59857745A58D0D0DF06735);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7F0590865BF5DDCF2EACCD72FB3AEA816CAD5F73);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAE0CB91A146D46F2D06CD434762583C0DB944406);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC024B51F017CB22989F5A9B4ACC8E2175272F189);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC4B82A8C5035C1B8D9B1E9535C83CF3D285AFC69);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFF0C0023B88D7541961C82A806C311070B8B2AFE);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit);
+	CHECKED_LOCAL(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	int32_t V_0 = 0;
+	List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* V_1 = NULL;
+	List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* V_2 = NULL;
+	LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* V_3 = NULL;
+	List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* V_4 = NULL;
+	bool V_5 = false;
+	bool V_6 = false;
+	bool V_7 = false;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_9 = NULL;
+	int32_t V_10 = 0;
+	LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* V_11 = NULL;
+	int32_t V_12 = 0;
+	int32_t V_13 = 0;
+	int32_t V_14 = 0;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* V_15 = NULL;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* V_16 = NULL;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* V_17 = NULL;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* V_18 = NULL;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* V_19 = NULL;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* V_20 = NULL;
+	int32_t V_21 = 0;
+	bool V_22 = false;
+	int32_t V_23 = 0;
+	int32_t V_24 = 0;
+	LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A V_25;
+	memset((&V_25), 0, sizeof(V_25));
+	LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A V_26;
+	memset((&V_26), 0, sizeof(V_26));
+	LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* V_27 = NULL;
+	LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A V_28;
+	memset((&V_28), 0, sizeof(V_28));
+	int32_t V_29 = 0;
+	SphericalHarmonicsL2_tCBFB646455D2069E738976E5B745C6DF023B6BA2 V_30;
+	memset((&V_30), 0, sizeof(V_30));
+	int32_t V_31 = 0;
+	int32_t V_32 = 0;
+	int32_t V_33 = 0;
+	float V_34 = 0.0f;
+	int32_t V_35 = 0;
+	Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* V_36 = NULL;
+	int32_t V_37 = 0;
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* V_38 = NULL;
+	MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* V_39 = NULL;
+	MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* V_40 = NULL;
+	int32_t V_41 = 0;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_42;
+	memset((&V_42), 0, sizeof(V_42));
+	LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A V_43;
+	memset((&V_43), 0, sizeof(V_43));
+	MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* V_44 = NULL;
+	int32_t V_45 = 0;
+	Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* V_46 = NULL;
+	int32_t V_47 = 0;
+	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* V_48 = NULL;
+	int32_t V_49 = 0;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_50;
+	memset((&V_50), 0, sizeof(V_50));
+	LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A V_51;
+	memset((&V_51), 0, sizeof(V_51));
+	MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* V_52 = NULL;
+	int32_t V_53 = 0;
+	int32_t V_54 = 0;
+	LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90 V_55;
+	memset((&V_55), 0, sizeof(V_55));
+	int32_t V_56 = 0;
+	int32_t V_57 = 0;
+	int32_t V_58 = 0;
+	int32_t V_59 = 0;
+	int32_t G_B13_0 = 0;
+	int32_t G_B16_0 = 0;
+	int32_t G_B45_0 = 0;
+	int32_t G_B50_0 = 0;
+	int32_t G_B142_0 = 0;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 G_B146_0;
+	memset((&G_B146_0), 0, sizeof(G_B146_0));
+	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* G_B166_0 = NULL;
+	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* G_B164_0 = NULL;
+	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* G_B165_0 = NULL;
+	int32_t G_B167_0 = 0;
+	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* G_B167_1 = NULL;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 G_B170_0;
+	memset((&G_B170_0), 0, sizeof(G_B170_0));
+	LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90* G_B183_0 = NULL;
+	LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90* G_B182_0 = NULL;
+	int32_t G_B184_0 = 0;
+	LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90* G_B184_1 = NULL;
+	LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90* G_B186_0 = NULL;
+	LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90* G_B185_0 = NULL;
+	int32_t G_B187_0 = 0;
+	LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90* G_B187_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:446>
+		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_0;
+		L_0 = SceneManager_get_sceneCount_m6BB8A635EB8933BB91747EFE1F1113ED8594EFBF(NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:448>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_1 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___globalMapsAdditional;
+		if (L_1)
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:448>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_2 = (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1*)il2cpp_codegen_object_new(List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1_il2cpp_TypeInfo_var);
+		List_1__ctor_mD5CCD4E22744DE0821F01168455BDE7DAC9055BA(L_2, List_1__ctor_mD5CCD4E22744DE0821F01168455BDE7DAC9055BA_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___globalMapsAdditional = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___globalMapsAdditional), (void*)L_2);
+	}
+
+IL_0017:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:450>
+		V_1 = (List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6*)NULL;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:451>
+		V_2 = (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1*)NULL;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:452>
+		V_3 = (LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB*)NULL;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:455>
+		List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* L_3 = (List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6*)il2cpp_codegen_object_new(List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6_il2cpp_TypeInfo_var);
+		List_1__ctor_mC732E270647BD045A7B665862EFDD7E240CBCF26(L_3, List_1__ctor_mC732E270647BD045A7B665862EFDD7E240CBCF26_RuntimeMethod_var);
+		V_1 = L_3;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:456>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_4 = (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1*)il2cpp_codegen_object_new(List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1_il2cpp_TypeInfo_var);
+		List_1__ctor_mD5CCD4E22744DE0821F01168455BDE7DAC9055BA(L_4, List_1__ctor_mD5CCD4E22744DE0821F01168455BDE7DAC9055BA_RuntimeMethod_var);
+		V_2 = L_4;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:457>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_5;
+		L_5 = LightmapSettings_get_lightmaps_mC9913EE34D4AB3F094E6F8DC24EBB030BC406DE0(NULL);
+		V_3 = L_5;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:459>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_6 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___globalMapsAdditional;
+		V_4 = L_6;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:462>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_7 = ___1_storage;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_8;
+		L_8 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_7, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_8)
+		{
+			goto IL_007b;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:464>
+		bool L_9;
+		L_9 = Scene_get_isLoaded_m5BC54CEB27330040A0BC69E66E94EE97E87298BC((&___0_scene), NULL);
+		if (L_9)
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:467>
+		return;
+	}
+
+IL_0049:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:469>
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_10 = ___0_scene;
+		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_11;
+		L_11 = SceneManager_SetActiveScene_mA1DDACFD5A52B38B4B386EB51D467D0BC4E92A30(L_10, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:471>
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_12 = ___0_scene;
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13;
+		L_13 = ftLightmaps_FindInScene_m0AFA596FD0666D8FEA711728B0FD2BABFE1DF789(_stringLiteralC4B82A8C5035C1B8D9B1E9535C83CF3D285AFC69, L_12, NULL);
+		V_9 = L_13;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:472>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14 = V_9;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_15;
+		L_15 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_14, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_15)
+		{
+			goto IL_0068;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:474>
+		return;
+	}
+
+IL_0068:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:477>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_16 = V_9;
+		NullCheck(L_16);
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_17;
+		L_17 = GameObject_GetComponent_TisftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388_mE415AA1553903617DAA85CB4F4E8ABFAC19FD7BF(L_16, GameObject_GetComponent_TisftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388_mE415AA1553903617DAA85CB4F4E8ABFAC19FD7BF_RuntimeMethod_var);
+		___1_storage = L_17;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:478>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_18 = ___1_storage;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_19;
+		L_19 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_18, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_19)
+		{
+			goto IL_007b;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:480>
+		return;
+	}
+
+IL_007b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:484>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_20 = ___1_storage;
+		NullCheck(L_20);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_21 = L_20->___rnmMaps0;
+		if (!L_21)
+		{
+			goto IL_009c;
+		}
+	}
+	{
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_22 = ___1_storage;
+		NullCheck(L_22);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_23 = L_22->___rnmMaps0;
+		NullCheck(L_23);
+		int32_t L_24;
+		L_24 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_23, NULL);
+		if ((((int32_t)L_24) <= ((int32_t)0)))
+		{
+			goto IL_009c;
+		}
+	}
+	{
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_25 = ___1_storage;
+		NullCheck(L_25);
+		bool L_26 = L_25->___tripleSH;
+		G_B13_0 = ((((int32_t)L_26) == ((int32_t)0))? 1 : 0);
+		goto IL_009d;
+	}
+
+IL_009c:
+	{
+		G_B13_0 = 0;
+	}
+
+IL_009d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:485>
+		if (G_B13_0)
+		{
+			goto IL_00aa;
+		}
+	}
+	{
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_27 = ___1_storage;
+		NullCheck(L_27);
+		bool L_28 = L_27->___applyViaLightingDataAsset;
+		G_B16_0 = ((((int32_t)L_28) == ((int32_t)0))? 1 : 0);
+		goto IL_00ab;
+	}
+
+IL_00aa:
+	{
+		G_B16_0 = 1;
+	}
+
+IL_00ab:
+	{
+		bool L_29 = ___4_forceManual;
+		V_5 = (bool)((int32_t)(G_B16_0|(int32_t)L_29));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:489>
+		bool L_30 = V_5;
+		if (!L_30)
+		{
+			goto IL_00e7;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:491>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_31 = ___1_storage;
+		NullCheck(L_31);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_32 = L_31->___idremap;
+		if (!L_32)
+		{
+			goto IL_00d1;
+		}
+	}
+	{
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_33 = ___1_storage;
+		NullCheck(L_33);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_34 = L_33->___idremap;
+		NullCheck(L_34);
+		int32_t L_35 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_34)->max_length),NULL));
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_36 = ___1_storage;
+		NullCheck(L_36);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_37 = L_36->___maps;
+		NullCheck(L_37);
+		int32_t L_38;
+		L_38 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_37, NULL);
+		if ((((int32_t)L_35) == ((int32_t)L_38)))
+		{
+			goto IL_00e7;
+		}
+	}
+
+IL_00d1:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:493>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_39 = ___1_storage;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_40 = ___1_storage;
+		NullCheck(L_40);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_41 = L_40->___maps;
+		NullCheck(L_41);
+		int32_t L_42;
+		L_42 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_41, NULL);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_43 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)L_42);
+		NullCheck(L_39);
+		L_39->___idremap = L_43;
+		Il2CppCodeGenWriteBarrier((void**)(&L_39->___idremap), (void*)L_43);
+	}
+
+IL_00e7:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:499>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_44 = ___1_storage;
+		NullCheck(L_44);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_45 = L_44->___dirMaps;
+		NullCheck(L_45);
+		int32_t L_46;
+		L_46 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_45, NULL);
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___directionalMode = ((!(((uint32_t)L_46) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:500>
+		V_6 = (bool)0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:501>
+		ftLightmaps_SetDirectionalMode_m6DEACE1130C80E638FACE8AD892594E6229A8623(NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:503>
+		V_7 = (bool)0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:504>
+		bool L_47 = V_5;
+		if (!L_47)
+		{
+			goto IL_05b3;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:507>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_48 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___directionalMode;
+		if ((!(((uint32_t)L_48) == ((uint32_t)1))))
+		{
+			goto IL_0153;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:509>
+		V_10 = 0;
+		goto IL_014c;
+	}
+
+IL_0119:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:511>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_49 = V_3;
+		int32_t L_50 = V_10;
+		NullCheck(L_49);
+		int32_t L_51 = L_50;
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_52 = (L_49)->GetAt(static_cast<il2cpp_array_size_t>(L_51));
+		NullCheck(L_52);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_53;
+		L_53 = LightmapData_get_lightmapDir_m9E349B401F432BFB310A3B3AE5DFE6CD671788EE_inline(L_52, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_54;
+		L_54 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_53, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_54)
+		{
+			goto IL_0146;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:513>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_55 = V_3;
+		int32_t L_56 = V_10;
+		NullCheck(L_55);
+		int32_t L_57 = L_56;
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_58 = (L_55)->GetAt(static_cast<il2cpp_array_size_t>(L_57));
+		V_11 = L_58;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:514>
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_59 = V_11;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_60 = ___1_storage;
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_61;
+		L_61 = ftLightmaps_GetEmptyDirectionTex_m72863FBD771ADEAF729A240F8522A36797812BFB_inline(L_60, NULL);
+		NullCheck(L_59);
+		LightmapData_set_lightmapDir_m10B679DA5AD7E71DA8937E35591744CBB265D032_inline(L_59, L_61, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:515>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_62 = V_3;
+		int32_t L_63 = V_10;
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_64 = V_11;
+		NullCheck(L_62);
+		(L_62)->SetAt(static_cast<il2cpp_array_size_t>(L_63), (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA*)L_64);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:516>
+		V_6 = (bool)1;
+	}
+
+IL_0146:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:509>
+		int32_t L_65 = V_10;
+		V_10 = ((int32_t)il2cpp_codegen_add(L_65, 1));
+	}
+
+IL_014c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:509>
+		int32_t L_66 = V_10;
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_67 = V_3;
+		NullCheck(L_67);
+		int32_t L_68 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_67)->max_length),NULL));
+		if ((((int32_t)L_66) < ((int32_t)L_68)))
+		{
+			goto IL_0119;
+		}
+	}
+
+IL_0153:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:522>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_69 = V_3;
+		NullCheck(L_69);
+		int32_t L_70 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_69)->max_length),NULL));
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_71 = ___1_storage;
+		NullCheck(L_71);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_72 = L_71->___maps;
+		NullCheck(L_72);
+		int32_t L_73;
+		L_73 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_72, NULL);
+		if ((!(((uint32_t)L_70) == ((uint32_t)L_73))))
+		{
+			goto IL_01e6;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:524>
+		V_7 = (bool)1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:525>
+		V_12 = 0;
+		goto IL_01d7;
+	}
+
+IL_016e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:527>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_74 = V_3;
+		int32_t L_75 = V_12;
+		NullCheck(L_74);
+		int32_t L_76 = L_75;
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_77 = (L_74)->GetAt(static_cast<il2cpp_array_size_t>(L_76));
+		NullCheck(L_77);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_78;
+		L_78 = LightmapData_get_lightmapColor_m6EEE214501A4BFB69354556F3A688F06AB24E996_inline(L_77, NULL);
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_79 = ___1_storage;
+		NullCheck(L_79);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_80 = L_79->___maps;
+		int32_t L_81 = V_12;
+		NullCheck(L_80);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_82;
+		L_82 = List_1_get_Item_m41F9D0682DC2DEC45DFE466C6AFE6D89379BC9A3(L_80, L_81, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_83;
+		L_83 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_78, L_82, NULL);
+		if (!L_83)
+		{
+			goto IL_0190;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:529>
+		V_7 = (bool)0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:530>
+		goto IL_01e6;
+	}
+
+IL_0190:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:532>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_84 = ___1_storage;
+		NullCheck(L_84);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_85 = L_84->___rnmMaps0;
+		NullCheck(L_85);
+		int32_t L_86;
+		L_86 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_85, NULL);
+		int32_t L_87 = V_12;
+		if ((((int32_t)L_86) <= ((int32_t)L_87)))
+		{
+			goto IL_01d1;
+		}
+	}
+	{
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_88 = V_4;
+		NullCheck(L_88);
+		int32_t L_89;
+		L_89 = List_1_get_Count_m9548492A0D2DF5031967E7A21D63487B727FEA86_inline(L_88, NULL);
+		int32_t L_90 = V_12;
+		if ((((int32_t)L_89) <= ((int32_t)L_90)))
+		{
+			goto IL_01cc;
+		}
+	}
+	{
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_91 = V_4;
+		int32_t L_92 = V_12;
+		NullCheck(L_91);
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_93;
+		L_93 = List_1_get_Item_m35CDA548455AAA35EFDDA79F2AD0A24B9808F06D(L_91, L_92, NULL);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_94 = L_93.___rnm0;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_95 = ___1_storage;
+		NullCheck(L_95);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_96 = L_95->___rnmMaps0;
+		int32_t L_97 = V_12;
+		NullCheck(L_96);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_98;
+		L_98 = List_1_get_Item_m41F9D0682DC2DEC45DFE466C6AFE6D89379BC9A3(L_96, L_97, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_99;
+		L_99 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_94, L_98, NULL);
+		if (!L_99)
+		{
+			goto IL_01d1;
+		}
+	}
+
+IL_01cc:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:534>
+		V_7 = (bool)0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:535>
+		goto IL_01e6;
+	}
+
+IL_01d1:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:525>
+		int32_t L_100 = V_12;
+		V_12 = ((int32_t)il2cpp_codegen_add(L_100, 1));
+	}
+
+IL_01d7:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:525>
+		int32_t L_101 = V_12;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_102 = ___1_storage;
+		NullCheck(L_102);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_103 = L_102->___maps;
+		NullCheck(L_103);
+		int32_t L_104;
+		L_104 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_103, NULL);
+		if ((((int32_t)L_101) < ((int32_t)L_104)))
+		{
+			goto IL_016e;
+		}
+	}
+
+IL_01e6:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:540>
+		bool L_105 = V_7;
+		if (L_105)
+		{
+			goto IL_058e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:542>
+		int32_t L_106 = V_0;
+		if ((((int32_t)L_106) < ((int32_t)1)))
+		{
+			goto IL_026a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:545>
+		V_13 = 0;
+		goto IL_0263;
+	}
+
+IL_01f6:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:548>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_107 = V_3;
+		int32_t L_108 = V_13;
+		NullCheck(L_107);
+		int32_t L_109 = L_108;
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_110 = (L_107)->GetAt(static_cast<il2cpp_array_size_t>(L_109));
+		if (!L_110)
+		{
+			goto IL_0221;
+		}
+	}
+	{
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_111 = V_3;
+		int32_t L_112 = V_13;
+		NullCheck(L_111);
+		int32_t L_113 = L_112;
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_114 = (L_111)->GetAt(static_cast<il2cpp_array_size_t>(L_113));
+		NullCheck(L_114);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_115;
+		L_115 = LightmapData_get_lightmapColor_m6EEE214501A4BFB69354556F3A688F06AB24E996_inline(L_114, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_116;
+		L_116 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_115, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_116)
+		{
+			goto IL_021e;
+		}
+	}
+	{
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_117 = V_3;
+		int32_t L_118 = V_13;
+		NullCheck(L_117);
+		int32_t L_119 = L_118;
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_120 = (L_117)->GetAt(static_cast<il2cpp_array_size_t>(L_119));
+		NullCheck(L_120);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_121;
+		L_121 = LightmapData_get_shadowMask_m8E7EB0F1DEE2E097DDB6D8DBA94FC73F558DB6C5_inline(L_120, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_122;
+		L_122 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_121, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		G_B45_0 = ((int32_t)(L_122));
+		goto IL_0222;
+	}
+
+IL_021e:
+	{
+		G_B45_0 = 0;
+		goto IL_0222;
+	}
+
+IL_0221:
+	{
+		G_B45_0 = 1;
+	}
+
+IL_0222:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:549>
+		if (!G_B45_0)
+		{
+			goto IL_0236;
+		}
+	}
+	{
+		int32_t L_123 = V_13;
+		if (!L_123)
+		{
+			goto IL_0233;
+		}
+	}
+	{
+		int32_t L_124 = V_13;
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_125 = V_3;
+		NullCheck(L_125);
+		int32_t L_126 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_125)->max_length),NULL));
+		G_B50_0 = ((((int32_t)L_124) == ((int32_t)((int32_t)il2cpp_codegen_subtract(L_126, 1))))? 1 : 0);
+		goto IL_0237;
+	}
+
+IL_0233:
+	{
+		G_B50_0 = 1;
+		goto IL_0237;
+	}
+
+IL_0236:
+	{
+		G_B50_0 = 0;
+	}
+
+IL_0237:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:550>
+		if (G_B50_0)
+		{
+			goto IL_025d;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:552>
+		List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* L_127 = V_1;
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_128 = V_3;
+		int32_t L_129 = V_13;
+		NullCheck(L_128);
+		int32_t L_130 = L_129;
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_131 = (L_128)->GetAt(static_cast<il2cpp_array_size_t>(L_130));
+		NullCheck(L_127);
+		List_1_Add_m4CA8C4F0AA13B2B2FB366FB3346AB62EEB3C137D_inline(L_127, L_131, List_1_Add_m4CA8C4F0AA13B2B2FB366FB3346AB62EEB3C137D_RuntimeMethod_var);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:553>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_132 = V_4;
+		NullCheck(L_132);
+		int32_t L_133;
+		L_133 = List_1_get_Count_m9548492A0D2DF5031967E7A21D63487B727FEA86_inline(L_132, NULL);
+		int32_t L_134 = V_13;
+		if ((((int32_t)L_133) <= ((int32_t)L_134)))
+		{
+			goto IL_025d;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:553>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_135 = V_2;
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_136 = V_4;
+		int32_t L_137 = V_13;
+		NullCheck(L_136);
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_138;
+		L_138 = List_1_get_Item_m35CDA548455AAA35EFDDA79F2AD0A24B9808F06D(L_136, L_137, NULL);
+		NullCheck(L_135);
+		List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_inline(L_135, L_138, List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_RuntimeMethod_var);
+	}
+
+IL_025d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:545>
+		int32_t L_139 = V_13;
+		V_13 = ((int32_t)il2cpp_codegen_add(L_139, 1));
+	}
+
+IL_0263:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:545>
+		int32_t L_140 = V_13;
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_141 = V_3;
+		NullCheck(L_141);
+		int32_t L_142 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_141)->max_length),NULL));
+		if ((((int32_t)L_140) < ((int32_t)L_142)))
+		{
+			goto IL_01f6;
+		}
+	}
+
+IL_026a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:558>
+		V_14 = 0;
+		goto IL_057a;
+	}
+
+IL_0272:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:560>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_143 = ___1_storage;
+		NullCheck(L_143);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_144 = L_143->___maps;
+		int32_t L_145 = V_14;
+		NullCheck(L_144);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_146;
+		L_146 = List_1_get_Item_m41F9D0682DC2DEC45DFE466C6AFE6D89379BC9A3(L_144, L_145, NULL);
+		V_15 = L_146;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:561>
+		V_16 = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:562>
+		V_17 = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:563>
+		V_18 = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:564>
+		V_19 = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:565>
+		V_20 = (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:566>
+		V_21 = 0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:567>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_147 = ___1_storage;
+		NullCheck(L_147);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_148 = L_147->___masks;
+		NullCheck(L_148);
+		int32_t L_149;
+		L_149 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_148, NULL);
+		int32_t L_150 = V_14;
+		if ((((int32_t)L_149) <= ((int32_t)L_150)))
+		{
+			goto IL_02b1;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:567>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_151 = ___1_storage;
+		NullCheck(L_151);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_152 = L_151->___masks;
+		int32_t L_153 = V_14;
+		NullCheck(L_152);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_154;
+		L_154 = List_1_get_Item_m41F9D0682DC2DEC45DFE466C6AFE6D89379BC9A3(L_152, L_153, NULL);
+		V_16 = L_154;
+	}
+
+IL_02b1:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:568>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_155 = ___1_storage;
+		NullCheck(L_155);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_156 = L_155->___dirMaps;
+		NullCheck(L_156);
+		int32_t L_157;
+		L_157 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_156, NULL);
+		int32_t L_158 = V_14;
+		if ((((int32_t)L_157) <= ((int32_t)L_158)))
+		{
+			goto IL_02cf;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:568>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_159 = ___1_storage;
+		NullCheck(L_159);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_160 = L_159->___dirMaps;
+		int32_t L_161 = V_14;
+		NullCheck(L_160);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_162;
+		L_162 = List_1_get_Item_m41F9D0682DC2DEC45DFE466C6AFE6D89379BC9A3(L_160, L_161, NULL);
+		V_17 = L_162;
+	}
+
+IL_02cf:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:569>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_163 = ___1_storage;
+		NullCheck(L_163);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_164 = L_163->___rnmMaps0;
+		NullCheck(L_164);
+		int32_t L_165;
+		L_165 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_164, NULL);
+		int32_t L_166 = V_14;
+		if ((((int32_t)L_165) <= ((int32_t)L_166)))
+		{
+			goto IL_031a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:571>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_167 = ___1_storage;
+		NullCheck(L_167);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_168 = L_167->___rnmMaps0;
+		int32_t L_169 = V_14;
+		NullCheck(L_168);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_170;
+		L_170 = List_1_get_Item_m41F9D0682DC2DEC45DFE466C6AFE6D89379BC9A3(L_168, L_169, NULL);
+		V_18 = L_170;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:572>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_171 = ___1_storage;
+		NullCheck(L_171);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_172 = L_171->___rnmMaps1;
+		int32_t L_173 = V_14;
+		NullCheck(L_172);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_174;
+		L_174 = List_1_get_Item_m41F9D0682DC2DEC45DFE466C6AFE6D89379BC9A3(L_172, L_173, NULL);
+		V_19 = L_174;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:573>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_175 = ___1_storage;
+		NullCheck(L_175);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_176 = L_175->___rnmMaps2;
+		int32_t L_177 = V_14;
+		NullCheck(L_176);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_178;
+		L_178 = List_1_get_Item_m41F9D0682DC2DEC45DFE466C6AFE6D89379BC9A3(L_176, L_177, NULL);
+		V_20 = L_178;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:574>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_179 = ___1_storage;
+		NullCheck(L_179);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_180 = L_179->___mapsMode;
+		int32_t L_181 = V_14;
+		NullCheck(L_180);
+		int32_t L_182;
+		L_182 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_180, L_181, NULL);
+		V_21 = L_182;
+	}
+
+IL_031a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:577>
+		V_22 = (bool)0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:578>
+		V_23 = (-1);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:579>
+		V_24 = 0;
+		goto IL_042f;
+	}
+
+IL_0328:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:580>
+		List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* L_183 = V_1;
+		int32_t L_184 = V_24;
+		NullCheck(L_183);
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_185;
+		L_185 = List_1_get_Item_m1AD12A68210E0D0CFEC9DF8FCA993A5AEE1A98D2(L_183, L_184, NULL);
+		NullCheck(L_185);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_186;
+		L_186 = LightmapData_get_lightmapColor_m6EEE214501A4BFB69354556F3A688F06AB24E996_inline(L_185, NULL);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_187 = V_15;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_188;
+		L_188 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_186, L_187, NULL);
+		if (!L_188)
+		{
+			goto IL_03eb;
+		}
+	}
+	{
+		List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* L_189 = V_1;
+		int32_t L_190 = V_24;
+		NullCheck(L_189);
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_191;
+		L_191 = List_1_get_Item_m1AD12A68210E0D0CFEC9DF8FCA993A5AEE1A98D2(L_189, L_190, NULL);
+		NullCheck(L_191);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_192;
+		L_192 = LightmapData_get_shadowMask_m8E7EB0F1DEE2E097DDB6D8DBA94FC73F558DB6C5_inline(L_191, NULL);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_193 = V_16;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_194;
+		L_194 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_192, L_193, NULL);
+		if (!L_194)
+		{
+			goto IL_03eb;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:583>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_195 = ___1_storage;
+		NullCheck(L_195);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_196 = L_195->___idremap;
+		int32_t L_197 = V_14;
+		int32_t L_198 = V_24;
+		NullCheck(L_196);
+		(L_196)->SetAt(static_cast<il2cpp_array_size_t>(L_197), (int32_t)L_198);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:584>
+		V_22 = (bool)1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:589>
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_199 = V_18;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_200;
+		L_200 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_199, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_200)
+		{
+			goto IL_043c;
+		}
+	}
+	{
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_201 = V_2;
+		NullCheck(L_201);
+		int32_t L_202;
+		L_202 = List_1_get_Count_m9548492A0D2DF5031967E7A21D63487B727FEA86_inline(L_201, NULL);
+		int32_t L_203 = V_24;
+		if ((((int32_t)L_202) <= ((int32_t)L_203)))
+		{
+			goto IL_03a9;
+		}
+	}
+	{
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_204 = V_2;
+		int32_t L_205 = V_24;
+		NullCheck(L_204);
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_206;
+		L_206 = List_1_get_Item_m35CDA548455AAA35EFDDA79F2AD0A24B9808F06D(L_204, L_205, NULL);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_207 = L_206.___rnm0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_208;
+		L_208 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_207, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_208)
+		{
+			goto IL_043c;
+		}
+	}
+	{
+		goto IL_03a9;
+	}
+
+IL_0399:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:591>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_209 = V_2;
+		il2cpp_codegen_initobj((&V_26), sizeof(LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A));
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_210 = V_26;
+		NullCheck(L_209);
+		List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_inline(L_209, L_210, List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_RuntimeMethod_var);
+	}
+
+IL_03a9:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:591>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_211 = V_2;
+		NullCheck(L_211);
+		int32_t L_212;
+		L_212 = List_1_get_Count_m9548492A0D2DF5031967E7A21D63487B727FEA86_inline(L_211, NULL);
+		int32_t L_213 = V_24;
+		if ((((int32_t)L_212) <= ((int32_t)L_213)))
+		{
+			goto IL_0399;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:592>
+		il2cpp_codegen_initobj((&V_25), sizeof(LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:593>
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_214 = V_18;
+		(&V_25)->___rnm0 = L_214;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_25)->___rnm0), (void*)L_214);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:594>
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_215 = V_19;
+		(&V_25)->___rnm1 = L_215;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_25)->___rnm1), (void*)L_215);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:595>
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_216 = V_20;
+		(&V_25)->___rnm2 = L_216;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_25)->___rnm2), (void*)L_216);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:596>
+		int32_t L_217 = V_21;
+		(&V_25)->___mode = L_217;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:597>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_218 = V_2;
+		int32_t L_219 = V_24;
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_220 = V_25;
+		NullCheck(L_218);
+		List_1_set_Item_m7A03E5673524764D17205902968FF0701F24BCFB(L_218, L_219, L_220, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:600>
+		goto IL_043c;
+	}
+
+IL_03eb:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:602>
+		int32_t L_221 = V_23;
+		if ((((int32_t)L_221) >= ((int32_t)0)))
+		{
+			goto IL_0429;
+		}
+	}
+	{
+		List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* L_222 = V_1;
+		int32_t L_223 = V_24;
+		NullCheck(L_222);
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_224;
+		L_224 = List_1_get_Item_m1AD12A68210E0D0CFEC9DF8FCA993A5AEE1A98D2(L_222, L_223, NULL);
+		NullCheck(L_224);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_225;
+		L_225 = LightmapData_get_lightmapColor_m6EEE214501A4BFB69354556F3A688F06AB24E996_inline(L_224, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_226;
+		L_226 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_225, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_226)
+		{
+			goto IL_0429;
+		}
+	}
+	{
+		List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* L_227 = V_1;
+		int32_t L_228 = V_24;
+		NullCheck(L_227);
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_229;
+		L_229 = List_1_get_Item_m1AD12A68210E0D0CFEC9DF8FCA993A5AEE1A98D2(L_227, L_228, NULL);
+		NullCheck(L_229);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_230;
+		L_230 = LightmapData_get_shadowMask_m8E7EB0F1DEE2E097DDB6D8DBA94FC73F558DB6C5_inline(L_229, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_231;
+		L_231 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_230, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_231)
+		{
+			goto IL_0429;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:605>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_232 = ___1_storage;
+		NullCheck(L_232);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_233 = L_232->___idremap;
+		int32_t L_234 = V_14;
+		int32_t L_235 = V_24;
+		NullCheck(L_233);
+		(L_233)->SetAt(static_cast<il2cpp_array_size_t>(L_234), (int32_t)L_235);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:606>
+		int32_t L_236 = V_24;
+		V_23 = L_236;
+	}
+
+IL_0429:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:579>
+		int32_t L_237 = V_24;
+		V_24 = ((int32_t)il2cpp_codegen_add(L_237, 1));
+	}
+
+IL_042f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:579>
+		int32_t L_238 = V_24;
+		List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* L_239 = V_1;
+		NullCheck(L_239);
+		int32_t L_240;
+		L_240 = List_1_get_Count_m452F2FE1023411CB87CC31F0590D765FB19DBC9C_inline(L_239, NULL);
+		if ((((int32_t)L_238) < ((int32_t)L_240)))
+		{
+			goto IL_0328;
+		}
+	}
+
+IL_043c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:610>
+		bool L_241 = V_22;
+		if (L_241)
+		{
+			goto IL_0574;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:613>
+		int32_t L_242 = V_23;
+		if ((((int32_t)L_242) < ((int32_t)0)))
+		{
+			goto IL_0454;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:615>
+		List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* L_243 = V_1;
+		int32_t L_244 = V_23;
+		NullCheck(L_243);
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_245;
+		L_245 = List_1_get_Item_m1AD12A68210E0D0CFEC9DF8FCA993A5AEE1A98D2(L_243, L_244, NULL);
+		V_27 = L_245;
+		goto IL_045b;
+	}
+
+IL_0454:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:619>
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_246 = (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA*)il2cpp_codegen_object_new(LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA_il2cpp_TypeInfo_var);
+		LightmapData__ctor_m8004AC71CA0D146EC08488E6C66F24DFFF392855(L_246, NULL);
+		V_27 = L_246;
+	}
+
+IL_045b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:622>
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_247 = V_27;
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_248 = V_15;
+		NullCheck(L_247);
+		LightmapData_set_lightmapColor_m69777CEA66A36B27ABF687D5A3AB2372052448C3_inline(L_247, L_248, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:623>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_249 = ___1_storage;
+		NullCheck(L_249);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_250 = L_249->___masks;
+		NullCheck(L_250);
+		int32_t L_251;
+		L_251 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_250, NULL);
+		int32_t L_252 = V_14;
+		if ((((int32_t)L_251) <= ((int32_t)L_252)))
+		{
+			goto IL_047c;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:625>
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_253 = V_27;
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_254 = V_16;
+		NullCheck(L_253);
+		LightmapData_set_shadowMask_m57F539C5FAA27A20F883B7D6B2F7C7B11D0D41A5_inline(L_253, L_254, NULL);
+	}
+
+IL_047c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:627>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_255 = ___1_storage;
+		NullCheck(L_255);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_256 = L_255->___dirMaps;
+		NullCheck(L_256);
+		int32_t L_257;
+		L_257 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_256, NULL);
+		int32_t L_258 = V_14;
+		if ((((int32_t)L_257) <= ((int32_t)L_258)))
+		{
+			goto IL_04a0;
+		}
+	}
+	{
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_259 = V_17;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_260;
+		L_260 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_259, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_260)
+		{
+			goto IL_04a0;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:629>
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_261 = V_27;
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_262 = V_17;
+		NullCheck(L_261);
+		LightmapData_set_lightmapDir_m10B679DA5AD7E71DA8937E35591744CBB265D032_inline(L_261, L_262, NULL);
+		goto IL_04b5;
+	}
+
+IL_04a0:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:631>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_263 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___directionalMode;
+		if ((!(((uint32_t)L_263) == ((uint32_t)1))))
+		{
+			goto IL_04b5;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:633>
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_264 = V_27;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_265 = ___1_storage;
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_266;
+		L_266 = ftLightmaps_GetEmptyDirectionTex_m72863FBD771ADEAF729A240F8522A36797812BFB_inline(L_265, NULL);
+		NullCheck(L_264);
+		LightmapData_set_lightmapDir_m10B679DA5AD7E71DA8937E35591744CBB265D032_inline(L_264, L_266, NULL);
+	}
+
+IL_04b5:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:636>
+		int32_t L_267 = V_23;
+		if ((((int32_t)L_267) >= ((int32_t)0)))
+		{
+			goto IL_04d5;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:638>
+		List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* L_268 = V_1;
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_269 = V_27;
+		NullCheck(L_268);
+		List_1_Add_m4CA8C4F0AA13B2B2FB366FB3346AB62EEB3C137D_inline(L_268, L_269, List_1_Add_m4CA8C4F0AA13B2B2FB366FB3346AB62EEB3C137D_RuntimeMethod_var);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:639>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_270 = ___1_storage;
+		NullCheck(L_270);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_271 = L_270->___idremap;
+		int32_t L_272 = V_14;
+		List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* L_273 = V_1;
+		NullCheck(L_273);
+		int32_t L_274;
+		L_274 = List_1_get_Count_m452F2FE1023411CB87CC31F0590D765FB19DBC9C_inline(L_273, NULL);
+		NullCheck(L_271);
+		(L_271)->SetAt(static_cast<il2cpp_array_size_t>(L_272), (int32_t)((int32_t)il2cpp_codegen_subtract(L_274, 1)));
+		goto IL_04df;
+	}
+
+IL_04d5:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:643>
+		List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* L_275 = V_1;
+		int32_t L_276 = V_23;
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_277 = V_27;
+		NullCheck(L_275);
+		List_1_set_Item_m8F9BB548F43901D6EDF47EF6939DFD6E7C5B08A9(L_275, L_276, L_277, NULL);
+	}
+
+IL_04df:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:646>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_278 = ___1_storage;
+		NullCheck(L_278);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_279 = L_278->___rnmMaps0;
+		NullCheck(L_279);
+		int32_t L_280;
+		L_280 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_279, NULL);
+		int32_t L_281 = V_14;
+		if ((((int32_t)L_280) <= ((int32_t)L_281)))
+		{
+			goto IL_0574;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:648>
+		il2cpp_codegen_initobj((&V_28), sizeof(LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:649>
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_282 = V_18;
+		(&V_28)->___rnm0 = L_282;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_28)->___rnm0), (void*)L_282);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:650>
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_283 = V_19;
+		(&V_28)->___rnm1 = L_283;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_28)->___rnm1), (void*)L_283);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:651>
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_284 = V_20;
+		(&V_28)->___rnm2 = L_284;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_28)->___rnm2), (void*)L_284);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:652>
+		int32_t L_285 = V_21;
+		(&V_28)->___mode = L_285;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:654>
+		int32_t L_286 = V_23;
+		if ((((int32_t)L_286) >= ((int32_t)0)))
+		{
+			goto IL_055e;
+		}
+	}
+	{
+		goto IL_0534;
+	}
+
+IL_0524:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:657>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_287 = V_2;
+		il2cpp_codegen_initobj((&V_26), sizeof(LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A));
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_288 = V_26;
+		NullCheck(L_287);
+		List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_inline(L_287, L_288, List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_RuntimeMethod_var);
+	}
+
+IL_0534:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:657>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_289 = V_2;
+		NullCheck(L_289);
+		int32_t L_290;
+		L_290 = List_1_get_Count_m9548492A0D2DF5031967E7A21D63487B727FEA86_inline(L_289, NULL);
+		List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* L_291 = V_1;
+		NullCheck(L_291);
+		int32_t L_292;
+		L_292 = List_1_get_Count_m452F2FE1023411CB87CC31F0590D765FB19DBC9C_inline(L_291, NULL);
+		if ((((int32_t)L_290) < ((int32_t)((int32_t)il2cpp_codegen_subtract(L_292, 1)))))
+		{
+			goto IL_0524;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:658>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_293 = V_2;
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_294 = V_28;
+		NullCheck(L_293);
+		List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_inline(L_293, L_294, List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_RuntimeMethod_var);
+		goto IL_0574;
+	}
+
+IL_054e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:663>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_295 = V_2;
+		il2cpp_codegen_initobj((&V_26), sizeof(LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A));
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_296 = V_26;
+		NullCheck(L_295);
+		List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_inline(L_295, L_296, List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_RuntimeMethod_var);
+	}
+
+IL_055e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:663>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_297 = V_2;
+		NullCheck(L_297);
+		int32_t L_298;
+		L_298 = List_1_get_Count_m9548492A0D2DF5031967E7A21D63487B727FEA86_inline(L_297, NULL);
+		int32_t L_299 = V_23;
+		if ((((int32_t)L_298) < ((int32_t)((int32_t)il2cpp_codegen_add(L_299, 1)))))
+		{
+			goto IL_054e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:664>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_300 = V_2;
+		int32_t L_301 = V_23;
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_302 = V_28;
+		NullCheck(L_300);
+		List_1_set_Item_m7A03E5673524764D17205902968FF0701F24BCFB(L_300, L_301, L_302, NULL);
+	}
+
+IL_0574:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:558>
+		int32_t L_303 = V_14;
+		V_14 = ((int32_t)il2cpp_codegen_add(L_303, 1));
+	}
+
+IL_057a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:558>
+		int32_t L_304 = V_14;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_305 = ___1_storage;
+		NullCheck(L_305);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_306 = L_305->___maps;
+		NullCheck(L_306);
+		int32_t L_307;
+		L_307 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_306, NULL);
+		if ((((int32_t)L_304) < ((int32_t)L_307)))
+		{
+			goto IL_0272;
+		}
+	}
+	{
+		goto IL_05b3;
+	}
+
+IL_058e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:672>
+		V_29 = 0;
+		goto IL_05a4;
+	}
+
+IL_0593:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:673>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_308 = ___1_storage;
+		NullCheck(L_308);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_309 = L_308->___idremap;
+		int32_t L_310 = V_29;
+		int32_t L_311 = V_29;
+		NullCheck(L_309);
+		(L_309)->SetAt(static_cast<il2cpp_array_size_t>(L_310), (int32_t)L_311);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:672>
+		int32_t L_312 = V_29;
+		V_29 = ((int32_t)il2cpp_codegen_add(L_312, 1));
+	}
+
+IL_05a4:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:672>
+		int32_t L_313 = V_29;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_314 = ___1_storage;
+		NullCheck(L_314);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_315 = L_314->___maps;
+		NullCheck(L_315);
+		int32_t L_316;
+		L_316 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_315, NULL);
+		if ((((int32_t)L_313) < ((int32_t)L_316)))
+		{
+			goto IL_0593;
+		}
+	}
+
+IL_05b3:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:700>
+		bool L_317 = V_5;
+		if (!L_317)
+		{
+			goto IL_05d9;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:703>
+		bool L_318 = V_7;
+		bool L_319 = V_6;
+		if (!((int32_t)((int32_t)L_318&(int32_t)L_319)))
+		{
+			goto IL_05c4;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:703>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_320 = V_3;
+		LightmapSettings_set_lightmaps_m4B97688A04B01576793839D412E8E0CE17B70FD0(L_320, NULL);
+	}
+
+IL_05c4:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:704>
+		bool L_321 = V_7;
+		if (L_321)
+		{
+			goto IL_05d9;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:706>
+		List_1_t9DD668D7291A2EE51C0C7E10A660A146311D7FB6* L_322 = V_1;
+		NullCheck(L_322);
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_323;
+		L_323 = List_1_ToArray_m3CD017212548CF45EBBF55A519ECE37BF6F5940F(L_322, List_1_ToArray_m3CD017212548CF45EBBF55A519ECE37BF6F5940F_RuntimeMethod_var);
+		LightmapSettings_set_lightmaps_m4B97688A04B01576793839D412E8E0CE17B70FD0(L_323, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:707>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_324 = V_2;
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___globalMapsAdditional = L_324;
+		Il2CppCodeGenWriteBarrier((void**)(&((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___globalMapsAdditional), (void*)L_324);
+	}
+
+IL_05d9:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:723>
+		int32_t L_325;
+		L_325 = RenderSettings_get_ambientMode_mFED8379FD1B07CB9EF02CBFC8EE08F5CE77BEB95(NULL);
+		if (L_325)
+		{
+			goto IL_0671;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:725>
+		SphericalHarmonicsL2_tCBFB646455D2069E738976E5B745C6DF023B6BA2 L_326;
+		L_326 = RenderSettings_get_ambientProbe_m5C2414022D3D759F89B4B0ECCB76F8E0B78C085C(NULL);
+		V_30 = L_326;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:726>
+		V_31 = (-1);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:727>
+		V_32 = 0;
+		goto IL_064e;
+	}
+
+IL_05f2:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:729>
+		V_33 = 0;
+		goto IL_063d;
+	}
+
+IL_05f7:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:732>
+		int32_t L_327 = V_32;
+		int32_t L_328 = V_33;
+		float L_329;
+		L_329 = SphericalHarmonicsL2_get_Item_m4B9EF62E01AA7FD8A5DEB222618CDA17A7AE5901((&V_30), L_327, L_328, NULL);
+		float L_330;
+		L_330 = fabsf(L_329);
+		V_34 = L_330;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:733>
+		float L_331 = V_34;
+		if ((((float)L_331) > ((float)(1000.0f))))
+		{
+			goto IL_061b;
+		}
+	}
+	{
+		float L_332 = V_34;
+		if ((!(((float)L_332) < ((float)(9.99999997E-07f)))))
+		{
+			goto IL_0620;
+		}
+	}
+
+IL_061b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:735>
+		V_31 = 1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:736>
+		goto IL_0643;
+	}
+
+IL_0620:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:738>
+		int32_t L_333 = V_32;
+		int32_t L_334 = V_33;
+		float L_335;
+		L_335 = SphericalHarmonicsL2_get_Item_m4B9EF62E01AA7FD8A5DEB222618CDA17A7AE5901((&V_30), L_333, L_334, NULL);
+		if ((((float)L_335) == ((float)(0.0f))))
+		{
+			goto IL_0637;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:740>
+		V_31 = 0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:741>
+		goto IL_0643;
+	}
+
+IL_0637:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:729>
+		int32_t L_336 = V_33;
+		V_33 = ((int32_t)il2cpp_codegen_add(L_336, 1));
+	}
+
+IL_063d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:729>
+		int32_t L_337 = V_33;
+		if ((((int32_t)L_337) < ((int32_t)((int32_t)9))))
+		{
+			goto IL_05f7;
+		}
+	}
+
+IL_0643:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:744>
+		int32_t L_338 = V_31;
+		if ((((int32_t)L_338) >= ((int32_t)0)))
+		{
+			goto IL_0653;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:727>
+		int32_t L_339 = V_32;
+		V_32 = ((int32_t)il2cpp_codegen_add(L_339, 1));
+	}
+
+IL_064e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:727>
+		int32_t L_340 = V_32;
+		if ((((int32_t)L_340) < ((int32_t)3)))
+		{
+			goto IL_05f2;
+		}
+	}
+
+IL_0653:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:746>
+		int32_t L_341 = V_31;
+		if (!L_341)
+		{
+			goto IL_0671;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:749>
+		int32_t L_342;
+		L_342 = SystemInfo_get_graphicsDeviceType_m2D54A0B94D138727041B29B127D8837165686545(NULL);
+		if ((((int32_t)L_342) == ((int32_t)((int32_t)28))))
+		{
+			goto IL_0667;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:751>
+		DynamicGI_UpdateEnvironment_m70AC224196548AC7A7FD7E6182591F692E98CF06(NULL);
+		goto IL_0671;
+	}
+
+IL_0667:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:755>
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral7F0590865BF5DDCF2EACCD72FB3AEA816CAD5F73, NULL);
+	}
+
+IL_0671:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:764>
+		Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline((&V_8), (1.0f), (1.0f), (0.0f), (0.0f), NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:765>
+		V_35 = 0;
+		goto IL_083c;
+	}
+
+IL_0694:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:767>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_343 = ___1_storage;
+		NullCheck(L_343);
+		List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93* L_344 = L_343->___bakedRenderers;
+		int32_t L_345 = V_35;
+		NullCheck(L_344);
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_346;
+		L_346 = List_1_get_Item_m2A866E5FF9CD642C76D27133D3FCEC2F15033DA2(L_344, L_345, NULL);
+		V_36 = L_346;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:768>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_347 = V_36;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_348;
+		L_348 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_347, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_348)
+		{
+			goto IL_0836;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:773>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_349 = ___1_storage;
+		NullCheck(L_349);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_350 = L_349->___bakedIDs;
+		int32_t L_351 = V_35;
+		NullCheck(L_350);
+		int32_t L_352;
+		L_352 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_350, L_351, NULL);
+		V_37 = L_352;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:774>
+		V_38 = (Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4*)NULL;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:775>
+		int32_t L_353 = V_35;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_354 = ___1_storage;
+		NullCheck(L_354);
+		List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4* L_355 = L_354->___bakedVertexColorMesh;
+		NullCheck(L_355);
+		int32_t L_356;
+		L_356 = List_1_get_Count_m6536F496993F98391DCF9D74A9EFC620FDE476CD_inline(L_355, NULL);
+		if ((((int32_t)L_353) >= ((int32_t)L_356)))
+		{
+			goto IL_06e0;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:775>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_357 = ___1_storage;
+		NullCheck(L_357);
+		List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4* L_358 = L_357->___bakedVertexColorMesh;
+		int32_t L_359 = V_35;
+		NullCheck(L_358);
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_360;
+		L_360 = List_1_get_Item_mAE6B44C3127586ED9DF5B88833C3148B546AA39B(L_358, L_359, NULL);
+		V_38 = L_360;
+	}
+
+IL_06e0:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:777>
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_361 = V_38;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_362;
+		L_362 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_361, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_362)
+		{
+			goto IL_0747;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:779>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_363 = V_36;
+		V_39 = ((MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE*)IsInstClass((RuntimeObject*)L_363, MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_il2cpp_TypeInfo_var));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:780>
+		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_364 = V_39;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_365;
+		L_365 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_364, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_365)
+		{
+			goto IL_070c;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:782>
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteralAE0CB91A146D46F2D06CD434762583C0DB944406, NULL);
+		goto IL_0836;
+	}
+
+IL_070c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:786>
+		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_366 = V_39;
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_367 = V_38;
+		NullCheck(L_366);
+		MeshRenderer_set_additionalVertexStreams_m868D054ACBD5ECCE2B5B43781F7932F886B86379(L_366, L_367, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:787>
+		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_368 = V_39;
+		NullCheck(L_368);
+		Renderer_set_lightmapIndex_mB6F2202FEC2ECBA3538EBDAEE17B073CEF2B5AB8(L_368, ((int32_t)65535), NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:788>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_369 = (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)il2cpp_codegen_object_new(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var);
+		MaterialPropertyBlock__ctor_m14C3432585F7BB65028BCD64A0FD6607A1B490FB(L_369, NULL);
+		V_40 = L_369;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:789>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_370 = V_40;
+		NullCheck(L_370);
+		MaterialPropertyBlock_SetFloat_m49458EDC57C2B431D765FE7414F18918AD619888(L_370, _stringLiteralC024B51F017CB22989F5A9B4ACC8E2175272F189, (1.0f), NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:790>
+		MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* L_371 = V_39;
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_372 = V_40;
+		NullCheck(L_371);
+		Renderer_SetPropertyBlock_mF565698782FE54580B17CC0BFF9B0C4F0D68DF50(L_371, L_372, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:792>
+		goto IL_0836;
+	}
+
+IL_0747:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:795>
+		bool L_373 = V_5;
+		if (!L_373)
+		{
+			goto IL_0836;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:797>
+		int32_t L_374 = V_37;
+		if ((((int32_t)L_374) < ((int32_t)0)))
+		{
+			goto IL_076a;
+		}
+	}
+	{
+		int32_t L_375 = V_37;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_376 = ___1_storage;
+		NullCheck(L_376);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_377 = L_376->___idremap;
+		NullCheck(L_377);
+		int32_t L_378 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_377)->max_length),NULL));
+		if ((((int32_t)L_375) >= ((int32_t)L_378)))
+		{
+			goto IL_076a;
+		}
+	}
+	{
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_379 = ___1_storage;
+		NullCheck(L_379);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_380 = L_379->___idremap;
+		int32_t L_381 = V_37;
+		NullCheck(L_380);
+		int32_t L_382 = L_381;
+		int32_t L_383 = (L_380)->GetAt(static_cast<il2cpp_array_size_t>(L_382));
+		G_B142_0 = L_383;
+		goto IL_076c;
+	}
+
+IL_076a:
+	{
+		int32_t L_384 = V_37;
+		G_B142_0 = L_384;
+	}
+
+IL_076c:
+	{
+		V_41 = G_B142_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:798>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_385 = V_36;
+		int32_t L_386 = V_41;
+		NullCheck(L_385);
+		Renderer_set_lightmapIndex_mB6F2202FEC2ECBA3538EBDAEE17B073CEF2B5AB8(L_385, L_386, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:800>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_387 = V_36;
+		NullCheck(L_387);
+		bool L_388;
+		L_388 = Renderer_get_isPartOfStaticBatch_m53CAB216927C6A8D61AC1529132AE7966D9443E0(L_387, NULL);
+		if (L_388)
+		{
+			goto IL_07a1;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:803>
+		int32_t L_389 = V_37;
+		if ((((int32_t)L_389) < ((int32_t)0)))
+		{
+			goto IL_0794;
+		}
+	}
+	{
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_390 = ___1_storage;
+		NullCheck(L_390);
+		List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317* L_391 = L_390->___bakedScaleOffset;
+		int32_t L_392 = V_35;
+		NullCheck(L_391);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_393;
+		L_393 = List_1_get_Item_mF5D504FB09F98DB07ABEF3D064237C0BCBD8EDC4(L_391, L_392, NULL);
+		G_B146_0 = L_393;
+		goto IL_0796;
+	}
+
+IL_0794:
+	{
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_394 = V_8;
+		G_B146_0 = L_394;
+	}
+
+IL_0796:
+	{
+		V_42 = G_B146_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:804>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_395 = V_36;
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_396 = V_42;
+		NullCheck(L_395);
+		Renderer_set_lightmapScaleOffset_m1F7EB461298380CCD8EE337F9AAAE40BE5B732A2(L_395, L_396, NULL);
+	}
+
+IL_07a1:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:807>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_397 = V_36;
+		NullCheck(L_397);
+		int32_t L_398;
+		L_398 = Renderer_get_lightmapIndex_m54938EF40D6EC5F3673C52C99DCA8109C8211147(L_397, NULL);
+		if ((((int32_t)L_398) < ((int32_t)0)))
+		{
+			goto IL_0836;
+		}
+	}
+	{
+		int32_t L_399 = V_41;
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_400 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___globalMapsAdditional;
+		NullCheck(L_400);
+		int32_t L_401;
+		L_401 = List_1_get_Count_m9548492A0D2DF5031967E7A21D63487B727FEA86_inline(L_400, NULL);
+		if ((((int32_t)L_399) >= ((int32_t)L_401)))
+		{
+			goto IL_0836;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:809>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_402 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___globalMapsAdditional;
+		int32_t L_403 = V_41;
+		NullCheck(L_402);
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_404;
+		L_404 = List_1_get_Item_m35CDA548455AAA35EFDDA79F2AD0A24B9808F06D(L_402, L_403, NULL);
+		V_43 = L_404;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:810>
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_405 = V_43;
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_406 = L_405.___rnm0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_407;
+		L_407 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_406, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_407)
+		{
+			goto IL_0836;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:812>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_408 = (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)il2cpp_codegen_object_new(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var);
+		MaterialPropertyBlock__ctor_m14C3432585F7BB65028BCD64A0FD6607A1B490FB(L_408, NULL);
+		V_44 = L_408;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:813>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_409 = V_44;
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_410 = V_43;
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_411 = L_410.___rnm0;
+		NullCheck(L_409);
+		MaterialPropertyBlock_SetTexture_mB802D9FA760800EA0AB78F5CE229F5F8108F7178(L_409, _stringLiteral5C486873E576CC9A3D59857745A58D0D0DF06735, L_411, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:814>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_412 = V_44;
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_413 = V_43;
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_414 = L_413.___rnm1;
+		NullCheck(L_412);
+		MaterialPropertyBlock_SetTexture_mB802D9FA760800EA0AB78F5CE229F5F8108F7178(L_412, _stringLiteral2CD585474EF830998A6D75BCD8D403B0D3CD2342, L_414, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:815>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_415 = V_44;
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_416 = V_43;
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_417 = L_416.___rnm2;
+		NullCheck(L_415);
+		MaterialPropertyBlock_SetTexture_mB802D9FA760800EA0AB78F5CE229F5F8108F7178(L_415, _stringLiteralFF0C0023B88D7541961C82A806C311070B8B2AFE, L_417, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:816>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_418 = V_44;
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_419 = V_43;
+		int32_t L_420 = L_419.___mode;
+		float L_421 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_420,NULL));
+		NullCheck(L_418);
+		MaterialPropertyBlock_SetFloat_m49458EDC57C2B431D765FE7414F18918AD619888(L_418, _stringLiteralC024B51F017CB22989F5A9B4ACC8E2175272F189, L_421, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:817>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_422 = V_36;
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_423 = V_44;
+		NullCheck(L_422);
+		Renderer_SetPropertyBlock_mF565698782FE54580B17CC0BFF9B0C4F0D68DF50(L_422, L_423, NULL);
+	}
+
+IL_0836:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:765>
+		int32_t L_424 = V_35;
+		V_35 = ((int32_t)il2cpp_codegen_add(L_424, 1));
+	}
+
+IL_083c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:765>
+		int32_t L_425 = V_35;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_426 = ___1_storage;
+		NullCheck(L_426);
+		List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93* L_427 = L_426->___bakedRenderers;
+		NullCheck(L_427);
+		int32_t L_428;
+		L_428 = List_1_get_Count_mEDD6D3CBA7B18AB7F0E8E301BF83BF3C114E5C70_inline(L_427, NULL);
+		if ((((int32_t)L_425) < ((int32_t)L_428)))
+		{
+			goto IL_0694;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:824>
+		bool L_429 = ___2_updateNonBaked;
+		bool L_430 = V_5;
+		if (!((int32_t)((int32_t)L_429&(int32_t)L_430)))
+		{
+			goto IL_089c;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:826>
+		V_45 = 0;
+		goto IL_088d;
+	}
+
+IL_0859:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:828>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_431 = ___1_storage;
+		NullCheck(L_431);
+		List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93* L_432 = L_431->___nonBakedRenderers;
+		int32_t L_433 = V_45;
+		NullCheck(L_432);
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_434;
+		L_434 = List_1_get_Item_m2A866E5FF9CD642C76D27133D3FCEC2F15033DA2(L_432, L_433, NULL);
+		V_46 = L_434;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:829>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_435 = V_46;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_436;
+		L_436 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_435, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_436)
+		{
+			goto IL_0887;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:830>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_437 = V_46;
+		NullCheck(L_437);
+		bool L_438;
+		L_438 = Renderer_get_isPartOfStaticBatch_m53CAB216927C6A8D61AC1529132AE7966D9443E0(L_437, NULL);
+		if (L_438)
+		{
+			goto IL_0887;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:831>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_439 = V_46;
+		NullCheck(L_439);
+		Renderer_set_lightmapIndex_mB6F2202FEC2ECBA3538EBDAEE17B073CEF2B5AB8(L_439, ((int32_t)65534), NULL);
+	}
+
+IL_0887:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:826>
+		int32_t L_440 = V_45;
+		V_45 = ((int32_t)il2cpp_codegen_add(L_440, 1));
+	}
+
+IL_088d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:826>
+		int32_t L_441 = V_45;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_442 = ___1_storage;
+		NullCheck(L_442);
+		List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93* L_443 = L_442->___nonBakedRenderers;
+		NullCheck(L_443);
+		int32_t L_444;
+		L_444 = List_1_get_Count_mEDD6D3CBA7B18AB7F0E8E301BF83BF3C114E5C70_inline(L_443, NULL);
+		if ((((int32_t)L_441) < ((int32_t)L_444)))
+		{
+			goto IL_0859;
+		}
+	}
+
+IL_089c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:836>
+		bool L_445 = V_5;
+		if (!L_445)
+		{
+			goto IL_09d3;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:839>
+		V_47 = 0;
+		goto IL_09c1;
+	}
+
+IL_08ab:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:841>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_446 = ___1_storage;
+		NullCheck(L_446);
+		List_1_tD2AD001A66810CB968E98D9E635A799408554017* L_447 = L_446->___bakedRenderersTerrain;
+		int32_t L_448 = V_47;
+		NullCheck(L_447);
+		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_449;
+		L_449 = List_1_get_Item_m1D50707B7869E38E3941E478BEA8545954BD2A80(L_447, L_448, NULL);
+		V_48 = L_449;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:842>
+		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_450 = V_48;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_451;
+		L_451 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_450, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_451)
+		{
+			goto IL_09bb;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:846>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_452 = ___1_storage;
+		NullCheck(L_452);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_453 = L_452->___bakedIDsTerrain;
+		int32_t L_454 = V_47;
+		NullCheck(L_453);
+		int32_t L_455;
+		L_455 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_453, L_454, NULL);
+		V_49 = L_455;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:847>
+		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_456 = V_48;
+		int32_t L_457 = V_49;
+		if ((((int32_t)L_457) < ((int32_t)0)))
+		{
+			G_B166_0 = L_456;
+			goto IL_08f4;
+		}
+		G_B164_0 = L_456;
+	}
+	{
+		int32_t L_458 = V_49;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_459 = ___1_storage;
+		NullCheck(L_459);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_460 = L_459->___idremap;
+		NullCheck(L_460);
+		int32_t L_461 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_460)->max_length),NULL));
+		if ((((int32_t)L_458) >= ((int32_t)L_461)))
+		{
+			G_B166_0 = G_B164_0;
+			goto IL_08f4;
+		}
+		G_B165_0 = G_B164_0;
+	}
+	{
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_462 = ___1_storage;
+		NullCheck(L_462);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_463 = L_462->___idremap;
+		int32_t L_464 = V_49;
+		NullCheck(L_463);
+		int32_t L_465 = L_464;
+		int32_t L_466 = (L_463)->GetAt(static_cast<il2cpp_array_size_t>(L_465));
+		G_B167_0 = L_466;
+		G_B167_1 = G_B165_0;
+		goto IL_08f6;
+	}
+
+IL_08f4:
+	{
+		int32_t L_467 = V_49;
+		G_B167_0 = L_467;
+		G_B167_1 = G_B166_0;
+	}
+
+IL_08f6:
+	{
+		NullCheck(G_B167_1);
+		Terrain_set_lightmapIndex_m771ADCC6B582144408D4736C93E97EFFE21319C4(G_B167_1, G_B167_0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:849>
+		int32_t L_468 = V_49;
+		if ((((int32_t)L_468) < ((int32_t)0)))
+		{
+			goto IL_090f;
+		}
+	}
+	{
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_469 = ___1_storage;
+		NullCheck(L_469);
+		List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317* L_470 = L_469->___bakedScaleOffsetTerrain;
+		int32_t L_471 = V_47;
+		NullCheck(L_470);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_472;
+		L_472 = List_1_get_Item_mF5D504FB09F98DB07ABEF3D064237C0BCBD8EDC4(L_470, L_471, NULL);
+		G_B170_0 = L_472;
+		goto IL_0911;
+	}
+
+IL_090f:
+	{
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_473 = V_8;
+		G_B170_0 = L_473;
+	}
+
+IL_0911:
+	{
+		V_50 = G_B170_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:850>
+		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_474 = V_48;
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_475 = V_50;
+		NullCheck(L_474);
+		Terrain_set_lightmapScaleOffset_m5ABDFF3AAA8BC1243B976AD50A89AA864C8D218D(L_474, L_475, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:852>
+		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_476 = V_48;
+		NullCheck(L_476);
+		int32_t L_477;
+		L_477 = Terrain_get_lightmapIndex_m79CF88EEEA60C4FACBA6D568C10A769D9654803E(L_476, NULL);
+		if ((((int32_t)L_477) < ((int32_t)0)))
+		{
+			goto IL_09bb;
+		}
+	}
+	{
+		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_478 = V_48;
+		NullCheck(L_478);
+		int32_t L_479;
+		L_479 = Terrain_get_lightmapIndex_m79CF88EEEA60C4FACBA6D568C10A769D9654803E(L_478, NULL);
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_480 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___globalMapsAdditional;
+		NullCheck(L_480);
+		int32_t L_481;
+		L_481 = List_1_get_Count_m9548492A0D2DF5031967E7A21D63487B727FEA86_inline(L_480, NULL);
+		if ((((int32_t)L_479) >= ((int32_t)L_481)))
+		{
+			goto IL_09bb;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:854>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_482 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___globalMapsAdditional;
+		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_483 = V_48;
+		NullCheck(L_483);
+		int32_t L_484;
+		L_484 = Terrain_get_lightmapIndex_m79CF88EEEA60C4FACBA6D568C10A769D9654803E(L_483, NULL);
+		NullCheck(L_482);
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_485;
+		L_485 = List_1_get_Item_m35CDA548455AAA35EFDDA79F2AD0A24B9808F06D(L_482, L_484, NULL);
+		V_51 = L_485;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:855>
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_486 = V_51;
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_487 = L_486.___rnm0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_488;
+		L_488 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_487, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_488)
+		{
+			goto IL_09bb;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:857>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_489 = (MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D*)il2cpp_codegen_object_new(MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D_il2cpp_TypeInfo_var);
+		MaterialPropertyBlock__ctor_m14C3432585F7BB65028BCD64A0FD6607A1B490FB(L_489, NULL);
+		V_52 = L_489;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:858>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_490 = V_52;
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_491 = V_51;
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_492 = L_491.___rnm0;
+		NullCheck(L_490);
+		MaterialPropertyBlock_SetTexture_mB802D9FA760800EA0AB78F5CE229F5F8108F7178(L_490, _stringLiteral5C486873E576CC9A3D59857745A58D0D0DF06735, L_492, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:859>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_493 = V_52;
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_494 = V_51;
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_495 = L_494.___rnm1;
+		NullCheck(L_493);
+		MaterialPropertyBlock_SetTexture_mB802D9FA760800EA0AB78F5CE229F5F8108F7178(L_493, _stringLiteral2CD585474EF830998A6D75BCD8D403B0D3CD2342, L_495, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:860>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_496 = V_52;
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_497 = V_51;
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_498 = L_497.___rnm2;
+		NullCheck(L_496);
+		MaterialPropertyBlock_SetTexture_mB802D9FA760800EA0AB78F5CE229F5F8108F7178(L_496, _stringLiteralFF0C0023B88D7541961C82A806C311070B8B2AFE, L_498, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:861>
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_499 = V_52;
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_500 = V_51;
+		int32_t L_501 = L_500.___mode;
+		float L_502 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_501,NULL));
+		NullCheck(L_499);
+		MaterialPropertyBlock_SetFloat_m49458EDC57C2B431D765FE7414F18918AD619888(L_499, _stringLiteralC024B51F017CB22989F5A9B4ACC8E2175272F189, L_502, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:862>
+		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_503 = V_48;
+		MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* L_504 = V_52;
+		NullCheck(L_503);
+		Terrain_SetSplatMaterialPropertyBlock_mF7D441C25CA04812F7A95D5CDBAA6F4ACA6D7F0E(L_503, L_504, NULL);
+	}
+
+IL_09bb:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:839>
+		int32_t L_505 = V_47;
+		V_47 = ((int32_t)il2cpp_codegen_add(L_505, 1));
+	}
+
+IL_09c1:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:839>
+		int32_t L_506 = V_47;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_507 = ___1_storage;
+		NullCheck(L_507);
+		List_1_tD2AD001A66810CB968E98D9E635A799408554017* L_508 = L_507->___bakedRenderersTerrain;
+		NullCheck(L_508);
+		int32_t L_509;
+		L_509 = List_1_get_Count_m80115F46E315F9C46D7A08286877B3AD8B050950_inline(L_508, NULL);
+		if ((((int32_t)L_506) < ((int32_t)L_509)))
+		{
+			goto IL_08ab;
+		}
+	}
+
+IL_09d3:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:869>
+		bool L_510 = V_5;
+		if (!L_510)
+		{
+			goto IL_0b2f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:872>
+		V_53 = 0;
+		goto IL_0a8f;
+	}
+
+IL_09e2:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:875>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_511 = ___1_storage;
+		NullCheck(L_511);
+		List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7* L_512 = L_511->___bakedLights;
+		int32_t L_513 = V_53;
+		NullCheck(L_512);
+		Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3* L_514;
+		L_514 = List_1_get_Item_mFB973F0066C167530EB9F795F74CFBA07F3F9ADA(L_512, L_513, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_515;
+		L_515 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_514, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_515)
+		{
+			goto IL_0a89;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:877>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_516 = ___1_storage;
+		NullCheck(L_516);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_517 = L_516->___bakedLightChannels;
+		int32_t L_518 = V_53;
+		NullCheck(L_517);
+		int32_t L_519;
+		L_519 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_517, L_518, NULL);
+		V_54 = L_519;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:878>
+		il2cpp_codegen_initobj((&V_55), sizeof(LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:879>
+		(&V_55)->___isBaked = (bool)1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:880>
+		int32_t L_520 = V_54;
+		if ((((int32_t)L_520) >= ((int32_t)0)))
+		{
+			goto IL_0a28;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:882>
+		(&V_55)->___lightmapBakeType = 2;
+		goto IL_0a75;
+	}
+
+IL_0a28:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:886>
+		(&V_55)->___lightmapBakeType = 1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:887>
+		int32_t L_521 = V_54;
+		if ((((int32_t)L_521) >= ((int32_t)((int32_t)100))))
+		{
+			G_B183_0 = (&V_55);
+			goto IL_0a3b;
+		}
+		G_B182_0 = (&V_55);
+	}
+	{
+		G_B184_0 = 2;
+		G_B184_1 = G_B182_0;
+		goto IL_0a3c;
+	}
+
+IL_0a3b:
+	{
+		G_B184_0 = 1;
+		G_B184_1 = G_B183_0;
+	}
+
+IL_0a3c:
+	{
+		G_B184_1->___mixedLightingMode = G_B184_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:888>
+		int32_t L_522 = V_54;
+		if ((((int32_t)L_522) >= ((int32_t)((int32_t)100))))
+		{
+			G_B186_0 = (&V_55);
+			goto IL_0a4d;
+		}
+		G_B185_0 = (&V_55);
+	}
+	{
+		int32_t L_523 = V_54;
+		G_B187_0 = L_523;
+		G_B187_1 = G_B185_0;
+		goto IL_0a52;
+	}
+
+IL_0a4d:
+	{
+		int32_t L_524 = V_54;
+		G_B187_0 = ((int32_t)il2cpp_codegen_subtract(L_524, ((int32_t)100)));
+		G_B187_1 = G_B186_0;
+	}
+
+IL_0a52:
+	{
+		G_B187_1->___occlusionMaskChannel = G_B187_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:889>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_525 = ___1_storage;
+		NullCheck(L_525);
+		List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7* L_526 = L_525->___bakedLights;
+		int32_t L_527 = V_53;
+		NullCheck(L_526);
+		Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3* L_528;
+		L_528 = List_1_get_Item_mFB973F0066C167530EB9F795F74CFBA07F3F9ADA(L_526, L_527, NULL);
+		NullCheck(L_528);
+		LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90 L_529;
+		L_529 = Light_get_bakingOutput_mF383DB97CFD32D65DA468329E18DD2DD61521CED(L_528, NULL);
+		int32_t L_530 = L_529.___probeOcclusionLightIndex;
+		(&V_55)->___probeOcclusionLightIndex = L_530;
+	}
+
+IL_0a75:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:891>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_531 = ___1_storage;
+		NullCheck(L_531);
+		List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7* L_532 = L_531->___bakedLights;
+		int32_t L_533 = V_53;
+		NullCheck(L_532);
+		Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3* L_534;
+		L_534 = List_1_get_Item_mFB973F0066C167530EB9F795F74CFBA07F3F9ADA(L_532, L_533, NULL);
+		LightBakingOutput_t6212AB0B6B34C94F1982FE964FC48201854B5B90 L_535 = V_55;
+		NullCheck(L_534);
+		Light_set_bakingOutput_m263CE3ACCD7147D5F745B81A4949DAC80593F4DB(L_534, L_535, NULL);
+	}
+
+IL_0a89:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:872>
+		int32_t L_536 = V_53;
+		V_53 = ((int32_t)il2cpp_codegen_add(L_536, 1));
+	}
+
+IL_0a8f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:872>
+		int32_t L_537 = V_53;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_538 = ___1_storage;
+		NullCheck(L_538);
+		List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7* L_539 = L_538->___bakedLights;
+		NullCheck(L_539);
+		int32_t L_540;
+		L_540 = List_1_get_Count_m40C8E38B2A07FB2AF6227F573FABE19A6A5627E6_inline(L_539, NULL);
+		if ((((int32_t)L_537) < ((int32_t)L_540)))
+		{
+			goto IL_09e2;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:896>
+		bool L_541 = ___3_incrementRefcount;
+		if (!L_541)
+		{
+			goto IL_0b2f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:898>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_542 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___lightmapRefCount;
+		if (L_542)
+		{
+			goto IL_0ab8;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:898>
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_543 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_543, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___lightmapRefCount = L_543;
+		Il2CppCodeGenWriteBarrier((void**)(&((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___lightmapRefCount), (void*)L_543);
+	}
+
+IL_0ab8:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:899>
+		V_56 = 0;
+		goto IL_0b23;
+	}
+
+IL_0abd:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:901>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_544 = ___1_storage;
+		NullCheck(L_544);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_545 = L_544->___idremap;
+		int32_t L_546 = V_56;
+		NullCheck(L_545);
+		int32_t L_547 = L_546;
+		int32_t L_548 = (L_545)->GetAt(static_cast<il2cpp_array_size_t>(L_547));
+		V_57 = L_548;
+		goto IL_0ad5;
+	}
+
+IL_0aca:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:902>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_549 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___lightmapRefCount;
+		NullCheck(L_549);
+		List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline(L_549, 0, List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_RuntimeMethod_var);
+	}
+
+IL_0ad5:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:902>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_550 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___lightmapRefCount;
+		NullCheck(L_550);
+		int32_t L_551;
+		L_551 = List_1_get_Count_mF590592E32D421DE2C6E2F0D5C2F62FB14CCEFDF_inline(L_550, NULL);
+		int32_t L_552 = V_57;
+		if ((((int32_t)L_551) <= ((int32_t)L_552)))
+		{
+			goto IL_0aca;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:903>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_553 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___lightmapRefCount;
+		int32_t L_554 = V_57;
+		NullCheck(L_553);
+		int32_t L_555;
+		L_555 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_553, L_554, NULL);
+		if ((((int32_t)L_555) >= ((int32_t)0)))
+		{
+			goto IL_0aff;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:903>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_556 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___lightmapRefCount;
+		int32_t L_557 = V_57;
+		NullCheck(L_556);
+		List_1_set_Item_m95629806F31CF369D937590912E0B6A53FF7C587(L_556, L_557, 0, NULL);
+	}
+
+IL_0aff:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:904>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_558 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___lightmapRefCount;
+		int32_t L_559 = V_57;
+		V_58 = L_559;
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_560 = L_558;
+		int32_t L_561 = V_58;
+		NullCheck(L_560);
+		int32_t L_562;
+		L_562 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_560, L_561, NULL);
+		V_59 = L_562;
+		int32_t L_563 = V_58;
+		int32_t L_564 = V_59;
+		NullCheck(L_560);
+		List_1_set_Item_m95629806F31CF369D937590912E0B6A53FF7C587(L_560, L_563, ((int32_t)il2cpp_codegen_add(L_564, 1)), NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:899>
+		int32_t L_565 = V_56;
+		V_56 = ((int32_t)il2cpp_codegen_add(L_565, 1));
+	}
+
+IL_0b23:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:899>
+		int32_t L_566 = V_56;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_567 = ___1_storage;
+		NullCheck(L_567);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_568 = L_567->___idremap;
+		NullCheck(L_568);
+		int32_t L_569 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_568)->max_length),NULL));
+		if ((((int32_t)L_566) < ((int32_t)L_569)))
+		{
+			goto IL_0abd;
+		}
+	}
+
+IL_0b2f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:912>
+		return;
+	}
+}
+// Method Definition Index: 121971
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmaps_UnloadScene_m207FABA842258BEFF01D820FDDCEE0A28B03C841 (ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* ___0_storage, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit);
+	LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* V_0 = NULL;
+	List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:916>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_0 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___lightmapRefCount;
+		if (L_0)
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:916>
+		return;
+	}
+
+IL_0008:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:917>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_1 = ___0_storage;
+		NullCheck(L_1);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_2 = L_1->___idremap;
+		if (L_2)
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:917>
+		return;
+	}
+
+IL_0011:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:922>
+		V_0 = (LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB*)NULL;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:923>
+		V_1 = (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1*)NULL;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:925>
+		V_2 = 0;
+		goto IL_00b6;
+	}
+
+IL_001c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:927>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_3 = ___0_storage;
+		NullCheck(L_3);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_4 = L_3->___idremap;
+		int32_t L_5 = V_2;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		int32_t L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		V_3 = L_7;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:931>
+		int32_t L_8 = V_3;
+		if (!L_8)
+		{
+			goto IL_00b2;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:933>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_9 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___lightmapRefCount;
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = List_1_get_Count_mF590592E32D421DE2C6E2F0D5C2F62FB14CCEFDF_inline(L_9, NULL);
+		int32_t L_11 = V_3;
+		if ((((int32_t)L_10) <= ((int32_t)L_11)))
+		{
+			goto IL_00b2;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:934>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_12 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___lightmapRefCount;
+		int32_t L_13 = V_3;
+		V_4 = L_13;
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_14 = L_12;
+		int32_t L_15 = V_4;
+		NullCheck(L_14);
+		int32_t L_16;
+		L_16 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_14, L_15, NULL);
+		V_5 = L_16;
+		int32_t L_17 = V_4;
+		int32_t L_18 = V_5;
+		NullCheck(L_14);
+		List_1_set_Item_m95629806F31CF369D937590912E0B6A53FF7C587(L_14, L_17, ((int32_t)il2cpp_codegen_subtract(L_18, 1)), NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:936>
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_19 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___lightmapRefCount;
+		int32_t L_20 = V_3;
+		NullCheck(L_19);
+		int32_t L_21;
+		L_21 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_19, L_20, NULL);
+		if (L_21)
+		{
+			goto IL_00b2;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:938>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_22 = V_0;
+		if (L_22)
+		{
+			goto IL_006b;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:938>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_23;
+		L_23 = LightmapSettings_get_lightmaps_mC9913EE34D4AB3F094E6F8DC24EBB030BC406DE0(NULL);
+		V_0 = L_23;
+	}
+
+IL_006b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:940>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_24 = V_0;
+		NullCheck(L_24);
+		int32_t L_25 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_24)->max_length),NULL));
+		int32_t L_26 = V_3;
+		if ((((int32_t)L_25) <= ((int32_t)L_26)))
+		{
+			goto IL_00b2;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:942>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_27 = V_0;
+		int32_t L_28 = V_3;
+		NullCheck(L_27);
+		int32_t L_29 = L_28;
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_30 = (L_27)->GetAt(static_cast<il2cpp_array_size_t>(L_29));
+		NullCheck(L_30);
+		LightmapData_set_lightmapColor_m69777CEA66A36B27ABF687D5A3AB2372052448C3_inline(L_30, (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:943>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_31 = V_0;
+		int32_t L_32 = V_3;
+		NullCheck(L_31);
+		int32_t L_33 = L_32;
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_34 = (L_31)->GetAt(static_cast<il2cpp_array_size_t>(L_33));
+		NullCheck(L_34);
+		LightmapData_set_lightmapDir_m10B679DA5AD7E71DA8937E35591744CBB265D032_inline(L_34, (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:944>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_35 = V_0;
+		int32_t L_36 = V_3;
+		NullCheck(L_35);
+		int32_t L_37 = L_36;
+		LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* L_38 = (L_35)->GetAt(static_cast<il2cpp_array_size_t>(L_37));
+		NullCheck(L_38);
+		LightmapData_set_shadowMask_m57F539C5FAA27A20F883B7D6B2F7C7B11D0D41A5_inline(L_38, (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4*)NULL, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:946>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_39 = V_1;
+		if (L_39)
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:946>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_40 = ((ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticFields*)il2cpp_codegen_static_fields_for(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var))->___globalMapsAdditional;
+		V_1 = L_40;
+	}
+
+IL_0095:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:947>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_41 = V_1;
+		if (!L_41)
+		{
+			goto IL_00b2;
+		}
+	}
+	{
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_42 = V_1;
+		NullCheck(L_42);
+		int32_t L_43;
+		L_43 = List_1_get_Count_m9548492A0D2DF5031967E7A21D63487B727FEA86_inline(L_42, NULL);
+		int32_t L_44 = V_3;
+		if ((((int32_t)L_43) <= ((int32_t)L_44)))
+		{
+			goto IL_00b2;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:949>
+		il2cpp_codegen_initobj((&V_6), sizeof(LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:950>
+		List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* L_45 = V_1;
+		int32_t L_46 = V_3;
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_47 = V_6;
+		NullCheck(L_45);
+		List_1_set_Item_m7A03E5673524764D17205902968FF0701F24BCFB(L_45, L_46, L_47, NULL);
+	}
+
+IL_00b2:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:925>
+		int32_t L_48 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_48, 1));
+	}
+
+IL_00b6:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:925>
+		int32_t L_49 = V_2;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_50 = ___0_storage;
+		NullCheck(L_50);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_51 = L_50->___idremap;
+		NullCheck(L_51);
+		int32_t L_52 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_51)->max_length),NULL));
+		if ((((int32_t)L_49) < ((int32_t)L_52)))
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:983>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_53 = V_0;
+		if (!L_53)
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:983>
+		LightmapDataU5BU5D_t99497CFB1251D60422284887B311AA49B0E534FB* L_54 = V_0;
+		LightmapSettings_set_lightmaps_m4B97688A04B01576793839D412E8E0CE17B70FD0(L_54, NULL);
+	}
+
+IL_00cd:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:984>
+		return;
+	}
+}
+// Method Definition Index: 121972
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmaps_RefreshScene2_mCD84BCD5747349DBC486D4D22B487C4017EAA39C (Scene_tA1DC762B79745EB5140F054C884855B922318356 ___0_scene, ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* ___1_storage, bool ___2_forceManual, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral422EEF4CBB815C88B218A8CD1B8717CB6581269A);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC0FAD75B04D4B9678A2375C6DBC3D2EFF613E69F);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* V_0 = NULL;
+	int32_t V_1 = 0;
+	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t G_B4_0 = 0;
+	int32_t G_B7_0 = 0;
+	Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* G_B13_0 = NULL;
+	Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* G_B11_0 = NULL;
+	Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* G_B12_0 = NULL;
+	int32_t G_B14_0 = 0;
+	Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* G_B14_1 = NULL;
+	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* G_B22_0 = NULL;
+	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* G_B20_0 = NULL;
+	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* G_B21_0 = NULL;
+	int32_t G_B23_0 = 0;
+	Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* G_B23_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:988>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_0 = ___1_storage;
+		NullCheck(L_0);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_1 = L_0->___rnmMaps0;
+		if (!L_1)
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_2 = ___1_storage;
+		NullCheck(L_2);
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_3 = L_2->___rnmMaps0;
+		NullCheck(L_3);
+		int32_t L_4;
+		L_4 = List_1_get_Count_mED079FEB063B8FEF7F43AED70CB562DD77470DE2_inline(L_3, NULL);
+		if ((((int32_t)L_4) <= ((int32_t)0)))
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_5 = ___1_storage;
+		NullCheck(L_5);
+		bool L_6 = L_5->___tripleSH;
+		G_B4_0 = ((((int32_t)L_6) == ((int32_t)0))? 1 : 0);
+		goto IL_0022;
+	}
+
+IL_0021:
+	{
+		G_B4_0 = 0;
+	}
+
+IL_0022:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:989>
+		if (G_B4_0)
+		{
+			goto IL_002f;
+		}
+	}
+	{
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_7 = ___1_storage;
+		NullCheck(L_7);
+		bool L_8 = L_7->___applyViaLightingDataAsset;
+		G_B7_0 = ((((int32_t)L_8) == ((int32_t)0))? 1 : 0);
+		goto IL_0030;
+	}
+
+IL_002f:
+	{
+		G_B7_0 = 1;
+	}
+
+IL_0030:
+	{
+		bool L_9 = ___2_forceManual;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:991>
+		if (!((int32_t)(G_B7_0|(int32_t)L_9)))
+		{
+			goto IL_00ef;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:995>
+		V_3 = 0;
+		goto IL_0082;
+	}
+
+IL_003b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:997>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_10 = ___1_storage;
+		NullCheck(L_10);
+		List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93* L_11 = L_10->___bakedRenderers;
+		int32_t L_12 = V_3;
+		NullCheck(L_11);
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_13;
+		L_13 = List_1_get_Item_m2A866E5FF9CD642C76D27133D3FCEC2F15033DA2(L_11, L_12, NULL);
+		V_0 = L_13;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:998>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_14 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_15;
+		L_15 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_14, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_15)
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1000>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_16 = ___1_storage;
+		NullCheck(L_16);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_17 = L_16->___bakedIDs;
+		int32_t L_18 = V_3;
+		NullCheck(L_17);
+		int32_t L_19;
+		L_19 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_17, L_18, NULL);
+		V_1 = L_19;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1001>
+		Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* L_20 = V_0;
+		int32_t L_21 = V_1;
+		if ((((int32_t)L_21) < ((int32_t)0)))
+		{
+			G_B13_0 = L_20;
+			goto IL_0078;
+		}
+		G_B11_0 = L_20;
+	}
+	{
+		int32_t L_22 = V_1;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_23 = ___1_storage;
+		NullCheck(L_23);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_24 = L_23->___idremap;
+		NullCheck(L_24);
+		int32_t L_25 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_24)->max_length),NULL));
+		if ((((int32_t)L_22) >= ((int32_t)L_25)))
+		{
+			G_B13_0 = G_B11_0;
+			goto IL_0078;
+		}
+		G_B12_0 = G_B11_0;
+	}
+	{
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_26 = ___1_storage;
+		NullCheck(L_26);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_27 = L_26->___idremap;
+		int32_t L_28 = V_1;
+		NullCheck(L_27);
+		int32_t L_29 = L_28;
+		int32_t L_30 = (L_27)->GetAt(static_cast<il2cpp_array_size_t>(L_29));
+		G_B14_0 = L_30;
+		G_B14_1 = G_B12_0;
+		goto IL_0079;
+	}
+
+IL_0078:
+	{
+		int32_t L_31 = V_1;
+		G_B14_0 = L_31;
+		G_B14_1 = G_B13_0;
+	}
+
+IL_0079:
+	{
+		NullCheck(G_B14_1);
+		Renderer_set_lightmapIndex_mB6F2202FEC2ECBA3538EBDAEE17B073CEF2B5AB8(G_B14_1, G_B14_0, NULL);
+	}
+
+IL_007e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:995>
+		int32_t L_32 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_32, 1));
+	}
+
+IL_0082:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:995>
+		int32_t L_33 = V_3;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_34 = ___1_storage;
+		NullCheck(L_34);
+		List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93* L_35 = L_34->___bakedRenderers;
+		NullCheck(L_35);
+		int32_t L_36;
+		L_36 = List_1_get_Count_mEDD6D3CBA7B18AB7F0E8E301BF83BF3C114E5C70_inline(L_35, NULL);
+		if ((((int32_t)L_33) < ((int32_t)L_36)))
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1006>
+		V_4 = 0;
+		goto IL_00e0;
+	}
+
+IL_0095:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1008>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_37 = ___1_storage;
+		NullCheck(L_37);
+		List_1_tD2AD001A66810CB968E98D9E635A799408554017* L_38 = L_37->___bakedRenderersTerrain;
+		int32_t L_39 = V_4;
+		NullCheck(L_38);
+		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_40;
+		L_40 = List_1_get_Item_m1D50707B7869E38E3941E478BEA8545954BD2A80(L_38, L_39, NULL);
+		V_2 = L_40;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1009>
+		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_41 = V_2;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_42;
+		L_42 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_41, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_42)
+		{
+			goto IL_00da;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1011>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_43 = ___1_storage;
+		NullCheck(L_43);
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_44 = L_43->___bakedIDsTerrain;
+		int32_t L_45 = V_4;
+		NullCheck(L_44);
+		int32_t L_46;
+		L_46 = List_1_get_Item_mD99081BEFA1AB3526715F489192B0F7F596C183D(L_44, L_45, NULL);
+		V_1 = L_46;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1012>
+		Terrain_t7F309492F67238DBFBC4566F47385B2A665CF667* L_47 = V_2;
+		int32_t L_48 = V_1;
+		if ((((int32_t)L_48) < ((int32_t)0)))
+		{
+			G_B22_0 = L_47;
+			goto IL_00d4;
+		}
+		G_B20_0 = L_47;
+	}
+	{
+		int32_t L_49 = V_1;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_50 = ___1_storage;
+		NullCheck(L_50);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_51 = L_50->___idremap;
+		NullCheck(L_51);
+		int32_t L_52 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_51)->max_length),NULL));
+		if ((((int32_t)L_49) >= ((int32_t)L_52)))
+		{
+			G_B22_0 = G_B20_0;
+			goto IL_00d4;
+		}
+		G_B21_0 = G_B20_0;
+	}
+	{
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_53 = ___1_storage;
+		NullCheck(L_53);
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_54 = L_53->___idremap;
+		int32_t L_55 = V_1;
+		NullCheck(L_54);
+		int32_t L_56 = L_55;
+		int32_t L_57 = (L_54)->GetAt(static_cast<il2cpp_array_size_t>(L_56));
+		G_B23_0 = L_57;
+		G_B23_1 = G_B21_0;
+		goto IL_00d5;
+	}
+
+IL_00d4:
+	{
+		int32_t L_58 = V_1;
+		G_B23_0 = L_58;
+		G_B23_1 = G_B22_0;
+	}
+
+IL_00d5:
+	{
+		NullCheck(G_B23_1);
+		Terrain_set_lightmapIndex_m771ADCC6B582144408D4736C93E97EFFE21319C4(G_B23_1, G_B23_0, NULL);
+	}
+
+IL_00da:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1006>
+		int32_t L_59 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_59, 1));
+	}
+
+IL_00e0:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1006>
+		int32_t L_60 = V_4;
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_61 = ___1_storage;
+		NullCheck(L_61);
+		List_1_tD2AD001A66810CB968E98D9E635A799408554017* L_62 = L_61->___bakedRenderersTerrain;
+		NullCheck(L_62);
+		int32_t L_63;
+		L_63 = List_1_get_Count_m80115F46E315F9C46D7A08286877B3AD8B050950_inline(L_62, NULL);
+		if ((((int32_t)L_60) < ((int32_t)L_63)))
+		{
+			goto IL_0095;
+		}
+	}
+
+IL_00ef:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1017>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_64 = ___1_storage;
+		NullCheck(L_64);
+		bool L_65 = L_64->___anyVolumes;
+		if (!L_65)
+		{
+			goto IL_0132;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1019>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_66 = ___1_storage;
+		NullCheck(L_66);
+		bool L_67 = L_66->___compressedVolumes;
+		if (!L_67)
+		{
+			goto IL_010b;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1021>
+		Shader_EnableKeyword_m2449D6D86962FA7F5D1ED2B165EF63B019CBCCF1(_stringLiteralC0FAD75B04D4B9678A2375C6DBC3D2EFF613E69F, NULL);
+		goto IL_0115;
+	}
+
+IL_010b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1025>
+		Shader_DisableKeyword_m20FCB3643CD53D86E46DA431DA971E59D49DAF88(_stringLiteralC0FAD75B04D4B9678A2375C6DBC3D2EFF613E69F, NULL);
+	}
+
+IL_0115:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1028>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_68 = ___1_storage;
+		NullCheck(L_68);
+		bool L_69 = L_68->___multiVolumes;
+		if (!L_69)
+		{
+			goto IL_0128;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1030>
+		Shader_EnableKeyword_m2449D6D86962FA7F5D1ED2B165EF63B019CBCCF1(_stringLiteral422EEF4CBB815C88B218A8CD1B8717CB6581269A, NULL);
+		return;
+	}
+
+IL_0128:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1034>
+		Shader_DisableKeyword_m20FCB3643CD53D86E46DA431DA971E59D49DAF88(_stringLiteral422EEF4CBB815C88B218A8CD1B8717CB6581269A, NULL);
+	}
+
+IL_0132:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:1047>
+		return;
+	}
+}
+// Method Definition Index: 121973
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmaps__ctor_mA791DC79DBF773E2CDE4D5167CAA5795836D2AF8 (ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_marshal_pinvoke(const LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A& unmarshaled, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_marshaled_pinvoke& marshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A____rnm0_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___rnm0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A____rnm0_FieldInfo_var, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___rnm0Exception, NULL);
+}
+IL2CPP_EXTERN_C void LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_marshal_pinvoke_back(const LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_marshaled_pinvoke& marshaled, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A____rnm0_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___rnm0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A____rnm0_FieldInfo_var, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___rnm0Exception, NULL);
+}
+IL2CPP_EXTERN_C void LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_marshal_pinvoke_cleanup(LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_marshaled_pinvoke& marshaled)
+{
+}
+IL2CPP_EXTERN_C void LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_marshal_com(const LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A& unmarshaled, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_marshaled_com& marshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A____rnm0_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___rnm0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A____rnm0_FieldInfo_var, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___rnm0Exception, NULL);
+}
+IL2CPP_EXTERN_C void LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_marshal_com_back(const LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_marshaled_com& marshaled, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A____rnm0_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* ___rnm0Exception = il2cpp_codegen_get_marshal_directive_exception("Cannot marshal field '%s' of type '%s': Reference type field marshaling is not supported.", LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A____rnm0_FieldInfo_var, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_0_0_0_var);
+	IL2CPP_RAISE_MANAGED_EXCEPTION(___rnm0Exception, NULL);
+}
+IL2CPP_EXTERN_C void LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_marshal_com_cleanup(LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A_marshaled_com& marshaled)
+{
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121974
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmapsStorage_Awake_mCDBCEDCA0273FD26CB3264DE608D5A9FF681A277 (ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:1020>
+		bool L_0 = __this->___refreshOnAwakeAndStart;
+		if (L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:1020>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:1021>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1;
+		L_1 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		NullCheck(L_1);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_2;
+		L_2 = GameObject_get_scene_m747D45E8CECC56DD47D1E103F9E51D5FBEDA4B01(L_1, NULL);
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ftLightmaps_RefreshScene_mE78D574E2A6500D19327104E0AF31A129306313F(L_2, __this, (bool)0, (bool)1, (bool)0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:1022>
+		return;
+	}
+}
+// Method Definition Index: 121975
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmapsStorage_Start_m28095095F71C5804FEA4F6721D81215AFF1AE125 (ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:1026>
+		bool L_0 = __this->___refreshOnAwakeAndStart;
+		if (L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:1026>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:1029>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1;
+		L_1 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		NullCheck(L_1);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_2;
+		L_2 = GameObject_get_scene_m747D45E8CECC56DD47D1E103F9E51D5FBEDA4B01(L_1, NULL);
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ftLightmaps_RefreshScene_mE78D574E2A6500D19327104E0AF31A129306313F(L_2, __this, (bool)0, (bool)0, (bool)0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:1031>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
+		L_3 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		NullCheck(L_3);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_4;
+		L_4 = GameObject_get_scene_m747D45E8CECC56DD47D1E103F9E51D5FBEDA4B01(L_3, NULL);
+		ftLightmaps_RefreshScene2_mCD84BCD5747349DBC486D4D22B487C4017EAA39C(L_4, __this, (bool)0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:1046>
+		return;
+	}
+}
+// Method Definition Index: 121976
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmapsStorage_OnDestroy_mA571F74E41E3811F6C4E8BD3607BFD075250B3DD (ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:1050>
+		CHECKED_LOCAL_INIT(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_StaticInit,(ftLightmaps_t2570071E4F65729C91DA1414F6FD295E78016C55_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ftLightmaps_UnloadScene_m207FABA842258BEFF01D820FDDCEE0A28B03C841(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:1051>
+		return;
+	}
+}
+// Method Definition Index: 121977
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLightmapsStorage__ctor_m60089B0491201AB4126CF910B31AE971D5198ACF (ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m2DF8C7B29133475D2411423563029F97D7E3C069_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m44F543CD5D65FC0C6BE2DCD0E299687E6F40E3C5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m7A5FFB71CC0B9A11A8FF0FC535B7D700EF76ED20_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m803E10F7A50EB22BF82C0C1AB251D5407B4496DE_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mCE9A346DD934EB013274F9CABE1C5B887A7B7D47_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tD2AD001A66810CB968E98D9E635A799408554017_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:723>
+		List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93* L_0 = (List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93*)il2cpp_codegen_object_new(List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93_il2cpp_TypeInfo_var);
+		List_1__ctor_m803E10F7A50EB22BF82C0C1AB251D5407B4496DE(L_0, List_1__ctor_m803E10F7A50EB22BF82C0C1AB251D5407B4496DE_RuntimeMethod_var);
+		__this->___bakedRenderers = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedRenderers), (void*)L_0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:724>
+		List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93* L_1 = (List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93*)il2cpp_codegen_object_new(List_1_tD435DCC2A88E36DFC551EA5392CE0182F0C50E93_il2cpp_TypeInfo_var);
+		List_1__ctor_m803E10F7A50EB22BF82C0C1AB251D5407B4496DE(L_1, List_1__ctor_m803E10F7A50EB22BF82C0C1AB251D5407B4496DE_RuntimeMethod_var);
+		__this->___nonBakedRenderers = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___nonBakedRenderers), (void*)L_1);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:725>
+		List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7* L_2 = (List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7*)il2cpp_codegen_object_new(List_1_tB13E3ECC11083FC0413E47CA5DA5C57AC113A9A7_il2cpp_TypeInfo_var);
+		List_1__ctor_m44F543CD5D65FC0C6BE2DCD0E299687E6F40E3C5(L_2, List_1__ctor_m44F543CD5D65FC0C6BE2DCD0E299687E6F40E3C5_RuntimeMethod_var);
+		__this->___bakedLights = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedLights), (void*)L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:727>
+		List_1_tD2AD001A66810CB968E98D9E635A799408554017* L_3 = (List_1_tD2AD001A66810CB968E98D9E635A799408554017*)il2cpp_codegen_object_new(List_1_tD2AD001A66810CB968E98D9E635A799408554017_il2cpp_TypeInfo_var);
+		List_1__ctor_m2DF8C7B29133475D2411423563029F97D7E3C069(L_3, List_1__ctor_m2DF8C7B29133475D2411423563029F97D7E3C069_RuntimeMethod_var);
+		__this->___bakedRenderersTerrain = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedRenderersTerrain), (void*)L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:815>
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_4 = (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*)il2cpp_codegen_object_new(List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var);
+		List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28(L_4, List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var);
+		__this->___maps = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___maps), (void*)L_4);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:816>
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_5 = (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*)il2cpp_codegen_object_new(List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var);
+		List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28(L_5, List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var);
+		__this->___masks = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___masks), (void*)L_5);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:817>
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_6 = (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*)il2cpp_codegen_object_new(List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var);
+		List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28(L_6, List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var);
+		__this->___dirMaps = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___dirMaps), (void*)L_6);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:818>
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_7 = (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*)il2cpp_codegen_object_new(List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var);
+		List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28(L_7, List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var);
+		__this->___rnmMaps0 = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___rnmMaps0), (void*)L_7);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:819>
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_8 = (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*)il2cpp_codegen_object_new(List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var);
+		List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28(L_8, List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var);
+		__this->___rnmMaps1 = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___rnmMaps1), (void*)L_8);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:820>
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_9 = (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*)il2cpp_codegen_object_new(List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var);
+		List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28(L_9, List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var);
+		__this->___rnmMaps2 = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___rnmMaps2), (void*)L_9);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:821>
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_10 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_10, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___mapsMode = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___mapsMode), (void*)L_10);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:824>
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_11 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_11, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___bakedIDs = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedIDs), (void*)L_11);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:825>
+		List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317* L_12 = (List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317*)il2cpp_codegen_object_new(List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317_il2cpp_TypeInfo_var);
+		List_1__ctor_m7A5FFB71CC0B9A11A8FF0FC535B7D700EF76ED20(L_12, List_1__ctor_m7A5FFB71CC0B9A11A8FF0FC535B7D700EF76ED20_RuntimeMethod_var);
+		__this->___bakedScaleOffset = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedScaleOffset), (void*)L_12);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:829>
+		List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4* L_13 = (List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4*)il2cpp_codegen_object_new(List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4_il2cpp_TypeInfo_var);
+		List_1__ctor_mCE9A346DD934EB013274F9CABE1C5B887A7B7D47(L_13, List_1__ctor_mCE9A346DD934EB013274F9CABE1C5B887A7B7D47_RuntimeMethod_var);
+		__this->___bakedVertexColorMesh = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedVertexColorMesh), (void*)L_13);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:831>
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_14 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_14, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___bakedLightChannels = L_14;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedLightChannels), (void*)L_14);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:834>
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_15 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_15, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___bakedIDsTerrain = L_15;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedIDsTerrain), (void*)L_15);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:835>
+		List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317* L_16 = (List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317*)il2cpp_codegen_object_new(List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317_il2cpp_TypeInfo_var);
+		List_1__ctor_m7A5FFB71CC0B9A11A8FF0FC535B7D700EF76ED20(L_16, List_1__ctor_m7A5FFB71CC0B9A11A8FF0FC535B7D700EF76ED20_RuntimeMethod_var);
+		__this->___bakedScaleOffsetTerrain = L_16;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedScaleOffsetTerrain), (void*)L_16);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:838>
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_17 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_17, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->___assetList = L_17;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___assetList), (void*)L_17);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:839>
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_18 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_18, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___uvOverlapAssetList = L_18;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___uvOverlapAssetList), (void*)L_18);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmapsStorage.cs:1016>
+		__this->___refreshOnAwakeAndStart = (bool)1;
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121978
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftLocalStorage__ctor_m707132FC9946F6897F7B32EA149BE0B27A3FF5AB (ftLocalStorage_tBB575FA65FC48CED08B9669D7D0F628232BB4613* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLocalStorage.cs:11>
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_0, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->___modifiedAssetPathList = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___modifiedAssetPathList), (void*)L_0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLocalStorage.cs:14>
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_1 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_1, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___modifiedAssetPaddingHash = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___modifiedAssetPaddingHash), (void*)L_1);
+		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 121979
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ftStorageAsset__ctor_mD11E2D425D7FC95E51DE91316474C348C61EA3F1 (ftStorageAsset_t43372FE06B539BBAA44895C692F7BF5CC5CEC1C1* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m7A5FFB71CC0B9A11A8FF0FC535B7D700EF76ED20_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mCE9A346DD934EB013274F9CABE1C5B887A7B7D47_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:72>
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_0 = (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*)il2cpp_codegen_object_new(List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var);
+		List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28(L_0, List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var);
+		__this->___maps = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___maps), (void*)L_0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:74>
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_1 = (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*)il2cpp_codegen_object_new(List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var);
+		List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28(L_1, List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var);
+		__this->___masks = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___masks), (void*)L_1);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:76>
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_2 = (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*)il2cpp_codegen_object_new(List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var);
+		List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28(L_2, List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var);
+		__this->___dirMaps = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___dirMaps), (void*)L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:78>
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_3 = (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*)il2cpp_codegen_object_new(List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var);
+		List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28(L_3, List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var);
+		__this->___rnmMaps0 = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___rnmMaps0), (void*)L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:80>
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_4 = (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*)il2cpp_codegen_object_new(List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var);
+		List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28(L_4, List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var);
+		__this->___rnmMaps1 = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___rnmMaps1), (void*)L_4);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:82>
+		List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4* L_5 = (List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4*)il2cpp_codegen_object_new(List_1_t0F231C3F13EBA1FF9081BD61489D01AA3CBE59D4_il2cpp_TypeInfo_var);
+		List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28(L_5, List_1__ctor_mD3639440D8DA82147DC9629DE83F253326590E28_RuntimeMethod_var);
+		__this->___rnmMaps2 = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___rnmMaps2), (void*)L_5);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:84>
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_6 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_6, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___mapsMode = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___mapsMode), (void*)L_6);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:88>
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_7 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_7, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___bakedIDs = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedIDs), (void*)L_7);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:90>
+		List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317* L_8 = (List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317*)il2cpp_codegen_object_new(List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317_il2cpp_TypeInfo_var);
+		List_1__ctor_m7A5FFB71CC0B9A11A8FF0FC535B7D700EF76ED20(L_8, List_1__ctor_m7A5FFB71CC0B9A11A8FF0FC535B7D700EF76ED20_RuntimeMethod_var);
+		__this->___bakedScaleOffset = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedScaleOffset), (void*)L_8);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:96>
+		List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4* L_9 = (List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4*)il2cpp_codegen_object_new(List_1_t43FB89B126C93A6B04630BC64C751BBE95AFEAF4_il2cpp_TypeInfo_var);
+		List_1__ctor_mCE9A346DD934EB013274F9CABE1C5B887A7B7D47(L_9, List_1__ctor_mCE9A346DD934EB013274F9CABE1C5B887A7B7D47_RuntimeMethod_var);
+		__this->___bakedVertexColorMesh = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedVertexColorMesh), (void*)L_9);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:99>
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_10 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_10, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___bakedLightChannels = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedLightChannels), (void*)L_10);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:103>
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_11 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_11, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___bakedIDsTerrain = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedIDsTerrain), (void*)L_11);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:105>
+		List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317* L_12 = (List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317*)il2cpp_codegen_object_new(List_1_tF42FEB6C3B18B7E7C8F2DE1FEBA00D2491736317_il2cpp_TypeInfo_var);
+		List_1__ctor_m7A5FFB71CC0B9A11A8FF0FC535B7D700EF76ED20(L_12, List_1__ctor_m7A5FFB71CC0B9A11A8FF0FC535B7D700EF76ED20_RuntimeMethod_var);
+		__this->___bakedScaleOffsetTerrain = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bakedScaleOffsetTerrain), (void*)L_12);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:109>
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_13 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_13, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->___assetList = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___assetList), (void*)L_13);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftStorageAsset.cs:111>
+		List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* L_14 = (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73*)il2cpp_codegen_object_new(List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73_il2cpp_TypeInfo_var);
+		List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8(L_14, List_1__ctor_m17F501B5A5C289ECE1B4F3D6EBF05DFA421433F8_RuntimeMethod_var);
+		__this->___uvOverlapAssetList = L_14;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___uvOverlapAssetList), (void*)L_14);
+		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 55830
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:1029>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (1.0f), (1.0f), (1.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 55831
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_yellow_m66637FA14383E8D74F24AE256B577CE1D55D469F_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:1035>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (1.0f), (0.921568632f), (0.0156862754f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 53843
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:71>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Center;
+		return L_0;
+	}
+}
+// Method Definition Index: 55990
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:728>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___oneVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 56000
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:781>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 56229
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector4__ctor_m96B2CD8B862B271F513AF0BDC2EABD58E4DBC813_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:66>
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:66>
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:66>
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:66>
+		float L_3 = ___3_w;
+		__this->___w = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:66>
+		return;
+	}
+}
+// Method Definition Index: 53844
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_set_center_m891869DD5B1BEEE2D17907BBFB7EB79AAE44884B_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:72>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_value;
+		__this->___m_Center = L_0;
+		return;
+	}
+}
+// Method Definition Index: 55959
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		return;
+	}
+}
+// Method Definition Index: 55827
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:753>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (1.0f), (0.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 53849
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_min_m465AC9BBE1DE5D8E8AD95AC19B9899068FEEBB13_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:92>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Center);
+		float L_1 = L_0->___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		float L_3 = L_2->___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Center);
+		float L_5 = L_4->___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_6 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		float L_7 = L_6->___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_8 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Center);
+		float L_9 = L_8->___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		float L_11 = L_10->___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 55999
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:778>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_add(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_add(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_add(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 53851
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_max_m6446F2AB97C1E57CA89467B9DE52D4EB61F1CB09_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:99>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Center);
+		float L_1 = L_0->___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		float L_3 = L_2->___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_add(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Center);
+		float L_5 = L_4->___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_6 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		float L_7 = L_6->___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_add(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_8 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Center);
+		float L_9 = L_8->___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		float L_11 = L_10->___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_add(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 56091
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:102>
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		if ((((float)L_0) < ((float)L_1)))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		float L_2 = ___1_b;
+		return L_2;
+	}
+
+IL_0006:
+	{
+		float L_3 = ___0_a;
+		return L_3;
+	}
+}
+// Method Definition Index: 56095
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:148>
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		if ((((float)L_0) > ((float)L_1)))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		float L_2 = ___1_b;
+		return L_2;
+	}
+
+IL_0006:
+	{
+		float L_3 = ___0_a;
+		return L_3;
+	}
+}
+// Method Definition Index: 53845
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:78>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		float L_1 = L_0->___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, (2.0f)));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		float L_3 = L_2->___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_3, (2.0f)));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		float L_5 = L_4->___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_5, (2.0f)));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 55888
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_pos, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_q, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_s, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Math.bindings.cs:48>
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_0;
+		L_0 = Matrix4x4_Internal_TRS_m39AB7D4719528E75EAEC127019A36907AABE52B4((&___0_pos), (&___1_q), (&___2_s), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 55896
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_get_inverse_m4F4A881CD789281EA90EB68CFD39F36C8A81E6BD_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Math.bindings.cs:69>
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_0;
+		L_0 = Matrix4x4_Internal_Inverse_mD301299DCEF2139ADCA20FFE4222D065FAE582F1(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 56133
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
+		return;
+	}
+}
+// Method Definition Index: 56254
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4_op_Implicit_m2ECA73F345A7AD84144133E9E51657204002B12D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
+{
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:453>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_v;
+		float L_1 = L_0.___x;
+		(&V_0)->___x = L_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_v;
+		float L_3 = L_2.___y;
+		(&V_0)->___y = L_3;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_v;
+		float L_5 = L_4.___z;
+		(&V_0)->___z = L_5;
+		(&V_0)->___w = (0.0f);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 56256
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4_op_Implicit_mB193CD8DA20DEB9E9F95CFEB5A2B1B9B3B7ECFEB_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_v, const RuntimeMethod* method) 
+{
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:461>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_v;
+		float L_1 = L_0.___x;
+		(&V_0)->___x = L_1;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___0_v;
+		float L_3 = L_2.___y;
+		(&V_0)->___y = L_3;
+		(&V_0)->___z = (0.0f);
+		(&V_0)->___w = (0.0f);
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 53838
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_center, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_size, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:28>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Center);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___0_center;
+		float L_2 = L_1.___x;
+		L_0->___x = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:29>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_3 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Center);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_center;
+		float L_5 = L_4.___y;
+		L_3->___y = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:30>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_6 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Center);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = ___0_center;
+		float L_8 = L_7.___z;
+		L_6->___z = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:31>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_9 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_size;
+		float L_11 = L_10.___x;
+		L_9->___x = ((float)il2cpp_codegen_multiply(L_11, (0.5f)));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:32>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_12 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = ___1_size;
+		float L_14 = L_13.___y;
+		L_12->___y = ((float)il2cpp_codegen_multiply(L_14, (0.5f)));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:33>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_15 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = ___1_size;
+		float L_17 = L_16.___z;
+		L_15->___z = ((float)il2cpp_codegen_multiply(L_17, (0.5f)));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:34>
+		return;
+	}
+}
+// Method Definition Index: 55795
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		float L_0 = ___0_r;
+		__this->___r = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		float L_1 = ___1_g;
+		__this->___g = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		float L_2 = ___2_b;
+		__this->___b = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		float L_3 = ___3_a;
+		__this->___a = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:40>
+		return;
+	}
+}
+// Method Definition Index: 56049
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Quaternion.cs:271>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		float L_0 = ___0_x;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_0, (0.0174532924f)));
+		float L_1 = ___1_y;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_1, (0.0174532924f)));
+		float L_2 = ___2_z;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_2, (0.0174532924f)));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_3;
+		L_3 = Quaternion_Internal_FromEulerRad_mD0C4C0EFE1D70EC0EA4A92B11F1A4D5B0A134E49((&V_0), NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 56001
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:784>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		(&V_0)->___x = ((-L_1));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_a;
+		float L_3 = L_2.___y;
+		(&V_0)->___y = ((-L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___z;
+		(&V_0)->___z = ((-L_5));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 55989
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:722>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 55993
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:745>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___upVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 56002
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:787>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_d;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, L_2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_d;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_4, L_5));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
+		float L_7 = L_6.___z;
+		float L_8 = ___1_d;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_7, L_8));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_0;
+		return L_9;
+	}
+}
+// Method Definition Index: 54200
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* LightmapData_get_lightmapDir_m9E349B401F432BFB310A3B3AE5DFE6CD671788EE_inline (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Graphics.bindings.cs:1138>
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = __this->___m_Dir;
+		return L_0;
+	}
+}
+// Method Definition Index: 121969
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ftLightmaps_GetEmptyDirectionTex_m72863FBD771ADEAF729A240F8522A36797812BFB_inline (ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* ___0_storage, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Bakery/ftLightmaps.cs:441>
+		ftLightmapsStorage_t9528B504B7C0E6E61F63531993B82C27E622B388* L_0 = ___0_storage;
+		NullCheck(L_0);
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_1 = L_0->___emptyDirectionTex;
+		return L_1;
+	}
+}
+// Method Definition Index: 54201
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LightmapData_set_lightmapDir_m10B679DA5AD7E71DA8937E35591744CBB265D032_inline (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Graphics.bindings.cs:1138>
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_value;
+		__this->___m_Dir = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Dir), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Graphics.bindings.cs:1138>
+		return;
+	}
+}
+// Method Definition Index: 54198
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* LightmapData_get_lightmapColor_m6EEE214501A4BFB69354556F3A688F06AB24E996_inline (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Graphics.bindings.cs:1137>
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = __this->___m_Light;
+		return L_0;
+	}
+}
+// Method Definition Index: 54202
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* LightmapData_get_shadowMask_m8E7EB0F1DEE2E097DDB6D8DBA94FC73F558DB6C5_inline (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Graphics.bindings.cs:1139>
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = __this->___m_ShadowMask;
+		return L_0;
+	}
+}
+// Method Definition Index: 54199
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LightmapData_set_lightmapColor_m69777CEA66A36B27ABF687D5A3AB2372052448C3_inline (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Graphics.bindings.cs:1137>
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_value;
+		__this->___m_Light = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Light), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Graphics.bindings.cs:1137>
+		return;
+	}
+}
+// Method Definition Index: 54203
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LightmapData_set_shadowMask_m57F539C5FAA27A20F883B7D6B2F7C7B11D0D41A5_inline (LightmapData_t043B36B9B0FF7D245CE561E2400F108F8596A4AA* __this, Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Graphics.bindings.cs:1139>
+		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = ___0_value;
+		__this->___m_ShadowMask = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ShadowMask), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Graphics.bindings.cs:1139>
+		return;
+	}
+}
+// Method Definition Index: 11417
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->____size;
+		return L_0;
+	}
+}
+// Method Definition Index: 11428
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_4 = V_0;
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		if ((!(((uint32_t)L_3) < ((uint32_t)L_5))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_6 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_7 = V_0;
+		int32_t L_8 = V_1;
+		Il2CppSharedGenericObject* L_9 = ___0_item;
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (Il2CppSharedGenericObject*)L_9);
+		return;
+	}
+
+IL_0034:
+	{
+		Il2CppSharedGenericObject* L_10 = ___0_item;
+		List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81(__this, L_10, il2cpp_rgctx_method(il2cpp_codegen_method_rgctx(method), 11));
+		return;
+	}
+}
+// Method Definition Index: 11428
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mDA36A0DE9EA965D975D418E40253C3F9F14BE3EC_inline (List_1_tFD6CEE36CF0C52E76161CD4AE3A6E3606A69BFD1* __this, LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A ___0_item, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	LightmapAdditionalDataU5BU5D_tF9060661A3196E2658778EB4607EB2717FE0993C* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		LightmapAdditionalDataU5BU5D_tF9060661A3196E2658778EB4607EB2717FE0993C* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		LightmapAdditionalDataU5BU5D_tF9060661A3196E2658778EB4607EB2717FE0993C* L_4 = V_0;
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		if ((!(((uint32_t)L_3) < ((uint32_t)L_5))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_6 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		LightmapAdditionalDataU5BU5D_tF9060661A3196E2658778EB4607EB2717FE0993C* L_7 = V_0;
+		int32_t L_8 = V_1;
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_9 = ___0_item;
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A)L_9);
+		return;
+	}
+
+IL_0034:
+	{
+		LightmapAdditionalData_t939252CAB0C818C23D5A91916033FE7002740D7A L_10 = ___0_item;
+		List_1_AddWithResize_m7D750686BDE7A22F6773E6E11587719033A8DF6C(__this, L_10, il2cpp_rgctx_method(il2cpp_codegen_method_rgctx(method), 11));
+		return;
+	}
+}
+// Method Definition Index: 11428
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0248A96C5334E9A93E6994B7780478BCD994EA3D_inline (List_1_t05915E9237850A58106982B7FE4BC5DA4E872E73* __this, int32_t ___0_item, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_4 = V_0;
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		if ((!(((uint32_t)L_3) < ((uint32_t)L_5))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_6 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_7 = V_0;
+		int32_t L_8 = V_1;
+		int32_t L_9 = ___0_item;
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (int32_t)L_9);
+		return;
+	}
+
+IL_0034:
+	{
+		int32_t L_10 = ___0_item;
+		List_1_AddWithResize_m378B392086AAB6F400944FA9839516326B3F7BB8(__this, L_10, il2cpp_rgctx_method(il2cpp_codegen_method_rgctx(method), 11));
+		return;
+	}
+}

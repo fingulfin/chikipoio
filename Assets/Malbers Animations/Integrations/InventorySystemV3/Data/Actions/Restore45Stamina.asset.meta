@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e581fb96cda19c847ab32d6397244ea0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Actions/Restore45Stamina.asset
+  uploadId: 1017690

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 25e7f0dbad9c9024980eb86b9324a6fc
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Equipment/left-upper-arm.asset
+  uploadId: 1017690

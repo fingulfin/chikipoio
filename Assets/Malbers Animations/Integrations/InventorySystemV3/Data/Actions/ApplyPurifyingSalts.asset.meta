@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: abfb216d4e9361c419ae7fcc09400596
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Actions/ApplyPurifyingSalts.asset
+  uploadId: 1017690

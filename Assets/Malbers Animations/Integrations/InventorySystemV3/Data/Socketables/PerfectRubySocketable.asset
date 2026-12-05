@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f89d86e4c7866f2489b1244c3ac5c199, type: 3}
+  m_Name: PerfectRubySocketable
+  m_EditorClassIdentifier: 
+  socketableId: malbers.v3.demo.socketable.perfect-ruby
+  kind: 0
+  tier: 4
+  item: {fileID: 11400000, guid: b230ce1a0567d4740a95660e0cb8cc19, type: 2}
+  stats:
+    stats: []
+    combat:
+    - modifier: 0
+      value: 8
+  glyph: R
+  color: {r: 0.86, g: 0.3, b: 0.3, a: 1}
+  upgradesTo: {fileID: 0}

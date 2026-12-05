@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d7b43443b76c91643a3f0dcd669eef64
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/StrikeBurstSmall.prefab
+  uploadId: 1017690

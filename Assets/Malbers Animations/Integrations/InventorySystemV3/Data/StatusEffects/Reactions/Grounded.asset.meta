@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 59cf8778d7c91ff41889640f89db592a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/StatusEffects/Reactions/Grounded.asset
+  uploadId: 1017690

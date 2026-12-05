@@ -1,0 +1,289 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_SNB_Vegetation
+  m_Shader: {fileID: 4800000, guid: 041ed92166f5aa9449994e31aba70f1e, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 1
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - Texture2D_42D2236F:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_A71F4110:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_B3BF4C07:
+        m_Texture: {fileID: 2800000, guid: b346e8de1c84e9144b97c4b73e4ce765, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_F80FB81C:
+        m_Texture: {fileID: 2800000, guid: fc84c738c0737df418cb63cacdcb9f84, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Albedo:
+        m_Texture: {fileID: 2800000, guid: edaa1c39b8397324ebba76b2bbacba6e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BaseTexture:
+        m_Texture: {fileID: 2800000, guid: 3484a93d99a7c6f4badaeaa7c6017cb1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionRMetallicGSmoothnessB:
+        m_Texture: {fileID: 2800000, guid: b40e4f8e896e21344a3d5ca84d541ca5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GroundTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: b346e8de1c84e9144b97c4b73e4ce765, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Maintexture:
+        m_Texture: {fileID: 2800000, guid: 2c203ce4d0c66cb4e90ebc5b8431e276, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NoisePerlinWindAndColor:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 2800000, guid: fc84c738c0737df418cb63cacdcb9f84, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_f0f9ee7a3facd38a852ed8bed51b9753_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 11abd52544790fd48a90ee128741534e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_3df427bcc7f54085a761b2b11fc16952_Out_0_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 8490157df628e3046883eca7a93f59da, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_50b947465e3ff28da51de39e591d5002_Out_0_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 81941e35a4d7d6a4986eec5c4506564a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_d3861793ebace5898879b40310390aeb_Out_0_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 5bd0c74a2b7cbd245a83a753db6334be, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample0:
+        m_Texture: {fileID: 2800000, guid: 3ad8079a59589074c82c1e360903a23a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample1:
+        m_Texture: {fileID: 2800000, guid: 3ad8079a59589074c82c1e360903a23a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - BOOLEAN_C40A8A6A: 0
+    - Boolean_130409CD: 1
+    - Boolean_48574962: 0
+    - Boolean_4BB3354C: 1
+    - Boolean_533B191F: 1
+    - Boolean_A2EF6C5: 0
+    - Boolean_A398D297: 1
+    - Boolean_A9FB5795: 0
+    - MOSSLAYER: 0
+    - Vector1_1F88D1B2: 0
+    - Vector1_279870F4: 0.152
+    - Vector1_350FAD01: -3.36
+    - Vector1_376C658A: 0
+    - Vector1_3939215C: 0
+    - Vector1_4AE6996D: -0.67
+    - Vector1_5C333B41: 0.404
+    - Vector1_621EE7C: 4.09
+    - Vector1_6240EB19: 0.38
+    - Vector1_62F4E2C4: 0.72
+    - Vector1_6A6B067B: 0
+    - Vector1_812BAC7A: 0
+    - Vector1_AF23D427: -1
+    - Vector1_B35216B0: 0
+    - Vector1_CFC4546D: 0
+    - Vector1_D5667990: 0
+    - Vector1_DB649701: 0.25
+    - Vector1_EA3C8950: 0.738
+    - Vector1_FC6DC03C: 0.61
+    - _AlphaClipThreshold: 0.395
+    - _AlphaCutoff: 0.5
+    - _BumpScale: 1
+    - _Cutoff: 0.5
+    - _DetailNormalMapScale: 1
+    - _DirectionalShadows: 0.324
+    - _DirectionalTranslucency: 0.143
+    - _DstBlend: 0
+    - _EmissionPower: 0
+    - _EmissionStrength: 0
+    - _EnvironmentReflections: 1
+    - _Float0: 1.5
+    - _Float1: 1.26
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _GroundFadeContrast: 2
+    - _GroundFadeHeight: 0
+    - _LOD_FADE_CROSSFADE: 0
+    - _Metallic: 0
+    - _Mode: 1
+    - _NormalPower: 1
+    - _NormalStrength: 1
+    - _OcclusionStrength: 1
+    - _Parallax: 0.02
+    - _PointLightPunchTrough: 1
+    - _PointLightTranslucency: 3
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _SSSColorPower: 3.7
+    - _SSSForce: 0.4
+    - _SSSPower: 1
+    - _SSSScale: 1
+    - _ShadowRecievedStrength: 1
+    - _ShadowStrength: 0.2
+    - _Shininess: 0.8
+    - _Smoothness: 0.065
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _Specularity: 1.5
+    - _SrcBlend: 1
+    - _SubsurfaceDistortionModifier: 0.5
+    - _TransAmbient: 0.51
+    - _TransDirect: 0.9
+    - _TransNormal: 0.1
+    - _TransScattering: 1.8
+    - _TransShadow: 0.5
+    - _TransStrength: 1.5
+    - _Translucency: 0
+    - _TranslucencyForce: 0.4
+    - _TranslucencyLightInfluence: 0
+    - _TranslucencyModifier: 0.5
+    - _TranslucencyPower: 1
+    - _TranslucencyScale: 1
+    - _TrunkWindAmplitude: 0.03
+    - _TrunkWindPower: 0.6
+    - _UVSec: 0
+    - _WindFoliageAmplitude: 0
+    - _WindFoliageSpeed: 0
+    - _WindLeafAmplitude: 0.035
+    - _WindLeafSpeed: 0.17
+    - _WindScale: 0.44
+    - _WindSpeed: 0.17
+    - _WindStrength: 0
+    - _WindTrunkAmplitude: 0
+    - _WindTrunkPower: 0.6
+    - _WindTrunkSpeed: 0
+    - _ZWrite: 1
+    - __dirty: 1
+    - _colorVariationTiling: 0
+    - _cutout_Close: 0.373
+    - _cutout_FadeDistance: 35.2
+    - _cutout_Far: 0.4
+    - _dither: 0.242
+    - _isGrass: 0
+    - _windSpeed: 0
+    - _windTiling: 0
+    m_Colors:
+    - Color_847575A6: {r: 0.26553437, g: 0.2924528, b: 0.08966714, a: 0}
+    - Color_939F1194: {r: 0.7490196, g: 0.7921569, b: 0.46666667, a: 0}
+    - Color_AD284DAE: {r: 0.6443354, g: 0.6886792, b: 0.35408506, a: 0}
+    - Color_C83F0A37: {r: 0.26415086, g: 0.23798496, b: 0.20309716, a: 0}
+    - Color_DEA5C29B: {r: 0.6901961, g: 0.51568425, b: 0.34901962, a: 0}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color0: {r: 0.62495226, g: 0.6603774, b: 0.49528304, a: 0}
+    - _ColorVariation_A: {r: 0, g: 0, b: 0, a: 0}
+    - _ColorVariation_B: {r: 1, g: 1, b: 1, a: 0}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _GroundFadeColor: {r: 0, g: 0, b: 0, a: 1}
+    - _SSSColor: {r: 1, g: 0.9439245, b: 0.5801887, a: 0}
+    - _SSSTint: {r: 1, g: 0.99379236, b: 0.38207522, a: 0}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+    - _SpecularColor: {r: 0.3921569, g: 0.3921569, b: 0.3921569, a: 1}
+    - _Tint: {r: 1, g: 1, b: 1, a: 0}
+    - _TranslucencyTint: {r: 1, g: 0.9640312, b: 0.1839599, a: 0}
+    - _WindSpeed: {r: 2, g: 1, b: 0, a: 0}
+    - _windDirection: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &6659983721044527819
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10

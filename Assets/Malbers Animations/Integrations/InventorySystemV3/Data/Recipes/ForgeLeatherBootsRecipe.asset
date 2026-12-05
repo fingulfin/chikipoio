@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 806635c9c46071f4e879a6bbbf56ced6, type: 3}
+  m_Name: ForgeLeatherBootsRecipe
+  m_EditorClassIdentifier: 
+  recipeId: malbers.v3.demo.recipe.forge-leather-boots
+  displayName: Leather Boots
+  description: Stitched from hide with iron buckles. Makes one pair.
+  icon: {fileID: 21300000, guid: 9fe0a5f8044e6384dae79b906c0e1bb3, type: 3}
+  output: {fileID: 11400000, guid: a734c0e157d2e3e4e81d24b6ca5cf1df, type: 2}
+  perfectOutput: {fileID: 11400000, guid: a734c0e157d2e3e4e81d24b6ca5cf1df, type: 2}
+  outputQuantity: 1
+  ingredients:
+  - item: {fileID: 11400000, guid: 91814522722be0d43a4af49d09c3e699, type: 2}
+    quantity: 2
+  - item: {fileID: 11400000, guid: 3bbf76d4ca13d7a4182c1b5514a0b125, type: 2}
+    quantity: 1
+  cookDuration: 3
+  learnedByDefault: 1
+  rarity: 1
+  difficulty: 1
+  cookingPolicy: 0
+  instantPerfectChance: 0.15
+  stationTypes:
+  - {fileID: 11400000, guid: 875028df4197d6144979c2f84e2b22de, type: 2}
+  minimumStationTier: 1
+  presentation: 3
+  timedDuration: 8
+  currencyCosts:
+  - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+    amount: 5
+  byproducts: []
+  preserveInstance: 0
+  firstPickupItem: {fileID: 0}
+  progressionDisciplineId: 
+  progressionXp: 0
+  craftedActions: []

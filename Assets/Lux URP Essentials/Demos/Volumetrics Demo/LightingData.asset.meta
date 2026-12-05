@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: aa5849bdd55229940b3c1b75fa5f2d61
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 112000000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 150355
+  packageName: Lux URP Essentials
+  packageVersion: 2.07
+  assetPath: Assets/Lux URP Essentials/Demos/Volumetrics Demo/LightingData.asset
+  uploadId: 1022084

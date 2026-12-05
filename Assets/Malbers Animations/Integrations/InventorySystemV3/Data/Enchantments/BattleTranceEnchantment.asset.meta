@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 02e4313b8a9f5ed4c9a61aeea623636f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/BattleTranceEnchantment.asset
+  uploadId: 1017690

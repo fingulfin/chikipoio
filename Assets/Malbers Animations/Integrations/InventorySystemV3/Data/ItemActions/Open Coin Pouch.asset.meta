@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f0025c3d51a558442bb9c98329940954
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/ItemActions/Open Coin Pouch.asset
+  uploadId: 1017690

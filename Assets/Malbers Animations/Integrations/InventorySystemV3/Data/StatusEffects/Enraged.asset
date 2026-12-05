@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Enraged
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.enraged
+  displayName: Enraged
+  icon: {fileID: 21300000, guid: 21feac1643540014fabda4822dd32243, type: 3}
+  color: {r: 0.95, g: 0.32, b: 0.26, a: 1}
+  description: 'Furious: hits harder, but takes more damage too.'
+  category: 1
+  duration: 8
+  reapply: 0
+  maxStacks: 1
+  modifiers:
+  - kind: 3
+    value: 30
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+  - kind: 4
+    value: 20
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+  damageType: 
+  tags:
+  - Rage
+  activeEffect: {fileID: 2924751411699187218, guid: f75cdc91a2866144c9f7554af5b863c6, type: 3}
+  appliedEffect: {fileID: 219186091993785147, guid: ee01d059c76c43d49a4618fb20ec0e82, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1

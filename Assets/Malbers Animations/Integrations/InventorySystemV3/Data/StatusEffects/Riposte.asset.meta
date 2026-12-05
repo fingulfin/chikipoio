@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1d770a86485213f44a93e25142581267
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/StatusEffects/Riposte.asset
+  uploadId: 1017690

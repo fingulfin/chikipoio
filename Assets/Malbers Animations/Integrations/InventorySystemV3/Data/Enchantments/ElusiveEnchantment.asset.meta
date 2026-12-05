@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 06d606b24516afb4392676aab8921f1e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/ElusiveEnchantment.asset
+  uploadId: 1017690

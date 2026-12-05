@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Last Stand
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.laststand
+  displayName: Last Stand
+  icon: {fileID: 21300000, guid: 36a802c1f948fae4ebed80624931b0f0, type: 3}
+  color: {r: 0.84, g: 0.76, b: 0.5, a: 1}
+  description: 'Last stand: takes much less damage and heals a little every second.'
+  tooltipNote: 
+  category: 1
+  duration: 6
+  reapply: 2
+  maxStacks: 1
+  modifiers:
+  - kind: 4
+    value: -40
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+    tag: 
+    recharge: 0
+    timing: 0
+  - kind: 2
+    value: 4
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+    tag: 
+    recharge: 0
+    timing: 0
+  damageType: 
+  tags:
+  - Protection
+  activeEffect: {fileID: 2619963691045251028, guid: fabdaf366c35148499b6a28520e3a050, type: 3}
+  appliedEffect: {fileID: 6887902089790743713, guid: 9437d8739ec7b264e8c0d4d498da37dd, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 0
+  endsAfter: 0
+  endsAfterHits: 1
+  curesOnApply: []
+  spreadOnDeath: 0
+  spreadRadius: 4

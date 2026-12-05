@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a87083fc0fa0a7747b92d6a70d85c173
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/KeenEyeEnchantment.asset
+  uploadId: 1017690

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: db3d19626ea4e0345a57852c5be009ba
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/StoneAura.prefab
+  uploadId: 1017690

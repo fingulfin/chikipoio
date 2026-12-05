@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7c264318bb2743641be67f25ad63bf31
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/ArrowstormEnchantment.asset
+  uploadId: 1017690

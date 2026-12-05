@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4c25a2d6c23132548aa7b1347949c826
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Items/HealthPotion.asset
+  uploadId: 1017690

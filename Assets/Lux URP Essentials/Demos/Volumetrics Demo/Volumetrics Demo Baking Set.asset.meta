@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c03957761c4df6d4d8d98b84f1c47e06
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 150355
+  packageName: Lux URP Essentials
+  packageVersion: 2.07
+  assetPath: Assets/Lux URP Essentials/Demos/Volumetrics Demo/Volumetrics Demo Baking Set.asset
+  uploadId: 1022084

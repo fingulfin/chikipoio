@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3e6daee780237a844bdd8ce9af5bf41e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/ItemActions/Leave Empty Bottle.asset
+  uploadId: 1017690

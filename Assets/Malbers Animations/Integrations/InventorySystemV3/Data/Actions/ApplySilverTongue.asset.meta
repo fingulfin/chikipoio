@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 69c49a90ed320c44a9dbd6865bf32802
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Actions/ApplySilverTongue.asset
+  uploadId: 1017690

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f9f642dcdfb89a44cab1550a77d60b8a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Actions/ApplyFireproofTonic.asset
+  uploadId: 1017690

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4f32fef1e3d78174cb1b7dba130a0196
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/CoinBurst.prefab
+  uploadId: 1017690

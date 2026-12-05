@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c6c40707d296a6b4a907255e541c073e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/StatusEffects/Lucky.asset
+  uploadId: 1017690

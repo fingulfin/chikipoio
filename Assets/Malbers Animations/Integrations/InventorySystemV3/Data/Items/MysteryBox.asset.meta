@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: be7b8943c82d0e44aad144aee4385e09
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Items/MysteryBox.asset
+  uploadId: 1017690

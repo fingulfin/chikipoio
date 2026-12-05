@@ -1,0 +1,326 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05ca84e725c7c764aa5ed097918d14b7, type: 3}
+  m_Name: ftLocalStorage
+  m_EditorClassIdentifier: BakeryRuntimeAssembly::ftLocalStorage
+  modifiedAssetPathList:
+  - Assets/Bakery/examples/content/sponza/sponza.FBX
+  - Assets/POLYSTYLE_MedievalDungeons/Mods/Components/MDungeons_Walls_Base_LowerThird.FBX
+  - Assets/POLYSTYLE_MedievalDungeons/Mods/Components/MDungeon_PillarSmall_Full.FBX
+  - Assets/POLYSTYLE_MedievalDungeons/Mods/Components/MDungeons_Steps_Short.FBX
+  - Assets/POLYSTYLE_MedievalDungeons/Mods/Components/MDungenon_StoneFloor.FBX
+  - Assets/POLYSTYLE_MedievalDungeons/Mods/Components/MDungeon_Baluster_01_Straight.FBX
+  - Assets/POLYSTYLE_MedievalDungeons/Mods/Components/MDungeons_Walls_Pillar_02.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Plants/SM_Reed_1.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Plants/SM_Reed_2.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/SM_Log.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Plants/SM_Bush_2.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Plants/SM_Mushroom_3.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/SM_Stump_2.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Plants/SM_Mushroom_1.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/SM_Lighter.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Plants/SM_Fern.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Boards/SM_Board_12.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Plants/SM_Mushroom_2.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Boards/SM_Board_10.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Boards/SM_Board_7.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Boards/SM_Board_1.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Boards/SM_Board_2.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/SM_Rock_3.FBX
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_window_v08_02.fbx
+  - Assets/Lowpoly Fantasy Swamp/Models/SM_Rock_2.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Boards/SM_Board_3.FBX
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_window_v08_04.fbx
+  - Assets/Lowpoly Fantasy Swamp/Models/Boards/SM_Board_14.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Boards/SM_Board_13.FBX
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_window_v05_01.fbx
+  - Assets/Lowpoly Fantasy Swamp/Models/SM_Stump_1.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Plants/SM_Water_lily_leaf.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/SM_Rock_1.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Plants/SM_Mushroom_4.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Boards/SM_Board_5.FBX
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_chimney_v01_01.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_window_v07_01.fbx
+  - Assets/Lowpoly Fantasy Swamp/Models/Boards/SM_Board_11.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Plants/SM_Water_lily.FBX
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_beam_big_v01_01.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_door_v01_01.fbx
+  - Assets/Lowpoly Fantasy Swamp/Models/Plants/SM_Bush_1.FBX
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_waterwheel_construct.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_chimney_v01_03.fbx
+  - Assets/Lowpoly Fantasy Swamp/Models/Hut/SM_hut_roof.FBX
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_window_v09_04.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_base_v05_01.fbx
+  - Assets/Lowpoly Fantasy Swamp/Models/Boards/SM_Board_4.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Hut/SM_hut_shining.FBX
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_window_v01_01.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_window_v02_01.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_body_v01_01.fbx
+  - Assets/PolygonWesternFrontier/Models/SM_Bld_Quarry_02.fbx
+  - Assets/Lowpoly Fantasy Swamp/Models/Hut/SM_hut_walls.FBX
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_body_v03_01.fbx
+  - Assets/Lowpoly Fantasy Swamp/Models/Hut/SM_hut_door.FBX
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_windmill_sail.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_door_v03_01.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_stairs_v04_v2.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_beam_small_v04_02.fbx
+  - Assets/Lowpoly Fantasy Swamp/Models/Hut/SM_hut_stovepipe.FBX
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_window_v03_01.fbx
+  - Assets/Lowpoly Fantasy Swamp/Models/Hut/SM_hut_GapesFilling.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Hut/SM_hut_boards_1.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/Hut/SM_hut_boards_2.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/SM_Tree_1.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/SM_Tree_2.FBX
+  - Assets/Lowpoly Fantasy Swamp/Models/SM_Tree_3.FBX
+  - Assets/Meanwhile On The Moon/Models/Small_Rock_000.fbx
+  - Assets/Meanwhile On The Moon/Models/Mid_Rock_005.fbx
+  - Assets/Meanwhile On The Moon/Models/Mid_Rock_006.fbx
+  - Assets/Meanwhile On The Moon/Models/Big_Rock_000.fbx
+  - Assets/Meanwhile On The Moon/Models/Small_Rock_001.fbx
+  - Assets/Meanwhile On The Moon/Models/Mid_Rock_008.fbx
+  - Assets/Meanwhile On The Moon/Models/Mid_Rock_004.fbx
+  - Assets/Meanwhile On The Moon/Models/Mid_Rock_000.fbx
+  - Assets/Meanwhile On The Moon/Models/Mid_Rock_012.fbx
+  - Assets/Meanwhile On The Moon/Models/Mid_Rock_010.fbx
+  - Assets/Meanwhile On The Moon/Models/Mid_Rock_001.fbx
+  - Assets/Meanwhile On The Moon/Models/Small_Rock_002.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Wall_01.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Stairs_Wood_Corner_01.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Wall_05.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Battlements_Pillar_02.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Pillar_Stone_05.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Wall_Pillars_Half_Corner_S_01.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Pillar_Stone_05_Half.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Battlements_Pillar_01.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Floor_Wood_01.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Floor_Wood_Round_S_01.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Battlements_01.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Wall_Corner_S_01.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Wall_Window_03.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Battlements_02.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Wood_Floor_Gap_02.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Wall_Panel_Stone_02.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Wall_Pillars_Half_01.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Wall_Door_01.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Battlements_S_Corner_02.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Wall_Corner_S_Arrowslit_01.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Wall_04.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_House_Glass_01.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Castle_Wall_03.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Wall_Wood_Beams_03.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Prop_Tether_Beam_05.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Prop_Crate_Stack_01.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Stairs_Straight_Wide_Edges_01.fbx
+  - Assets/Elderglen Stylized All Type Tree Collection Pack/Models/FL_Pine_T_VarA.fbx
+  - Assets/Elderglen Stylized All Type Tree Collection Pack/Models/FL_Pine_T_VarD.fbx
+  - Assets/Elderglen Stylized All Type Tree Collection Pack/Models/FL_Pine_T_VarB.fbx
+  - Assets/Elderglen Stylized All Type Tree Collection Pack/Models/FL_Pine_T_VarC.fbx
+  - Assets/Elderglen Stylized All Type Tree Collection Pack/Models/FL_Pine_T_VarE.fbx
+  - Assets/Elderglen Stylized All Type Tree Collection Pack/Models/FL_Bush_VarA.fbx
+  - Assets/Elderglen Stylized All Type Tree Collection Pack/Models/FL_Autumn_T_VarC.fbx
+  - Assets/Meanwhile On The Moon/Models/Mid_Rock_011.fbx
+  - Assets/PolygonFantasyKingdom/Models/SM_Bld_Preset_Church_01_B_Optimized.fbx
+  - Assets/Elderglen Stylized All Type Tree Collection Pack/Models/FL_Birch_VarB.fbx
+  - Assets/Meanwhile On The Moon/Models/Mid_Rock_003.fbx
+  - Assets/Meanwhile On The Moon/Models/Big_Rock_003.fbx
+  - Assets/Meanwhile On The Moon/Models/Big_Rock_004.fbx
+  - Assets/Meanwhile On The Moon/Models/Big_Rock_001.fbx
+  - Assets/Meanwhile On The Moon/Models/Big_Rock_002.fbx
+  - Assets/Meanwhile On The Moon/Models/Mid_Rock_007.fbx
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_01_a_LOD0.FBX
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_01_b_LOD0.FBX
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_01_b_LOD1.FBX
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_01_a_LOD1.FBX
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_01_a_LOD2.FBX
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_01_b_LOD2.FBX
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_01_c_LOD0.FBX
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_04_e_LOD0.FBX
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_03_b_LOD0.FBX
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_04_b_LOD0.FBX
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_02_b_LOD0.FBX
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_body_v07_01.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_beam_big_v02_01.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_chimney_v02_03.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_window_v06_01.fbx
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_01_g_LOD0.FBX
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_01_f_LOD0.FBX
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_window_v09_02.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_stairs_v02_02.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_window_v08_01.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_body_v04_01.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_balcony_v01_01.fbx
+  - Assets/Fantastic Village Pack/3d/buildings/SM_BLD_door_v04_01.fbx
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_Roof_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_Roof_B_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Wall_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Wall_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Bridge_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_FlowerSupport.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_BuildingBlock_C.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Stairs_Up_B_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Stairs_Up_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_BuildingBlock_C_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_SmallWallPillar_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_SmallWallPillar_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_G_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_G.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_F_KitParts.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_G_KitParts.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Door_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/U_Utilities/U_Stones_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_B_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_I.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/U_Utilities/U_WoodPart_C.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/U_Utilities/U_WoodPart_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_WallSegment_A_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_WallSegment_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_WallSegment_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_FloorBlock_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Table_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Bench_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Stool_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Lantern_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_E_KitParts.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_SmallWall_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_TowerUnique_A_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_TowerUnique_A_KitParts.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Bridge_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/U_Utilities/U_Stones_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Chimney_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_I_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_Roof_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_Roof_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_H_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Fence_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Chimney_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_SmallWall_B_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Bridge_B_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_BuildingBlock_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_F_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_F.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Bridge_B_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/U_Utilities/U_WoodPart_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Chimney_B_KitParts.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Tower_Top_C_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Tower_Top_C.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Tower_Top_C_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Box_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Box_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Barrel.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Oven_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_E.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_Roof_B_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Tower_Top_E.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Tower_Top_E_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Bag_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_E_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Oven.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_C_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_C_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Tower_Top_F_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Tower_Top_F_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Table_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Bag_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_WoodStand_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_BuildingBlock_B_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_WoodTrunk.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/U_Utilities/U_Woodplanks_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_FloorBlock_B_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_FloorBlock_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_TowerUnique_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Roof_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Chariot_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Wall_B_Bis.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Large_BuildingBlock_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Large_BuildingBlock_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_C.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Wall_A_Bis_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Roof_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Fence_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Wall_A_Bis.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Roof_A_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Large_Roof_B_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Door_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_H.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_H_KitParts.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_Roof_C.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_Roof_C_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_SmallWall_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Drapes.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/N_Nature/N_RockPack_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_Roof_C_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_SmallWindow_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_SmallWall_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_TowerBig_Floor_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_D.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_TowerBig_Floor_C_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Wall_B_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_A_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_FloorBlock_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Bridge_A_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Fence_D.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Large_Roof_B_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Door_A_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_TowerSmall_Floor_D_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Door_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Fence_C.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_BuildingBlock_D_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Wall_B_Bis_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_SmallWindow_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Bridge_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_SmallWindow_D.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_TowerSmall_Floor_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Door_C.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_TowerSmall_Floor_D.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_Roof_A_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_TowerBig_Floor_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/U_Utilities/U_Woodplanks_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_LanternPost_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_BuildingBlock_D.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_TowerSmall_Floor_C.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_TowerBig_Floor_C.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_TowerSmall_Floor_C_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Tower_Top_D_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Tower_Top_D_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Tower_Top_D.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Bag_C.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Tower_Top_F.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_UniqueBigTower_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Drapes_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Chimney_A_KitParts.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Stairs_Up_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Stairs_Up_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_SmallWindow_C.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Wall_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Large_Roof_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Large_Roof_A_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_BuildingBlock_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Medium_BuildingBlock_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_J.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Large_Roof_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_TowerBig_Floor_A_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Signpost_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Well_B_KitPart.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_UniqueBigTower.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_UniqueBigTower_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_Well_B.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_D_KitParts.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Addon_Window_D_Tiles.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/A_Architecture/A_Large_Roof_A.FBX
+  - Assets/PrinceCreates/WindHaven/03_MESHES/O_Objects/O_PavedStone.FBX
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_04_g_LOD0.FBX
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_03_a_LOD0.FBX
+  - Assets/StylizedNatureBundle/Models/Trees/Tree_05_LOD0.FBX
+  modifiedAssetPaddingHash: d6a958ff1b4cf276e90e127ac332cb14eb35e4697b19388fee41e469c8d150809550cf35b94608c8f327c115ecc12491ba4608c8ecc12491ecc12491be4608c80e38ed04ecc124919b50cf35cb3188831928c1159150cf35ea37ed04907f9363ffb209ce7e4dfff0bc4608c8d84608c81428c115d7c2a693907f93632da3dddefc5131eeecc124919250cf35fa4dfff0ff27c1159c50cf35eec12491d2f23a066d67e2a8ed37ed0495a766919c09ecc0885031eecfc3a6934adc894b7e4dfff0717f936327dc894b377e9363353fd3d9a7a2a52d377e93633e3fd3d919c2a69380c5d890b7f23a06d7c2a6931828c115ee37ed048c67e2a86d67e2a8f8398033377e936320b0dd3ed4b2fded51952f8632bcd45e9e9bad467b19388fadbcbb93d294c0a6222de0a3ff2dfc8e8418b5a87c78e9be1e00d0009aa2a3311debfe8c27dc894bbb09ecc05dc5d890bb4608c89f39803323c5d8905d398033133b8033c25031ee5bc2a6939f398033b4c2a69327dc894b695031eed2f23a063ec5d890b7f23a0627dc894be1c4d890b4c2a6935dc5d890cfc3a693f8398033194efff0f427c115d2f23a061b3a8033bc93da5128be2372dd3dc6a828be23726e98effd46d3aff3818f1ac2ff2dfc8ef50d7f59808f1ac283bf2eecea06bda041b64b46ac4f56cf3906a8f441b64b464adc894bc25031ee80c5d89080c5d890d7c2a693d7c2a693e55031ee567e93632009ecc095c2a693eddb894b323fd3d9c25031ee3ec5d890c44608c84adc894b4adc894b42dd894bbb09ecc061dd894b353fd3d93c4efff01067e2a8b7f23a06be398033d2f23a06be3980335267e2a8bb09ecc0c3d15080f8398033194efff0885031eef8398033d1c124912009ecc0c5d1508042dd894b5bc2a6933f09ecc01067e2a8ecc1249109a3ddde8109ecc0ff27c115ecc12491c04dfff06209ecc0d9398033567e9363d939803319c2a6930aa3dddec3d15080cbc124911c7e9363da7d93639f3980335dc5d890bb09ecc01328c115f50aecc00cf43a06194efff03c4efff0cb318883f50aecc0ad5634b79f3980335dc5d8905dc5d89009a3dddef727c1156d67e2a8c6d15080344ffff0567e936395c2a6936209ecc08cdb894bc2c4d890907f9363bb7d9363534ffff03c4efff0567e93639f398033feb209cebc4608c856f23a0695c2a693344ffff05dc5d890c04dfff0bb7d9363ca3188833367e2a8f1f23a06b05634b7ecc1249195c2a69327dc894b567e9363c25031eecedb894b08dc894bf1f23a06e55031ee0cf43a069c09ecc03f09ecc061dd894bb4c2a6935267e2a8797e93630cf43a06f827c11575f23a06b7f23a061b3a8033ba4608c89d4dfff0534ffff0567e9363f227c115f627c115194efff0f427c115194efff06209ecc0534ffff0194efff06d67e2a8ea37ed04d7c2a693cbc124915267e2a8df4dfff0f227c1155dc5d8903ec5d890f827c115f1f23a0642dd894b5dc5d8909d4dfff0377e93636d67e2a8d7c2a693d2c12491717f9363567e93638109ecc09c09ecc03ec5d8903367e2a8bb09ecc0b7f23a06ae5634b71067e2a83f3fd3d9275031eef166e2a89c09ecc0bb09ecc042dd894b3367e2a861dd894b797e9363d7c2a693567e936327dc894b9f3980338c67e2a83ec5d890275031ee6209ecc03e3fd3d93c4efff0133b80338109ecc0ed37ed045dc5d8900aa3ddde8c67e2a895c2a69319c2a693i

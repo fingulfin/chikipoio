@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: cd7d12b6a07344947853ac83eff0813d
+labels:
+- Super
+- Weapon
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 79902
+  packageName: Horse Animset Pro (Riding System)
+  packageVersion: 4.5.3c
+  assetPath: Assets/Malbers Animations/Animal Controller/Super Item/Super Items/Items/Pistol (SI).prefab
+  uploadId: 1045408

@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Vigour
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.vigour
+  displayName: Vigour
+  icon: {fileID: 21300000, guid: e20a26948db67884f80a37dd0f6678c8, type: 3}
+  color: {r: 0.92, g: 0.46, b: 0.46, a: 1}
+  description: 'Full of vigour: maximum health is higher.'
+  tooltipNote: 
+  category: 1
+  duration: 60
+  reapply: 0
+  maxStacks: 1
+  modifiers:
+  - kind: 22
+    value: 20
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+    tag: 
+    recharge: 0
+    timing: 0
+  damageType: 
+  tags:
+  - Food
+  activeEffect: {fileID: 8118300672271829831, guid: a13b2258bfaa3814dae2611d796cf896, type: 3}
+  appliedEffect: {fileID: 8052552829593536866, guid: 1924f439c6eac744e8f8f63eb8be7148, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 0
+  endsAfter: 0
+  endsAfterHits: 1
+  curesOnApply: []
+  spreadOnDeath: 0
+  spreadRadius: 4

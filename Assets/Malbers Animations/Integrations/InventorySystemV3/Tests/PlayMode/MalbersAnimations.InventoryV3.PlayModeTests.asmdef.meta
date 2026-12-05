@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 90e41fa72844a5d4287f50f3645445a5
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Tests/PlayMode/MalbersAnimations.InventoryV3.PlayModeTests.asmdef
+  uploadId: 1017690

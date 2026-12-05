@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 72a2a15573e993740ac8ae8598f6d13b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/IronWillEnchantment.asset
+  uploadId: 1017690

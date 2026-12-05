@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0f921d849f1863c48b932fc75092dfc1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Socketables/SapphireSocketable.asset
+  uploadId: 1017690

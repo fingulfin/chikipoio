@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 58733afd39238a04aa28698e4506a2c0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/ExecutionerEnchantment.asset
+  uploadId: 1017690

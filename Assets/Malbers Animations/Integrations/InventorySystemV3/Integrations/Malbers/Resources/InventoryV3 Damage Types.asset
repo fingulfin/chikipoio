@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c1f55b36f7ef2d4f858ae275e829741, type: 3}
+  m_Name: InventoryV3 Damage Types
+  m_EditorClassIdentifier: 
+  entries:
+  - damageType: Ice
+    element: {fileID: 11400000, guid: 3ad272276a07e204da3f3880951fc33d, type: 2}
+  - damageType: Fire
+    element: {fileID: 11400000, guid: 951aaa6113759be4f86dbc0c288e7a04, type: 2}
+  - damageType: Poison
+    element: {fileID: 11400000, guid: ede707655fc514946b40879ccb09b58d, type: 2}
+  - damageType: Electric
+    element: {fileID: 11400000, guid: b250c5781d1c37b4c880963f2341eae9, type: 2}
+  - damageType: Nature
+    element: {fileID: 11400000, guid: 24352e0d6f4bc6a4aa364c90a4668e27, type: 2}
+  - damageType: Water
+    element: {fileID: 11400000, guid: 46832f05d06bd1a4f910a370607119fd, type: 2}
+  - damageType: Air
+    element: {fileID: 11400000, guid: 56432e583937d2442be4205424978e3b, type: 2}
+  - damageType: Rock
+    element: {fileID: 11400000, guid: 8e72d5a21bfb5644eb49d331fe6af8a5, type: 2}
+  - damageType: Magic
+    element: {fileID: 11400000, guid: e8d360038c9831c4695d70ecd3a7d09c, type: 2}

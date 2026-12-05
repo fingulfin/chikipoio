@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e13eae76a45a32742a3a7cb253fb1a91
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Editor/MalbersAnimations.InventoryV3.Editor.asmdef
+  uploadId: 1017690

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ce2544a0ced899a48a3c0c24db5e323f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Recipes/ForgeBroadheadArrowsRecipe.asset
+  uploadId: 1017690

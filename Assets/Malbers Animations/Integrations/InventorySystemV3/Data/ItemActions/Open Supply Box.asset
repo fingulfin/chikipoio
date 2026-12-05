@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2750ded08da42944cbe6da2faaf5b8dd, type: 3}
+  m_Name: Open Supply Box
+  m_EditorClassIdentifier: 
+  items:
+  - item: {fileID: 11400000, guid: 3bbf76d4ca13d7a4182c1b5514a0b125, type: 2}
+    quantity: 3
+  - item: {fileID: 11400000, guid: 38c14e7f54ce8b847976bcf6ed592121, type: 2}
+    quantity: 2
+  lootTable: {fileID: 11400000, guid: a39c2b7da2a07304185b20fae1edb768, type: 2}

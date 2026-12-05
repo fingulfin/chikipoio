@@ -1,0 +1,2011 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2382500724165550306
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 19309043975949177}
+  - component: {fileID: 49045691333834380}
+  m_Layer: 0
+  m_Name: Super Item Events (Mobile)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &19309043975949177
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2382500724165550306}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 789285961719567162}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &49045691333834380
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2382500724165550306}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41eb9c17bc0693d448a412425a2d17b0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Events:
+  - Event: {fileID: 11400000, guid: de2d0ec684288bf4991c5760679163b3, type: 2}
+    active: 1
+    debug: 0
+    ignoreOwnerFilter: 0
+    useInt: 0
+    useFloat: 0
+    useVoid: 0
+    useString: 0
+    useBool: 1
+    useGO: 0
+    useTransform: 0
+    useVector3: 0
+    useVector2: 0
+    useComponent: 0
+    useSprite: 0
+    useSender: 0
+    Response:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseNull:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSender:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseFloat:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseInt:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBool:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolFalse:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Action_Release
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: 311b0ec919659234bbfd1ff98433bd0c,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.ItemActionID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseBoolTrue:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Action_Press
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: 311b0ec919659234bbfd1ff98433bd0c,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.ItemActionID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseString:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGO:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGOasT:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseTransform:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseComponent:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSprite:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector3:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector2:
+      m_PersistentCalls:
+        m_Calls: []
+    IntEventList: []
+    FloatEventList: []
+    AdvancedInteger: 0
+    AdvancedFloat: 0
+    AdvancedBool: 1
+    InvertBool: 0
+    multiplier:
+      UseConstant: 1
+      UseMember: 0
+      Member:
+        target: {fileID: 0}
+        memberName: 
+        memberKind: 0
+        args: []
+        paramSignature: 
+        invert: 0
+      ConstantValue: 1
+      Variable: {fileID: 0}
+  - Event: {fileID: 11400000, guid: f871acb72d0966245abfa3647afb1512, type: 2}
+    active: 1
+    debug: 0
+    ignoreOwnerFilter: 0
+    useInt: 0
+    useFloat: 0
+    useVoid: 0
+    useString: 0
+    useBool: 1
+    useGO: 0
+    useTransform: 0
+    useVector3: 0
+    useVector2: 0
+    useComponent: 0
+    useSprite: 0
+    useSender: 0
+    Response:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseNull:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSender:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseFloat:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseInt:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBool:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolFalse:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Action_Release
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: 42ed51dbcd7b4294b8adc544b3731b1e,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.ItemActionID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Action_Release
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: 51c5e06e1e6d85740a0f219cb95f68a3,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.ItemActionID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseBoolTrue:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Action_Press
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: 42ed51dbcd7b4294b8adc544b3731b1e,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.ItemActionID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Action_Press
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: 51c5e06e1e6d85740a0f219cb95f68a3,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.ItemActionID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseString:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGO:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGOasT:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseTransform:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseComponent:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSprite:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector3:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector2:
+      m_PersistentCalls:
+        m_Calls: []
+    IntEventList: []
+    FloatEventList: []
+    AdvancedInteger: 0
+    AdvancedFloat: 0
+    AdvancedBool: 1
+    InvertBool: 0
+    multiplier:
+      UseConstant: 1
+      UseMember: 0
+      Member:
+        target: {fileID: 0}
+        memberName: 
+        memberKind: 0
+        args: []
+        paramSignature: 
+        invert: 0
+      ConstantValue: 1
+      Variable: {fileID: 0}
+  - Event: {fileID: 11400000, guid: f4ae1ede4f65b884dbbd4a40d2690e07, type: 2}
+    active: 1
+    debug: 0
+    ignoreOwnerFilter: 0
+    useInt: 0
+    useFloat: 0
+    useVoid: 1
+    useString: 0
+    useBool: 0
+    useGO: 0
+    useTransform: 0
+    useVector3: 0
+    useVector2: 0
+    useComponent: 0
+    useSprite: 0
+    useSender: 0
+    Response:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Action_Tap
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: 908a83cad17d25f4fb36ae64a274ba9f,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.ItemActionID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseNull:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSender:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseFloat:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseInt:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBool:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolFalse:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolTrue:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseString:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGO:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGOasT:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseTransform:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseComponent:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSprite:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector3:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector2:
+      m_PersistentCalls:
+        m_Calls: []
+    IntEventList: []
+    FloatEventList: []
+    AdvancedInteger: 0
+    AdvancedFloat: 0
+    AdvancedBool: 0
+    InvertBool: 0
+    multiplier:
+      UseConstant: 1
+      UseMember: 0
+      Member:
+        target: {fileID: 0}
+        memberName: 
+        memberKind: 0
+        args: []
+        paramSignature: 
+        invert: 0
+      ConstantValue: 1
+      Variable: {fileID: 0}
+  - Event: {fileID: 11400000, guid: d90802e16232cb9458e3607cf827b02c, type: 2}
+    active: 1
+    debug: 0
+    ignoreOwnerFilter: 0
+    useInt: 0
+    useFloat: 0
+    useVoid: 1
+    useString: 0
+    useBool: 0
+    useGO: 0
+    useTransform: 0
+    useVector3: 0
+    useVector2: 0
+    useComponent: 0
+    useSprite: 0
+    useSender: 0
+    Response:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Item_Equip_From_Holster
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: 8be06e7fc27c57c4e82d4a5cafd76296,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.HolsterID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseNull:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSender:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseFloat:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseInt:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBool:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolFalse:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolTrue:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseString:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGO:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGOasT:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseTransform:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseComponent:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSprite:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector3:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector2:
+      m_PersistentCalls:
+        m_Calls: []
+    IntEventList: []
+    FloatEventList: []
+    AdvancedInteger: 0
+    AdvancedFloat: 0
+    AdvancedBool: 0
+    InvertBool: 0
+    multiplier:
+      UseConstant: 1
+      UseMember: 0
+      Member:
+        target: {fileID: 0}
+        memberName: 
+        memberKind: 0
+        args: []
+        paramSignature: 
+        invert: 0
+      ConstantValue: 1
+      Variable: {fileID: 0}
+  - Event: {fileID: 11400000, guid: 42e8e011e038e3840bad20396017d8ef, type: 2}
+    active: 1
+    debug: 0
+    ignoreOwnerFilter: 0
+    useInt: 0
+    useFloat: 0
+    useVoid: 1
+    useString: 0
+    useBool: 0
+    useGO: 0
+    useTransform: 0
+    useVector3: 0
+    useVector2: 0
+    useComponent: 0
+    useSprite: 0
+    useSender: 0
+    Response:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Item_Equip_From_Holster
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: d255c533616b51e45a47b4cd57f1ac7a,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.HolsterID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseNull:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSender:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseFloat:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseInt:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBool:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolFalse:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolTrue:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseString:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGO:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGOasT:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseTransform:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseComponent:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSprite:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector3:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector2:
+      m_PersistentCalls:
+        m_Calls: []
+    IntEventList: []
+    FloatEventList: []
+    AdvancedInteger: 0
+    AdvancedFloat: 0
+    AdvancedBool: 0
+    InvertBool: 0
+    multiplier:
+      UseConstant: 1
+      UseMember: 0
+      Member:
+        target: {fileID: 0}
+        memberName: 
+        memberKind: 0
+        args: []
+        paramSignature: 
+        invert: 0
+      ConstantValue: 1
+      Variable: {fileID: 0}
+  - Event: {fileID: 11400000, guid: 214b51183d6e6c2499b63a2fac1123a3, type: 2}
+    active: 1
+    debug: 0
+    ignoreOwnerFilter: 0
+    useInt: 0
+    useFloat: 0
+    useVoid: 1
+    useString: 0
+    useBool: 0
+    useGO: 0
+    useTransform: 0
+    useVector3: 0
+    useVector2: 0
+    useComponent: 0
+    useSprite: 0
+    useSender: 0
+    Response:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Item_Equip_From_Holster
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: 31941dcdef3462d4c959c444d5b4ad1b,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.HolsterID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseNull:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSender:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseFloat:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseInt:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBool:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolFalse:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolTrue:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseString:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGO:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGOasT:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseTransform:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseComponent:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSprite:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector3:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector2:
+      m_PersistentCalls:
+        m_Calls: []
+    IntEventList: []
+    FloatEventList: []
+    AdvancedInteger: 0
+    AdvancedFloat: 0
+    AdvancedBool: 0
+    InvertBool: 0
+    multiplier:
+      UseConstant: 1
+      UseMember: 0
+      Member:
+        target: {fileID: 0}
+        memberName: 
+        memberKind: 0
+        args: []
+        paramSignature: 
+        invert: 0
+      ConstantValue: 1
+      Variable: {fileID: 0}
+  - Event: {fileID: 11400000, guid: 7262d1ba614598443812662b632f5e02, type: 2}
+    active: 1
+    debug: 0
+    ignoreOwnerFilter: 0
+    useInt: 0
+    useFloat: 0
+    useVoid: 1
+    useString: 0
+    useBool: 0
+    useGO: 0
+    useTransform: 0
+    useVector3: 0
+    useVector2: 0
+    useComponent: 0
+    useSprite: 0
+    useSender: 0
+    Response:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Item_HolsterAll
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: 
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseNull:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSender:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseFloat:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseInt:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBool:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolFalse:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolTrue:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseString:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGO:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGOasT:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseTransform:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseComponent:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSprite:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector3:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector2:
+      m_PersistentCalls:
+        m_Calls: []
+    IntEventList: []
+    FloatEventList: []
+    AdvancedInteger: 0
+    AdvancedFloat: 0
+    AdvancedBool: 0
+    InvertBool: 0
+    multiplier:
+      UseConstant: 1
+      UseMember: 0
+      Member:
+        target: {fileID: 0}
+        memberName: 
+        memberKind: 0
+        args: []
+        paramSignature: 
+        invert: 0
+      ConstantValue: 1
+      Variable: {fileID: 0}
+  - Event: {fileID: 11400000, guid: 9395cf544f26c3140adc96e392869c2e, type: 2}
+    active: 1
+    debug: 0
+    ignoreOwnerFilter: 0
+    useInt: 0
+    useFloat: 0
+    useVoid: 1
+    useString: 0
+    useBool: 1
+    useGO: 0
+    useTransform: 0
+    useVector3: 0
+    useVector2: 0
+    useComponent: 0
+    useSprite: 0
+    useSender: 0
+    Response:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Item_Draw_From_Holster
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: 8be06e7fc27c57c4e82d4a5cafd76296,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.HolsterID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseNull:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSender:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseFloat:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseInt:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBool:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolFalse:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolTrue:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Item_Draw_From_Holster
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: 8be06e7fc27c57c4e82d4a5cafd76296,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.HolsterID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseString:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGO:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGOasT:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseTransform:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseComponent:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSprite:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector3:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector2:
+      m_PersistentCalls:
+        m_Calls: []
+    IntEventList: []
+    FloatEventList: []
+    AdvancedInteger: 0
+    AdvancedFloat: 0
+    AdvancedBool: 1
+    InvertBool: 0
+    multiplier:
+      UseConstant: 1
+      UseMember: 0
+      Member:
+        target: {fileID: 0}
+        memberName: 
+        memberKind: 0
+        args: []
+        paramSignature: 
+        invert: 0
+      ConstantValue: 1
+      Variable: {fileID: 0}
+  - Event: {fileID: 11400000, guid: 41b24907a82d687488f4e8af1b603ee4, type: 2}
+    active: 1
+    debug: 0
+    ignoreOwnerFilter: 0
+    useInt: 0
+    useFloat: 0
+    useVoid: 1
+    useString: 0
+    useBool: 1
+    useGO: 0
+    useTransform: 0
+    useVector3: 0
+    useVector2: 0
+    useComponent: 0
+    useSprite: 0
+    useSender: 0
+    Response:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Item_Draw_From_Holster
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: d255c533616b51e45a47b4cd57f1ac7a,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.HolsterID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseNull:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSender:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseFloat:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseInt:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBool:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolFalse:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolTrue:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Item_Draw_From_Holster
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: d255c533616b51e45a47b4cd57f1ac7a,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.HolsterID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseString:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGO:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGOasT:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseTransform:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseComponent:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSprite:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector3:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector2:
+      m_PersistentCalls:
+        m_Calls: []
+    IntEventList: []
+    FloatEventList: []
+    AdvancedInteger: 0
+    AdvancedFloat: 0
+    AdvancedBool: 1
+    InvertBool: 0
+    multiplier:
+      UseConstant: 1
+      UseMember: 0
+      Member:
+        target: {fileID: 0}
+        memberName: 
+        memberKind: 0
+        args: []
+        paramSignature: 
+        invert: 0
+      ConstantValue: 1
+      Variable: {fileID: 0}
+  - Event: {fileID: 11400000, guid: 93d173f0fc336cf4bad444be50d54c5b, type: 2}
+    active: 1
+    debug: 0
+    ignoreOwnerFilter: 0
+    useInt: 0
+    useFloat: 0
+    useVoid: 1
+    useString: 0
+    useBool: 1
+    useGO: 0
+    useTransform: 0
+    useVector3: 0
+    useVector2: 0
+    useComponent: 0
+    useSprite: 0
+    useSender: 0
+    Response:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Item_Draw_From_Holster
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: 31941dcdef3462d4c959c444d5b4ad1b,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.HolsterID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseNull:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSender:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseFloat:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseInt:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBool:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolFalse:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseBoolTrue:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 1653481725002175416}
+          m_TargetAssemblyTypeName: MalbersAnimations.Items.SuperItemManager, MalbersAnimations
+          m_MethodName: Item_Draw_From_Holster
+          m_Mode: 2
+          m_Arguments:
+            m_ObjectArgument: {fileID: 11400000, guid: 31941dcdef3462d4c959c444d5b4ad1b,
+              type: 2}
+            m_ObjectArgumentAssemblyTypeName: MalbersAnimations.HolsterID, MalbersAnimations
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+    ResponseString:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGO:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseGOasT:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseTransform:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseComponent:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseSprite:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector3:
+      m_PersistentCalls:
+        m_Calls: []
+    ResponseVector2:
+      m_PersistentCalls:
+        m_Calls: []
+    IntEventList: []
+    FloatEventList: []
+    AdvancedInteger: 0
+    AdvancedFloat: 0
+    AdvancedBool: 1
+    InvertBool: 0
+    multiplier:
+      UseConstant: 1
+      UseMember: 0
+      Member:
+        target: {fileID: 0}
+        memberName: 
+        memberKind: 0
+        args: []
+        paramSignature: 
+        invert: 0
+      ConstantValue: 1
+      Variable: {fileID: 0}
+  ShowEvents: 1
+  SelectedEvent: 0
+  FilterMode: 0
+  OwnerFilter:
+    UseConstant: 1
+    UseMember: 0
+    Member:
+      target: {fileID: 0}
+      memberName: 
+      memberKind: 0
+      args: []
+      paramSignature: 
+      invert: 0
+    ConstantValue: {fileID: 0}
+    Variable: {fileID: 0}
+  MatchHierarchy: 1
+--- !u!1001 &9174635187998516571
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.size
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[10].Event
+      value: 
+      objectReference: {fileID: 11400000, guid: 6dbc0950cd6e8c3498b179c73446e2a9,
+        type: 2}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[11].Event
+      value: 
+      objectReference: {fileID: 11400000, guid: c574465f79e0192419d79966e0e3ed9c,
+        type: 2}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[10].active
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[11].active
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[10].useVoid
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[11].useVoid
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[10].multiplier.UseConstant
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[11].multiplier.UseConstant
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[10].multiplier.ConstantValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[11].multiplier.ConstantValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[7].Response.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[10].Response.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[11].Response.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[7].Response.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 4910002405006546598}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[10].Response.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 995629198367270072}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[11].Response.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 995629198367270072}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[10].Response.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[11].Response.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[7].Response.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Interact
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[10].Response.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: MountAnimal
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[11].Response.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: DismountAnimal
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[7].Response.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MalbersAnimations.Utilities.MInteractor, MalbersAnimations
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[10].Response.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MalbersAnimations.HAP.MRider, MalbersAnimations
+      objectReference: {fileID: 0}
+    - target: {fileID: 1779575448619676287, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: Events.Array.data[11].Response.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MalbersAnimations.HAP.MRider, MalbersAnimations
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: EquipReaction.reactions.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: 'EquipReaction.reactions.Array.data[0]'
+      value: 5692500851243614312
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: 'managedReferences[5692500851243614312]'
+      value: MalbersAnimations MalbersAnimations.Reactions.MEventReaction
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].desc
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_ID
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].Param
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].delay
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].Active
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Event
+      value: 
+      objectReference: {fileID: 11400000, guid: 58925efa0db432e4692e213dc390bc19,
+        type: 2}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].useLocal
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].SetSender
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].localTarget
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Component
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].useCondition
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Int.Variable
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Bool.Variable
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Int.UseMember
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].condition.active
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Bool.UseMember
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Float.Variable
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Float.UseMember
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Int.UseConstant
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Sprite.Variable
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_String.Variable
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Bool.UseConstant
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Member.valueKind
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Sprite.UseMember
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_String.UseMember
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector2.Variable
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector3.Variable
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Float.UseConstant
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Int.ConstantValue
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Int.Member.invert
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Int.Member.target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Member.memberKind
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Member.memberName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector2.UseMember
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector3.UseMember
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Bool.ConstantValue
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Bool.Member.invert
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Bool.Member.target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Sprite.UseConstant
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_String.UseConstant
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Transform.Variable
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Float.ConstantValue
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Float.Member.invert
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Float.Member.target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_GameObject.Variable
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Transform.UseMember
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector2.UseConstant
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector3.UseConstant
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_GameObject.UseMember
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Member.valueTypeName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Sprite.ConstantValue
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Sprite.Member.invert
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Sprite.Member.target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_String.ConstantValue
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_String.Member.invert
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_String.Member.target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Int.Member.memberKind
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Int.Member.memberName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Member.paramSignature
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Transform.UseConstant
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector2.Member.invert
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector2.Member.target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector3.Member.invert
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector3.Member.target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Bool.Member.memberKind
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Bool.Member.memberName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_GameObject.UseConstant
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Member.args.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Float.Member.memberKind
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Float.Member.memberName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Transform.ConstantValue
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Transform.Member.invert
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Transform.Member.target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector2.ConstantValue.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector2.ConstantValue.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector3.ConstantValue.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector3.ConstantValue.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector3.ConstantValue.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_GameObject.ConstantValue
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_GameObject.Member.invert
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_GameObject.Member.target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Sprite.Member.memberKind
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Sprite.Member.memberName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_String.Member.memberKind
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_String.Member.memberName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Int.Member.paramSignature
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector2.Member.memberKind
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector2.Member.memberName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector3.Member.memberKind
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector3.Member.memberName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Bool.Member.paramSignature
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Int.Member.args.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Bool.Member.args.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Float.Member.paramSignature
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Transform.Member.memberKind
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Transform.Member.memberName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Float.Member.args.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_GameObject.Member.memberKind
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_GameObject.Member.memberName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Sprite.Member.paramSignature
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_String.Member.paramSignature
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].condition.conditions.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Sprite.Member.args.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_String.Member.args.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector2.Member.paramSignature
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector3.Member.paramSignature
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector2.Member.args.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Vector3.Member.args.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Transform.Member.paramSignature
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_GameObject.Member.paramSignature
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Transform.Member.args.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_GameObject.Member.args.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3820764545711792259, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: managedReferences[5692500851243614312].m_Member.targetType.assemblyQualifiedName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4283221437974180861, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: OnFocused.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4283221437974180861, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: OnUnfocused.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4283221437974180861, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: OnFocused.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4283221437974180861, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: OnFocused.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 11400000, guid: 8783d4b69f9b8554b970e0d167e83a93,
+        type: 2}
+    - target: {fileID: 4283221437974180861, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: OnUnfocused.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4283221437974180861, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: OnUnfocused.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 11400000, guid: 8783d4b69f9b8554b970e0d167e83a93,
+        type: 2}
+    - target: {fileID: 4283221437974180861, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: OnFocused.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4283221437974180861, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: OnFocused.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Invoke
+      objectReference: {fileID: 0}
+    - target: {fileID: 4283221437974180861, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: OnUnfocused.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4283221437974180861, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: OnUnfocused.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Invoke
+      objectReference: {fileID: 0}
+    - target: {fileID: 4283221437974180861, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: OnFocused.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MalbersAnimations.Events.MEvent, MalbersAnimations
+      objectReference: {fileID: 0}
+    - target: {fileID: 4283221437974180861, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: OnFocused.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_BoolArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4283221437974180861, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: OnUnfocused.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MalbersAnimations.Events.MEvent, MalbersAnimations
+      objectReference: {fileID: 0}
+    - target: {fileID: 7611227158532962019, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: holsters.Array.data[0].Item
+      value: 
+      objectReference: {fileID: 7651798529052914290, guid: c05d3401c3f68274987d91a8bf59b69e,
+        type: 3}
+    - target: {fileID: 7611227158532962019, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: holsters.Array.data[1].Item
+      value: 
+      objectReference: {fileID: 432494304626289489, guid: d8b5acba043f7a74ca5131a2f17d1eda,
+        type: 3}
+    - target: {fileID: 7611227158532962019, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: holsters.Array.data[2].Item
+      value: 
+      objectReference: {fileID: 939332471713394127, guid: cd7d12b6a07344947853ac83eff0813d,
+        type: 3}
+    - target: {fileID: 9115134831455901330, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9115134831455901330, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9115134831455901330, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9115134831455901330, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9115134831455901330, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9115134831455901330, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9115134831455901330, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9115134831455901330, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9115134831455901330, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9115134831455901330, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9137294936459432329, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      propertyPath: m_Name
+      value: Cowboy (Super Item) Mobile
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 7015901542873313597, guid: e0e1c176fc07b8f4381884b3e2301c75, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 8477676097126544993, guid: e0e1c176fc07b8f4381884b3e2301c75,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 19309043975949177}
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e0e1c176fc07b8f4381884b3e2301c75, type: 3}
+--- !u!4 &789285961719567162 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8477676097126544993, guid: e0e1c176fc07b8f4381884b3e2301c75,
+    type: 3}
+  m_PrefabInstance: {fileID: 9174635187998516571}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &995629198367270072 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8251708747903353315, guid: e0e1c176fc07b8f4381884b3e2301c75,
+    type: 3}
+  m_PrefabInstance: {fileID: 9174635187998516571}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80ced0ef3d825bf46baedd6a5bf7447a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1653481725002175416 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7611227158532962019, guid: e0e1c176fc07b8f4381884b3e2301c75,
+    type: 3}
+  m_PrefabInstance: {fileID: 9174635187998516571}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fdcb7e0f6535d94aa5822b6324d843f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &4910002405006546598 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4283221437974180861, guid: e0e1c176fc07b8f4381884b3e2301c75,
+    type: 3}
+  m_PrefabInstance: {fileID: 9174635187998516571}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 066d66a491831ec47ad0527fcd9ce37e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

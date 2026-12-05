@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4306537208be4c5498f9aa13f83612a5, type: 3}
+  m_Name: ApplyIronSkinElixir
+  m_EditorClassIdentifier: 
+  effects:
+  - effect: {fileID: 11400000, guid: f9c06c8071590f24281e90826700ed9c, type: 2}
+    chance: 1
+    durationOverride: 0
+    stacks: 1

@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c999fb77fd5c69d44819b06fd6a87132, type: 3}
+  m_Name: HallowedGroundEnchantment
+  m_EditorClassIdentifier: 
+  enchantmentId: malbers.v3.enchantment.hallowed-ground
+  displayName: Hallowed Ground
+  icon: {fileID: 21300000, guid: 006ee3f78241dc848be0afd1d0a26044, type: 3}
+  description: 'The fallen bless the victor: a kill leaves a circle of holy light
+    that heals you while you stand in it.'
+  tooltipNote: 
+  stats:
+    stats: []
+    combat: []
+  permanent: 1
+  maxUses: 20
+  validCategories: 
+  materials:
+  - item: {fileID: 11400000, guid: 3f3410e49fb5cad48850618315005cd4, type: 2}
+    quantity: 4
+  currencyCosts:
+  - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+    amount: 120
+  requiredStationType: {fileID: 11400000, guid: 7a66b11297de6dc46a3a5ad0e1fa75f0, type: 2}
+  equippedEffect: {fileID: 0}
+  onHitEffects: []
+  grantsWhileEquipped: []
+  statusResistances: []
+  triggers: []
+  bonusDamage: []
+  chainTargets: 0
+  chainRadius: 5
+  projectilesPerShot: 1
+  extraProjectileDamage: 60
+  projectileSpread: 8
+  spell:
+    when: 5
+    spellName: Hallowed Ground
+    chance: 1
+    cooldown: 20
+    everyNth: 1
+    healthPercent: 0
+    minFallHeight: 3
+    fullFallHeight: 8
+    damagePercent: 0
+    flatDamage: 0
+    damageType: 
+    hitInterval: 1
+    onHitEffects: []
+    endEffects: []
+    casterEffects:
+    - effect: {fileID: 11400000, guid: b5744759bdf277d43bc59e74323f8802, type: 2}
+      chance: 1
+      durationOverride: 1.5
+      stacks: 1
+    casterEffectsWhileInside: 1
+    radius: 4
+    pullRadius: 0
+    pullStrength: 0
+    pushStrength: 0
+    knockDown: 0
+    kind: 3
+    range: 10
+    lifetime: 6
+    speed: 18
+    count: 1
+    homing: 0
+    lob: 0
+    eruptions: 0
+    strikeNearest: 1
+    endRadius: 0
+    spacing: 1.5
+    delay: 0.5
+    patchSeconds: 0
+    endBlastPercent: 0
+    endBlastRadius: 3
+    look: {fileID: 6921455506710134328, guid: a14a44be6d01fcc4eb8eeb9b186de193, type: 3}
+    lookScale: 1
+    impact: {fileID: 0}
+    patchLook: {fileID: 0}
+    castSound: {fileID: 0}
+    hitSound: {fileID: 0}

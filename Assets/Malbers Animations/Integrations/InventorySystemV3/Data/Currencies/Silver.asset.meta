@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d3f9e7bd288bec546b92a98f0556021a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Currencies/Silver.asset
+  uploadId: 1017690

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 093bf204033e16d44a5ad3ff747891e0
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 150355
+  packageName: Lux URP Essentials
+  packageVersion: 2.07
+  assetPath: Assets/Lux URP Essentials/Core/Shaders/Lit Extended/Includes/Lux URP Uber ForwardLit Pass.hlsl
+  uploadId: 1022084

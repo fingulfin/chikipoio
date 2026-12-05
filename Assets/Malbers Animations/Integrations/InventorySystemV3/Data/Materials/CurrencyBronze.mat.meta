@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 60b5cf832b0c85947a70361277925430
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Materials/CurrencyBronze.mat
+  uploadId: 1017690

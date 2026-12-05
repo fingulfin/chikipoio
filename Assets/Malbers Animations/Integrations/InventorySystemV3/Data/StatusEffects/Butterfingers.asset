@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Butterfingers
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.butterfingers
+  displayName: Butterfingers
+  icon: {fileID: 21300000, guid: f5a0bb83a1ff2394fbd8522f6253f637, type: 3}
+  color: {r: 0.96, g: 0.82, b: 0.52, a: 1}
+  description: 'Clumsy: a hit can knock the weapon out of your hands.'
+  category: 0
+  duration: 20
+  reapply: 0
+  maxStacks: 1
+  modifiers:
+  - kind: 19
+    value: 15
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+  damageType: 
+  tags:
+  - Clumsy
+  activeEffect: {fileID: 0}
+  appliedEffect: {fileID: 3215850073841973863, guid: 61826f3a3206d3a4f8213484fe86a614, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 0

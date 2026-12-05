@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f0285d407ece69043b711bff93b9fc1a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Resources/InventoryV3BoltGlow.mat
+  uploadId: 1017690

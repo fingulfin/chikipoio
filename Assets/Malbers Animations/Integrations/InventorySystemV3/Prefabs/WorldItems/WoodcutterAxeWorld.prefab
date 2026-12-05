@@ -1,0 +1,313 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3722067552997825947
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1000010043505574, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      propertyPath: m_Name
+      value: WoodcutterAxeWorld
+      objectReference: {fileID: 0}
+    - target: {fileID: 4000010068590236, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4000010068590236, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -6.662
+      objectReference: {fileID: 0}
+    - target: {fileID: 4000010068590236, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.547
+      objectReference: {fileID: 0}
+    - target: {fileID: 4000010068590236, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 19.428
+      objectReference: {fileID: 0}
+    - target: {fileID: 4000010068590236, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.014234643
+      objectReference: {fileID: 0}
+    - target: {fileID: 4000010068590236, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0048657446
+      objectReference: {fileID: 0}
+    - target: {fileID: 4000010068590236, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.9461383
+      objectReference: {fileID: 0}
+    - target: {fileID: 4000010068590236, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.32341298
+      objectReference: {fileID: 0}
+    - target: {fileID: 4000010068590236, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 37.723
+      objectReference: {fileID: 0}
+    - target: {fileID: 4000010068590236, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 182.18
+      objectReference: {fileID: 0}
+    - target: {fileID: 4000010068590236, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 1.334
+      objectReference: {fileID: 0}
+    - target: {fileID: 114000013856570684, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      propertyPath: Editor_Tabs1
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 114000013856570684, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      propertyPath: Editor_Tabs2
+      value: 4
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 114000013856570684, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+    - {fileID: 82825216281244628, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+    - {fileID: 5083021891804452402, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+    m_RemovedGameObjects:
+    - {fileID: 4236595600180845406, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+    - {fileID: 7877510679624815203, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+    - {fileID: 4218342981094748148, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1000010043505574, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5656285320914968633}
+    - targetCorrespondingSourceObject: {fileID: 1000010043505574, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2621033324670307688}
+    - targetCorrespondingSourceObject: {fileID: 1000010043505574, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3633119930483631183}
+    - targetCorrespondingSourceObject: {fileID: 1000010043505574, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8786690481917139818}
+    - targetCorrespondingSourceObject: {fileID: 1000010043505574, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4840771495175026577}
+    - targetCorrespondingSourceObject: {fileID: 1000010043505574, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9074855429921323377}
+  m_SourcePrefab: {fileID: 100100000, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+--- !u!1 &3721377613052864061 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1000010043505574, guid: 6327f99012e09404f86ebeb2c7bff1db, type: 3}
+  m_PrefabInstance: {fileID: 3722067552997825947}
+  m_PrefabAsset: {fileID: 0}
+--- !u!54 &5656285320914968633
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3721377613052864061}
+  serializedVersion: 4
+  m_Mass: 5
+  m_Drag: 1
+  m_AngularDrag: 1
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!65 &2621033324670307688
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3721377613052864061}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.3817339, y: 0.08094639, z: 1.257658}
+  m_Center: {x: -0.09870958, y: -0.0091476105, z: 0.29305744}
+--- !u!114 &3633119930483631183
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3721377613052864061}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0beb3ecaea3e06048b9bd61c8a51f86d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  item: {fileID: 0}
+  quantity: 1
+  durability: 0
+  instanceId: 
+  targetInventory: {fileID: 0}
+  destroyWhenEmpty: 1
+  onPickedUp:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &8786690481917139818
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3721377613052864061}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90e2c0da7665d3a4fbb364132d77443a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  kind: 0
+  title: Pick Up
+  description: 
+  worldItem: {fileID: 3633119930483631183}
+  chest: {fileID: 0}
+  lootBag: {fileID: 0}
+  vendor: {fileID: 0}
+  cookingStation: {fileID: 0}
+  currencyPickup: {fileID: 0}
+  onInteract:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &4840771495175026577
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3721377613052864061}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5472d22282f85745834021dd59fc302, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  PickDelay:
+    UseConstant: 1
+    ConstantValue: 0
+    Variable: {fileID: 0}
+  DropDelay:
+    UseConstant: 1
+    ConstantValue: 0
+    Variable: {fileID: 0}
+  coolDown:
+    UseConstant: 1
+    ConstantValue: 0
+    Variable: {fileID: 0}
+  m_Collectable:
+    UseConstant: 1
+    ConstantValue: 1
+    Variable: {fileID: 0}
+  m_ByAnimation:
+    UseConstant: 1
+    ConstantValue: 0
+    Variable: {fileID: 0}
+  m_DestroyOnPick:
+    UseConstant: 1
+    ConstantValue: 0
+    Variable: {fileID: 0}
+  m_Amount:
+    UseConstant: 1
+    ConstantValue: 1
+    Variable: {fileID: 0}
+  m_AutoPick:
+    UseConstant: 1
+    ConstantValue: 0
+    Variable: {fileID: 0}
+  m_ID:
+    UseConstant: 1
+    ConstantValue: 0
+    Variable: {fileID: 0}
+  UseDropRotation: 0
+  DropRotation: {x: 0, y: 0, z: 0}
+  UsePickRotation: 0
+  PickRotation: {x: 0, y: 0, z: 0}
+  holder: -1
+  OnFocused:
+    m_PersistentCalls:
+      m_Calls: []
+  OnFocusedBy:
+    m_PersistentCalls:
+      m_Calls: []
+  OnUnfocusedBy:
+    m_PersistentCalls:
+      m_Calls: []
+  OnPicked:
+    m_PersistentCalls:
+      m_Calls: []
+  OnPickedFailed:
+    m_PersistentCalls:
+      m_Calls: []
+  OnPrePicked:
+    m_PersistentCalls:
+      m_Calls: []
+  OnDropped:
+    m_PersistentCalls:
+      m_Calls: []
+  OnPreDropped:
+    m_PersistentCalls:
+      m_Calls: []
+  FocusedByReaction:
+    reactions: []
+  UnFocusedByReaction:
+    reactions: []
+  PickedReaction:
+    reactions: []
+  PrePickedReaction:
+    reactions: []
+  DroppedReaction:
+    reactions: []
+  PreDroppedReaction:
+    reactions: []
+  rb: {fileID: 0}
+  DestroyRbOnPick:
+    UseConstant: 1
+    ConstantValue: 0
+    Variable: {fileID: 0}
+  m_colliders:
+  - {fileID: 2621033324670307688}
+  kinematicOnPick:
+    UseConstant: 1
+    ConstantValue: 1
+    Variable: {fileID: 0}
+  disableColliders:
+    UseConstant: 1
+    ConstantValue: 1
+    Variable: {fileID: 0}
+  EditorTabs: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!114 &9074855429921323377
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3721377613052864061}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca108e3e3c3e9804ebe2cb343e5b8b0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

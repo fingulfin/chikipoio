@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 567a3a269512de349bdfab7b480cb232
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/WorldItems/RedAppleWorld.prefab
+  uploadId: 1017690

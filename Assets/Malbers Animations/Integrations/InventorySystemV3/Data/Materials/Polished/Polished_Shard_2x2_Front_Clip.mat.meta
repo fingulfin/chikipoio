@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cc2e209bd1e420344864cec2bd0aa328
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Materials/Polished/Polished_Shard_2x2_Front_Clip.mat
+  uploadId: 1017690

@@ -1,0 +1,20 @@
+{
+  "name": "MalbersAnimations.InventoryV3",
+  "rootNamespace": "MalbersAnimations.InventorySystem.V3",
+  "references": [
+    "Unity.InputSystem",
+    "Unity.TextMeshPro",
+    "MalbersAnimations.ControlPrompts",
+    "MalbersAnimations.Controls",
+    "MalbersAnimations.Controls.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

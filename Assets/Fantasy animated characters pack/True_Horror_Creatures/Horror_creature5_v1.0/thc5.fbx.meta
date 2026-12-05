@@ -1,0 +1,2510 @@
+fileFormatVersion: 2
+guid: 8b9befa2593ffd34394e7af1020382bd
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: arm.L
+  - first:
+      1: 100002
+    second: arm.R
+  - first:
+      1: 100004
+    second: arm_IK.L
+  - first:
+      1: 100006
+    second: arm_IK.R
+  - first:
+      1: 100008
+    second: chest
+  - first:
+      1: 100010
+    second: elbow_IK.L
+  - first:
+      1: 100012
+    second: elbow_IK.L_end
+  - first:
+      1: 100014
+    second: elbow_IK.R
+  - first:
+      1: 100016
+    second: elbow_IK.R_end
+  - first:
+      1: 100018
+    second: foot.L
+  - first:
+      1: 100020
+    second: foot.R
+  - first:
+      1: 100022
+    second: forearm.L
+  - first:
+      1: 100024
+    second: forearm.R
+  - first:
+      1: 100026
+    second: hand.L
+  - first:
+      1: 100028
+    second: hand.L_end
+  - first:
+      1: 100030
+    second: hand.R
+  - first:
+      1: 100032
+    second: hand.R_end
+  - first:
+      1: 100034
+    second: head
+  - first:
+      1: 100036
+    second: hip
+  - first:
+      1: 100038
+    second: hip.L
+  - first:
+      1: 100040
+    second: hip.R
+  - first:
+      1: 100042
+    second: jaw
+  - first:
+      1: 100044
+    second: jaw_end
+  - first:
+      1: 100046
+    second: neck
+  - first:
+      1: 100048
+    second: Plane.001
+  - first:
+      1: 100050
+    second: Plane.011
+  - first:
+      1: 100052
+    second: root_bone
+  - first:
+      1: 100054
+    second: shin.L
+  - first:
+      1: 100056
+    second: shin.R
+  - first:
+      1: 100058
+    second: shoulder.L
+  - first:
+      1: 100060
+    second: shoulder.R
+  - first:
+      1: 100062
+    second: spine1
+  - first:
+      1: 100064
+    second: spine2
+  - first:
+      1: 100066
+    second: //RootNode
+  - first:
+      1: 100068
+    second: thc5_armature_O
+  - first:
+      1: 100070
+    second: thigh.L
+  - first:
+      1: 100072
+    second: thigh.R
+  - first:
+      1: 100074
+    second: toe.L
+  - first:
+      1: 100076
+    second: toe.L_end
+  - first:
+      1: 100078
+    second: toe.R
+  - first:
+      1: 100080
+    second: toe.R_end
+  - first:
+      4: 400000
+    second: arm.L
+  - first:
+      4: 400002
+    second: arm.R
+  - first:
+      4: 400004
+    second: arm_IK.L
+  - first:
+      4: 400006
+    second: arm_IK.R
+  - first:
+      4: 400008
+    second: chest
+  - first:
+      4: 400010
+    second: elbow_IK.L
+  - first:
+      4: 400012
+    second: elbow_IK.L_end
+  - first:
+      4: 400014
+    second: elbow_IK.R
+  - first:
+      4: 400016
+    second: elbow_IK.R_end
+  - first:
+      4: 400018
+    second: foot.L
+  - first:
+      4: 400020
+    second: foot.R
+  - first:
+      4: 400022
+    second: forearm.L
+  - first:
+      4: 400024
+    second: forearm.R
+  - first:
+      4: 400026
+    second: hand.L
+  - first:
+      4: 400028
+    second: hand.L_end
+  - first:
+      4: 400030
+    second: hand.R
+  - first:
+      4: 400032
+    second: hand.R_end
+  - first:
+      4: 400034
+    second: head
+  - first:
+      4: 400036
+    second: hip
+  - first:
+      4: 400038
+    second: hip.L
+  - first:
+      4: 400040
+    second: hip.R
+  - first:
+      4: 400042
+    second: jaw
+  - first:
+      4: 400044
+    second: jaw_end
+  - first:
+      4: 400046
+    second: neck
+  - first:
+      4: 400048
+    second: Plane.001
+  - first:
+      4: 400050
+    second: Plane.011
+  - first:
+      4: 400052
+    second: root_bone
+  - first:
+      4: 400054
+    second: shin.L
+  - first:
+      4: 400056
+    second: shin.R
+  - first:
+      4: 400058
+    second: shoulder.L
+  - first:
+      4: 400060
+    second: shoulder.R
+  - first:
+      4: 400062
+    second: spine1
+  - first:
+      4: 400064
+    second: spine2
+  - first:
+      4: 400066
+    second: //RootNode
+  - first:
+      4: 400068
+    second: thc5_armature_O
+  - first:
+      4: 400070
+    second: thigh.L
+  - first:
+      4: 400072
+    second: thigh.R
+  - first:
+      4: 400074
+    second: toe.L
+  - first:
+      4: 400076
+    second: toe.L_end
+  - first:
+      4: 400078
+    second: toe.R
+  - first:
+      4: 400080
+    second: toe.R_end
+  - first:
+      43: 4300000
+    second: Plane.001
+  - first:
+      43: 4300002
+    second: Plane.011
+  - first:
+      74: 7400000
+    second: thc5_armature_O|attack1
+  - first:
+      74: 7400002
+    second: thc5_armature_O|attack2
+  - first:
+      74: 7400004
+    second: thc5_armature_O|attack3
+  - first:
+      74: 7400006
+    second: thc5_armature_O|death1
+  - first:
+      74: 7400008
+    second: thc5_armature_O|death_fall
+  - first:
+      74: 7400010
+    second: thc5_armature_O|hit1
+  - first:
+      74: 7400012
+    second: thc5_armature_O|hit2
+  - first:
+      74: 7400014
+    second: thc5_armature_O|howl
+  - first:
+      74: 7400016
+    second: thc5_armature_O|idle
+  - first:
+      74: 7400018
+    second: thc5_armature_O|idle_battle
+  - first:
+      74: 7400020
+    second: thc5_armature_O|laugh
+  - first:
+      74: 7400022
+    second: thc5_armature_O|rise_up
+  - first:
+      74: 7400024
+    second: thc5_armature_O|run
+  - first:
+      74: 7400026
+    second: thc5_armature_O|rx
+  - first:
+      74: 7400028
+    second: thc5_armature_O|walk
+  - first:
+      74: 7400030
+    second: thc5_armature_O|walk_back
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      137: 13700000
+    second: Plane.001
+  - first:
+      137: 13700002
+    second: Plane.011
+  externalObjects: {}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: "\nClip 'thc5_armature_O|attack1' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'spine1' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\nClip 'thc5_armature_O|attack2'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'thc5_armature_O|attack3' has import animation warnings that might lower retargeting
+      quality:\nNote: Activate translation DOF on avatar to improve retargeting quality.\n\t'spine1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'thc5_armature_O|death1' has import animation warnings that might lower retargeting
+      quality:\nNote: Activate translation DOF on avatar to improve retargeting quality.\n\t'spine1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'thc5_armature_O|death_fall' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'spine1' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n\nClip 'thc5_armature_O|hit1' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'spine1' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\nClip 'thc5_armature_O|hit2'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'thc5_armature_O|howl' has import animation warnings that might lower retargeting
+      quality:\nNote: Activate translation DOF on avatar to improve retargeting quality.\n\t'spine1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'thc5_armature_O|idle' has import animation warnings that might lower retargeting
+      quality:\nNote: Activate translation DOF on avatar to improve retargeting quality.\n\t'spine1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'thc5_armature_O|idle_battle' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'spine1' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n\nClip 'thc5_armature_O|laugh' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'spine1' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\nClip 'thc5_armature_O|rise_up'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'spine1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'thc5_armature_O|run' has import animation warnings that might lower retargeting
+      quality:\nNote: Activate translation DOF on avatar to improve retargeting quality.\n\t'spine1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'thc5_armature_O|walk' has import animation warnings that might lower retargeting
+      quality:\nNote: Activate translation DOF on avatar to improve retargeting quality.\n\t'spine1'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'thc5_armature_O|walk_back' has import animation warnings that might lower
+      retargeting quality:\nNote: Activate translation DOF on avatar to improve retargeting
+      quality.\n\t'spine1' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n"
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: thc5_armature_O|attack1
+      takeName: thc5_armature_O|attack1
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 30
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc5_armature_O|attack2
+      takeName: thc5_armature_O|attack2
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 55
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc5_armature_O|attack3
+      takeName: thc5_armature_O|attack3
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 55
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc5_armature_O|death1
+      takeName: thc5_armature_O|death1
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 27
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc5_armature_O|death_fall
+      takeName: thc5_armature_O|death_fall
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 70
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc5_armature_O|hit1
+      takeName: thc5_armature_O|hit1
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 20
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc5_armature_O|hit2
+      takeName: thc5_armature_O|hit2
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 20
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc5_armature_O|howl
+      takeName: thc5_armature_O|howl
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 80
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc5_armature_O|idle
+      takeName: thc5_armature_O|idle
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 100
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc5_armature_O|idle_battle
+      takeName: thc5_armature_O|idle_battle
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 30
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc5_armature_O|laugh
+      takeName: thc5_armature_O|laugh
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 70
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc5_armature_O|rise_up
+      takeName: thc5_armature_O|rise_up
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 67
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 1
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 1
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 1
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc5_armature_O|run
+      takeName: thc5_armature_O|run
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 30
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc5_armature_O|walk
+      takeName: thc5_armature_O|walk
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 40
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: thc5_armature_O|walk_back
+      takeName: thc5_armature_O|walk_back
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 40
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 1
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: Plane.001
+        weight: 0
+      - path: Plane.011
+        weight: 0
+      - path: thc5_armature_O
+        weight: 1
+      - path: thc5_armature_O/root_bone
+        weight: 1
+      - path: thc5_armature_O/root_bone/arm_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.L/elbow_IK.L/elbow_IK.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R
+        weight: 0
+      - path: thc5_armature_O/root_bone/arm_IK.R/elbow_IK.R/elbow_IK.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.L/thigh.L/shin.L/foot.L/toe.L/toe.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/hip.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/hip.R/thigh.R/shin.R/foot.R/toe.R/toe.R_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/neck/head/jaw/jaw_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.L/forearm.L/arm.L/hand.L/hand.L_end
+        weight: 0
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R
+        weight: 1
+      - path: thc5_armature_O/root_bone/hip/spine1/spine2/chest/shoulder.R/forearm.R/arm.R/hand.R/hand.R_end
+        weight: 0
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 0
+    importVisibility: 0
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 0
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 4
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: hip
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thigh.L
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thigh.R
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: shin.L
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: shin.R
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: foot.L
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: foot.R
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: spine2
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: chest
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: shoulder.R
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: forearm.L
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: forearm.R
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm.L
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm.R
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: hand.L
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: hand.R
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: toe.L
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: toe.R
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: jaw
+      humanName: Jaw
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: shoulder.L
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: thc5(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Plane.001
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Plane.011
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: thc5_armature_O
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: root_bone
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: arm_IK.L
+      parentName: 
+      position: {x: -0.3583976, y: 0.19663207, z: -0.05559301}
+      rotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
+      scale: {x: 1, y: 0.9999997, z: 0.9999997}
+    - name: elbow_IK.L
+      parentName: 
+      position: {x: 0.19033337, y: 0.46017465, z: 0.39538422}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: elbow_IK.L_end
+      parentName: 
+      position: {x: -0, y: 0.29036665, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm_IK.R
+      parentName: 
+      position: {x: 0.3464513, y: 0.18516365, z: 0.35344756}
+      rotation: {x: -0.7071068, y: 0, z: 0, w: 0.7071068}
+      scale: {x: 1, y: 0.9999997, z: 0.9999997}
+    - name: elbow_IK.R
+      parentName: 
+      position: {x: -0.16687669, y: 0.46017462, z: 0.40733048}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: elbow_IK.R_end
+      parentName: 
+      position: {x: -0, y: 0.29036665, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: hip
+      parentName: 
+      position: {x: -0.000000016763806, y: 0.49688905, z: 1.0658141e-14}
+      rotation: {x: 1, y: 2.2500126e-15, z: -0.00000007549791, w: -0.000000029802315}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: spine1
+      parentName: 
+      position: {x: 8.149072e-10, y: -0.000000008396454, z: -0.0000000068685035}
+      rotation: {x: -0.9995152, y: -0.0000000060622423, z: -0.000000043693227, w: -0.031135168}
+      scale: {x: 0.99999994, y: 0.99999887, z: 0.99998087}
+    - name: spine2
+      parentName: 
+      position: {x: 3.5231015e-10, y: 0.1480061, z: -0.000000011534058}
+      rotation: {x: -0.000000002339205, y: 0.9985666, z: 0.053523477, w: 0.00000019442417}
+      scale: {x: 0.9999998, y: 0.99999714, z: 1.0000026}
+    - name: chest
+      parentName: 
+      position: {x: 0.0000000010010107, y: 0.14069885, z: 6.7368283e-10}
+      rotation: {x: -0.2632888, y: 3.2152054e-12, z: 0.000000039755992, w: 0.96471703}
+      scale: {x: 0.99999976, y: 1.0000055, z: 0.99999475}
+    - name: neck
+      parentName: 
+      position: {x: 0.000000001940199, y: 0.2630702, z: 0.0000000123863755}
+      rotation: {x: -0.024381364, y: 0.0066206087, z: 0.036306225, w: 0.9990213}
+      scale: {x: 1.0000001, y: 1.000005, z: 0.999995}
+    - name: head
+      parentName: 
+      position: {x: 2.93884e-10, y: 0.21977831, z: 0.000000016353153}
+      rotation: {x: -0.42978236, y: -4.547473e-13, z: -0.000000037572534, w: 0.9029325}
+      scale: {x: 0.9999998, y: 1.0000163, z: 0.999983}
+    - name: jaw
+      parentName: 
+      position: {x: 0.000000006581381, y: 0.05364282, z: -0.09127016}
+      rotation: {x: -0.32436666, y: 0.00000056351536, z: -0.00000022172264, w: 0.94593143}
+      scale: {x: 1.0000005, y: 1.0000036, z: 0.99999726}
+    - name: jaw_end
+      parentName: 
+      position: {x: -0, y: 0.13735393, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: shoulder.L
+      parentName: 
+      position: {x: 0.000000001940199, y: 0.2630702, z: 0.0000000123863755}
+      rotation: {x: -0.1518585, y: -0.24961665, z: 0.62026626, w: -0.7279426}
+      scale: {x: 0.99999064, y: 1.0000027, z: 1.0000058}
+    - name: forearm.L
+      parentName: 
+      position: {x: -0.000000083295156, y: 0.24607216, z: 0}
+      rotation: {x: -0.01076674, y: 0.5109987, z: -0.017856507, w: 0.8593285}
+      scale: {x: 1.0000019, y: 1.0000018, z: 0.9999911}
+    - name: arm.L
+      parentName: 
+      position: {x: -0.00000002980232, y: 0.45697656, z: 0.000000001862645}
+      rotation: {x: 0.006663195, y: 0.1394264, z: -0.32406256, w: 0.9356813}
+      scale: {x: 1.0000048, y: 0.9999806, z: 0.99999785}
+    - name: hand.L
+      parentName: 
+      position: {x: 0.00000002235174, y: 0.49095634, z: 0.000000011874362}
+      rotation: {x: -0.0521928, y: 0.6620528, z: 0.14913855, w: 0.73261166}
+      scale: {x: 0.9999829, y: 1.0000257, z: 0.99997115}
+    - name: hand.L_end
+      parentName: 
+      position: {x: -0, y: 0.17504916, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: shoulder.R
+      parentName: 
+      position: {x: 0.000000001940199, y: 0.2630702, z: 0.0000000123863755}
+      rotation: {x: 0.29737535, y: -0.08157325, z: 0.82381153, w: 0.4756557}
+      scale: {x: 0.99999124, y: 1.0000032, z: 1.0000058}
+    - name: forearm.R
+      parentName: 
+      position: {x: 0.00000017322598, y: 0.24607207, z: 0.00000001117587}
+      rotation: {x: -0.15239896, y: -0.54029953, z: -0.030474838, w: 0.82699585}
+      scale: {x: 1.0000148, y: 0.99999845, z: 0.9999834}
+    - name: arm.R
+      parentName: 
+      position: {x: 0.000000021420417, y: 0.4569766, z: -0.0000000032596288}
+      rotation: {x: 0.009645134, y: 0.18957232, z: -0.021568447, w: -0.9815825}
+      scale: {x: 0.9999949, y: 0.9999888, z: 1.0000024}
+    - name: hand.R
+      parentName: 
+      position: {x: -0.00000004470348, y: 0.4909564, z: 0.00000001490116}
+      rotation: {x: -0.052192792, y: -0.6620527, z: -0.14913872, w: 0.7326117}
+      scale: {x: 0.9999953, y: 1.0000137, z: 0.9999706}
+    - name: hand.R_end
+      parentName: 
+      position: {x: -0, y: 0.17504916, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: hip.L
+      parentName: 
+      position: {x: 1.7462297e-10, y: 0.15894186, z: -0.0000000019790602}
+      rotation: {x: -0.57650405, y: 0.4094423, z: 0.5765041, w: 0.40944237}
+      scale: {x: 0.9999997, y: 0.9999995, z: 0.9999998}
+    - name: thigh.L
+      parentName: 
+      position: {x: -0.0000000023283062, y: 0.06959955, z: 0.000000001862645}
+      rotation: {x: 0.7724, y: 0.045179587, z: -0.018864362, w: 0.6332465}
+      scale: {x: 0.99999994, y: 1.0000002, z: 1}
+    - name: shin.L
+      parentName: 
+      position: {x: 0.000000001862645, y: 0.16538815, z: -0.000000005587935}
+      rotation: {x: 0.02140486, y: -0.11284812, z: 0.3389077, w: 0.933782}
+      scale: {x: 1.0000004, y: 0.99999994, z: 1.0000004}
+    - name: foot.L
+      parentName: 
+      position: {x: -0.0000000019790602, y: 0.14229694, z: 7.5669954e-10}
+      rotation: {x: 0.3853243, y: 0.6608964, z: -0.3860915, w: 0.51543623}
+      scale: {x: 0.9999995, y: 0.99999934, z: 1.0000002}
+    - name: toe.L
+      parentName: 
+      position: {x: 0.000000001862645, y: 0.08225802, z: 0.000000005587935}
+      rotation: {x: -0.15766223, y: -0.9244044, z: 0.33912683, w: -0.074915245}
+      scale: {x: 1.0000006, y: 1.0000002, z: 0.9999996}
+    - name: toe.L_end
+      parentName: 
+      position: {x: -0, y: 0.052759208, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: hip.R
+      parentName: 
+      position: {x: 1.7462297e-10, y: 0.15894186, z: -0.0000000019790602}
+      rotation: {x: -0.5765042, y: -0.40944225, z: -0.57650405, w: 0.40944242}
+      scale: {x: 0.99999994, y: 1.0000002, z: 0.99999994}
+    - name: thigh.R
+      parentName: 
+      position: {x: 0.000000006286427, y: 0.06959954, z: -0.00000000372529}
+      rotation: {x: -0.7986413, y: 0.0123469215, z: 0.0055644508, w: -0.6016548}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.9999999}
+    - name: shin.R
+      parentName: 
+      position: {x: -0.00000000768341, y: 0.16538815, z: 0.000000008149072}
+      rotation: {x: -0.06175691, y: -0.09624213, z: 0.302316, w: -0.94632375}
+      scale: {x: 1.0000005, y: 1.0000002, z: 1.0000002}
+    - name: foot.R
+      parentName: 
+      position: {x: -0.000000003856257, y: 0.14229693, z: -0.000000006984919}
+      rotation: {x: -0.32815725, y: 0.6430104, z: -0.44063288, w: -0.53356636}
+      scale: {x: 0.9999996, y: 0.99999964, z: 0.99999917}
+    - name: toe.R
+      parentName: 
+      position: {x: -0.0000000031432135, y: 0.08225802, z: -0.0000000030267981}
+      rotation: {x: 0.15766217, y: -0.9244045, z: 0.33912662, w: 0.074915305}
+      scale: {x: 0.99999994, y: 1.0000017, z: 1}
+    - name: toe.R_end
+      parentName: 
+      position: {x: -0, y: 0.052759208, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 0
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

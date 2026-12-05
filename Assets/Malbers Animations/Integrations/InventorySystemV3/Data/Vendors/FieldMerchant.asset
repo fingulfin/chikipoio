@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 911db887ccc908a4f9daa4935d8f5579, type: 3}
+  m_Name: FieldMerchant
+  m_EditorClassIdentifier: 
+  vendorId: malbers.v3.vendor.field-merchant
+  displayName: Field Merchant
+  stock:
+  - item: {fileID: 11400000, guid: 4c25a2d6c23132548aa7b1347949c826, type: 2}
+    initialStock: 12
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 25
+    - currency: {fileID: 11400000, guid: d3f9e7bd288bec546b92a98f0556021a, type: 2}
+      amount: 250
+    - currency: {fileID: 11400000, guid: 21db3ab6eb8415b4c9e101b62d8c69bb, type: 2}
+      amount: 1000
+  - item: {fileID: 11400000, guid: fdbabb50ef818fc4abafd302ed8af908, type: 2}
+    initialStock: 2
+    requirementMode: 1
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 150
+    - currency: {fileID: 11400000, guid: a4d7cccd74c0b0f48b98a719dd41d160, type: 2}
+      amount: 2
+  - item: {fileID: 11400000, guid: 4398fcb969d3e4244bf6a2d6bf5ea00e, type: 2}
+    initialStock: 1
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 420
+    - currency: {fileID: 11400000, guid: d3f9e7bd288bec546b92a98f0556021a, type: 2}
+      amount: 4200
+  - item: {fileID: 11400000, guid: 19f1f2630b1dcaf42af71a6665751c1e, type: 2}
+    initialStock: 1
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: a4d7cccd74c0b0f48b98a719dd41d160, type: 2}
+      amount: 3

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 69a270458e6e3c940b0458dcaa3fb110
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/StatusEffects/Vulnerable.asset
+  uploadId: 1017690

@@ -1,0 +1,27 @@
+{
+  "name": "MalbersAnimations.InventoryV3.Editor",
+  "rootNamespace": "MalbersAnimations.InventorySystem.V3.Editor",
+  "references": [
+    "MalbersAnimations.InventoryV3",
+    "MalbersAnimations.InventoryV3.Malbers",
+    "MalbersAnimations",
+    "Unity.TextMeshPro",
+    "MalbersAnimations.ControlPrompts",
+    "Unity.InputSystem",
+    "MalbersAnimations.Controls",
+    "MalbersAnimations.Controls.UI",
+    "MalbersAnimations.Controls.Malbers",
+    "MalbersAnimations.Controls.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

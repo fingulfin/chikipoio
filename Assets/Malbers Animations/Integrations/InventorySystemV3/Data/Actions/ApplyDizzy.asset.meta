@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a0fc048ec581fe84bb883777e4f4a52e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Actions/ApplyDizzy.asset
+  uploadId: 1017690

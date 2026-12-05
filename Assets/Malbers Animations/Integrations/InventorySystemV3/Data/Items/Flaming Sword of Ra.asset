@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f67cbf6759be86943b938c570b671534, type: 3}
+  m_Name: Flaming Sword of Ra
+  m_EditorClassIdentifier: 
+  itemId: ee52f0e504e54920852262aa793b2797
+  displayName: Flaming Sword of Ra
+  subtitle: FIELD-READY EQUIPMENT
+  description: 'The Flaming Sword of the God: Ra'
+  tooltipNote: 
+  icon: {fileID: 21300000, guid: c7ad80d4c6cacee49b63316acd15d318, type: 3}
+  category: 2
+  rarity: 4
+  stackable: 0
+  stackLimit: 1
+  weight: 4
+  usable: 0
+  consumeOnUse: 1
+  canUseOnHotbar: 1
+  droppable: 1
+  discardable: 1
+  sellable: 1
+  junk: 0
+  buyPriceGold: 2000
+  sellPriceGold: 1400
+  sellCurrency: {fileID: 0}
+  maxDurability: 100
+  equipmentSlot: 5
+  equipmentSlotDefinition: {fileID: 11400000, guid: 791297f5ab8e2d349b0fd042aba27fc0, type: 2}
+  twoHanded: 0
+  useDescription: 
+  worldPrefab: {fileID: 6514154969910350061, guid: 3c059aaca243975439ce315e4d65ef65, type: 3}
+  equipmentPrefab: {fileID: 1000012785853844, guid: cd655bcb33b07a94c9e01c2e9b6b5573, type: 3}
+  recipeToLearn: {fileID: 0}
+  useActions: []
+  equipActions: []
+  unequipActions: []
+  dropActions: []
+  removeActions: []
+  acquireActions: []
+  sellActions: []
+  buyActions: []
+  craftActions: []
+  breakActions: []
+  socketCount: 2
+  runeSlotCount: 3
+  canEnhance: 1
+  maxEnhancementLevel: 10
+  canEnchant: 1
+  startingEnchantment: {fileID: 11400000, guid: d05954d9e8236044c9e79707a21722b1, type: 2}
+  salvageable: 1
+  salvageYields: []
+  baseStats:
+    stats: []
+    combat:
+    - modifier: 0
+      value: 50
+  onHitEffects: []
+  grantsWhileEquipped:
+  - effect: {fileID: 11400000, guid: dc409ef0018b80f4c88583a8249df8ca, type: 2}
+    chance: 1
+    durationOverride: 0
+    stacks: 1
+  statusResistances: []
+  ammoType: {fileID: 0}
+  recoverChance: 0.5
+  brokenResult: {fileID: 0}
+  firesAmmo: {fileID: 0}
+  durabilityPerShot: 0

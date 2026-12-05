@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0561e99ce3b35304aa4a9c1e8172d21a
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Equipment/UnskinnedScoutPauldron.prefab
+  uploadId: 1017690

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ceb5b68eff870244593f49b34abdaa3d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Equipment/right-shoulder.asset
+  uploadId: 1017690

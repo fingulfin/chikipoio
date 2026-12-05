@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f67cbf6759be86943b938c570b671534, type: 3}
+  m_Name: IronSkinElixir
+  m_EditorClassIdentifier: 
+  itemId: malbers.v3.demo.iron-skin-elixir
+  displayName: Iron Skin Elixir
+  subtitle: 
+  description: 'Tastes of rust: for 15 seconds your skin soaks up 30 physical damage.
+    Fire, ice and poison still hurt.'
+  tooltipNote: 
+  icon: {fileID: 21300000, guid: a4754f91e7e5f8b48872419f606c0364, type: 3}
+  category: 1
+  rarity: 1
+  stackable: 1
+  stackLimit: 10
+  weight: 0.2
+  usable: 1
+  consumeOnUse: 1
+  canUseOnHotbar: 1
+  droppable: 1
+  discardable: 1
+  sellable: 1
+  junk: 0
+  buyPriceGold: 40
+  sellPriceGold: 12
+  sellCurrency: {fileID: 0}
+  maxDurability: 0
+  equipmentSlot: 0
+  equipmentSlotDefinition: {fileID: 0}
+  twoHanded: 0
+  useDescription: Drink or eat it.
+  worldPrefab: {fileID: 0}
+  equipmentPrefab: {fileID: 0}
+  recipeToLearn: {fileID: 0}
+  useActions:
+  - {fileID: 11400000, guid: 6dcbf24767732fd479699c2ec16d52a8, type: 2}
+  equipActions: []
+  unequipActions: []
+  dropActions: []
+  removeActions: []
+  acquireActions: []
+  sellActions: []
+  buyActions: []
+  craftActions: []
+  breakActions: []
+  socketCount: 0
+  runeSlotCount: 0
+  canEnhance: 0
+  maxEnhancementLevel: 10
+  canEnchant: 0
+  startingEnchantment: {fileID: 0}
+  salvageable: 1
+  salvageYields: []
+  baseStats:
+    stats: []
+    combat: []
+  onHitEffects: []
+  grantsWhileEquipped: []
+  statusResistances: []
+  triggers: []
+  bonusDamage: []
+  chainTargets: 0
+  chainRadius: 5
+  ammoType: {fileID: 0}
+  recoverChance: 0.5
+  brokenResult: {fileID: 0}
+  firesAmmo: {fileID: 0}
+  durabilityPerShot: 0

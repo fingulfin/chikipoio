@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: acae205beb5b5d543b7c2c14acd4c5d5
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/UI/ControlPrompts/Sprites/License.txt
+  uploadId: 1017690

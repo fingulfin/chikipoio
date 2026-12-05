@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: a816b02b25d7416eaaae4952c0ca90e1
+timeCreated: 1729325207
+AssetOrigin:
+  serializedVersion: 1
+  productId: 266586
+  packageName: Analytical Volumetric Lighting [URP] - Performant Raytraced Volumetric Lights
+  packageVersion: 1.2
+  assetPath: Assets/AkiDevCat/AnalyticalVolumetricLighting/Scripts/Rendering/Data/LightModel.cs
+  uploadId: 708343

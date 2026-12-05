@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d414ea6336599ac4c9cb3f50869874e2
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/RotAura.prefab
+  uploadId: 1017690

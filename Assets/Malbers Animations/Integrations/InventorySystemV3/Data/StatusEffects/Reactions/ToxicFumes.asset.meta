@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2fe329c1ab5002f4b914881086bc6717
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/StatusEffects/Reactions/ToxicFumes.asset
+  uploadId: 1017690

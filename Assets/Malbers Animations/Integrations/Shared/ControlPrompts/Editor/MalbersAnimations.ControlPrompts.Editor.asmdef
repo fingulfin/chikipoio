@@ -1,0 +1,19 @@
+{
+    "name": "MalbersAnimations.ControlPrompts.Editor",
+    "rootNamespace": "MalbersAnimations.ControlPrompts.EditorTools",
+    "references": [
+        "MalbersAnimations.ControlPrompts",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

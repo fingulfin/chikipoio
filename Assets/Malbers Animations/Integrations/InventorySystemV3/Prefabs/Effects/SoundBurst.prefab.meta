@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8e0e448cf5e4c91459cac2bbf9bdf0ce
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/SoundBurst.prefab
+  uploadId: 1017690

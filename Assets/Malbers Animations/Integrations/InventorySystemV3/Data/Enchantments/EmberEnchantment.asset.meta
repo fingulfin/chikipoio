@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d05954d9e8236044c9e79707a21722b1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/EmberEnchantment.asset
+  uploadId: 1017690

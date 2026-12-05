@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ab85ccca1ddbbe148997ec012f020578
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Resources/InventoryV3ChainArc.mat
+  uploadId: 1017690

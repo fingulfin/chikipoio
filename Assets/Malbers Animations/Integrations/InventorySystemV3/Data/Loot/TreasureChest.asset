@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d64acb934a1578459fdcd1ee9cbc8d8, type: 3}
+  m_Name: TreasureChest
+  m_EditorClassIdentifier: 
+  tableId: malbers.v3.loot.treasure-chest
+  strategy: 1
+  entries:
+  - kind: 1
+    item: {fileID: 0}
+    currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+    table: {fileID: 0}
+    weight: 1
+    chance: 1
+    minimumQuantity: 40
+    maximumQuantity: 90
+    alwaysDrops: 1
+    upgrades:
+      enhancementChance: 0
+      minimumLevel: 1
+      maximumLevel: 3
+      gemChance: 0
+      gems: []
+      enchantmentChance: 0
+      enchantments: []
+  - kind: 1
+    item: {fileID: 0}
+    currency: {fileID: 11400000, guid: d3f9e7bd288bec546b92a98f0556021a, type: 2}
+    table: {fileID: 0}
+    weight: 1
+    chance: 0.5
+    minimumQuantity: 5
+    maximumQuantity: 15
+    alwaysDrops: 0
+    upgrades:
+      enhancementChance: 0
+      minimumLevel: 1
+      maximumLevel: 3
+      gemChance: 0
+      gems: []
+      enchantmentChance: 0
+      enchantments: []
+  - kind: 0
+    item: {fileID: 11400000, guid: 4c25a2d6c23132548aa7b1347949c826, type: 2}
+    currency: {fileID: 0}
+    table: {fileID: 0}
+    weight: 1
+    chance: 0.6
+    minimumQuantity: 1
+    maximumQuantity: 2
+    alwaysDrops: 0
+    upgrades:
+      enhancementChance: 0
+      minimumLevel: 1
+      maximumLevel: 3
+      gemChance: 0
+      gems: []
+      enchantmentChance: 0
+      enchantments: []
+  - kind: 0
+    item: {fileID: 11400000, guid: 59e9411daeb38ff4fad197f87e1599c2, type: 2}
+    currency: {fileID: 0}
+    table: {fileID: 0}
+    weight: 1
+    chance: 0.35
+    minimumQuantity: 1
+    maximumQuantity: 1
+    alwaysDrops: 0
+    upgrades:
+      enhancementChance: 0
+      minimumLevel: 1
+      maximumLevel: 3
+      gemChance: 0
+      gems: []
+      enchantmentChance: 0
+      enchantments: []
+  - kind: 0
+    item: {fileID: 11400000, guid: 2f613dcf0a16b4f4a84003f901055f18, type: 2}
+    currency: {fileID: 0}
+    table: {fileID: 0}
+    weight: 1
+    chance: 0.25
+    minimumQuantity: 1
+    maximumQuantity: 1
+    alwaysDrops: 0
+    upgrades:
+      enhancementChance: 0
+      minimumLevel: 1
+      maximumLevel: 3
+      gemChance: 0
+      gems: []
+      enchantmentChance: 0
+      enchantments: []
+  - kind: 0
+    item: {fileID: 11400000, guid: fdbabb50ef818fc4abafd302ed8af908, type: 2}
+    currency: {fileID: 0}
+    table: {fileID: 0}
+    weight: 1
+    chance: 0.2
+    minimumQuantity: 1
+    maximumQuantity: 1
+    alwaysDrops: 0
+    upgrades:
+      enhancementChance: 0.6
+      minimumLevel: 1
+      maximumLevel: 3
+      gemChance: 0.4
+      gems: []
+      enchantmentChance: 0.25
+      enchantments: []
+  - kind: 0
+    item: {fileID: 11400000, guid: b230ce1a0567d4740a95660e0cb8cc19, type: 2}
+    currency: {fileID: 0}
+    table: {fileID: 0}
+    weight: 1
+    chance: 0.05
+    minimumQuantity: 1
+    maximumQuantity: 1
+    alwaysDrops: 0
+    upgrades:
+      enhancementChance: 0
+      minimumLevel: 1
+      maximumLevel: 3
+      gemChance: 0
+      gems: []
+      enchantmentChance: 0
+      enchantments: []
+  minimumRolls: 0
+  maximumRolls: 0
+  allowDuplicates: 1

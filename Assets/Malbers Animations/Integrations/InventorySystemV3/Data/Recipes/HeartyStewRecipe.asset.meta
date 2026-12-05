@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 22597d8f171a6fb4ab9e1d288141087e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Recipes/HeartyStewRecipe.asset
+  uploadId: 1017690

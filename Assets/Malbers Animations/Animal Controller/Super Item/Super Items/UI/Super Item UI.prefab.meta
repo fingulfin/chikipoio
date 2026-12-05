@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 1dc267f8f4397ac478ee650aeca66e0a
+labels:
+- Super
+- Ui
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 79902
+  packageName: Horse Animset Pro (Riding System)
+  packageVersion: 4.5.3c
+  assetPath: Assets/Malbers Animations/Animal Controller/Super Item/Super Items/UI/Super Item UI.prefab
+  uploadId: 1045408

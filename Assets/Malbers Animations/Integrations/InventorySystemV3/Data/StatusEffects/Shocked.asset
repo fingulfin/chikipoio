@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Shocked
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.shocked
+  displayName: Shocked
+  icon: {fileID: 21300000, guid: fef609a7b2592074383f670fe587f973, type: 3}
+  color: {r: 1, g: 0.9, b: 0.4, a: 1}
+  description: 'Crackling with electricity: takes electric damage every second. Stacks.'
+  category: 0
+  duration: 3
+  reapply: 1
+  maxStacks: 3
+  modifiers:
+  - kind: 1
+    value: 2
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+  damageType: Electric
+  tags:
+  - Shock
+  activeEffect: {fileID: 281922224456969623, guid: 1c4feb89d8014824caa7d4d9b722d608, type: 3}
+  appliedEffect: {fileID: 1130710481497352630, guid: ea3572aa8cbf9b74a979abffc34d4d99, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 0

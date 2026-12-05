@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f67cbf6759be86943b938c570b671534, type: 3}
+  m_Name: HunterBow
+  m_EditorClassIdentifier: 
+  itemId: malbers.v3.demo.hunter-bow
+  displayName: Hunter Bow
+  subtitle: FIELD-READY EQUIPMENT
+  description: A rare hunting bow recovered from a bandit cache.
+  icon: {fileID: 21300000, guid: 202b698bd280aae4fbb6876326445a6f, type: 3}
+  category: 2
+  rarity: 2
+  stackable: 0
+  stackLimit: 1
+  weight: 2.8
+  usable: 0
+  consumeOnUse: 1
+  canUseOnHotbar: 1
+  droppable: 1
+  discardable: 1
+  sellable: 1
+  junk: 0
+  buyPriceGold: 260
+  sellPriceGold: 110
+  sellCurrency: {fileID: 0}
+  maxDurability: 100
+  equipmentSlot: 5
+  equipmentSlotDefinition: {fileID: 11400000, guid: 791297f5ab8e2d349b0fd042aba27fc0, type: 2}
+  twoHanded: 0
+  useDescription: 
+  worldPrefab: {fileID: 0}
+  equipmentPrefab: {fileID: 0}
+  recipeToLearn: {fileID: 0}
+  useActions: []
+  equipActions: []
+  unequipActions: []
+  dropActions: []
+  removeActions: []
+  acquireActions: []
+  sellActions: []
+  buyActions: []
+  craftActions: []
+  breakActions: []
+  socketCount: 1
+  runeSlotCount: 2
+  canEnhance: 1
+  maxEnhancementLevel: 10
+  canEnchant: 1
+  startingEnchantment: {fileID: 0}
+  salvageable: 1
+  salvageYields: []
+  baseStats:
+    stats: []
+    combat:
+    - modifier: 0
+      value: 10
+  onHitEffects: []
+  grantsWhileEquipped: []
+  statusResistances: []
+  ammoType: {fileID: 0}
+  recoverChance: 0.5
+  brokenResult: {fileID: 0}
+  firesAmmo: {fileID: 11400000, guid: 2e806f76fa182314ea6647ff32e0032d, type: 2}
+  durabilityPerShot: 0

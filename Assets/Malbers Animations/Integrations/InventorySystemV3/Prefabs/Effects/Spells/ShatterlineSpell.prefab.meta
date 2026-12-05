@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ce88ed258aff77b4fbac1df97f2394d3
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/Spells/ShatterlineSpell.prefab
+  uploadId: 1017690

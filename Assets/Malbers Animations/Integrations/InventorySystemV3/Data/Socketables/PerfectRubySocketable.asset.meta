@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0620016cd7436ee4a94a5b6eb99edd49
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Socketables/PerfectRubySocketable.asset
+  uploadId: 1017690

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a734c0e157d2e3e4e81d24b6ca5cf1df
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Items/LeatherBoots.asset
+  uploadId: 1017690

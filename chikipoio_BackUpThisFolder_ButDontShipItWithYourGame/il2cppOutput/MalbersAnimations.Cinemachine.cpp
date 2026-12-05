@@ -1,0 +1,6100 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+template <typename T1>
+struct VirtualActionInvoker1
+{
+	typedef void (*Action)(void*,T1,const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj,p1,invokeData.method);
+	}
+};
+
+struct Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A;
+struct Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505;
+struct HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971;
+struct HashSet_1_tBCF0302A9E9E74ECC464F4B0C6A09F22E5114AFD;
+struct HashSet_1_t2E820DA94CC6D5A61CA29EBD9BE297C43D691C87;
+struct IEqualityComparer_1_tCB875868AAD8DBA0124C589F8A93700B84FB8E46;
+struct List_1_tEC4E402E4301A86D3528BEAB0BEDDD0A61B6201F;
+struct List_1_t54F8F0254128D79AB4A29A2A6D57397F1B3E4CF5;
+struct List_1_t71D216770F8F42F90C56C084BD1D59C5CAB2CD5A;
+struct UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039;
+struct UnityAction_1_t980FBD10D55F595EE81A8BC767D6819F54D8A642;
+struct UnityAction_1_tC5C168260FDBBEDACD1D1996850C58AA3E9C2259;
+struct UnityEvent_1_tEEB36A367DCB5867E93AAF6BECAF3558CA71BECB;
+struct UnityEvent_1_t437D8C8BC28A4F791B9FB28E2DE88AF297C36F24;
+struct UnityEvent_1_tC6196DDE24D9A39BC1ED29012593D39A209721E9;
+struct UnityEvent_1_t2A2840A12C919146C6D21E86D7DAA8E3DAB74030;
+struct SlotU5BU5D_t722F0EB39BE8FF8A5993BFF43FA142DF296EF3C1;
+struct AnimationCurveU5BU5D_t2C4A38D7EFA8095F32316A4D9CE4CBB6840FB7EC;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct CinemachineComponentBaseU5BU5D_t135F41295E4276CED2B8F5C1E4CDCB1AD2C2418F;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354;
+struct Animator_t8A52E42AE54F76681838FE9E632683EF3952E883;
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA;
+struct BlendManager_t8DC8886AE8BBCB7DC56C05ABD379EB873156090E;
+struct BoolEvent_tA4FDED92B23E9DA2036AC4385B94A79CBE04C679;
+struct BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761;
+struct BoolVar_t8CA253F33D5C2C7BA023D69C4B5C325CDAE72864;
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct CinemachineBlenderSettings_t5334995CABC988594735DDE59B3128B3C55A38A1;
+struct CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7;
+struct CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856;
+struct CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506;
+struct CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB;
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B;
+struct Delegate_t;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1;
+struct FloatVar_t1713C9BB7D7FA58467E7BA708E235C43738E8A89;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct ICinemachineCamera_tE392A46719BD6FE277346304F28AC7530762A554;
+struct ICinemachineTargetGroup_t8BA867600CE04061631D4B90F777AB809BF4F586;
+struct IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA;
+struct InvokableCallList_t309E1C8C7CE885A0D2F98C84CEA77A8935688382;
+struct LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93;
+struct MemberGetter_t70A63997A82B18897BC7DACE2055E921C899B7D4;
+struct MethodInfo_t;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct PersistentCallGroup_tB826EDF15DC80F71BCBCD8E410FD959A04C33F25;
+struct SerializationInfo_t3C47F63E24BEB9FCE2DC6309E027F238DC5C5E37;
+struct String_t;
+struct StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF;
+struct StringVar_tCE2A410A44AB63F53801258FC988329556B53AFC;
+struct ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952;
+struct ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1;
+struct TransformVar_t4759379165DECB166DD4250744145CABF91987DA;
+struct Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C;
+struct Vector2Var_t50FFD2D6503BF084010B8206AD6046CCF6ED8D31;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct WaitForFixedUpdate_t86F5BC0B6A668AEF2903DE9ADB52062E457BD1B7;
+struct AxisInputDelegate_t4CA74F79FE43622325C6C0DBC684EA65C4F00F38;
+struct BlendEvent_t08E38E59CF5346F8554D0B18A5E29491DA262EB8;
+struct BrainEvent_tEC47C4D3EC3C490CD5BA60A1A08251E0DC613559;
+struct CameraEvent_tCD48E0D7CC15C522E0BC561D296E15F550465AAE;
+struct GetBlendOverrideDelegate_t332DB0519B036210FD4810AFDC7D59303769F975;
+struct GetCustomBlenderDelegate_t772E5C78168E409615154779ED07F70BC9A123E9;
+struct ActivationEvent_t1325D56B25500813FD7E4D8F13DD467B12F8DA07;
+struct U3CU3Ec__DisplayClass107_0_t9099C52CAC1D761BD8256A90DA5D20AD7E090BAF;
+
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BoolEvent_tA4FDED92B23E9DA2036AC4385B94A79CBE04C679_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass107_0_t9099C52CAC1D761BD8256A90DA5D20AD7E090BAF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral294F098A1D5E681EDEE8F43BFA8F45CFBA5798A7;
+IL2CPP_EXTERN_C String_t* _stringLiteralE166C9564FBDE461738077E3B1B506525EB6ACCC;
+IL2CPP_EXTERN_C String_t* _stringLiteralE5D3B7C97B14C9F289E58E257D5EEA169D370266;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponentInChildren_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_mDB9FC26B94B8EE9CF1F88BFEC75DF06CC2E3A000_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponentInParent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m8227A2F38BB57AE0669709774CDC4380CD7FC788_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_m25F7CCAB76928BB28FA868697634FEB5137F4DAA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_TryGetComponent_TisICinemachineCamera_tE392A46719BD6FE277346304F28AC7530762A554_m26E8C4CC3B5E576CE5C6B577322FE05D3B756D23_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_TryGetComponent_TisThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_m076A4EE6283E216548C53288A97522E956E22E27_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_MoveNext_mA6BAC080FB2BDFD0D7C81FD2A9714AC4E2BB5956_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* HashSet_1_Add_m8C37425619C0F5512D1B7350257C2E776494AF66_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* HashSet_1_Remove_m64E52F48F7C294FF6429D1607C57D199ED67A9AC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* HashSet_1__ctor_m74B3C26981DA7E3F3486D4E5E1893DF3D6CDDC71_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* MalbersAnimationsExtensions_FindComponent_TisCinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506_m0D2AEDF9B466CFCD9750FCA152B5BF3DC58500F5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Object_FindAnyObjectByType_TisCinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7_mD1B4A0023C935CA8D2B1EA3C18D0FF206D81793B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ThirdPersonFollowTarget_SetMouseFromDevice_m3E451AB93F7EB6424D7B101CFD65D22CA4A47B1C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ThirdPersonFollowTarget_UpdateCameraEvent_m3A02C3B17FC3B34B00628400D4A02957536650C7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec__DisplayClass107_0_U3CTargetTeleportU3Eb__0_m08F527228314FD1C5EDA7D81969A40ADBDFCAE54_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEvent_1_AddListener_m762CEE4FE4BA2B6A8F49E81A2B719AA071728901_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEvent_1_Invoke_m4810FCA7EC353CAA7770E91777A04496C5663653_RuntimeMethod_var;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com;
+
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CModuleU3E_t7A13E01A28F034DE7C5093BE315CA42F2DDB0040 
+{
+};
+struct HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	SlotU5BU5D_t722F0EB39BE8FF8A5993BFF43FA142DF296EF3C1* ____slots;
+	int32_t ____count;
+	int32_t ____lastIndex;
+	int32_t ____freeList;
+	RuntimeObject* ____comparer;
+	int32_t ____version;
+	SerializationInfo_t3C47F63E24BEB9FCE2DC6309E027F238DC5C5E37* ____siInfo;
+};
+struct CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D  : public RuntimeObject
+{
+};
+struct ReferenceVar_t543C99BA5835A7ED72B49655548C938F966D1364  : public RuntimeObject
+{
+	bool ___UseConstant;
+	bool ___UseMember;
+	MemberGetter_t70A63997A82B18897BC7DACE2055E921C899B7D4* ___Member;
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct UnityEventBase_t4968A4C72559F35C0923E4BD9C042C3A842E1DB8  : public RuntimeObject
+{
+	InvokableCallList_t309E1C8C7CE885A0D2F98C84CEA77A8935688382* ___m_Calls;
+	PersistentCallGroup_tB826EDF15DC80F71BCBCD8E410FD959A04C33F25* ___m_PersistentCalls;
+	bool ___m_CallsDirty;
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct Enumerator_t718F56774CD4FBFB84E22A2D452CFDECD6D24F53 
+{
+	HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* ____set;
+	int32_t ____index;
+	int32_t ____version;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* ____current;
+};
+struct Enumerator_t21DE302BED6606A0927F65B97AD5C1633699E17B 
+{
+	HashSet_1_tBCF0302A9E9E74ECC464F4B0C6A09F22E5114AFD* ____set;
+	int32_t ____index;
+	int32_t ____version;
+	Il2CppSharedGenericObject* ____current;
+};
+typedef Il2CppFullySharedGenericStruct Enumerator_t0D36BD6D63D775CDEAF8501F5A252535FFFF52CB;
+struct UnityEvent_1_tEEB36A367DCB5867E93AAF6BECAF3558CA71BECB  : public UnityEventBase_t4968A4C72559F35C0923E4BD9C042C3A842E1DB8
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___m_InvokeArray;
+};
+struct UnityEvent_1_t437D8C8BC28A4F791B9FB28E2DE88AF297C36F24  : public UnityEventBase_t4968A4C72559F35C0923E4BD9C042C3A842E1DB8
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___m_InvokeArray;
+};
+struct BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761  : public ReferenceVar_t543C99BA5835A7ED72B49655548C938F966D1364
+{
+	bool ___ConstantValue;
+	BoolVar_t8CA253F33D5C2C7BA023D69C4B5C325CDAE72864* ___Variable;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct CameraTarget_t77197970C21650E72C935C46086E4FDF09555CCA 
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___TrackingTarget;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___LookAtTarget;
+	bool ___CustomLookAtTarget;
+};
+struct CameraTarget_t77197970C21650E72C935C46086E4FDF09555CCA_marshaled_pinvoke
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___TrackingTarget;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___LookAtTarget;
+	int32_t ___CustomLookAtTarget;
+};
+struct CameraTarget_t77197970C21650E72C935C46086E4FDF09555CCA_marshaled_com
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___TrackingTarget;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___LookAtTarget;
+	int32_t ___CustomLookAtTarget;
+};
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
+{
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+};
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	double ___m_value;
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1  : public ReferenceVar_t543C99BA5835A7ED72B49655548C938F966D1364
+{
+	float ___ConstantValue;
+	FloatVar_t1713C9BB7D7FA58467E7BA708E235C43738E8A89* ___Variable;
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB 
+{
+	int32_t ___m_Mask;
+};
+struct PrioritySettings_t03C72E7C4507CD44FDA27D335BA78D774EA1E978 
+{
+	bool ___Enabled;
+	int32_t ___m_Value;
+};
+struct PrioritySettings_t03C72E7C4507CD44FDA27D335BA78D774EA1E978_marshaled_pinvoke
+{
+	int32_t ___Enabled;
+	int32_t ___m_Value;
+};
+struct PrioritySettings_t03C72E7C4507CD44FDA27D335BA78D774EA1E978_marshaled_com
+{
+	int32_t ___Enabled;
+	int32_t ___m_Value;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF  : public ReferenceVar_t543C99BA5835A7ED72B49655548C938F966D1364
+{
+	String_t* ___ConstantValue;
+	StringVar_tCE2A410A44AB63F53801258FC988329556B53AFC* ___Variable;
+};
+struct TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1  : public ReferenceVar_t543C99BA5835A7ED72B49655548C938F966D1364
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___ConstantValue;
+	TransformVar_t4759379165DECB166DD4250744145CABF91987DA* ___Variable;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354  : public RuntimeObject
+{
+	intptr_t ___m_Ptr;
+	bool ___m_RequiresNativeCleanup;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_pinvoke
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct AnimatorUpdateMode_tF0AAAB87FD4021F13C1D918768F2DADA08D99D57 
+{
+	int32_t ___value__;
+};
+struct BoolEvent_tA4FDED92B23E9DA2036AC4385B94A79CBE04C679  : public UnityEvent_1_tEEB36A367DCB5867E93AAF6BECAF3558CA71BECB
+{
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct OutputChannels_t60E7B070451B29F083E12AE97CDF7D8149CFA9F8 
+{
+	int32_t ___value__;
+};
+struct UpdateType_t9E61B60E2E203CFFB694D598C6750B51549A8D65 
+{
+	int32_t ___value__;
+};
+struct Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C  : public ReferenceVar_t543C99BA5835A7ED72B49655548C938F966D1364
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___ConstantValue;
+	Vector2Var_t50FFD2D6503BF084010B8206AD6046CCF6ED8D31* ___Variable;
+};
+struct GateFitMode_tF23898CD8CAC571648EC68C62D28FF17852C830C 
+{
+	int32_t ___value__;
+};
+struct BlendHints_t82ACC69E2A28305C84C87C1E0B6710E6996B7182 
+{
+	int32_t ___value__;
+};
+struct Styles_t08CED59423EE31F2E7474722990DADE4E77051A2 
+{
+	int32_t ___value__;
+};
+struct BrainUpdateMethods_t7F78D25A2C732D48758792B3BA2FD53E08B43C28 
+{
+	int32_t ___value__;
+};
+struct UpdateMethods_tAEC220F2ACE670B16B8479B29B424EB88BE97403 
+{
+	int32_t ___value__;
+};
+struct BlendHints_t50F747741B3115071C4C2BDFF624FCD85F065E65 
+{
+	int32_t ___value__;
+};
+struct BrainEvent_tEC47C4D3EC3C490CD5BA60A1A08251E0DC613559  : public UnityEvent_1_t437D8C8BC28A4F791B9FB28E2DE88AF297C36F24
+{
+};
+struct ObstacleSettings_tC2635D783BE01BBB7FA0A5519ACDF4058A73054D 
+{
+	bool ___Enabled;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___CollisionFilter;
+	String_t* ___IgnoreTag;
+	float ___CameraRadius;
+	float ___DampingIntoCollision;
+	float ___DampingFromCollision;
+};
+struct ObstacleSettings_tC2635D783BE01BBB7FA0A5519ACDF4058A73054D_marshaled_pinvoke
+{
+	int32_t ___Enabled;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___CollisionFilter;
+	char* ___IgnoreTag;
+	float ___CameraRadius;
+	float ___DampingIntoCollision;
+	float ___DampingFromCollision;
+};
+struct ObstacleSettings_tC2635D783BE01BBB7FA0A5519ACDF4058A73054D_marshaled_com
+{
+	int32_t ___Enabled;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___CollisionFilter;
+	Il2CppChar* ___IgnoreTag;
+	float ___CameraRadius;
+	float ___DampingIntoCollision;
+	float ___DampingFromCollision;
+};
+struct StandbyUpdateMode_tBDA2ED3E70445A356C7948D960E3FFBA22AC54E5 
+{
+	int32_t ___value__;
+};
+struct OverrideModes_tBD4D911DA57DD6996F524671029AD9063D6A8BBF 
+{
+	int32_t ___value__;
+};
+struct U3CU3Ec__DisplayClass107_0_t9099C52CAC1D761BD8256A90DA5D20AD7E090BAF  : public RuntimeObject
+{
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* ___U3CU3E4__this;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___OldDamp;
+};
+struct CinemachineBlendDefinition_t1C5AEE19D13B0042EEEEA79E1B4178E77A4BBB01 
+{
+	int32_t ___Style;
+	float ___Time;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___CustomCurve;
+};
+struct CinemachineBlendDefinition_t1C5AEE19D13B0042EEEEA79E1B4178E77A4BBB01_marshaled_pinvoke
+{
+	int32_t ___Style;
+	float ___Time;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_pinvoke ___CustomCurve;
+};
+struct CinemachineBlendDefinition_t1C5AEE19D13B0042EEEEA79E1B4178E77A4BBB01_marshaled_com
+{
+	int32_t ___Style;
+	float ___Time;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com* ___CustomCurve;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_pinvoke : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+};
+struct LensModeOverrideSettings_t8E97DA23735856F1042E6CBA8DAEC032EC542CF9 
+{
+	bool ___Enabled;
+	int32_t ___DefaultMode;
+};
+struct LensModeOverrideSettings_t8E97DA23735856F1042E6CBA8DAEC032EC542CF9_marshaled_pinvoke
+{
+	int32_t ___Enabled;
+	int32_t ___DefaultMode;
+};
+struct LensModeOverrideSettings_t8E97DA23735856F1042E6CBA8DAEC032EC542CF9_marshaled_com
+{
+	int32_t ___Enabled;
+	int32_t ___DefaultMode;
+};
+struct PhysicalSettings_t050644064B339149533293BB888E413345585BC6 
+{
+	int32_t ___GateFit;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___SensorSize;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___LensShift;
+	float ___FocusDistance;
+	int32_t ___Iso;
+	float ___ShutterSpeed;
+	float ___Aperture;
+	int32_t ___BladeCount;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___Curvature;
+	float ___BarrelClipping;
+	float ___Anamorphism;
+};
+struct Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD 
+{
+	Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___Custom;
+	float ___Weight;
+};
+struct Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD_marshaled_pinvoke
+{
+	Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke ___Custom;
+	float ___Weight;
+};
+struct Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD_marshaled_com
+{
+	Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com* ___Custom;
+	float ___Weight;
+};
+struct Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A  : public MulticastDelegate_t
+{
+};
+struct UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039  : public MulticastDelegate_t
+{
+};
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07  : public MulticastDelegate_t
+{
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct LensSettings_t39A4EF0ADC8E135F8C7FC0C2FBA7D7F768146BA5 
+{
+	float ___FieldOfView;
+	float ___OrthographicSize;
+	float ___NearClipPlane;
+	float ___FarClipPlane;
+	float ___Dutch;
+	int32_t ___ModeOverride;
+	PhysicalSettings_t050644064B339149533293BB888E413345585BC6 ___PhysicalProperties;
+	bool ___m_OrthoFromCamera;
+	bool ___m_PhysicalFromCamera;
+	float ___m_AspectFromCamera;
+};
+struct LensSettings_t39A4EF0ADC8E135F8C7FC0C2FBA7D7F768146BA5_marshaled_pinvoke
+{
+	float ___FieldOfView;
+	float ___OrthographicSize;
+	float ___NearClipPlane;
+	float ___FarClipPlane;
+	float ___Dutch;
+	int32_t ___ModeOverride;
+	PhysicalSettings_t050644064B339149533293BB888E413345585BC6 ___PhysicalProperties;
+	int32_t ___m_OrthoFromCamera;
+	int32_t ___m_PhysicalFromCamera;
+	float ___m_AspectFromCamera;
+};
+struct LensSettings_t39A4EF0ADC8E135F8C7FC0C2FBA7D7F768146BA5_marshaled_com
+{
+	float ___FieldOfView;
+	float ___OrthographicSize;
+	float ___NearClipPlane;
+	float ___FarClipPlane;
+	float ___Dutch;
+	int32_t ___ModeOverride;
+	PhysicalSettings_t050644064B339149533293BB888E413345585BC6 ___PhysicalProperties;
+	int32_t ___m_OrthoFromCamera;
+	int32_t ___m_PhysicalFromCamera;
+	float ___m_AspectFromCamera;
+};
+struct ScriptableVar_tD45680B8889DF7CA36214E9FA1972D35CB6BF5DF  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	bool ___debug;
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct CustomBlendableItems_tA53D81990BE368EAA350D0D735209BADE403EF5B 
+{
+	Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD ___m_Item0;
+	Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD ___m_Item1;
+	Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD ___m_Item2;
+	Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD ___m_Item3;
+	List_1_t71D216770F8F42F90C56C084BD1D59C5CAB2CD5A* ___m_Overflow;
+	int32_t ___NumItems;
+};
+struct CustomBlendableItems_tA53D81990BE368EAA350D0D735209BADE403EF5B_marshaled_pinvoke
+{
+	Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD_marshaled_pinvoke ___m_Item0;
+	Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD_marshaled_pinvoke ___m_Item1;
+	Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD_marshaled_pinvoke ___m_Item2;
+	Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD_marshaled_pinvoke ___m_Item3;
+	List_1_t71D216770F8F42F90C56C084BD1D59C5CAB2CD5A* ___m_Overflow;
+	int32_t ___NumItems;
+};
+struct CustomBlendableItems_tA53D81990BE368EAA350D0D735209BADE403EF5B_marshaled_com
+{
+	Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD_marshaled_com ___m_Item0;
+	Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD_marshaled_com ___m_Item1;
+	Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD_marshaled_com ___m_Item2;
+	Item_t1F213755A47E6D4A60EE00FA97923233E51D7FAD_marshaled_com ___m_Item3;
+	List_1_t71D216770F8F42F90C56C084BD1D59C5CAB2CD5A* ___m_Overflow;
+	int32_t ___NumItems;
+};
+struct Animator_t8A52E42AE54F76681838FE9E632683EF3952E883  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct CameraState_t9A14C5BA0706252B55477A313797EB46C1227031 
+{
+	LensSettings_t39A4EF0ADC8E135F8C7FC0C2FBA7D7F768146BA5 ___Lens;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___ReferenceUp;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___ReferenceLookAt;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___RawPosition;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___RawOrientation;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___RotationDampingBypass;
+	float ___ShotQuality;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___PositionCorrection;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___OrientationCorrection;
+	int32_t ___BlendHint;
+	CustomBlendableItems_tA53D81990BE368EAA350D0D735209BADE403EF5B ___CustomBlendables;
+};
+struct CameraState_t9A14C5BA0706252B55477A313797EB46C1227031_marshaled_pinvoke
+{
+	LensSettings_t39A4EF0ADC8E135F8C7FC0C2FBA7D7F768146BA5_marshaled_pinvoke ___Lens;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___ReferenceUp;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___ReferenceLookAt;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___RawPosition;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___RawOrientation;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___RotationDampingBypass;
+	float ___ShotQuality;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___PositionCorrection;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___OrientationCorrection;
+	int32_t ___BlendHint;
+	CustomBlendableItems_tA53D81990BE368EAA350D0D735209BADE403EF5B_marshaled_pinvoke ___CustomBlendables;
+};
+struct CameraState_t9A14C5BA0706252B55477A313797EB46C1227031_marshaled_com
+{
+	LensSettings_t39A4EF0ADC8E135F8C7FC0C2FBA7D7F768146BA5_marshaled_com ___Lens;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___ReferenceUp;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___ReferenceLookAt;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___RawPosition;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___RawOrientation;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___RotationDampingBypass;
+	float ___ShotQuality;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___PositionCorrection;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___OrientationCorrection;
+	int32_t ___BlendHint;
+	CustomBlendableItems_tA53D81990BE368EAA350D0D735209BADE403EF5B_marshaled_com ___CustomBlendables;
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct StringVar_tCE2A410A44AB63F53801258FC988329556B53AFC  : public ScriptableVar_tD45680B8889DF7CA36214E9FA1972D35CB6BF5DF
+{
+	String_t* ___value;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___OnValueChanged;
+};
+struct CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	bool ___ShowDebugText;
+	bool ___ShowCameraFrustum;
+	bool ___IgnoreTimeScale;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___WorldUpOverride;
+	int32_t ___ChannelMask;
+	int32_t ___UpdateMethod;
+	int32_t ___BlendUpdateMethod;
+	LensModeOverrideSettings_t8E97DA23735856F1042E6CBA8DAEC032EC542CF9 ___LensModeOverride;
+	CinemachineBlendDefinition_t1C5AEE19D13B0042EEEEA79E1B4178E77A4BBB01 ___DefaultBlend;
+	CinemachineBlenderSettings_t5334995CABC988594735DDE59B3128B3C55A38A1* ___CustomBlends;
+	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___m_OutputCamera;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_TargetOverride;
+	int32_t ___m_LastFrameUpdated;
+	Coroutine_t85EA685566A254C23F3FD77AB5BDFFFF8799596B* ___m_PhysicsCoroutine;
+	WaitForFixedUpdate_t86F5BC0B6A668AEF2903DE9ADB52062E457BD1B7* ___m_WaitForFixedUpdate;
+	BlendManager_t8DC8886AE8BBCB7DC56C05ABD379EB873156090E* ___m_BlendManager;
+	CameraState_t9A14C5BA0706252B55477A313797EB46C1227031 ___m_CameraState;
+};
+struct CinemachineComponentBase_tA178F0707A3E3D08E6BC44C04228F1F20F0D3E29  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB* ___m_VcamOwner;
+};
+struct CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	PrioritySettings_t03C72E7C4507CD44FDA27D335BA78D774EA1E978 ___Priority;
+	int32_t ___OutputChannel;
+	int32_t ___ActivationId;
+	int32_t ___m_QueuePriority;
+	float ___FollowTargetAttachment;
+	float ___LookAtTargetAttachment;
+	int32_t ___StandbyUpdate;
+	String_t* ___m_CachedName;
+	bool ___m_WasStarted;
+	bool ___m_ChildStatusUpdated;
+	CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB* ___m_ParentVcam;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_CachedFollowTarget;
+	CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB* ___m_CachedFollowTargetVcam;
+	RuntimeObject* ___m_CachedFollowTargetGroup;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_CachedLookAtTarget;
+	CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB* ___m_CachedLookAtTargetVcam;
+	RuntimeObject* ___m_CachedLookAtTargetGroup;
+	int32_t ___m_StreamingVersion;
+	int32_t ___m_LegacyPriority;
+	List_1_t54F8F0254128D79AB4A29A2A6D57397F1B3E4CF5* ___U3CExtensionsU3Ek__BackingField;
+	bool ___U3CPreviousStateIsValidU3Ek__BackingField;
+	bool ___U3CFollowTargetChangedU3Ek__BackingField;
+	bool ___U3CLookAtTargetChangedU3Ek__BackingField;
+};
+struct LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* ___Follow;
+	TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* ___Target;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___AimPoint;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___AimPointBias;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___AimPointHeight;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___RotationSmoothTime;
+	BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* ___HoldLastTarget;
+	BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* ___OnlyYaw;
+	bool ___DetachOnAwake;
+	CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* ___Brain;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___lastTarget;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___heldTargetPosition;
+	bool ___hasHeldTarget;
+};
+struct ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* ___Brain;
+	BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* ___AllowCameraRotation;
+	BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* ___unscaledTime;
+	int32_t ___priority;
+	float ___cameraSide;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___CameraDistance;
+	TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* ___Target;
+	Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* ___look;
+	BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* ___useUpVector;
+	TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* ___upVector;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___XMultiplier;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___YMultiplier;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___TopClamp;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___BottomClamp;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___LerpRotation;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___lerpPosition;
+	BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* ___invertX;
+	BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* ___invertY;
+	BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* ___RotationOnLate;
+	BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* ___matchTargetAnimator;
+	StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF* ___CurrentDevice;
+	BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* ___UsingMouse;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___GamepadMult;
+	BoolEvent_tA4FDED92B23E9DA2036AC4385B94A79CBE04C679* ___OnActiveCamera;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___U3CCamPivotU3Ek__BackingField;
+	bool ___U3CLastThirdPersonCameraU3Ek__BackingField;
+	RuntimeObject* ___U3CActiveCM_NOT3rdPersonU3Ek__BackingField;
+	RuntimeObject* ___U3CBrainActiveCameraU3Ek__BackingField;
+	RuntimeObject* ___ThisCamera;
+	bool ___U3CActiveU3Ek__BackingField;
+	CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* ___CM3PFollow;
+	float ____cinemachineTargetYaw;
+	float ____cinemachineTargetPitch;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___animatorTarget;
+	Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___targetAnimator;
+	bool ___showUPVector;
+};
+struct ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	int32_t ___updateMode;
+	BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* ___unscaledTime;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___ZoomMin;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___ZoomMax;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___ZoomStep;
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___ZoomLerp;
+	float ___U3CTargetZoomU3Ek__BackingField;
+	CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* ___TPF;
+};
+struct CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856  : public CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB
+{
+	CameraTarget_t77197970C21650E72C935C46086E4FDF09555CCA ___Target;
+	LensSettings_t39A4EF0ADC8E135F8C7FC0C2FBA7D7F768146BA5 ___Lens;
+	int32_t ___BlendHint;
+	CameraState_t9A14C5BA0706252B55477A313797EB46C1227031 ___m_State;
+	CinemachineComponentBaseU5BU5D_t135F41295E4276CED2B8F5C1E4CDCB1AD2C2418F* ___m_Pipeline;
+};
+struct CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506  : public CinemachineComponentBase_tA178F0707A3E3D08E6BC44C04228F1F20F0D3E29
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___Damping;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___ShoulderOffset;
+	float ___VerticalArmLength;
+	float ___CameraSide;
+	float ___CameraDistance;
+	ObstacleSettings_tC2635D783BE01BBB7FA0A5519ACDF4058A73054D ___AvoidObstacles;
+	Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___U3CCurrentObstacleU3Ek__BackingField;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_PreviousFollowTargetPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_DampingCorrection;
+	float ___m_CamPosCollisionCorrection;
+};
+struct CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D_StaticFields
+{
+	float ___CurrentUnscaledTimeTimeOverride;
+	bool ___UnitTestMode;
+	AxisInputDelegate_t4CA74F79FE43622325C6C0DBC684EA65C4F00F38* ___s_DefaultGetInputAxis;
+	AxisInputDelegate_t4CA74F79FE43622325C6C0DBC684EA65C4F00F38* ___GetInputAxis;
+	float ___UniformDeltaTimeOverride;
+	float ___CurrentTimeOverride;
+	int32_t ___U3CCurrentUpdateFrameU3Ek__BackingField;
+	GetBlendOverrideDelegate_t332DB0519B036210FD4810AFDC7D59303769F975* ___GetBlendOverride;
+	GetCustomBlenderDelegate_t772E5C78168E409615154779ED07F70BC9A123E9* ___GetCustomBlender;
+	BrainEvent_tEC47C4D3EC3C490CD5BA60A1A08251E0DC613559* ___CameraUpdatedEvent;
+	ActivationEvent_t1325D56B25500813FD7E4D8F13DD467B12F8DA07* ___CameraActivatedEvent;
+	CameraEvent_tCD48E0D7CC15C522E0BC561D296E15F550465AAE* ___CameraDeactivatedEvent;
+	BlendEvent_t08E38E59CF5346F8554D0B18A5E29491DA262EB8* ___BlendCreatedEvent;
+	CameraEvent_tCD48E0D7CC15C522E0BC561D296E15F550465AAE* ___BlendFinishedEvent;
+	RuntimeObject* ___s_SoloCamera;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___identityQuaternion;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___zeroVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___oneVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___upVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___downVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___leftVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___rightVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___positiveInfinityVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___negativeInfinityVector;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7_StaticFields
+{
+	List_1_tEC4E402E4301A86D3528BEAB0BEDDD0A61B6201F* ___s_ActiveBrains;
+};
+struct ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_StaticFields
+{
+	HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* ___U3CTPFCamerasU3Ek__BackingField;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Object_FindAnyObjectByType_TisIl2CppSharedGenericObject_m5A9F0A9B2072C8A5989356217B8EFD02E7063F90_gshared (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* MalbersAnimationsExtensions_FindComponent_TisIl2CppSharedGenericObject_m163B99CEBF4E33ECE979FB6A87C692EA782B8ACB_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_c, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HashSet_1__ctor_m0823862A6DDE661D7383395095FB6E793F8C2162_gshared (HashSet_1_tBCF0302A9E9E74ECC464F4B0C6A09F22E5114AFD* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HashSet_1_Add_m7BC8346BAB1CD540AAB8BF8A6471F9803B8E26B1_gshared (HashSet_1_tBCF0302A9E9E74ECC464F4B0C6A09F22E5114AFD* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Component_TryGetComponent_TisIl2CppSharedGenericObject_m28AC4EF899475CB4F9377453368991A021B312A8_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, Il2CppSharedGenericObject** ___0_component, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityAction_1__ctor_mEFEA54F750A1FFB6264069F934F996B052C6FD49_gshared (UnityAction_1_t980FBD10D55F595EE81A8BC767D6819F54D8A642* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEvent_1_AddListener_m669A92B582632D0225377543130A3340FE6BAF69_gshared (UnityEvent_1_tC6196DDE24D9A39BC1ED29012593D39A209721E9* __this, UnityAction_1_t980FBD10D55F595EE81A8BC767D6819F54D8A642* ___0_call, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_mDF5EF31AC1ADD4373D136754E84CC2A4BA4E065C_gshared (Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEvent_1_RemoveListener_m3E97180D9D50BF43BC80B709B867B052DF0BDEDD_fshared (UnityEvent_1_t2A2840A12C919146C6D21E86D7DAA8E3DAB74030* __this, UnityAction_1_tC5C168260FDBBEDACD1D1996850C58AA3E9C2259* ___0_call, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HashSet_1_Remove_mDC3A8AE64AF65E6FBCBCE40C0B99182BAC550386_gshared (HashSet_1_tBCF0302A9E9E74ECC464F4B0C6A09F22E5114AFD* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t21DE302BED6606A0927F65B97AD5C1633699E17B HashSet_1_GetEnumerator_m424EB03E25DE615E5944D7BCC698FFE80BEFF568_gshared (HashSet_1_tBCF0302A9E9E74ECC464F4B0C6A09F22E5114AFD* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator_Dispose_m915D35B9BB2A77C5396F4FE1A1C53F1C93B8E337_fshared (Enumerator_t0D36BD6D63D775CDEAF8501F5A252535FFFF52CB* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumerator_get_Current_m06AE6B158E72B471CF5FC6BCF63AA55CE70CC9A4_gshared_inline (Enumerator_t21DE302BED6606A0927F65B97AD5C1633699E17B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_m33C5B6897405249EFA048F6A8D00FF1E0568B3A9_gshared (Enumerator_t21DE302BED6606A0927F65B97AD5C1633699E17B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Component_GetComponent_TisIl2CppSharedGenericObject_mB7566A31421DEE164644EC1F96FB5EE487B96CC2_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Component_GetComponentInParent_TisIl2CppSharedGenericObject_m2548D31CCA4E66FC72CB7700AF8185042174B3BB_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Component_GetComponentInChildren_TisIl2CppSharedGenericObject_mB20EB08C5165B2F17789441548186D16B057681B_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEvent_1_Invoke_m4810FCA7EC353CAA7770E91777A04496C5663653 (UnityEvent_1_tEEB36A367DCB5867E93AAF6BECAF3558CA71BECB* __this, bool ___0_arg0, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Transform_get_parent_m65354E28A4C94EC00EBCF03532F7B0718380791E (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_parent, bool ___1_worldPositionStays, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LockOnCameraPivot_Snap_m3D50DC49BC9E20EE90C5B4C7AAD4E92A4A58B2D0 (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LockOnCameraPivot_get_UsingFixedUpdate_mA0FC959FEF987EC5CFCC8F2B66B6EE54FD8CA979 (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_fixedDeltaTime_m43136893D00AF5D5FE80AD05609558F6E2381381 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LockOnCameraPivot_Tick_mCFC50DCB2E45F744D884A2AB54914C712D6389CF (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, float ___0_deltaTime, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CinemachineBrain_get_ActiveBrainCount_m6806FFBB7509410B5EA9DB3DF9C47075FDD03565 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* CinemachineBrain_GetActiveBrain_mFBB9D0EB63B9AD7E28A0FC54872CD3921C52A406 (int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformReference_set_Value_mB8583A80F2DF7A30313928773C25C1F74B67B0B1 (TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF (TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 LockOnCameraPivot_DesiredRotation_mC1962F734BEA341FE222B0756EFAC1566DB673CC (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_follow, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_SetPositionAndRotation_m418859BF59086EEAA084FFD6F258A43FAB408F5A (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_rotation, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LockOnCameraPivot_PlaceAimPoint_m153988C160B2B0A5CBF084D047C24B08DFEE670B (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_follow, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BoolReference_get_Value_mDC6AFC1C5AF3D257E372398EE6D618DC785429DA (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float FloatReference_get_Value_m1367A5137560244B9EEF36CA738B903BB1BFB4B2 (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_forward, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_upwards, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TransformReference__ctor_m0A7CFA8C4427D71C9FE3CBC4FE84ABB14E40D56E (TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454 (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoolReference__ctor_m9EE629A2DCD450400D53CADBF3126597EBFE9E8E (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11 (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* ___0_reference, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FloatReference_set_Value_mC4AA3B1E34016D7B6A711A2125BF44F98712BB05 (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* TransformReference_op_Implicit_mD9BFD686E3152080AE37C8E8457AA5E794635793 (TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* ___0_reference, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BoolReference_op_Implicit_m19C23253060E69B5977BBFCB35DDD98E6CBEF6CE (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* ___0_reference, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoolReference_set_Value_m30E0A56A0E718A679DDF6B687BF456C7234E64A8 (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* __this, bool ___0_value, const RuntimeMethod* method) ;
+inline CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* Object_FindAnyObjectByType_TisCinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7_mD1B4A0023C935CA8D2B1EA3C18D0FF206D81793B (const RuntimeMethod* method)
+{
+	return ((  CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* (*) (const RuntimeMethod*))Object_FindAnyObjectByType_TisIl2CppSharedGenericObject_m5A9F0A9B2072C8A5989356217B8EFD02E7063F90_gshared)(method);
+}
+inline CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* MalbersAnimationsExtensions_FindComponent_TisCinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506_m0D2AEDF9B466CFCD9750FCA152B5BF3DC58500F5 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* ___0_c, const RuntimeMethod* method)
+{
+	return ((  CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))MalbersAnimationsExtensions_FindComponent_TisIl2CppSharedGenericObject_m163B99CEBF4E33ECE979FB6A87C692EA782B8ACB_gshared)(___0_c, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float ThirdPersonFollowTarget_get_CameraSide_m6BC770D8F8EF3FFF939C42B4C154BFE80EE57E62_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Inequality_m8C940F3CFC42866709D7CA931B3D77B4BE94BCB6 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* ThirdPersonFollowTarget_get_TPFCameras_m7D2379B69C75FD5273E1C0F64EC69823140CC629_inline (const RuntimeMethod* method) ;
+inline void HashSet_1__ctor_m74B3C26981DA7E3F3486D4E5E1893DF3D6CDDC71 (HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* __this, const RuntimeMethod* method)
+{
+	((  void (*) (HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971*, const RuntimeMethod*))HashSet_1__ctor_m0823862A6DDE661D7383395095FB6E793F8C2162_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_TPFCameras_m17C201E931063BE684DA25C4575D3ACBE65F5EC7_inline (HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* ___0_value, const RuntimeMethod* method) ;
+inline bool HashSet_1_Add_m8C37425619C0F5512D1B7350257C2E776494AF66 (HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* __this, ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* ___0_item, const RuntimeMethod* method)
+{
+	return ((  bool (*) (HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971*, ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952*, const RuntimeMethod*))HashSet_1_Add_m7BC8346BAB1CD540AAB8BF8A6471F9803B8E26B1_gshared)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_CreateCameraPivot_m4F99C63282366BFBF60DDDDFD1234FE60F53D292 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+inline bool Component_TryGetComponent_TisICinemachineCamera_tE392A46719BD6FE277346304F28AC7530762A554_m26E8C4CC3B5E576CE5C6B577322FE05D3B756D23 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, RuntimeObject** ___0_component, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, RuntimeObject**, const RuntimeMethod*))Component_TryGetComponent_TisIl2CppSharedGenericObject_m28AC4EF899475CB4F9377453368991A021B312A8_gshared)(__this, ___0_component, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ThirdPersonFollowTarget_get_UseUpVector_mF945A863C5C37410918B9B572CDE4D2B5DDFA78E (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ThirdPersonFollowTarget_get_UpVector_m6E22744F9DD4A8B944D23D4E04D1144B85C02CF3 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+inline void UnityAction_1__ctor_m71DCDEBA7ADA293303014FD85E3D89B815BC1878 (UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039*, RuntimeObject*, intptr_t, const RuntimeMethod*))UnityAction_1__ctor_mEFEA54F750A1FFB6264069F934F996B052C6FD49_gshared)(__this, ___0_object, ___1_method, method);
+}
+inline void UnityEvent_1_AddListener_m762CEE4FE4BA2B6A8F49E81A2B719AA071728901 (UnityEvent_1_t437D8C8BC28A4F791B9FB28E2DE88AF297C36F24* __this, UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039* ___0_call, const RuntimeMethod* method)
+{
+	((  void (*) (UnityEvent_1_t437D8C8BC28A4F791B9FB28E2DE88AF297C36F24*, UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039*, const RuntimeMethod*))UnityEvent_1_AddListener_m669A92B582632D0225377543130A3340FE6BAF69_gshared)(__this, ___0_call, method);
+}
+inline void Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_mDF5EF31AC1ADD4373D136754E84CC2A4BA4E065C_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00 (Delegate_t* ___0_a, Delegate_t* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_TargetTeleport_mBAEB0AF83D4139524DB5E35EA781526589C549F6 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_BehindTarget, const RuntimeMethod* method) ;
+inline void UnityEvent_1_RemoveListener_m95F7737981BB18F0CEA941725A60D3E65CD06EEB (UnityEvent_1_t437D8C8BC28A4F791B9FB28E2DE88AF297C36F24* __this, UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039* ___0_call, const RuntimeMethod* method)
+{
+	((  void (*) (UnityEvent_1_t437D8C8BC28A4F791B9FB28E2DE88AF297C36F24*, UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039*, const RuntimeMethod*))UnityEvent_1_RemoveListener_m3E97180D9D50BF43BC80B709B867B052DF0BDEDD_fshared)(__this, ___0_call, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour_StopAllCoroutines_m872033451D42013A99867D09337490017E9ED318 (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+inline bool HashSet_1_Remove_m64E52F48F7C294FF6429D1607C57D199ED67A9AC (HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* __this, ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* ___0_item, const RuntimeMethod* method)
+{
+	return ((  bool (*) (HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971*, ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952*, const RuntimeMethod*))HashSet_1_Remove_mDC3A8AE64AF65E6FBCBCE40C0B99182BAC550386_gshared)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3 (Delegate_t* ___0_source, Delegate_t* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_Contains_m6D77B121FADA7CA5F397C0FABB65DA62DF03B6C3 (String_t* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+inline Enumerator_t718F56774CD4FBFB84E22A2D452CFDECD6D24F53 HashSet_1_GetEnumerator_m605609C1637DB80B01C84358EC481357B238E241 (HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t718F56774CD4FBFB84E22A2D452CFDECD6D24F53 (*) (HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971*, const RuntimeMethod*))HashSet_1_GetEnumerator_m424EB03E25DE615E5944D7BCC698FFE80BEFF568_gshared)(__this, method);
+}
+inline void Enumerator_Dispose_m5DC848A9AF9E42371520514C85CE8E2939C415F6 (Enumerator_t718F56774CD4FBFB84E22A2D452CFDECD6D24F53* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t718F56774CD4FBFB84E22A2D452CFDECD6D24F53*, const RuntimeMethod*))Enumerator_Dispose_m915D35B9BB2A77C5396F4FE1A1C53F1C93B8E337_fshared)(__this, method);
+}
+inline ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* Enumerator_get_Current_mA6D4CC5B277BFCF1D2FFF703653D1C79614BD71D_inline (Enumerator_t718F56774CD4FBFB84E22A2D452CFDECD6D24F53* __this, const RuntimeMethod* method)
+{
+	return ((  ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* (*) (Enumerator_t718F56774CD4FBFB84E22A2D452CFDECD6D24F53*, const RuntimeMethod*))Enumerator_get_Current_m06AE6B158E72B471CF5FC6BCF63AA55CE70CC9A4_gshared_inline)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_CamPivot_mDBBCA4ED7B1B86598983EFADA9ED3B703C2D8F47_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) ;
+inline bool Enumerator_MoveNext_mA6BAC080FB2BDFD0D7C81FD2A9714AC4E2BB5956 (Enumerator_t718F56774CD4FBFB84E22A2D452CFDECD6D24F53* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_t718F56774CD4FBFB84E22A2D452CFDECD6D24F53*, const RuntimeMethod*))Enumerator_MoveNext_m33C5B6897405249EFA048F6A8D00FF1E0568B3A9_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MalbersAnimationsExtensions_ResetLocal_mDE360CD7D6CF98C248FE4308D160740B8498F907_inline (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_transform, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_parent_m9BD5E563B539DD5BEC342736B03F97B38A243234 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* CinemachineBrain_get_ActiveVirtualCamera_m0225A2B45278C98C997EFE7F2DC815EE4A097E39 (CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* ThirdPersonFollowTarget_get_BrainActiveCamera_m68E91CBED2AD9A592F5F632B464205ECDD3093C8_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_BrainActiveCamera_m8CA2741ACE9897193DD7E96B983955CEF8020391_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_ActiveCM_NOT3rdPerson_mBDCA9760977B7D1553227B84D37E920A55BAEB75_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) ;
+inline ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* Component_GetComponent_TisThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_m25F7CCAB76928BB28FA868697634FEB5137F4DAA (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisIl2CppSharedGenericObject_mB7566A31421DEE164644EC1F96FB5EE487B96CC2_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ThirdPersonFollowTarget_get_UnScaledTime_m7C5DA4DBFCFB6154EFDDC82E563EFD7AB54BE5A1 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_CameraPos_m3BA5BD35CD6D00EF442E8D5168B1C9BC793FFB70 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_deltaTime, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_CameraRotation_m4266B45BA72CEA27264CA5A38E1C9C28ECD25C5E (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_deltaTime, float ___1_lerp, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_fixedUnscaledDeltaTime_m191DDD32A1915CD386CD89449F09C1E14E95A5AB (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_MatchBrainToTargetAnimator_m1C83E53D2B55694668E59F2114DAE71B67400451 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ThirdPersonFollowTarget_get_Active_m85E7C84597BD701A06B7C4D040106D91FB9CE6BB_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+inline Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* Component_GetComponentInParent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m8227A2F38BB57AE0669709774CDC4380CD7FC788 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponentInParent_TisIl2CppSharedGenericObject_m2548D31CCA4E66FC72CB7700AF8185042174B3BB_gshared)(__this, method);
+}
+inline Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* Component_GetComponentInChildren_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_mDB9FC26B94B8EE9CF1F88BFEC75DF06CC2E3A000 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponentInChildren_TisIl2CppSharedGenericObject_mB20EB08C5165B2F17789441548186D16B057681B_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Animator_get_updateMode_m63C8A41D5D0F214FB5CF554B69CFBBEB6EE141DB (Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_Active_mFAC12A594A37856B54F519FD5AA575396FAD7B57_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEvent_1_Invoke_m4810FCA7EC353CAA7770E91777A04496C5663653 (UnityEvent_1_tEEB36A367DCB5867E93AAF6BECAF3558CA71BECB* __this, bool ___0_arg0, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ThirdPersonFollowTarget_get_LerpPosition_mFAD23E55969E6F0808CFD825481FE46BB65C8A29 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_CameraMove_m213B8A269A636DC59D8D8EC838BC4D0EEC854E21 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_lerp, float ___1_deltatime, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_LastThirdPersonCamera_m0BE7C6EF69BA3974CE2F0F5660CDCD6FC4EF2837_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_timeScale_m1F45A413D4EEA08B1E0988022512C137F6C1E616 (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector2Reference_set_Value_m1CDDBF3B4AC4BCBF03ECFE46AD664C3B7DF85021 (Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_SetCameraSide_m9E892FD7ECBBBDDDF2D92FA26FA785A136AD0DC8 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 TransformReference_get_position_m78B9E34BD7F16555E351302FCDAC70E967344DF0 (TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2Reference_get_Value_m4ED49A755F64475D570C51CEBFA30AB356030E0D (Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Vector2Reference_get_x_m263B356DFA9840711DB603059A3BC3E7CCE10E97 (Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ThirdPersonFollowTarget_get_InvertX_mF162897EBB688465952D7E62F6B64A28577D9EF3 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Vector2Reference_get_y_m72D0631C442B7D7C0553A2987AE89E8812BD8A62 (Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ThirdPersonFollowTarget_get_InvertY_m50FB4FD3A712AFEC9F08146E8A1337C67BBF7B5B (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ThirdPersonFollowTarget_ClampAngle_mE51AEE9D05F52F8FBB9B13923987A236A9BBB30F (float ___0_lfAngle, float ___1_lfMin, float ___2_lfMax, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_exists, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_up_mE47A9D9D96422224DD0539AA5524DA5440145BB2 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_FromToRotation_mCB3100F93637E72455388B901C36EF8A25DFDB9A_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_fromDirection, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_toDirection, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_op_Multiply_mCB375FCCC12A2EC8F9EB824A1BFB4453B58C2012_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_lhs, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Lerp_m259606226726C2F46E079A5A688B9E24FF7E9A0D_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_UpdateAllCamerasYawPitch_mDBDC54E792EDF84331C2AB0C164D0A9281A633D1 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* ThirdPersonFollowTarget_get_ActiveCM_NOT3rdPerson_mA5C71D55AD3B355794DF2B20DC35CB86FE423BFE_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CinemachineBrain_get_IsBlending_m16D72A89C93514280DEA838D441543D3EC000D47 (CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_SignedAngle_m76C77F9D7BAF5969FA5B7500ED2D5FF9F9FA4153_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_from, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_to, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_axis, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ThirdPersonFollowTarget_get_LastThirdPersonCamera_m9F92B388510D25EA9FC84E8D0E3A132A7A6C85E6_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector2Reference_set_x_m1C420842325A07FC85EADD28175500A98D7E0604 (Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector2Reference_set_y_m28C8F396ED4B5B218B1B14B25B64AB0D9D7DF13B (Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PrioritySettings_set_Value_m6C9D23382F5F5AE929899110938132552027B440 (PrioritySettings_t03C72E7C4507CD44FDA27D335BA78D774EA1E978* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_SetCameraSide_m4626032F43972DFCF04F37939BCFAF24BD0F7DC5 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* FloatReference_op_Implicit_mCF6A2BC02AE1BBFC4E48DDB341F99A6BE471B66F (float ___0_reference, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_CameraSide_m82AD32AACA2A9E2C7F19E95E846DFF2357599938_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass107_0__ctor_m28683A488FF0E125AB86CEDB16F2DB02D8859E96 (U3CU3Ec__DisplayClass107_0_t9099C52CAC1D761BD8256A90DA5D20AD7E090BAF* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MalbersAnimationsExtensions_Delay_Action_m79579E903CA3F03DD390F8C6F3A06CC20109402A (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* ___0_mono, int32_t ___1_frames, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___2_action, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_YawBehindTarget_mFA91D36680C53A40F1FB0C480CC11A9E62A9DB8F (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_DrawRay_m138E5FEDB690CF8433B7B7B3446B841DEAE76370 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_start, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_dir, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___2_color, float ___3_duration, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Vector2Reference__ctor_m28BB4BF2A0967F6BF848424E526EC87D718EB13D (Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoolReference__ctor_m96BF669B29266410224EA95DF8E2AAD327DDCC5E (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StringReference__ctor_m227C5AEC0B67C918091399ACFB3F9165BBA06CFF (StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoolEvent__ctor_mC7CE98BC141C063C275206937304CB0A3A9AFDB4 (BoolEvent_tA4FDED92B23E9DA2036AC4385B94A79CBE04C679* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+inline bool Component_TryGetComponent_TisThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_m076A4EE6283E216548C53288A97522E956E22E27 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952** ___0_component, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952**, const RuntimeMethod*))Component_TryGetComponent_TisIl2CppSharedGenericObject_m28AC4EF899475CB4F9377453368991A021B312A8_gshared)(__this, ___0_component, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_set_TargetZoom_mBFB92184A486A19664129945662B3C70F562BC43_inline (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Behaviour_get_enabled_mAAC9F15E9EBF552217A5AE2681589CC0BFA300C1 (Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float ThirdPersonFollowZoom_get_TargetZoom_mE5C15906892028D08AB2ADBFADA2D840ACD8911A_inline (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_ZoomOut_m1CF69B8E021077615E35CEAC111BC2766CADBB62 (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_ZoomIn_mF6525E277A923BE6C31CF6F3333A5D7283072C8D (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_SetZoom_m782AE694B86FF49D858E02665E9A7A55F00A9B47 (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, bool ___0_zoom, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ThirdPersonFollowZoom_get_UnScaledTime_m76E091C234FB1A20B4551DD2E09A613A9969FE9B (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_CalculateZoom_m87BCAD382FE3ED426CB6B9B95AC924C48DF7C026 (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, float ___0_deltaTime, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Internal_Slerp_mDD63B8384FB0F0AAD4B59635B1D66D6ECB49E763 (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Internal_LookRotation_m489E6A5E916949FFE91C0B11A60C6016D996C1E0 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_forward, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_upwards, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_SetLocalPositionAndRotation_m0FB0FCF462AB7CD21880042918BCC372A59E734D (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_localPosition, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_localRotation, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Internal_FromEulerRad_mD0C4C0EFE1D70EC0EA4A92B11F1A4D5B0A134E49 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_euler, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Internal_FromToRotation_m4A801EE9080CD4CBCB9319FF12EB7934E885932F (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_fromDirection, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_toDirection, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Internal_Lerp_mB9D9E19C29CA86767758B70DCFF9DB7C65821B39 (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Angle_m77FA4FE195D5A09AFA28304707DD4EA837874F34_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_from, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_to, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Sign_m42EE1F0BC041AF14F89DED7F762BE996E2C50D8A_inline (float ___0_f, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_m9B5EBE36643126708DB3F444C59C11FA30803DBB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_rhs, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 122921
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LockOnCameraPivot_Awake_m0BCFC876BB43B36FEC56C00E6606BD408E619ECC (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:55>
+		bool L_0 = __this->___DetachOnAwake;
+		if (!L_0)
+		{
+			goto IL_0060;
+		}
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_1);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
+		L_2 = Transform_get_parent_m65354E28A4C94EC00EBCF03532F7B0718380791E(L_1, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0060;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:57>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_4);
+		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_4, (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL, (bool)1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:58>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = __this->___AimPoint;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_6;
+		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_6)
+		{
+			goto IL_0060;
+		}
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7 = __this->___AimPoint;
+		NullCheck(L_7);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8;
+		L_8 = Transform_get_parent_m65354E28A4C94EC00EBCF03532F7B0718380791E(L_7, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
+		L_9 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_10;
+		L_10 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_8, L_9, NULL);
+		if (!L_10)
+		{
+			goto IL_0060;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:58>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = __this->___AimPoint;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
+		L_12 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_11);
+		Transform_SetParent_m9BDD7B7476714B2D7919B10BDC22CE75C0A0A195(L_11, L_12, (bool)1, NULL);
+	}
+
+IL_0060:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:60>
+		return;
+	}
+}
+// Method Definition Index: 122922
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LockOnCameraPivot_OnEnable_mE6368FA19A823C2EE84E8D80D25012BF02FB50F2 (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:63>
+		LockOnCameraPivot_Snap_m3D50DC49BC9E20EE90C5B4C7AAD4E92A4A58B2D0(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122923
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LockOnCameraPivot_FixedUpdate_m2D85FDA56D29902DA8A81F6ED28C5D5629D6AB8A (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:68>
+		bool L_0;
+		L_0 = LockOnCameraPivot_get_UsingFixedUpdate_mA0FC959FEF987EC5CFCC8F2B66B6EE54FD8CA979(__this, NULL);
+		if (!L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:68>
+		float L_1;
+		L_1 = Time_get_fixedDeltaTime_m43136893D00AF5D5FE80AD05609558F6E2381381(NULL);
+		LockOnCameraPivot_Tick_mCFC50DCB2E45F744D884A2AB54914C712D6389CF(__this, L_1, NULL);
+	}
+
+IL_0013:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:69>
+		return;
+	}
+}
+// Method Definition Index: 122924
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LockOnCameraPivot_LateUpdate_m2F97D6410728848471142DB6852C111837CF9BFE (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:74>
+		bool L_0;
+		L_0 = LockOnCameraPivot_get_UsingFixedUpdate_mA0FC959FEF987EC5CFCC8F2B66B6EE54FD8CA979(__this, NULL);
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:74>
+		float L_1;
+		L_1 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		LockOnCameraPivot_Tick_mCFC50DCB2E45F744D884A2AB54914C712D6389CF(__this, L_1, NULL);
+	}
+
+IL_0013:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:75>
+		return;
+	}
+}
+// Method Definition Index: 122925
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LockOnCameraPivot_get_UsingFixedUpdate_mA0FC959FEF987EC5CFCC8F2B66B6EE54FD8CA979 (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CHECKED_LOCAL(CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:82>
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_0 = __this->___Brain;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		CHECKED_LOCAL_INIT(CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7_StaticInit,(CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_2;
+		L_2 = CinemachineBrain_get_ActiveBrainCount_m6806FFBB7509410B5EA9DB3DF9C47075FDD03565(NULL);
+		if ((((int32_t)L_2) <= ((int32_t)0)))
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:82>
+		CHECKED_LOCAL_INIT(CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7_StaticInit,(CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_3;
+		L_3 = CinemachineBrain_GetActiveBrain_mFBB9D0EB63B9AD7E28A0FC54872CD3921C52A406(0, NULL);
+		__this->___Brain = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Brain), (void*)L_3);
+	}
+
+IL_0022:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:83>
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_4 = __this->___Brain;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_5;
+		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_5)
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_6 = __this->___Brain;
+		NullCheck(L_6);
+		int32_t L_7 = L_6->___UpdateMethod;
+		return (bool)((((int32_t)L_7) == ((int32_t)0))? 1 : 0);
+	}
+
+IL_003f:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 122926
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LockOnCameraPivot_SetFollow_m5213C85D3D8B638883CAC6E8F0D55D1419483CF6 (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:88>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_0 = __this->___Follow;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = ___0_value;
+		NullCheck(L_0);
+		TransformReference_set_Value_mB8583A80F2DF7A30313928773C25C1F74B67B0B1(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122927
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LockOnCameraPivot_SetTarget_mE7FE308E66F70F84E1351FE74916AE3401EBEFBF (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:91>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_0 = __this->___Target;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = ___0_value;
+		NullCheck(L_0);
+		TransformReference_set_Value_mB8583A80F2DF7A30313928773C25C1F74B67B0B1(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122928
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LockOnCameraPivot_Snap_m3D50DC49BC9E20EE90C5B4C7AAD4E92A4A58B2D0 (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_0 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:96>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_0 = __this->___Follow;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:97>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:97>
+		return;
+	}
+
+IL_0016:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:99>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_4 = __this->___Target;
+		NullCheck(L_4);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
+		L_5 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_4, NULL);
+		V_1 = L_5;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:100>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = V_1;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_7;
+		L_7 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_6, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		__this->___hasHeldTarget = L_7;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:101>
+		bool L_8 = __this->___hasHeldTarget;
+		if (!L_8)
+		{
+			goto IL_0043;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:101>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = V_1;
+		NullCheck(L_9);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
+		L_10 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_9, NULL);
+		__this->___heldTargetPosition = L_10;
+	}
+
+IL_0043:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:103>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
+		L_11 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = V_0;
+		NullCheck(L_12);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_12, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = V_0;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_15;
+		L_15 = LockOnCameraPivot_DesiredRotation_mC1962F734BEA341FE222B0756EFAC1566DB673CC(__this, L_14, NULL);
+		NullCheck(L_11);
+		Transform_SetPositionAndRotation_m418859BF59086EEAA084FFD6F258A43FAB408F5A(L_11, L_13, L_15, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:104>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16 = V_0;
+		LockOnCameraPivot_PlaceAimPoint_m153988C160B2B0A5CBF084D047C24B08DFEE670B(__this, L_16, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:105>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17 = V_1;
+		__this->___lastTarget = L_17;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___lastTarget), (void*)L_17);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:106>
+		return;
+	}
+}
+// Method Definition Index: 122929
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LockOnCameraPivot_Tick_mCFC50DCB2E45F744D884A2AB54914C712D6389CF (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, float ___0_deltaTime, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_0 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_1 = NULL;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	float V_3 = 0.0f;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 G_B12_0;
+	memset((&G_B12_0), 0, sizeof(G_B12_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:111>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_0 = __this->___Follow;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:112>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:112>
+		return;
+	}
+
+IL_0016:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:114>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_4 = __this->___Target;
+		NullCheck(L_4);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
+		L_5 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_4, NULL);
+		V_1 = L_5;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:116>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = V_1;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7 = __this->___lastTarget;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_8;
+		L_8 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_6, L_7, NULL);
+		if (!L_8)
+		{
+			goto IL_0045;
+		}
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = __this->___lastTarget;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_10;
+		L_10 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_9, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_10)
+		{
+			goto IL_0045;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:118>
+		LockOnCameraPivot_Snap_m3D50DC49BC9E20EE90C5B4C7AAD4E92A4A58B2D0(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:119>
+		return;
+	}
+
+IL_0045:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:122>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = V_1;
+		__this->___lastTarget = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___lastTarget), (void*)L_11);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:124>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = V_1;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_13;
+		L_13 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_12, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_13)
+		{
+			goto IL_006a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:126>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = V_1;
+		NullCheck(L_14);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
+		L_15 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_14, NULL);
+		__this->___heldTargetPosition = L_15;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:127>
+		__this->___hasHeldTarget = (bool)1;
+		goto IL_007e;
+	}
+
+IL_006a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:129>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_16 = __this->___HoldLastTarget;
+		NullCheck(L_16);
+		bool L_17;
+		L_17 = BoolReference_get_Value_mDC6AFC1C5AF3D257E372398EE6D618DC785429DA(L_16, NULL);
+		if (L_17)
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:131>
+		__this->___hasHeldTarget = (bool)0;
+	}
+
+IL_007e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:134>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18 = V_0;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_19;
+		L_19 = LockOnCameraPivot_DesiredRotation_mC1962F734BEA341FE222B0756EFAC1566DB673CC(__this, L_18, NULL);
+		V_2 = L_19;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:135>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_20 = __this->___RotationSmoothTime;
+		NullCheck(L_20);
+		float L_21;
+		L_21 = FloatReference_get_Value_m1367A5137560244B9EEF36CA738B903BB1BFB4B2(L_20, NULL);
+		V_3 = L_21;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:137>
+		float L_22 = V_3;
+		if ((((float)L_22) <= ((float)(0.0f))))
+		{
+			goto IL_00bc;
+		}
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23;
+		L_23 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_23);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_24;
+		L_24 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_23, NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_25 = V_2;
+		float L_26 = ___0_deltaTime;
+		float L_27 = V_3;
+		float L_28;
+		L_28 = expf(((float)(((-L_26))/L_27)));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_29;
+		L_29 = Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15_inline(L_24, L_25, ((float)il2cpp_codegen_subtract((1.0f), L_28)), NULL);
+		G_B12_0 = L_29;
+		goto IL_00bd;
+	}
+
+IL_00bc:
+	{
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_30 = V_2;
+		G_B12_0 = L_30;
+	}
+
+IL_00bd:
+	{
+		V_4 = G_B12_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:139>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_31;
+		L_31 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_32 = V_0;
+		NullCheck(L_32);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33;
+		L_33 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_32, NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_34 = V_4;
+		NullCheck(L_31);
+		Transform_SetPositionAndRotation_m418859BF59086EEAA084FFD6F258A43FAB408F5A(L_31, L_33, L_34, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:140>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_35 = V_0;
+		LockOnCameraPivot_PlaceAimPoint_m153988C160B2B0A5CBF084D047C24B08DFEE670B(__this, L_35, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:141>
+		return;
+	}
+}
+// Method Definition Index: 122930
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 LockOnCameraPivot_DesiredRotation_mC1962F734BEA341FE222B0756EFAC1566DB673CC (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_follow, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:146>
+		bool L_0 = __this->___hasHeldTarget;
+		if (L_0)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = ___0_follow;
+		NullCheck(L_1);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_1, NULL);
+		G_B3_0 = L_2;
+		goto IL_0021;
+	}
+
+IL_0010:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = __this->___heldTargetPosition;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = ___0_follow;
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_4, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_3, L_5, NULL);
+		G_B3_0 = L_6;
+	}
+
+IL_0021:
+	{
+		V_0 = G_B3_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:148>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_7 = __this->___OnlyYaw;
+		NullCheck(L_7);
+		bool L_8;
+		L_8 = BoolReference_get_Value_mDC6AFC1C5AF3D257E372398EE6D618DC785429DA(L_7, NULL);
+		if (!L_8)
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:148>
+		(&V_0)->___y = (0.0f);
+	}
+
+IL_003b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:150>
+		float L_9;
+		L_9 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_0), NULL);
+		if ((!(((float)L_9) < ((float)(9.99999975E-05f)))))
+		{
+			goto IL_0055;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:150>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
+		L_10 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_10);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_11;
+		L_11 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_10, NULL);
+		return L_11;
+	}
+
+IL_0055:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:152>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_0), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_14;
+		L_14 = Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_inline(L_12, L_13, NULL);
+		return L_14;
+	}
+}
+// Method Definition Index: 122931
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LockOnCameraPivot_PlaceAimPoint_m153988C160B2B0A5CBF084D047C24B08DFEE670B (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_follow, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B4_0 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B3_0 = NULL;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B5_0;
+	memset((&G_B5_0), 0, sizeof(G_B5_0));
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* G_B5_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:158>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___AimPoint;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:158>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:160>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = ___0_follow;
+		NullCheck(L_2);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_2, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_5 = __this->___AimPointHeight;
+		NullCheck(L_5);
+		float L_6;
+		L_6 = FloatReference_get_Value_m1367A5137560244B9EEF36CA738B903BB1BFB4B2(L_5, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_4, L_6, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_3, L_7, NULL);
+		V_0 = L_8;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:161>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = __this->___AimPoint;
+		bool L_10 = __this->___hasHeldTarget;
+		if (L_10)
+		{
+			G_B4_0 = L_9;
+			goto IL_0041;
+		}
+		G_B3_0 = L_9;
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = V_0;
+		G_B5_0 = L_11;
+		G_B5_1 = G_B3_0;
+		goto IL_0058;
+	}
+
+IL_0041:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = __this->___heldTargetPosition;
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_14 = __this->___AimPointBias;
+		NullCheck(L_14);
+		float L_15;
+		L_15 = FloatReference_get_Value_m1367A5137560244B9EEF36CA738B903BB1BFB4B2(L_14, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline(L_12, L_13, L_15, NULL);
+		G_B5_0 = L_16;
+		G_B5_1 = G_B4_0;
+	}
+
+IL_0058:
+	{
+		NullCheck(G_B5_1);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(G_B5_1, G_B5_0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:162>
+		return;
+	}
+}
+// Method Definition Index: 122932
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LockOnCameraPivot__ctor_m37B556F07E8FCA8A58166B64011BF5A9CD487C86 (LockOnCameraPivot_t334B2D1E4ED8F3F62203CF9BBFDEB2A0150BDC93* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:14>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_0 = (TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1*)il2cpp_codegen_object_new(TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1_il2cpp_TypeInfo_var);
+		TransformReference__ctor_m0A7CFA8C4427D71C9FE3CBC4FE84ABB14E40D56E(L_0, NULL);
+		__this->___Follow = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Follow), (void*)L_0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:17>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_1 = (TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1*)il2cpp_codegen_object_new(TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1_il2cpp_TypeInfo_var);
+		TransformReference__ctor_m0A7CFA8C4427D71C9FE3CBC4FE84ABB14E40D56E(L_1, NULL);
+		__this->___Target = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Target), (void*)L_1);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:23>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_2 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_2, (0.5f), NULL);
+		__this->___AimPointBias = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___AimPointBias), (void*)L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:26>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_3 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_3, (0.0f), NULL);
+		__this->___AimPointHeight = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___AimPointHeight), (void*)L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:29>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_4 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_4, (0.150000006f), NULL);
+		__this->___RotationSmoothTime = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___RotationSmoothTime), (void*)L_4);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:32>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_5 = (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761*)il2cpp_codegen_object_new(BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761_il2cpp_TypeInfo_var);
+		BoolReference__ctor_m9EE629A2DCD450400D53CADBF3126597EBFE9E8E(L_5, (bool)1, NULL);
+		__this->___HoldLastTarget = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___HoldLastTarget), (void*)L_5);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:35>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_6 = (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761*)il2cpp_codegen_object_new(BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761_il2cpp_TypeInfo_var);
+		BoolReference__ctor_m9EE629A2DCD450400D53CADBF3126597EBFE9E8E(L_6, (bool)1, NULL);
+		__this->___OnlyYaw = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___OnlyYaw), (void*)L_6);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/LockOnCameraPivot.cs:38>
+		__this->___DetachOnAwake = (bool)1;
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 122933
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* ThirdPersonFollowTarget_get_TPFCameras_m7D2379B69C75FD5273E1C0F64EC69823140CC629 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:17>
+		HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* L_0 = ((ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_StaticFields*)il2cpp_codegen_static_fields_for(ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_il2cpp_TypeInfo_var))->___U3CTPFCamerasU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 122934
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_TPFCameras_m17C201E931063BE684DA25C4575D3ACBE65F5EC7 (HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:17>
+		HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* L_0 = ___0_value;
+		((ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_StaticFields*)il2cpp_codegen_static_fields_for(ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_il2cpp_TypeInfo_var))->___U3CTPFCamerasU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_StaticFields*)il2cpp_codegen_static_fields_for(ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_il2cpp_TypeInfo_var))->___U3CTPFCamerasU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 122935
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ThirdPersonFollowTarget_get_InvertX_mF162897EBB688465952D7E62F6B64A28577D9EF3 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	int32_t G_B3_0 = 0;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:94>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___invertX;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = BoolReference_get_Value_mDC6AFC1C5AF3D257E372398EE6D618DC785429DA(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		G_B3_0 = 1;
+		goto IL_0011;
+	}
+
+IL_0010:
+	{
+		G_B3_0 = (-1);
+	}
+
+IL_0011:
+	{
+		float L_2 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(G_B3_0,NULL));
+		return L_2;
+	}
+}
+// Method Definition Index: 122936
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ThirdPersonFollowTarget_get_InvertY_m50FB4FD3A712AFEC9F08146E8A1337C67BBF7B5B (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	int32_t G_B3_0 = 0;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:95>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___invertY;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = BoolReference_get_Value_mDC6AFC1C5AF3D257E372398EE6D618DC785429DA(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		G_B3_0 = (-1);
+		goto IL_0011;
+	}
+
+IL_0010:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_0011:
+	{
+		float L_2 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(G_B3_0,NULL));
+		return L_2;
+	}
+}
+// Method Definition Index: 122937
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ThirdPersonFollowTarget_get_XSensibility_mDB7F0019962639CA84E4809D8D0D81C34C2B425A (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:97>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_0 = __this->___XMultiplier;
+		float L_1;
+		L_1 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 122938
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_XSensibility_mA228D5DE00C055972690754056E70F05CC7238AB (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:97>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_0 = __this->___XMultiplier;
+		float L_1 = ___0_value;
+		NullCheck(L_0);
+		FloatReference_set_Value_mC4AA3B1E34016D7B6A711A2125BF44F98712BB05(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122939
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ThirdPersonFollowTarget_get_YSensibility_m7A5996B7B4931822CF2F80CA3D20CCD786A71971 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:98>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_0 = __this->___YMultiplier;
+		float L_1;
+		L_1 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 122940
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_YSensibility_mBAED01EBFFACA7761471B5403B094B7D284C8E63 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:98>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_0 = __this->___YMultiplier;
+		float L_1 = ___0_value;
+		NullCheck(L_0);
+		FloatReference_set_Value_mC4AA3B1E34016D7B6A711A2125BF44F98712BB05(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122941
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ThirdPersonFollowTarget_get_LerpPosition_mFAD23E55969E6F0808CFD825481FE46BB65C8A29 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:99>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_0 = __this->___lerpPosition;
+		float L_1;
+		L_1 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 122942
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_LerpPosition_m527A41337E4B8C65D3214C41B09FF8057261B47B (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:99>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_0 = __this->___lerpPosition;
+		float L_1 = ___0_value;
+		NullCheck(L_0);
+		FloatReference_set_Value_mC4AA3B1E34016D7B6A711A2125BF44F98712BB05(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122943
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ThirdPersonFollowTarget_get_UpVector_m6E22744F9DD4A8B944D23D4E04D1144B85C02CF3 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:100>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_0 = __this->___upVector;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = TransformReference_op_Implicit_mD9BFD686E3152080AE37C8E8457AA5E794635793(L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 122944
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_UpVector_m1E22F41323636FD4BEDA003ADD1EBA8BF5271C2E (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:100>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_0 = __this->___upVector;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = ___0_value;
+		NullCheck(L_0);
+		TransformReference_set_Value_mB8583A80F2DF7A30313928773C25C1F74B67B0B1(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122945
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ThirdPersonFollowTarget_get_UnScaledTime_m7C5DA4DBFCFB6154EFDDC82E563EFD7AB54BE5A1 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:101>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___unscaledTime;
+		bool L_1;
+		L_1 = BoolReference_op_Implicit_m19C23253060E69B5977BBFCB35DDD98E6CBEF6CE(L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 122946
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_UnScaledTime_mE7ED3683459AEB923FF6E9A619448DD1E08AD4A8 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:101>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___unscaledTime;
+		bool L_1 = ___0_value;
+		NullCheck(L_0);
+		BoolReference_set_Value_m30E0A56A0E718A679DDF6B687BF456C7234E64A8(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122947
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:103>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___U3CCamPivotU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 122948
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_CamPivot_mDBBCA4ED7B1B86598983EFADA9ED3B703C2D8F47 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:103>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_value;
+		__this->___U3CCamPivotU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CCamPivotU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 122949
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ThirdPersonFollowTarget_get_CameraSide_m6BC770D8F8EF3FFF939C42B4C154BFE80EE57E62 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:105>
+		float L_0 = __this->___cameraSide;
+		return L_0;
+	}
+}
+// Method Definition Index: 122950
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_CameraSide_m82AD32AACA2A9E2C7F19E95E846DFF2357599938 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:105>
+		float L_0 = ___0_value;
+		__this->___cameraSide = L_0;
+		return;
+	}
+}
+// Method Definition Index: 122951
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ThirdPersonFollowTarget_get_LastThirdPersonCamera_m9F92B388510D25EA9FC84E8D0E3A132A7A6C85E6 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:108>
+		bool L_0 = __this->___U3CLastThirdPersonCameraU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 122952
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_LastThirdPersonCamera_m0BE7C6EF69BA3974CE2F0F5660CDCD6FC4EF2837 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:108>
+		bool L_0 = ___0_value;
+		__this->___U3CLastThirdPersonCameraU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 122953
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ThirdPersonFollowTarget_get_ActiveCM_NOT3rdPerson_mA5C71D55AD3B355794DF2B20DC35CB86FE423BFE (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:111>
+		RuntimeObject* L_0 = __this->___U3CActiveCM_NOT3rdPersonU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 122954
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_ActiveCM_NOT3rdPerson_mBDCA9760977B7D1553227B84D37E920A55BAEB75 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:111>
+		RuntimeObject* L_0 = ___0_value;
+		__this->___U3CActiveCM_NOT3rdPersonU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CActiveCM_NOT3rdPersonU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 122955
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ThirdPersonFollowTarget_get_BrainActiveCamera_m68E91CBED2AD9A592F5F632B464205ECDD3093C8 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:114>
+		RuntimeObject* L_0 = __this->___U3CBrainActiveCameraU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 122956
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_BrainActiveCamera_m8CA2741ACE9897193DD7E96B983955CEF8020391 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:114>
+		RuntimeObject* L_0 = ___0_value;
+		__this->___U3CBrainActiveCameraU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CBrainActiveCameraU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 122957
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ThirdPersonFollowTarget_get_Active_m85E7C84597BD701A06B7C4D040106D91FB9CE6BB (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:119>
+		bool L_0 = __this->___U3CActiveU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 122958
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_Active_mFAC12A594A37856B54F519FD5AA575396FAD7B57 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:119>
+		bool L_0 = ___0_value;
+		__this->___U3CActiveU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 122959
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ThirdPersonFollowTarget_get_UseUpVector_mF945A863C5C37410918B9B572CDE4D2B5DDFA78E (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:120>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___useUpVector;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = BoolReference_get_Value_mDC6AFC1C5AF3D257E372398EE6D618DC785429DA(L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 122960
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_UseUpVector_m06C709C8F7A2D85436B7BF81567DFC2EABD340AC (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:120>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___useUpVector;
+		bool L_1 = ___0_value;
+		NullCheck(L_0);
+		BoolReference_set_Value_m30E0A56A0E718A679DDF6B687BF456C7234E64A8(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122961
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_SetMouse_m8E3D00B960CA88EE79062D1B648E745B6E59B9C2 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:129>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___UsingMouse;
+		bool L_1 = ___0_value;
+		NullCheck(L_0);
+		BoolReference_set_Value_m30E0A56A0E718A679DDF6B687BF456C7234E64A8(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122962
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ThirdPersonFollowTarget_SetInvertX_mA5951C84F34095361B6182CF5D484058195A822B (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:130>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___invertX;
+		bool L_1 = ___0_value;
+		bool L_2 = L_1;
+		V_0 = L_2;
+		NullCheck(L_0);
+		BoolReference_set_Value_m30E0A56A0E718A679DDF6B687BF456C7234E64A8(L_0, L_2, NULL);
+		bool L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 122963
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ThirdPersonFollowTarget_SetInvertY_m6323A2306C254E682C6C808BFECC3FCCB4FD92BC (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:131>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___invertY;
+		bool L_1 = ___0_value;
+		bool L_2 = L_1;
+		V_0 = L_2;
+		NullCheck(L_0);
+		BoolReference_set_Value_m30E0A56A0E718A679DDF6B687BF456C7234E64A8(L_0, L_2, NULL);
+		bool L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 122964
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_Awake_mCFAD27113B4DE73723BF1BD527931ADB81D35A9E (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MalbersAnimationsExtensions_FindComponent_TisCinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506_m0D2AEDF9B466CFCD9750FCA152B5BF3DC58500F5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindAnyObjectByType_TisCinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7_mD1B4A0023C935CA8D2B1EA3C18D0FF206D81793B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral294F098A1D5E681EDEE8F43BFA8F45CFBA5798A7);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:136>
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_0 = __this->___Brain;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:136>
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_2;
+		L_2 = Object_FindAnyObjectByType_TisCinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7_mD1B4A0023C935CA8D2B1EA3C18D0FF206D81793B(Object_FindAnyObjectByType_TisCinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7_mD1B4A0023C935CA8D2B1EA3C18D0FF206D81793B_RuntimeMethod_var);
+		__this->___Brain = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Brain), (void*)L_2);
+	}
+
+IL_0019:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:138>
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_3;
+		L_3 = MalbersAnimationsExtensions_FindComponent_TisCinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506_m0D2AEDF9B466CFCD9750FCA152B5BF3DC58500F5(__this, MalbersAnimationsExtensions_FindComponent_TisCinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506_m0D2AEDF9B466CFCD9750FCA152B5BF3DC58500F5_RuntimeMethod_var);
+		__this->___CM3PFollow = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___CM3PFollow), (void*)L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:140>
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_4 = __this->___CM3PFollow;
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_5 = __this->___CameraDistance;
+		float L_6;
+		L_6 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_5, NULL);
+		NullCheck(L_4);
+		L_4->___CameraDistance = L_6;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:141>
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_7 = __this->___CM3PFollow;
+		float L_8;
+		L_8 = ThirdPersonFollowTarget_get_CameraSide_m6BC770D8F8EF3FFF939C42B4C154BFE80EE57E62_inline(__this, NULL);
+		NullCheck(L_7);
+		L_7->___CameraSide = L_8;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:143>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_9 = __this->___UsingMouse;
+		NullCheck(L_9);
+		BoolReference_set_Value_m30E0A56A0E718A679DDF6B687BF456C7234E64A8(L_9, (bool)1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:145>
+		StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF* L_10 = __this->___CurrentDevice;
+		NullCheck(L_10);
+		String_t* L_11 = L_10->___ConstantValue;
+		bool L_12;
+		L_12 = String_op_Inequality_m8C940F3CFC42866709D7CA931B3D77B4BE94BCB6(L_11, _stringLiteral294F098A1D5E681EDEE8F43BFA8F45CFBA5798A7, NULL);
+		if (!L_12)
+		{
+			goto IL_007f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:145>
+		StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF* L_13 = __this->___CurrentDevice;
+		NullCheck(L_13);
+		L_13->___ConstantValue = _stringLiteral294F098A1D5E681EDEE8F43BFA8F45CFBA5798A7;
+		Il2CppCodeGenWriteBarrier((void**)(&L_13->___ConstantValue), (void*)_stringLiteral294F098A1D5E681EDEE8F43BFA8F45CFBA5798A7);
+	}
+
+IL_007f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:146>
+		return;
+	}
+}
+// Method Definition Index: 122965
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_OnEnable_mA70F3BA841D2C98E5EC43E230F7E4104CF4FFCC5 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_TryGetComponent_TisICinemachineCamera_tE392A46719BD6FE277346304F28AC7530762A554_m26E8C4CC3B5E576CE5C6B577322FE05D3B756D23_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_Add_m8C37425619C0F5512D1B7350257C2E776494AF66_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1__ctor_m74B3C26981DA7E3F3486D4E5E1893DF3D6CDDC71_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ThirdPersonFollowTarget_SetMouseFromDevice_m3E451AB93F7EB6424D7B101CFD65D22CA4A47B1C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ThirdPersonFollowTarget_UpdateCameraEvent_m3A02C3B17FC3B34B00628400D4A02957536650C7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_1_AddListener_m762CEE4FE4BA2B6A8F49E81A2B719AA071728901_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:150>
+		HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* L_0;
+		L_0 = ThirdPersonFollowTarget_get_TPFCameras_m7D2379B69C75FD5273E1C0F64EC69823140CC629_inline(NULL);
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* L_1 = (HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971*)il2cpp_codegen_object_new(HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971_il2cpp_TypeInfo_var);
+		HashSet_1__ctor_m74B3C26981DA7E3F3486D4E5E1893DF3D6CDDC71(L_1, HashSet_1__ctor_m74B3C26981DA7E3F3486D4E5E1893DF3D6CDDC71_RuntimeMethod_var);
+		HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* L_2 = L_1;
+		ThirdPersonFollowTarget_set_TPFCameras_m17C201E931063BE684DA25C4575D3ACBE65F5EC7_inline(L_2, NULL);
+	}
+
+IL_0013:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:151>
+		HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* L_3;
+		L_3 = ThirdPersonFollowTarget_get_TPFCameras_m7D2379B69C75FD5273E1C0F64EC69823140CC629_inline(NULL);
+		NullCheck(L_3);
+		bool L_4;
+		L_4 = HashSet_1_Add_m8C37425619C0F5512D1B7350257C2E776494AF66(L_3, __this, HashSet_1_Add_m8C37425619C0F5512D1B7350257C2E776494AF66_RuntimeMethod_var);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:153>
+		ThirdPersonFollowTarget_CreateCameraPivot_m4F99C63282366BFBF60DDDDFD1234FE60F53D292(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:156>
+		RuntimeObject** L_5 = (RuntimeObject**)(&__this->___ThisCamera);
+		bool L_6;
+		L_6 = Component_TryGetComponent_TisICinemachineCamera_tE392A46719BD6FE277346304F28AC7530762A554_m26E8C4CC3B5E576CE5C6B577322FE05D3B756D23(__this, L_5, Component_TryGetComponent_TisICinemachineCamera_tE392A46719BD6FE277346304F28AC7530762A554_m26E8C4CC3B5E576CE5C6B577322FE05D3B756D23_RuntimeMethod_var);
+		if (!L_6)
+		{
+			goto IL_0053;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:157>
+		RuntimeObject* L_7 = __this->___ThisCamera;
+		NullCheck(((CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856*)IsInstSealed((RuntimeObject*)L_7, CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856_il2cpp_TypeInfo_var)));
+		CameraTarget_t77197970C21650E72C935C46086E4FDF09555CCA* L_8 = (CameraTarget_t77197970C21650E72C935C46086E4FDF09555CCA*)(&((CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856*)IsInstSealed((RuntimeObject*)L_7, CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856_il2cpp_TypeInfo_var))->___Target);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
+		L_9 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(__this, NULL);
+		NullCheck(L_9);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
+		L_10 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_9, NULL);
+		L_8->___TrackingTarget = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&L_8->___TrackingTarget), (void*)L_10);
+	}
+
+IL_0053:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:160>
+		bool L_11;
+		L_11 = ThirdPersonFollowTarget_get_UseUpVector_mF945A863C5C37410918B9B572CDE4D2B5DDFA78E(__this, NULL);
+		if (!L_11)
+		{
+			goto IL_006c;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:162>
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_12 = __this->___Brain;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13;
+		L_13 = ThirdPersonFollowTarget_get_UpVector_m6E22744F9DD4A8B944D23D4E04D1144B85C02CF3(__this, NULL);
+		NullCheck(L_12);
+		L_12->___WorldUpOverride = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&L_12->___WorldUpOverride), (void*)L_13);
+	}
+
+IL_006c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:165>
+		CHECKED_LOCAL_INIT(CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D_StaticInit,(CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		BrainEvent_tEC47C4D3EC3C490CD5BA60A1A08251E0DC613559* L_14 = ((CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D_StaticFields*)il2cpp_codegen_static_fields_for(CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D_il2cpp_TypeInfo_var))->___CameraUpdatedEvent;
+		UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039* L_15 = (UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039*)il2cpp_codegen_object_new(UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_m71DCDEBA7ADA293303014FD85E3D89B815BC1878(L_15, __this, (intptr_t)((void*)ThirdPersonFollowTarget_UpdateCameraEvent_m3A02C3B17FC3B34B00628400D4A02957536650C7_RuntimeMethod_var), NULL);
+		NullCheck(L_14);
+		UnityEvent_1_AddListener_m762CEE4FE4BA2B6A8F49E81A2B719AA071728901(L_14, L_15, UnityEvent_1_AddListener_m762CEE4FE4BA2B6A8F49E81A2B719AA071728901_RuntimeMethod_var);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:167>
+		StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF* L_16 = __this->___CurrentDevice;
+		NullCheck(L_16);
+		StringVar_tCE2A410A44AB63F53801258FC988329556B53AFC* L_17 = L_16->___Variable;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_18;
+		L_18 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_17, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_18)
+		{
+			goto IL_00c1;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:168>
+		StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF* L_19 = __this->___CurrentDevice;
+		NullCheck(L_19);
+		StringVar_tCE2A410A44AB63F53801258FC988329556B53AFC* L_20 = L_19->___Variable;
+		StringVar_tCE2A410A44AB63F53801258FC988329556B53AFC* L_21 = L_20;
+		NullCheck(L_21);
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_22 = L_21->___OnValueChanged;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_23 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_23, __this, (intptr_t)((void*)ThirdPersonFollowTarget_SetMouseFromDevice_m3E451AB93F7EB6424D7B101CFD65D22CA4A47B1C_RuntimeMethod_var), NULL);
+		Delegate_t* L_24;
+		L_24 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_22, L_23, NULL);
+		NullCheck(L_21);
+		L_21->___OnValueChanged = ((Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)Castclass((RuntimeObject*)L_24, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var));
+		Il2CppCodeGenWriteBarrier((void**)(&L_21->___OnValueChanged), (void*)((Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)Castclass((RuntimeObject*)L_24, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var)));
+	}
+
+IL_00c1:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:170>
+		ThirdPersonFollowTarget_TargetTeleport_mBAEB0AF83D4139524DB5E35EA781526589C549F6(__this, (bool)1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:171>
+		return;
+	}
+}
+// Method Definition Index: 122966
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_OnDisable_mF35DD8B32D7F60FD0037983A26E85EBAF22D94CE (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_Remove_m64E52F48F7C294FF6429D1607C57D199ED67A9AC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ThirdPersonFollowTarget_SetMouseFromDevice_m3E451AB93F7EB6424D7B101CFD65D22CA4A47B1C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ThirdPersonFollowTarget_UpdateCameraEvent_m3A02C3B17FC3B34B00628400D4A02957536650C7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:175>
+		CHECKED_LOCAL_INIT(CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D_StaticInit,(CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		BrainEvent_tEC47C4D3EC3C490CD5BA60A1A08251E0DC613559* L_0 = ((CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D_StaticFields*)il2cpp_codegen_static_fields_for(CinemachineCore_t6D583B427473EE3A09CABD8963F0126E5595A45D_il2cpp_TypeInfo_var))->___CameraUpdatedEvent;
+		UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039* L_1 = (UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039*)il2cpp_codegen_object_new(UnityAction_1_t1E59754A01616E435B43CDF4800BE1C80F05D039_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_m71DCDEBA7ADA293303014FD85E3D89B815BC1878(L_1, __this, (intptr_t)((void*)ThirdPersonFollowTarget_UpdateCameraEvent_m3A02C3B17FC3B34B00628400D4A02957536650C7_RuntimeMethod_var), NULL);
+		NullCheck(L_0);
+		UnityEvent_1_RemoveListener_m95F7737981BB18F0CEA941725A60D3E65CD06EEB(L_0, L_1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:176>
+		MonoBehaviour_StopAllCoroutines_m872033451D42013A99867D09337490017E9ED318(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:177>
+		HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* L_2;
+		L_2 = ThirdPersonFollowTarget_get_TPFCameras_m7D2379B69C75FD5273E1C0F64EC69823140CC629_inline(NULL);
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = HashSet_1_Remove_m64E52F48F7C294FF6429D1607C57D199ED67A9AC(L_2, __this, HashSet_1_Remove_m64E52F48F7C294FF6429D1607C57D199ED67A9AC_RuntimeMethod_var);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:180>
+		StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF* L_4 = __this->___CurrentDevice;
+		NullCheck(L_4);
+		StringVar_tCE2A410A44AB63F53801258FC988329556B53AFC* L_5 = L_4->___Variable;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_6;
+		L_6 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_6)
+		{
+			goto IL_0067;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:181>
+		StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF* L_7 = __this->___CurrentDevice;
+		NullCheck(L_7);
+		StringVar_tCE2A410A44AB63F53801258FC988329556B53AFC* L_8 = L_7->___Variable;
+		StringVar_tCE2A410A44AB63F53801258FC988329556B53AFC* L_9 = L_8;
+		NullCheck(L_9);
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_10 = L_9->___OnValueChanged;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_11 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_11, __this, (intptr_t)((void*)ThirdPersonFollowTarget_SetMouseFromDevice_m3E451AB93F7EB6424D7B101CFD65D22CA4A47B1C_RuntimeMethod_var), NULL);
+		Delegate_t* L_12;
+		L_12 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_10, L_11, NULL);
+		NullCheck(L_9);
+		L_9->___OnValueChanged = ((Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)Castclass((RuntimeObject*)L_12, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var));
+		Il2CppCodeGenWriteBarrier((void**)(&L_9->___OnValueChanged), (void*)((Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)Castclass((RuntimeObject*)L_12, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var)));
+	}
+
+IL_0067:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:182>
+		return;
+	}
+}
+// Method Definition Index: 122967
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_SetMouseFromDevice_m3E451AB93F7EB6424D7B101CFD65D22CA4A47B1C (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, String_t* ___0_deviceName, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:186>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___UsingMouse;
+		String_t* L_1 = ___0_deviceName;
+		StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF* L_2 = __this->___CurrentDevice;
+		NullCheck(L_2);
+		String_t* L_3 = L_2->___ConstantValue;
+		NullCheck(L_1);
+		bool L_4;
+		L_4 = String_Contains_m6D77B121FADA7CA5F397C0FABB65DA62DF03B6C3(L_1, L_3, NULL);
+		NullCheck(L_0);
+		BoolReference_set_Value_m30E0A56A0E718A679DDF6B687BF456C7234E64A8(L_0, L_4, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:187>
+		return;
+	}
+}
+// Method Definition Index: 122968
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_CreateCameraPivot_m4F99C63282366BFBF60DDDDFD1234FE60F53D292 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_mA6BAC080FB2BDFD0D7C81FD2A9714AC4E2BB5956_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE166C9564FBDE461738077E3B1B506525EB6ACCC);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE5D3B7C97B14C9F289E58E257D5EEA169D370266);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Enumerator_t718F56774CD4FBFB84E22A2D452CFDECD6D24F53 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* V_1 = NULL;
+	String_t* G_B13_0 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B13_1 = NULL;
+	String_t* G_B12_0 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B12_1 = NULL;
+	String_t* G_B14_0 = NULL;
+	String_t* G_B14_1 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B14_2 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:193>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
+		L_0 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(__this, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:195>
+		HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* L_2;
+		L_2 = ThirdPersonFollowTarget_get_TPFCameras_m7D2379B69C75FD5273E1C0F64EC69823140CC629_inline(NULL);
+		NullCheck(L_2);
+		Enumerator_t718F56774CD4FBFB84E22A2D452CFDECD6D24F53 L_3;
+		L_3 = HashSet_1_GetEnumerator_m605609C1637DB80B01C84358EC481357B238E241(L_2, NULL);
+		V_0 = L_3;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0070:
+			{
+				Enumerator_Dispose_m5DC848A9AF9E42371520514C85CE8E2939C415F6((&V_0), NULL);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_0065_1;
+			}
+
+IL_001b_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:195>
+				ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_4;
+				L_4 = Enumerator_get_Current_mA6D4CC5B277BFCF1D2FFF703653D1C79614BD71D_inline((&V_0), NULL);
+				V_1 = L_4;
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:197>
+				ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_5 = V_1;
+				CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+				bool L_6;
+				L_6 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_5, __this, NULL);
+				if (L_6)
+				{
+					goto IL_0065_1;
+				}
+			}
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:200>
+				ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_7 = V_1;
+				NullCheck(L_7);
+				TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_8 = L_7->___Target;
+				NullCheck(L_8);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
+				L_9 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_8, NULL);
+				TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_10 = __this->___Target;
+				NullCheck(L_10);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
+				L_11 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_10, NULL);
+				CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+				bool L_12;
+				L_12 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_9, L_11, NULL);
+				if (!L_12)
+				{
+					goto IL_0065_1;
+				}
+			}
+			{
+				ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_13 = V_1;
+				NullCheck(L_13);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14;
+				L_14 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(L_13, NULL);
+				CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+				bool L_15;
+				L_15 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_14, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+				if (!L_15)
+				{
+					goto IL_0065_1;
+				}
+			}
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:202>
+				ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_16 = V_1;
+				NullCheck(L_16);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17;
+				L_17 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(L_16, NULL);
+				ThirdPersonFollowTarget_set_CamPivot_mDBBCA4ED7B1B86598983EFADA9ED3B703C2D8F47_inline(__this, L_17, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:203>
+				goto IL_007e;
+			}
+
+IL_0065_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:195>
+				bool L_18;
+				L_18 = Enumerator_MoveNext_mA6BAC080FB2BDFD0D7C81FD2A9714AC4E2BB5956((&V_0), Enumerator_MoveNext_mA6BAC080FB2BDFD0D7C81FD2A9714AC4E2BB5956_RuntimeMethod_var);
+				if (L_18)
+				{
+					goto IL_001b_1;
+				}
+			}
+			{
+				goto IL_007e;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_007e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:208>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19;
+		L_19 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(__this, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_20;
+		L_20 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_19, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_20)
+		{
+			goto IL_012e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:210>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_21 = __this->___Target;
+		NullCheck(L_21);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_22;
+		L_22 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_21, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_23;
+		L_23 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_22, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_23)
+		{
+			G_B13_0 = _stringLiteralE5D3B7C97B14C9F289E58E257D5EEA169D370266;
+			G_B13_1 = __this;
+			goto IL_00b0;
+		}
+		G_B12_0 = _stringLiteralE5D3B7C97B14C9F289E58E257D5EEA169D370266;
+		G_B12_1 = __this;
+	}
+	{
+		String_t* L_24;
+		L_24 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(__this, NULL);
+		G_B14_0 = L_24;
+		G_B14_1 = G_B12_0;
+		G_B14_2 = G_B12_1;
+		goto IL_00c0;
+	}
+
+IL_00b0:
+	{
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_25 = __this->___Target;
+		NullCheck(L_25);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_26;
+		L_26 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_25, NULL);
+		NullCheck(L_26);
+		String_t* L_27;
+		L_27 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_26, NULL);
+		G_B14_0 = L_27;
+		G_B14_1 = G_B13_0;
+		G_B14_2 = G_B13_1;
+	}
+
+IL_00c0:
+	{
+		String_t* L_28;
+		L_28 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(G_B14_1, G_B14_0, _stringLiteralE166C9564FBDE461738077E3B1B506525EB6ACCC, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_29 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_29, L_28, NULL);
+		NullCheck(L_29);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_30;
+		L_30 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_29, NULL);
+		NullCheck(G_B14_2);
+		ThirdPersonFollowTarget_set_CamPivot_mDBBCA4ED7B1B86598983EFADA9ED3B703C2D8F47_inline(G_B14_2, L_30, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:211>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_31;
+		L_31 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(__this, NULL);
+		MalbersAnimationsExtensions_ResetLocal_mDE360CD7D6CF98C248FE4308D160740B8498F907_inline(L_31, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:212>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_32;
+		L_32 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(__this, NULL);
+		NullCheck(L_32);
+		Transform_set_parent_m9BD5E563B539DD5BEC342736B03F97B38A243234(L_32, (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:215>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_33 = __this->___Target;
+		NullCheck(L_33);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_34;
+		L_34 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_33, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_35;
+		L_35 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_34, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_35)
+		{
+			goto IL_012e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:215>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_36;
+		L_36 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(__this, NULL);
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_37 = __this->___Target;
+		NullCheck(L_37);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_38;
+		L_38 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_37, NULL);
+		NullCheck(L_38);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_39;
+		L_39 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_38, NULL);
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_40 = __this->___Target;
+		NullCheck(L_40);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_41;
+		L_41 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_40, NULL);
+		NullCheck(L_41);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_42;
+		L_42 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_41, NULL);
+		NullCheck(L_36);
+		Transform_SetPositionAndRotation_m418859BF59086EEAA084FFD6F258A43FAB408F5A(L_36, L_39, L_42, NULL);
+	}
+
+IL_012e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:217>
+		return;
+	}
+}
+// Method Definition Index: 122969
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_UpdateCameraEvent_m3A02C3B17FC3B34B00628400D4A02957536650C7 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* ___0_camBrain, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_m25F7CCAB76928BB28FA868697634FEB5137F4DAA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB* V_0 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* V_1 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B7_0 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B6_0 = NULL;
+	RuntimeObject* G_B8_0 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B8_1 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B12_0 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B11_0 = NULL;
+	float G_B13_0 = 0.0f;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B13_1 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B16_0 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B15_0 = NULL;
+	float G_B17_0 = 0.0f;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B17_1 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B20_0 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B19_0 = NULL;
+	float G_B21_0 = 0.0f;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B21_1 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B24_0 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B23_0 = NULL;
+	float G_B25_0 = 0.0f;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B25_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:221>
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_0 = __this->___Brain;
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_1 = ___0_camBrain;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_2;
+		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, L_1, NULL);
+		if (!L_2)
+		{
+			goto IL_0111;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:223>
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_3 = ___0_camBrain;
+		NullCheck(L_3);
+		RuntimeObject* L_4;
+		L_4 = CinemachineBrain_get_ActiveVirtualCamera_m0225A2B45278C98C997EFE7F2DC815EE4A097E39(L_3, NULL);
+		RuntimeObject* L_5;
+		L_5 = ThirdPersonFollowTarget_get_BrainActiveCamera_m68E91CBED2AD9A592F5F632B464205ECDD3093C8_inline(__this, NULL);
+		if ((((RuntimeObject*)(RuntimeObject*)L_4) == ((RuntimeObject*)(RuntimeObject*)L_5)))
+		{
+			goto IL_006a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:225>
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_6 = ___0_camBrain;
+		NullCheck(L_6);
+		RuntimeObject* L_7;
+		L_7 = CinemachineBrain_get_ActiveVirtualCamera_m0225A2B45278C98C997EFE7F2DC815EE4A097E39(L_6, NULL);
+		ThirdPersonFollowTarget_set_BrainActiveCamera_m8CA2741ACE9897193DD7E96B983955CEF8020391_inline(__this, L_7, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:227>
+		RuntimeObject* L_8;
+		L_8 = ThirdPersonFollowTarget_get_BrainActiveCamera_m68E91CBED2AD9A592F5F632B464205ECDD3093C8_inline(__this, NULL);
+		if (L_8)
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:229>
+		ThirdPersonFollowTarget_set_ActiveCM_NOT3rdPerson_mBDCA9760977B7D1553227B84D37E920A55BAEB75_inline(__this, (RuntimeObject*)NULL, NULL);
+		goto IL_006a;
+	}
+
+IL_003c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:233>
+		RuntimeObject* L_9;
+		L_9 = ThirdPersonFollowTarget_get_BrainActiveCamera_m68E91CBED2AD9A592F5F632B464205ECDD3093C8_inline(__this, NULL);
+		V_0 = ((CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB*)IsInstClass((RuntimeObject*)L_9, CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB_il2cpp_TypeInfo_var));
+		CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB* L_10 = V_0;
+		if (!L_10)
+		{
+			goto IL_006a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:235>
+		CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB* L_11 = V_0;
+		NullCheck(L_11);
+		ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_12;
+		L_12 = Component_GetComponent_TisThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_m25F7CCAB76928BB28FA868697634FEB5137F4DAA(L_11, Component_GetComponent_TisThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_m25F7CCAB76928BB28FA868697634FEB5137F4DAA_RuntimeMethod_var);
+		V_1 = L_12;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:236>
+		ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_13 = V_1;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_14;
+		L_14 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_13, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_14)
+		{
+			G_B7_0 = __this;
+			goto IL_005f;
+		}
+		G_B6_0 = __this;
+	}
+	{
+		G_B8_0 = ((RuntimeObject*)(NULL));
+		G_B8_1 = G_B6_0;
+		goto IL_0065;
+	}
+
+IL_005f:
+	{
+		RuntimeObject* L_15;
+		L_15 = ThirdPersonFollowTarget_get_BrainActiveCamera_m68E91CBED2AD9A592F5F632B464205ECDD3093C8_inline(__this, NULL);
+		G_B8_0 = L_15;
+		G_B8_1 = G_B7_0;
+	}
+
+IL_0065:
+	{
+		NullCheck(G_B8_1);
+		ThirdPersonFollowTarget_set_ActiveCM_NOT3rdPerson_mBDCA9760977B7D1553227B84D37E920A55BAEB75_inline(G_B8_1, G_B8_0, NULL);
+	}
+
+IL_006a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:243>
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_16 = __this->___Brain;
+		NullCheck(L_16);
+		int32_t L_17 = L_16->___UpdateMethod;
+		if ((!(((uint32_t)L_17) == ((uint32_t)1))))
+		{
+			goto IL_00c5;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:245>
+		bool L_18;
+		L_18 = ThirdPersonFollowTarget_get_UnScaledTime_m7C5DA4DBFCFB6154EFDDC82E563EFD7AB54BE5A1(__this, NULL);
+		if (L_18)
+		{
+			G_B12_0 = __this;
+			goto IL_0088;
+		}
+		G_B11_0 = __this;
+	}
+	{
+		float L_19;
+		L_19 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		G_B13_0 = L_19;
+		G_B13_1 = G_B11_0;
+		goto IL_008d;
+	}
+
+IL_0088:
+	{
+		float L_20;
+		L_20 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		G_B13_0 = L_20;
+		G_B13_1 = G_B12_0;
+	}
+
+IL_008d:
+	{
+		NullCheck(G_B13_1);
+		ThirdPersonFollowTarget_CameraPos_m3BA5BD35CD6D00EF442E8D5168B1C9BC793FFB70(G_B13_1, G_B13_0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:246>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_21 = __this->___RotationOnLate;
+		NullCheck(L_21);
+		bool L_22;
+		L_22 = BoolReference_get_Value_mDC6AFC1C5AF3D257E372398EE6D618DC785429DA(L_21, NULL);
+		if (L_22)
+		{
+			goto IL_0111;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:246>
+		bool L_23;
+		L_23 = ThirdPersonFollowTarget_get_UnScaledTime_m7C5DA4DBFCFB6154EFDDC82E563EFD7AB54BE5A1(__this, NULL);
+		if (L_23)
+		{
+			G_B16_0 = __this;
+			goto IL_00af;
+		}
+		G_B15_0 = __this;
+	}
+	{
+		float L_24;
+		L_24 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		G_B17_0 = L_24;
+		G_B17_1 = G_B15_0;
+		goto IL_00b4;
+	}
+
+IL_00af:
+	{
+		float L_25;
+		L_25 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		G_B17_0 = L_25;
+		G_B17_1 = G_B16_0;
+	}
+
+IL_00b4:
+	{
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_26 = __this->___LerpRotation;
+		float L_27;
+		L_27 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_26, NULL);
+		NullCheck(G_B17_1);
+		ThirdPersonFollowTarget_CameraRotation_m4266B45BA72CEA27264CA5A38E1C9C28ECD25C5E(G_B17_1, G_B17_0, L_27, NULL);
+		return;
+	}
+
+IL_00c5:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:250>
+		bool L_28;
+		L_28 = ThirdPersonFollowTarget_get_UnScaledTime_m7C5DA4DBFCFB6154EFDDC82E563EFD7AB54BE5A1(__this, NULL);
+		if (L_28)
+		{
+			G_B20_0 = __this;
+			goto IL_00d5;
+		}
+		G_B19_0 = __this;
+	}
+	{
+		float L_29;
+		L_29 = Time_get_fixedDeltaTime_m43136893D00AF5D5FE80AD05609558F6E2381381(NULL);
+		G_B21_0 = L_29;
+		G_B21_1 = G_B19_0;
+		goto IL_00da;
+	}
+
+IL_00d5:
+	{
+		float L_30;
+		L_30 = Time_get_fixedUnscaledDeltaTime_m191DDD32A1915CD386CD89449F09C1E14E95A5AB(NULL);
+		G_B21_0 = L_30;
+		G_B21_1 = G_B20_0;
+	}
+
+IL_00da:
+	{
+		NullCheck(G_B21_1);
+		ThirdPersonFollowTarget_CameraPos_m3BA5BD35CD6D00EF442E8D5168B1C9BC793FFB70(G_B21_1, G_B21_0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:251>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_31 = __this->___RotationOnLate;
+		NullCheck(L_31);
+		bool L_32;
+		L_32 = BoolReference_get_Value_mDC6AFC1C5AF3D257E372398EE6D618DC785429DA(L_31, NULL);
+		if (L_32)
+		{
+			goto IL_0111;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:251>
+		bool L_33;
+		L_33 = ThirdPersonFollowTarget_get_UnScaledTime_m7C5DA4DBFCFB6154EFDDC82E563EFD7AB54BE5A1(__this, NULL);
+		if (L_33)
+		{
+			G_B24_0 = __this;
+			goto IL_00fc;
+		}
+		G_B23_0 = __this;
+	}
+	{
+		float L_34;
+		L_34 = Time_get_fixedDeltaTime_m43136893D00AF5D5FE80AD05609558F6E2381381(NULL);
+		G_B25_0 = L_34;
+		G_B25_1 = G_B23_0;
+		goto IL_0101;
+	}
+
+IL_00fc:
+	{
+		float L_35;
+		L_35 = Time_get_fixedUnscaledDeltaTime_m191DDD32A1915CD386CD89449F09C1E14E95A5AB(NULL);
+		G_B25_0 = L_35;
+		G_B25_1 = G_B24_0;
+	}
+
+IL_0101:
+	{
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_36 = __this->___LerpRotation;
+		float L_37;
+		L_37 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_36, NULL);
+		NullCheck(G_B25_1);
+		ThirdPersonFollowTarget_CameraRotation_m4266B45BA72CEA27264CA5A38E1C9C28ECD25C5E(G_B25_1, G_B25_0, L_37, NULL);
+	}
+
+IL_0111:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:254>
+		return;
+	}
+}
+// Method Definition Index: 122970
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_LateUpdate_m9AC3265FAC8AD5F55A7E535A3A333FD1574BE6B2 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B3_0 = NULL;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B2_0 = NULL;
+	float G_B4_0 = 0.0f;
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B4_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:259>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___RotationOnLate;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = BoolReference_get_Value_mDC6AFC1C5AF3D257E372398EE6D618DC785429DA(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:259>
+		bool L_2;
+		L_2 = ThirdPersonFollowTarget_get_UnScaledTime_m7C5DA4DBFCFB6154EFDDC82E563EFD7AB54BE5A1(__this, NULL);
+		if (L_2)
+		{
+			G_B3_0 = __this;
+			goto IL_001d;
+		}
+		G_B2_0 = __this;
+	}
+	{
+		float L_3;
+		L_3 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		G_B4_0 = L_3;
+		G_B4_1 = G_B2_0;
+		goto IL_0022;
+	}
+
+IL_001d:
+	{
+		float L_4;
+		L_4 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		G_B4_0 = L_4;
+		G_B4_1 = G_B3_0;
+	}
+
+IL_0022:
+	{
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_5 = __this->___LerpRotation;
+		float L_6;
+		L_6 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_5, NULL);
+		NullCheck(G_B4_1);
+		ThirdPersonFollowTarget_CameraRotation_m4266B45BA72CEA27264CA5A38E1C9C28ECD25C5E(G_B4_1, G_B4_0, L_6, NULL);
+	}
+
+IL_0032:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:260>
+		ThirdPersonFollowTarget_MatchBrainToTargetAnimator_m1C83E53D2B55694668E59F2114DAE71B67400451(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:261>
+		return;
+	}
+}
+// Method Definition Index: 122971
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_MatchBrainToTargetAnimator_m1C83E53D2B55694668E59F2114DAE71B67400451 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponentInChildren_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_mDB9FC26B94B8EE9CF1F88BFEC75DF06CC2E3A000_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponentInParent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m8227A2F38BB57AE0669709774CDC4380CD7FC788_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t G_B15_0 = 0;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:271>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___matchTargetAnimator;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = BoolReference_get_Value_mDC6AFC1C5AF3D257E372398EE6D618DC785429DA(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		bool L_2;
+		L_2 = ThirdPersonFollowTarget_get_Active_m85E7C84597BD701A06B7C4D040106D91FB9CE6BB_inline(__this, NULL);
+		if (!L_2)
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_3 = __this->___Brain;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_4;
+		L_4 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
+		{
+			goto IL_0024;
+		}
+	}
+
+IL_0023:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:271>
+		return;
+	}
+
+IL_0024:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:272>
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_5 = __this->___Brain;
+		NullCheck(L_5);
+		int32_t L_6 = L_5->___UpdateMethod;
+		if ((!(((uint32_t)L_6) == ((uint32_t)3))))
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:272>
+		return;
+	}
+
+IL_0033:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:274>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_7 = __this->___Target;
+		NullCheck(L_7);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8;
+		L_8 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_7, NULL);
+		V_0 = L_8;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:275>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = V_0;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = __this->___animatorTarget;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_11;
+		L_11 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_9, L_10, NULL);
+		if (!L_11)
+		{
+			goto IL_008a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:277>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = V_0;
+		__this->___animatorTarget = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___animatorTarget), (void*)L_12);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:278>
+		__this->___targetAnimator = (Animator_t8A52E42AE54F76681838FE9E632683EF3952E883*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___targetAnimator), (void*)(Animator_t8A52E42AE54F76681838FE9E632683EF3952E883*)NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:279>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_14;
+		L_14 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_13, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_14)
+		{
+			goto IL_008a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:281>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15 = V_0;
+		NullCheck(L_15);
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_16;
+		L_16 = Component_GetComponentInParent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m8227A2F38BB57AE0669709774CDC4380CD7FC788(L_15, Component_GetComponentInParent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m8227A2F38BB57AE0669709774CDC4380CD7FC788_RuntimeMethod_var);
+		__this->___targetAnimator = L_16;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___targetAnimator), (void*)L_16);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:282>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_17 = __this->___targetAnimator;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_18;
+		L_18 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_17, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_18)
+		{
+			goto IL_008a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:282>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19 = V_0;
+		NullCheck(L_19);
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_20;
+		L_20 = Component_GetComponentInChildren_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_mDB9FC26B94B8EE9CF1F88BFEC75DF06CC2E3A000(L_19, Component_GetComponentInChildren_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_mDB9FC26B94B8EE9CF1F88BFEC75DF06CC2E3A000_RuntimeMethod_var);
+		__this->___targetAnimator = L_20;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___targetAnimator), (void*)L_20);
+	}
+
+IL_008a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:286>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_21 = __this->___targetAnimator;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_22;
+		L_22 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_21, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_22)
+		{
+			goto IL_0099;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:286>
+		return;
+	}
+
+IL_0099:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:288>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:289>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:290>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_23 = __this->___targetAnimator;
+		NullCheck(L_23);
+		int32_t L_24;
+		L_24 = Animator_get_updateMode_m63C8A41D5D0F214FB5CF554B69CFBBEB6EE141DB(L_23, NULL);
+		if ((((int32_t)L_24) == ((int32_t)1)))
+		{
+			goto IL_00aa;
+		}
+	}
+	{
+		G_B15_0 = 1;
+		goto IL_00ab;
+	}
+
+IL_00aa:
+	{
+		G_B15_0 = 0;
+	}
+
+IL_00ab:
+	{
+		V_1 = G_B15_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:292>
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_25 = __this->___Brain;
+		NullCheck(L_25);
+		int32_t L_26 = L_25->___UpdateMethod;
+		int32_t L_27 = V_1;
+		if ((((int32_t)L_26) == ((int32_t)L_27)))
+		{
+			goto IL_00c6;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:292>
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_28 = __this->___Brain;
+		int32_t L_29 = V_1;
+		NullCheck(L_28);
+		L_28->___UpdateMethod = L_29;
+	}
+
+IL_00c6:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:293>
+		return;
+	}
+}
+// Method Definition Index: 122972
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_CameraPos_m3BA5BD35CD6D00EF442E8D5168B1C9BC793FFB70 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_deltaTime, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_1_Invoke_m4810FCA7EC353CAA7770E91777A04496C5663653_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:308>
+		RuntimeObject* L_0 = __this->___ThisCamera;
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_1 = __this->___Brain;
+		NullCheck(L_1);
+		RuntimeObject* L_2;
+		L_2 = CinemachineBrain_get_ActiveVirtualCamera_m0225A2B45278C98C997EFE7F2DC815EE4A097E39(L_1, NULL);
+		if ((!(((RuntimeObject*)(RuntimeObject*)L_0) == ((RuntimeObject*)(RuntimeObject*)L_2))))
+		{
+			goto IL_0048;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:310>
+		bool L_3;
+		L_3 = ThirdPersonFollowTarget_get_Active_m85E7C84597BD701A06B7C4D040106D91FB9CE6BB_inline(__this, NULL);
+		if (L_3)
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:312>
+		ThirdPersonFollowTarget_set_Active_mFAC12A594A37856B54F519FD5AA575396FAD7B57_inline(__this, (bool)1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:313>
+		BoolEvent_tA4FDED92B23E9DA2036AC4385B94A79CBE04C679* L_4 = __this->___OnActiveCamera;
+		bool L_5;
+		L_5 = ThirdPersonFollowTarget_get_Active_m85E7C84597BD701A06B7C4D040106D91FB9CE6BB_inline(__this, NULL);
+		NullCheck(L_4);
+		UnityEvent_1_Invoke_m4810FCA7EC353CAA7770E91777A04496C5663653(L_4, L_5, UnityEvent_1_Invoke_m4810FCA7EC353CAA7770E91777A04496C5663653_RuntimeMethod_var);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:314>
+		float L_6;
+		L_6 = ThirdPersonFollowTarget_get_LerpPosition_mFAD23E55969E6F0808CFD825481FE46BB65C8A29(__this, NULL);
+		float L_7 = ___0_deltaTime;
+		ThirdPersonFollowTarget_CameraMove_m213B8A269A636DC59D8D8EC838BC4D0EEC854E21(__this, L_6, L_7, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:315>
+		ThirdPersonFollowTarget_set_LastThirdPersonCamera_m0BE7C6EF69BA3974CE2F0F5660CDCD6FC4EF2837_inline(__this, (bool)0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:316>
+		return;
+	}
+
+IL_0048:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:322>
+		bool L_8;
+		L_8 = ThirdPersonFollowTarget_get_Active_m85E7C84597BD701A06B7C4D040106D91FB9CE6BB_inline(__this, NULL);
+		if (!L_8)
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:324>
+		ThirdPersonFollowTarget_set_LastThirdPersonCamera_m0BE7C6EF69BA3974CE2F0F5660CDCD6FC4EF2837_inline(__this, (bool)1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:325>
+		ThirdPersonFollowTarget_set_Active_mFAC12A594A37856B54F519FD5AA575396FAD7B57_inline(__this, (bool)0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:326>
+		BoolEvent_tA4FDED92B23E9DA2036AC4385B94A79CBE04C679* L_9 = __this->___OnActiveCamera;
+		bool L_10;
+		L_10 = ThirdPersonFollowTarget_get_Active_m85E7C84597BD701A06B7C4D040106D91FB9CE6BB_inline(__this, NULL);
+		NullCheck(L_9);
+		UnityEvent_1_Invoke_m4810FCA7EC353CAA7770E91777A04496C5663653(L_9, L_10, UnityEvent_1_Invoke_m4810FCA7EC353CAA7770E91777A04496C5663653_RuntimeMethod_var);
+	}
+
+IL_006f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:330>
+		bool L_11;
+		L_11 = ThirdPersonFollowTarget_get_Active_m85E7C84597BD701A06B7C4D040106D91FB9CE6BB_inline(__this, NULL);
+		if (!L_11)
+		{
+			goto IL_00b5;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:333>
+		bool L_12;
+		L_12 = ThirdPersonFollowTarget_get_UnScaledTime_m7C5DA4DBFCFB6154EFDDC82E563EFD7AB54BE5A1(__this, NULL);
+		if (L_12)
+		{
+			goto IL_009c;
+		}
+	}
+	{
+		float L_13;
+		L_13 = Time_get_timeScale_m1F45A413D4EEA08B1E0988022512C137F6C1E616(NULL);
+		if ((!(((float)L_13) == ((float)(0.0f)))))
+		{
+			goto IL_009c;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:335>
+		Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* L_14 = __this->___look;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_15;
+		L_15 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		NullCheck(L_14);
+		Vector2Reference_set_Value_m1CDDBF3B4AC4BCBF03ECFE46AD664C3B7DF85021(L_14, L_15, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:336>
+		return;
+	}
+
+IL_009c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:339>
+		float L_16;
+		L_16 = ThirdPersonFollowTarget_get_LerpPosition_mFAD23E55969E6F0808CFD825481FE46BB65C8A29(__this, NULL);
+		float L_17 = ___0_deltaTime;
+		ThirdPersonFollowTarget_CameraMove_m213B8A269A636DC59D8D8EC838BC4D0EEC854E21(__this, L_16, L_17, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:340>
+		float L_18;
+		L_18 = ThirdPersonFollowTarget_get_CameraSide_m6BC770D8F8EF3FFF939C42B4C154BFE80EE57E62_inline(__this, NULL);
+		ThirdPersonFollowTarget_SetCameraSide_m9E892FD7ECBBBDDDF2D92FA26FA785A136AD0DC8(__this, L_18, NULL);
+	}
+
+IL_00b5:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:342>
+		return;
+	}
+}
+// Method Definition Index: 122973
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_CameraMove_m213B8A269A636DC59D8D8EC838BC4D0EEC854E21 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_lerp, float ___1_deltatime, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:346>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_0 = __this->___Target;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_0, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_2;
+		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_2)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:346>
+		return;
+	}
+
+IL_0014:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:347>
+		bool L_3;
+		L_3 = ThirdPersonFollowTarget_get_UnScaledTime_m7C5DA4DBFCFB6154EFDDC82E563EFD7AB54BE5A1(__this, NULL);
+		if (L_3)
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		float L_4;
+		L_4 = Time_get_timeScale_m1F45A413D4EEA08B1E0988022512C137F6C1E616(NULL);
+		if ((!(((float)L_4) == ((float)(0.0f)))))
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:347>
+		return;
+	}
+
+IL_0029:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:349>
+		float L_5 = ___0_lerp;
+		if ((!(((float)L_5) == ((float)(0.0f)))))
+		{
+			goto IL_004d;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:350>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
+		L_6 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(__this, NULL);
+		NullCheck(L_6);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
+		L_7 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_6, NULL);
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_8 = __this->___Target;
+		NullCheck(L_8);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = TransformReference_get_position_m78B9E34BD7F16555E351302FCDAC70E967344DF0(L_8, NULL);
+		NullCheck(L_7);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_7, L_9, NULL);
+		return;
+	}
+
+IL_004d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:352>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
+		L_10 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(__this, NULL);
+		NullCheck(L_10);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
+		L_11 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_10, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12;
+		L_12 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(__this, NULL);
+		NullCheck(L_12);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13;
+		L_13 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_12, NULL);
+		NullCheck(L_13);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_13, NULL);
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_15 = __this->___Target;
+		NullCheck(L_15);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = TransformReference_get_position_m78B9E34BD7F16555E351302FCDAC70E967344DF0(L_15, NULL);
+		float L_17 = ___0_lerp;
+		float L_18 = ___1_deltatime;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline(L_14, L_16, ((float)il2cpp_codegen_multiply(L_17, L_18)), NULL);
+		NullCheck(L_11);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_11, L_19, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:354>
+		return;
+	}
+}
+// Method Definition Index: 122974
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_CameraRotation_m4266B45BA72CEA27264CA5A38E1C9C28ECD25C5E (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_deltaTime, float ___1_lerp, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	float V_2 = 0.0f;
+	float G_B10_0 = 0.0f;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:358>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___AllowCameraRotation;
+		bool L_1;
+		L_1 = BoolReference_op_Implicit_m19C23253060E69B5977BBFCB35DDD98E6CBEF6CE(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:358>
+		return;
+	}
+
+IL_000e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:359>
+		bool L_2;
+		L_2 = ThirdPersonFollowTarget_get_UnScaledTime_m7C5DA4DBFCFB6154EFDDC82E563EFD7AB54BE5A1(__this, NULL);
+		if (L_2)
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		float L_3;
+		L_3 = Time_get_timeScale_m1F45A413D4EEA08B1E0988022512C137F6C1E616(NULL);
+		if ((!(((float)L_3) == ((float)(0.0f)))))
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:359>
+		return;
+	}
+
+IL_0023:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:361>
+		bool L_4;
+		L_4 = ThirdPersonFollowTarget_get_Active_m85E7C84597BD701A06B7C4D040106D91FB9CE6BB_inline(__this, NULL);
+		if (!L_4)
+		{
+			goto IL_018a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:364>
+		Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* L_5 = __this->___look;
+		NullCheck(L_5);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6;
+		L_6 = Vector2Reference_get_Value_m4ED49A755F64475D570C51CEBFA30AB356030E0D(L_5, NULL);
+		V_1 = L_6;
+		float L_7;
+		L_7 = Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline((&V_1), NULL);
+		if ((!(((float)L_7) >= ((float)(9.99999975E-06f)))))
+		{
+			goto IL_00c4;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:367>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_8 = __this->___UsingMouse;
+		bool L_9;
+		L_9 = BoolReference_op_Implicit_m19C23253060E69B5977BBFCB35DDD98E6CBEF6CE(L_8, NULL);
+		if (L_9)
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		float L_10 = ___0_deltaTime;
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_11 = __this->___GamepadMult;
+		float L_12;
+		L_12 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_11, NULL);
+		G_B10_0 = ((float)il2cpp_codegen_multiply(L_10, L_12));
+		goto IL_0069;
+	}
+
+IL_0064:
+	{
+		G_B10_0 = (1.0f);
+	}
+
+IL_0069:
+	{
+		V_2 = G_B10_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:369>
+		float L_13 = __this->____cinemachineTargetYaw;
+		Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* L_14 = __this->___look;
+		NullCheck(L_14);
+		float L_15;
+		L_15 = Vector2Reference_get_x_m263B356DFA9840711DB603059A3BC3E7CCE10E97(L_14, NULL);
+		float L_16;
+		L_16 = ThirdPersonFollowTarget_get_InvertX_mF162897EBB688465952D7E62F6B64A28577D9EF3(__this, NULL);
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_17 = __this->___XMultiplier;
+		float L_18;
+		L_18 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_17, NULL);
+		float L_19 = V_2;
+		__this->____cinemachineTargetYaw = ((float)il2cpp_codegen_add(L_13, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_15, L_16)), L_18)), L_19))));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:370>
+		float L_20 = __this->____cinemachineTargetPitch;
+		Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* L_21 = __this->___look;
+		NullCheck(L_21);
+		float L_22;
+		L_22 = Vector2Reference_get_y_m72D0631C442B7D7C0553A2987AE89E8812BD8A62(L_21, NULL);
+		float L_23;
+		L_23 = ThirdPersonFollowTarget_get_InvertY_m50FB4FD3A712AFEC9F08146E8A1337C67BBF7B5B(__this, NULL);
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_24 = __this->___YMultiplier;
+		float L_25;
+		L_25 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_24, NULL);
+		float L_26 = V_2;
+		__this->____cinemachineTargetPitch = ((float)il2cpp_codegen_add(L_20, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_22, L_23)), L_25)), L_26))));
+	}
+
+IL_00c4:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:374>
+		float L_27 = __this->____cinemachineTargetYaw;
+		float L_28;
+		L_28 = ThirdPersonFollowTarget_ClampAngle_mE51AEE9D05F52F8FBB9B13923987A236A9BBB30F(L_27, (-(std::numeric_limits<float>::max)()), ((std::numeric_limits<float>::max)()), NULL);
+		__this->____cinemachineTargetYaw = L_28;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:375>
+		float L_29 = __this->____cinemachineTargetPitch;
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_30 = __this->___BottomClamp;
+		float L_31;
+		L_31 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_30, NULL);
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_32 = __this->___TopClamp;
+		float L_33;
+		L_33 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_32, NULL);
+		float L_34;
+		L_34 = ThirdPersonFollowTarget_ClampAngle_mE51AEE9D05F52F8FBB9B13923987A236A9BBB30F(L_29, L_31, L_33, NULL);
+		__this->____cinemachineTargetPitch = L_34;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:378>
+		float L_35 = __this->____cinemachineTargetPitch;
+		float L_36 = __this->____cinemachineTargetYaw;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_37;
+		L_37 = Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline(L_35, L_36, (0.0f), NULL);
+		V_0 = L_37;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:380>
+		bool L_38;
+		L_38 = ThirdPersonFollowTarget_get_UseUpVector_mF945A863C5C37410918B9B572CDE4D2B5DDFA78E(__this, NULL);
+		if (!L_38)
+		{
+			goto IL_014e;
+		}
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_39;
+		L_39 = ThirdPersonFollowTarget_get_UpVector_m6E22744F9DD4A8B944D23D4E04D1144B85C02CF3(__this, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_40;
+		L_40 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_39, NULL);
+		if (!L_40)
+		{
+			goto IL_014e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:380>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41;
+		L_41 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_42;
+		L_42 = ThirdPersonFollowTarget_get_UpVector_m6E22744F9DD4A8B944D23D4E04D1144B85C02CF3(__this, NULL);
+		NullCheck(L_42);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43;
+		L_43 = Transform_get_up_mE47A9D9D96422224DD0539AA5524DA5440145BB2(L_42, NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_44;
+		L_44 = Quaternion_FromToRotation_mCB3100F93637E72455388B901C36EF8A25DFDB9A_inline(L_41, L_43, NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_45 = V_0;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_46;
+		L_46 = Quaternion_op_Multiply_mCB375FCCC12A2EC8F9EB824A1BFB4453B58C2012_inline(L_44, L_45, NULL);
+		V_0 = L_46;
+	}
+
+IL_014e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:382>
+		float L_47 = ___1_lerp;
+		if ((!(((float)L_47) > ((float)(0.0f)))))
+		{
+			goto IL_0177;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:383>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_48;
+		L_48 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(__this, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_49;
+		L_49 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(__this, NULL);
+		NullCheck(L_49);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_50;
+		L_50 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_49, NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_51 = V_0;
+		float L_52 = ___0_deltaTime;
+		float L_53 = ___1_lerp;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_54;
+		L_54 = Quaternion_Lerp_m259606226726C2F46E079A5A688B9E24FF7E9A0D_inline(L_50, L_51, ((float)il2cpp_codegen_multiply(L_52, L_53)), NULL);
+		NullCheck(L_48);
+		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_48, L_54, NULL);
+		goto IL_0183;
+	}
+
+IL_0177:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:385>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_55;
+		L_55 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(__this, NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_56 = V_0;
+		NullCheck(L_55);
+		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_55, L_56, NULL);
+	}
+
+IL_0183:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:387>
+		ThirdPersonFollowTarget_UpdateAllCamerasYawPitch_mDBDC54E792EDF84331C2AB0C164D0A9281A633D1(__this, NULL);
+		return;
+	}
+
+IL_018a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:389>
+		RuntimeObject* L_57;
+		L_57 = ThirdPersonFollowTarget_get_ActiveCM_NOT3rdPerson_mA5C71D55AD3B355794DF2B20DC35CB86FE423BFE_inline(__this, NULL);
+		if (!L_57)
+		{
+			goto IL_022f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:391>
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_58 = __this->___Brain;
+		NullCheck(L_58);
+		bool L_59;
+		L_59 = CinemachineBrain_get_IsBlending_m16D72A89C93514280DEA838D441543D3EC000D47(L_58, NULL);
+		if (L_59)
+		{
+			goto IL_022f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:393>
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_60 = __this->___Brain;
+		NullCheck(L_60);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_61;
+		L_61 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_60, NULL);
+		NullCheck(L_61);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_62;
+		L_62 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_61, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_63;
+		L_63 = Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_64;
+		L_64 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		float L_65;
+		L_65 = Vector3_SignedAngle_m76C77F9D7BAF5969FA5B7500ED2D5FF9F9FA4153_inline(L_62, L_63, L_64, NULL);
+		__this->____cinemachineTargetYaw = ((-L_65));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:394>
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_66 = __this->___Brain;
+		NullCheck(L_66);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_67;
+		L_67 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_66, NULL);
+		NullCheck(L_67);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_68;
+		L_68 = Transform_get_up_mE47A9D9D96422224DD0539AA5524DA5440145BB2(L_67, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_69;
+		L_69 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_70 = __this->___Brain;
+		NullCheck(L_70);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_71;
+		L_71 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_70, NULL);
+		NullCheck(L_71);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_72;
+		L_72 = Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4(L_71, NULL);
+		float L_73;
+		L_73 = Vector3_SignedAngle_m76C77F9D7BAF5969FA5B7500ED2D5FF9F9FA4153_inline(L_68, L_69, L_72, NULL);
+		__this->____cinemachineTargetPitch = ((-L_73));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:398>
+		bool L_74;
+		L_74 = ThirdPersonFollowTarget_get_LastThirdPersonCamera_m9F92B388510D25EA9FC84E8D0E3A132A7A6C85E6_inline(__this, NULL);
+		if (!L_74)
+		{
+			goto IL_022f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:399>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_75;
+		L_75 = ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline(__this, NULL);
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_76 = __this->___Target;
+		NullCheck(L_76);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_77;
+		L_77 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_76, NULL);
+		NullCheck(L_77);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_78;
+		L_78 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_77, NULL);
+		CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_79 = __this->___Brain;
+		NullCheck(L_79);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_80;
+		L_80 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_79, NULL);
+		NullCheck(L_80);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_81;
+		L_81 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_80, NULL);
+		NullCheck(L_75);
+		Transform_SetPositionAndRotation_m418859BF59086EEAA084FFD6F258A43FAB408F5A(L_75, L_78, L_81, NULL);
+	}
+
+IL_022f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:402>
+		return;
+	}
+}
+// Method Definition Index: 122975
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_UpdateAllCamerasYawPitch_mDBDC54E792EDF84331C2AB0C164D0A9281A633D1 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_mA6BAC080FB2BDFD0D7C81FD2A9714AC4E2BB5956_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Enumerator_t718F56774CD4FBFB84E22A2D452CFDECD6D24F53 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* V_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:406>
+		HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* L_0;
+		L_0 = ThirdPersonFollowTarget_get_TPFCameras_m7D2379B69C75FD5273E1C0F64EC69823140CC629_inline(NULL);
+		NullCheck(L_0);
+		Enumerator_t718F56774CD4FBFB84E22A2D452CFDECD6D24F53 L_1;
+		L_1 = HashSet_1_GetEnumerator_m605609C1637DB80B01C84358EC481357B238E241(L_0, NULL);
+		V_0 = L_1;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0070:
+			{
+				Enumerator_Dispose_m5DC848A9AF9E42371520514C85CE8E2939C415F6((&V_0), NULL);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_0065_1;
+			}
+
+IL_000d_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:406>
+				ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_2;
+				L_2 = Enumerator_get_Current_mA6D4CC5B277BFCF1D2FFF703653D1C79614BD71D_inline((&V_0), NULL);
+				V_1 = L_2;
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:409>
+				ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_3 = V_1;
+				NullCheck(L_3);
+				TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_4 = L_3->___Target;
+				NullCheck(L_4);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
+				L_5 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_4, NULL);
+				TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_6 = __this->___Target;
+				NullCheck(L_6);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
+				L_7 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_6, NULL);
+				CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+				bool L_8;
+				L_8 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_5, L_7, NULL);
+				if (L_8)
+				{
+					goto IL_0065_1;
+				}
+			}
+			{
+				ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_9 = V_1;
+				NullCheck(L_9);
+				CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_10 = L_9->___Brain;
+				CinemachineBrain_t1B7248BB97F9B762757EBE1670999C4B0C7272A7* L_11 = __this->___Brain;
+				CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+				bool L_12;
+				L_12 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_10, L_11, NULL);
+				if (L_12)
+				{
+					goto IL_0065_1;
+				}
+			}
+			{
+				ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_13 = V_1;
+				NullCheck(L_13);
+				bool L_14;
+				L_14 = ThirdPersonFollowTarget_get_Active_m85E7C84597BD701A06B7C4D040106D91FB9CE6BB_inline(L_13, NULL);
+				if (L_14)
+				{
+					goto IL_0065_1;
+				}
+			}
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:412>
+				ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_15 = V_1;
+				float L_16 = __this->____cinemachineTargetYaw;
+				NullCheck(L_15);
+				L_15->____cinemachineTargetYaw = L_16;
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:413>
+				ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_17 = V_1;
+				float L_18 = __this->____cinemachineTargetPitch;
+				NullCheck(L_17);
+				L_17->____cinemachineTargetPitch = L_18;
+			}
+
+IL_0065_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:406>
+				bool L_19;
+				L_19 = Enumerator_MoveNext_mA6BAC080FB2BDFD0D7C81FD2A9714AC4E2BB5956((&V_0), Enumerator_MoveNext_mA6BAC080FB2BDFD0D7C81FD2A9714AC4E2BB5956_RuntimeMethod_var);
+				if (L_19)
+				{
+					goto IL_000d_1;
+				}
+			}
+			{
+				goto IL_007e;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_007e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:415>
+		return;
+	}
+}
+// Method Definition Index: 122976
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_SetLookX_mDCEA4193E05661C18387BB83CB79B02B681A3AA9 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_x, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:417>
+		Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* L_0 = __this->___look;
+		float L_1 = ___0_x;
+		NullCheck(L_0);
+		Vector2Reference_set_x_m1C420842325A07FC85EADD28175500A98D7E0604(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122977
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_SetLookY_m7BB69E7FCCECF2396DC183340020D57DC6A0E237 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_y, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:418>
+		Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* L_0 = __this->___look;
+		float L_1 = ___0_y;
+		NullCheck(L_0);
+		Vector2Reference_set_y_m28C8F396ED4B5B218B1B14B25B64AB0D9D7DF13B(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122978
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_SetLook_m27D8CBF587154DD831B304E8C3235AD495C7FD98 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_look, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:419>
+		Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* L_0 = __this->___look;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1 = ___0_look;
+		NullCheck(L_0);
+		Vector2Reference_set_Value_m1CDDBF3B4AC4BCBF03ECFE46AD664C3B7DF85021(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122979
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_SetTarget_m990B9E96DD7DA019EC9928CD6AC50FFE0D4BEB8A (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_target, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:422>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_0 = __this->___Target;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = ___0_target;
+		NullCheck(L_0);
+		TransformReference_set_Value_mB8583A80F2DF7A30313928773C25C1F74B67B0B1(L_0, L_1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:423>
+		return;
+	}
+}
+// Method Definition Index: 122980
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ThirdPersonFollowTarget_ClampAngle_mE51AEE9D05F52F8FBB9B13923987A236A9BBB30F (float ___0_lfAngle, float ___1_lfMin, float ___2_lfMax, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:427>
+		float L_0 = ___0_lfAngle;
+		if ((!(((float)L_0) < ((float)(-360.0f)))))
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:427>
+		float L_1 = ___0_lfAngle;
+		___0_lfAngle = ((float)il2cpp_codegen_add(L_1, (360.0f)));
+	}
+
+IL_0011:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:428>
+		float L_2 = ___0_lfAngle;
+		if ((!(((float)L_2) > ((float)(360.0f)))))
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:428>
+		float L_3 = ___0_lfAngle;
+		___0_lfAngle = ((float)il2cpp_codegen_subtract(L_3, (360.0f)));
+	}
+
+IL_0022:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:429>
+		float L_4 = ___0_lfAngle;
+		float L_5 = ___1_lfMin;
+		float L_6 = ___2_lfMax;
+		float L_7;
+		L_7 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_4, L_5, L_6, NULL);
+		return L_7;
+	}
+}
+// Method Definition Index: 122981
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_SetPriority_m44FA244DBAC7A987717BEB0916187F8EAF020EFF (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_TryGetComponent_TisICinemachineCamera_tE392A46719BD6FE277346304F28AC7530762A554_m26E8C4CC3B5E576CE5C6B577322FE05D3B756D23_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:434>
+		RuntimeObject** L_0 = (RuntimeObject**)(&__this->___ThisCamera);
+		bool L_1;
+		L_1 = Component_TryGetComponent_TisICinemachineCamera_tE392A46719BD6FE277346304F28AC7530762A554_m26E8C4CC3B5E576CE5C6B577322FE05D3B756D23(__this, L_0, Component_TryGetComponent_TisICinemachineCamera_tE392A46719BD6FE277346304F28AC7530762A554_m26E8C4CC3B5E576CE5C6B577322FE05D3B756D23_RuntimeMethod_var);
+		if (L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:434>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:437>
+		RuntimeObject* L_2 = __this->___ThisCamera;
+		V_0 = ((CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856*)IsInstSealed((RuntimeObject*)L_2, CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856_il2cpp_TypeInfo_var));
+		CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856* L_3 = V_0;
+		if (!L_3)
+		{
+			goto IL_0057;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:439>
+		bool L_4 = ___0_value;
+		if (!L_4)
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:441>
+		CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856* L_5 = V_0;
+		NullCheck(L_5);
+		PrioritySettings_t03C72E7C4507CD44FDA27D335BA78D774EA1E978* L_6 = (PrioritySettings_t03C72E7C4507CD44FDA27D335BA78D774EA1E978*)(&((CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB*)L_5)->___Priority);
+		int32_t L_7 = __this->___priority;
+		PrioritySettings_set_Value_m6C9D23382F5F5AE929899110938132552027B440(L_6, L_7, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:442>
+		CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856* L_8 = V_0;
+		NullCheck(L_8);
+		PrioritySettings_t03C72E7C4507CD44FDA27D335BA78D774EA1E978* L_9 = (PrioritySettings_t03C72E7C4507CD44FDA27D335BA78D774EA1E978*)(&((CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB*)L_8)->___Priority);
+		L_9->___Enabled = (bool)1;
+		return;
+	}
+
+IL_003f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:446>
+		CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856* L_10 = V_0;
+		NullCheck(L_10);
+		PrioritySettings_t03C72E7C4507CD44FDA27D335BA78D774EA1E978* L_11 = (PrioritySettings_t03C72E7C4507CD44FDA27D335BA78D774EA1E978*)(&((CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB*)L_10)->___Priority);
+		PrioritySettings_set_Value_m6C9D23382F5F5AE929899110938132552027B440(L_11, (-1), NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:447>
+		CinemachineCamera_t339FE5609618E89C5CCE9172494056A00C13E856* L_12 = V_0;
+		NullCheck(L_12);
+		PrioritySettings_t03C72E7C4507CD44FDA27D335BA78D774EA1E978* L_13 = (PrioritySettings_t03C72E7C4507CD44FDA27D335BA78D774EA1E978*)(&((CinemachineVirtualCameraBase_t079288333AE2A0F270BAA24099712D731638FBEB*)L_12)->___Priority);
+		L_13->___Enabled = (bool)0;
+	}
+
+IL_0057:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:450>
+		return;
+	}
+}
+// Method Definition Index: 122982
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_SetCameraSide_m03F013ECE7DD24615B2C758B959DA7B7C63294C1 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:451>
+		bool L_0 = ___0_value;
+		ThirdPersonFollowTarget_SetCameraSide_m4626032F43972DFCF04F37939BCFAF24BD0F7DC5(__this, ((!(((uint32_t)L_0) <= ((uint32_t)0)))? 1 : 0), NULL);
+		return;
+	}
+}
+// Method Definition Index: 122983
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_SetCameraDistance_m24748EB3FB55204DEF71035D86905427B48F8AA1 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, int32_t ___0_newDistance, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:453>
+		int32_t L_0 = ___0_newDistance;
+		float L_1 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_0,NULL));
+		VirtualActionInvoker1< float >::Invoke(6, __this, L_1);
+		return;
+	}
+}
+// Method Definition Index: 122984
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_SetCameraDistance_m971A4D6C6026892E08E7B424CE9AE778B5F02D52 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_newDistance, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:457>
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_0 = __this->___CM3PFollow;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_002d;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:457>
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_2 = __this->___CM3PFollow;
+		float L_3 = ___0_newDistance;
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_4;
+		L_4 = FloatReference_op_Implicit_mCF6A2BC02AE1BBFC4E48DDB341F99A6BE471B66F(L_3, NULL);
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_5 = L_4;
+		V_0 = L_5;
+		__this->___CameraDistance = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___CameraDistance), (void*)L_5);
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_6 = V_0;
+		float L_7;
+		L_7 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_6, NULL);
+		NullCheck(L_2);
+		L_2->___CameraDistance = L_7;
+	}
+
+IL_002d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:458>
+		return;
+	}
+}
+// Method Definition Index: 122985
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_SetCameraSide_m4626032F43972DFCF04F37939BCFAF24BD0F7DC5 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:460>
+		int32_t L_0 = ___0_value;
+		float L_1 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_0,NULL));
+		ThirdPersonFollowTarget_SetCameraSide_m9E892FD7ECBBBDDDF2D92FA26FA785A136AD0DC8(__this, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122986
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_SetCameraSide_m9E892FD7ECBBBDDDF2D92FA26FA785A136AD0DC8 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:463>
+		float L_0;
+		L_0 = ThirdPersonFollowTarget_get_CameraSide_m6BC770D8F8EF3FFF939C42B4C154BFE80EE57E62_inline(__this, NULL);
+		float L_1 = ___0_value;
+		if ((((float)L_0) == ((float)L_1)))
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:465>
+		float L_2 = ___0_value;
+		ThirdPersonFollowTarget_set_CameraSide_m82AD32AACA2A9E2C7F19E95E846DFF2357599938_inline(__this, L_2, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:466>
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_3 = __this->___CM3PFollow;
+		float L_4;
+		L_4 = ThirdPersonFollowTarget_get_CameraSide_m6BC770D8F8EF3FFF939C42B4C154BFE80EE57E62_inline(__this, NULL);
+		NullCheck(L_3);
+		L_3->___CameraSide = L_4;
+	}
+
+IL_0021:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:468>
+		return;
+	}
+}
+// Method Definition Index: 122987
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_TargetTeleport_m476D1C9AF167EF1D0EC692B9A891BCEA5858A614 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:470>
+		ThirdPersonFollowTarget_TargetTeleport_mBAEB0AF83D4139524DB5E35EA781526589C549F6(__this, (bool)0, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122988
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_TargetTeleport_mBAEB0AF83D4139524DB5E35EA781526589C549F6 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_BehindTarget, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass107_0_U3CTargetTeleportU3Eb__0_m08F527228314FD1C5EDA7D81969A40ADBDFCAE54_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass107_0_t9099C52CAC1D761BD8256A90DA5D20AD7E090BAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CU3Ec__DisplayClass107_0_t9099C52CAC1D761BD8256A90DA5D20AD7E090BAF* V_0 = NULL;
+	{
+		U3CU3Ec__DisplayClass107_0_t9099C52CAC1D761BD8256A90DA5D20AD7E090BAF* L_0 = (U3CU3Ec__DisplayClass107_0_t9099C52CAC1D761BD8256A90DA5D20AD7E090BAF*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass107_0_t9099C52CAC1D761BD8256A90DA5D20AD7E090BAF_il2cpp_TypeInfo_var);
+		U3CU3Ec__DisplayClass107_0__ctor_m28683A488FF0E125AB86CEDB16F2DB02D8859E96(L_0, NULL);
+		V_0 = L_0;
+		U3CU3Ec__DisplayClass107_0_t9099C52CAC1D761BD8256A90DA5D20AD7E090BAF* L_1 = V_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this), (void*)__this);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:475>
+		U3CU3Ec__DisplayClass107_0_t9099C52CAC1D761BD8256A90DA5D20AD7E090BAF* L_2 = V_0;
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_3 = __this->___CM3PFollow;
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = L_3->___Damping;
+		NullCheck(L_2);
+		L_2->___OldDamp = L_4;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:477>
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_5 = __this->___CM3PFollow;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		NullCheck(L_5);
+		L_5->___Damping = L_6;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:479>
+		ThirdPersonFollowTarget_CameraMove_m213B8A269A636DC59D8D8EC838BC4D0EEC854E21(__this, (0.0f), (0.0f), NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:481>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:482>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:483>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:484>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:485>
+		U3CU3Ec__DisplayClass107_0_t9099C52CAC1D761BD8256A90DA5D20AD7E090BAF* L_7 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_8, L_7, (intptr_t)((void*)U3CU3Ec__DisplayClass107_0_U3CTargetTeleportU3Eb__0_m08F527228314FD1C5EDA7D81969A40ADBDFCAE54_RuntimeMethod_var), NULL);
+		RuntimeObject* L_9;
+		L_9 = MalbersAnimationsExtensions_Delay_Action_m79579E903CA3F03DD390F8C6F3A06CC20109402A(__this, 5, L_8, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:486>
+		bool L_10 = ___0_BehindTarget;
+		if (!L_10)
+		{
+			goto IL_005b;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:486>
+		ThirdPersonFollowTarget_YawBehindTarget_mFA91D36680C53A40F1FB0C480CC11A9E62A9DB8F(__this, NULL);
+	}
+
+IL_005b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:487>
+		return;
+	}
+}
+// Method Definition Index: 122989
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_YawBehindTarget_mFA91D36680C53A40F1FB0C480CC11A9E62A9DB8F (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B3_1;
+	memset((&G_B3_1), 0, sizeof(G_B3_1));
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B3_2 = NULL;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B2_1;
+	memset((&G_B2_1), 0, sizeof(G_B2_1));
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B2_2 = NULL;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B4_0;
+	memset((&G_B4_0), 0, sizeof(G_B4_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B4_1;
+	memset((&G_B4_1), 0, sizeof(G_B4_1));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B4_2;
+	memset((&G_B4_2), 0, sizeof(G_B4_2));
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* G_B4_3 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:491>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_0 = __this->___Target;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_0, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_2;
+		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_2)
+		{
+			goto IL_009f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:493>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline(NULL);
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_4 = __this->___Target;
+		NullCheck(L_4);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
+		L_5 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_4, NULL);
+		NullCheck(L_5);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_5, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
+		L_7 = ThirdPersonFollowTarget_get_UpVector_m6E22744F9DD4A8B944D23D4E04D1144B85C02CF3(__this, NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_8;
+		L_8 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_7, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_8)
+		{
+			G_B3_0 = L_6;
+			G_B3_1 = L_3;
+			G_B3_2 = __this;
+			goto IL_0041;
+		}
+		G_B2_0 = L_6;
+		G_B2_1 = L_3;
+		G_B2_2 = __this;
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		G_B4_0 = L_9;
+		G_B4_1 = G_B2_0;
+		G_B4_2 = G_B2_1;
+		G_B4_3 = G_B2_2;
+		goto IL_004c;
+	}
+
+IL_0041:
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
+		L_10 = ThirdPersonFollowTarget_get_UpVector_m6E22744F9DD4A8B944D23D4E04D1144B85C02CF3(__this, NULL);
+		NullCheck(L_10);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Transform_get_up_mE47A9D9D96422224DD0539AA5524DA5440145BB2(L_10, NULL);
+		G_B4_0 = L_11;
+		G_B4_1 = G_B3_0;
+		G_B4_2 = G_B3_1;
+		G_B4_3 = G_B3_2;
+	}
+
+IL_004c:
+	{
+		float L_12;
+		L_12 = Vector3_SignedAngle_m76C77F9D7BAF5969FA5B7500ED2D5FF9F9FA4153_inline(G_B4_2, G_B4_1, G_B4_0, NULL);
+		NullCheck(G_B4_3);
+		G_B4_3->____cinemachineTargetYaw = L_12;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:494>
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_13 = __this->___Target;
+		NullCheck(L_13);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14;
+		L_14 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_13, NULL);
+		NullCheck(L_14);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
+		L_15 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_14, NULL);
+		TransformReference_t380CD07613311DF7919FAA269A72FA9EC2B36CE1* L_16 = __this->___Target;
+		NullCheck(L_16);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17;
+		L_17 = TransformReference_get_Value_mD153809A240211CF26A1DC65AB3E00484609FFCF(L_16, NULL);
+		NullCheck(L_17);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_17, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_18, (10.0f), NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_20;
+		L_20 = Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline(NULL);
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_DrawRay_m138E5FEDB690CF8433B7B7B3446B841DEAE76370(L_15, L_19, L_20, (2.0f), NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:496>
+		ThirdPersonFollowTarget_CameraRotation_m4266B45BA72CEA27264CA5A38E1C9C28ECD25C5E(__this, (0.0f), (0.0f), NULL);
+	}
+
+IL_009f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:498>
+		return;
+	}
+}
+// Method Definition Index: 122990
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget__ctor_mDBE685B4795B729B46E00890328403242BCE1350 (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BoolEvent_tA4FDED92B23E9DA2036AC4385B94A79CBE04C679_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral294F098A1D5E681EDEE8F43BFA8F45CFBA5798A7);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:26>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761*)il2cpp_codegen_object_new(BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761_il2cpp_TypeInfo_var);
+		BoolReference__ctor_m9EE629A2DCD450400D53CADBF3126597EBFE9E8E(L_0, (bool)1, NULL);
+		__this->___AllowCameraRotation = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___AllowCameraRotation), (void*)L_0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:29>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_1 = (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761*)il2cpp_codegen_object_new(BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761_il2cpp_TypeInfo_var);
+		BoolReference__ctor_m9EE629A2DCD450400D53CADBF3126597EBFE9E8E(L_1, (bool)1, NULL);
+		__this->___unscaledTime = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___unscaledTime), (void*)L_1);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:32>
+		__this->___priority = ((int32_t)10);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:35>
+		__this->___cameraSide = (1.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:37>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_2 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_2, (6.0f), NULL);
+		__this->___CameraDistance = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___CameraDistance), (void*)L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:43>
+		Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C* L_3 = (Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C*)il2cpp_codegen_object_new(Vector2Reference_tC1925B2A774AB59E8E4D06AACE55485CDF834E7C_il2cpp_TypeInfo_var);
+		Vector2Reference__ctor_m28BB4BF2A0967F6BF848424E526EC87D718EB13D(L_3, NULL);
+		__this->___look = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___look), (void*)L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:54>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_4 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_4, (1.0f), NULL);
+		__this->___XMultiplier = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___XMultiplier), (void*)L_4);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:56>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_5 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_5, (1.0f), NULL);
+		__this->___YMultiplier = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___YMultiplier), (void*)L_5);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:58>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_6 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_6, (70.0f), NULL);
+		__this->___TopClamp = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___TopClamp), (void*)L_6);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:60>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_7 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_7, (-30.0f), NULL);
+		__this->___BottomClamp = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___BottomClamp), (void*)L_7);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:63>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_8 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_8, (15.0f), NULL);
+		__this->___LerpRotation = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___LerpRotation), (void*)L_8);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:65>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_9 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_9, (0.0f), NULL);
+		__this->___lerpPosition = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___lerpPosition), (void*)L_9);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:67>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_10 = (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761*)il2cpp_codegen_object_new(BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761_il2cpp_TypeInfo_var);
+		BoolReference__ctor_m96BF669B29266410224EA95DF8E2AAD327DDCC5E(L_10, NULL);
+		__this->___invertX = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___invertX), (void*)L_10);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:69>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_11 = (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761*)il2cpp_codegen_object_new(BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761_il2cpp_TypeInfo_var);
+		BoolReference__ctor_m96BF669B29266410224EA95DF8E2AAD327DDCC5E(L_11, NULL);
+		__this->___invertY = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___invertY), (void*)L_11);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:73>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_12 = (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761*)il2cpp_codegen_object_new(BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761_il2cpp_TypeInfo_var);
+		BoolReference__ctor_m9EE629A2DCD450400D53CADBF3126597EBFE9E8E(L_12, (bool)1, NULL);
+		__this->___RotationOnLate = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___RotationOnLate), (void*)L_12);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:78>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_13 = (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761*)il2cpp_codegen_object_new(BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761_il2cpp_TypeInfo_var);
+		BoolReference__ctor_m9EE629A2DCD450400D53CADBF3126597EBFE9E8E(L_13, (bool)1, NULL);
+		__this->___matchTargetAnimator = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___matchTargetAnimator), (void*)L_13);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:84>
+		StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF* L_14 = (StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF*)il2cpp_codegen_object_new(StringReference_tA907CF16EBB50BB20D741C5A9B384206CBFB1ECF_il2cpp_TypeInfo_var);
+		StringReference__ctor_m227C5AEC0B67C918091399ACFB3F9165BBA06CFF(L_14, _stringLiteral294F098A1D5E681EDEE8F43BFA8F45CFBA5798A7, NULL);
+		__this->___CurrentDevice = L_14;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___CurrentDevice), (void*)L_14);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:87>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_15 = (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761*)il2cpp_codegen_object_new(BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761_il2cpp_TypeInfo_var);
+		BoolReference__ctor_m9EE629A2DCD450400D53CADBF3126597EBFE9E8E(L_15, (bool)1, NULL);
+		__this->___UsingMouse = L_15;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___UsingMouse), (void*)L_15);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:89>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_16 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_16, (1000.0f), NULL);
+		__this->___GamepadMult = L_16;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___GamepadMult), (void*)L_16);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:91>
+		BoolEvent_tA4FDED92B23E9DA2036AC4385B94A79CBE04C679* L_17 = (BoolEvent_tA4FDED92B23E9DA2036AC4385B94A79CBE04C679*)il2cpp_codegen_object_new(BoolEvent_tA4FDED92B23E9DA2036AC4385B94A79CBE04C679_il2cpp_TypeInfo_var);
+		BoolEvent__ctor_mC7CE98BC141C063C275206937304CB0A3A9AFDB4(L_17, NULL);
+		__this->___OnActiveCamera = L_17;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___OnActiveCamera), (void*)L_17);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 122991
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass107_0__ctor_m28683A488FF0E125AB86CEDB16F2DB02D8859E96 (U3CU3Ec__DisplayClass107_0_t9099C52CAC1D761BD8256A90DA5D20AD7E090BAF* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122992
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass107_0_U3CTargetTeleportU3Eb__0_m08F527228314FD1C5EDA7D81969A40ADBDFCAE54 (U3CU3Ec__DisplayClass107_0_t9099C52CAC1D761BD8256A90DA5D20AD7E090BAF* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:483>
+		ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_0 = __this->___U3CU3E4__this;
+		NullCheck(L_0);
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_1 = L_0->___CM3PFollow;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = __this->___OldDamp;
+		NullCheck(L_1);
+		L_1->___Damping = L_2;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:485>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 122993
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ThirdPersonFollowZoom_get_TargetZoom_mE5C15906892028D08AB2ADBFADA2D840ACD8911A (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:33>
+		float L_0 = __this->___U3CTargetZoomU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 122994
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_set_TargetZoom_mBFB92184A486A19664129945662B3C70F562BC43 (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:33>
+		float L_0 = ___0_value;
+		__this->___U3CTargetZoomU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 122995
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ThirdPersonFollowZoom_get_UnScaledTime_m76E091C234FB1A20B4551DD2E09A613A9969FE9B (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:42>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___unscaledTime;
+		bool L_1;
+		L_1 = BoolReference_op_Implicit_m19C23253060E69B5977BBFCB35DDD98E6CBEF6CE(L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 122996
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_set_UnScaledTime_m5FD19761883AF1089939346C5AC775EFD3F3BBF0 (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:42>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = __this->___unscaledTime;
+		bool L_1 = ___0_value;
+		NullCheck(L_0);
+		BoolReference_set_Value_m30E0A56A0E718A679DDF6B687BF456C7234E64A8(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 122997
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_Start_mD8DE2A12E936AC631700EDC19379B923F56FC278 (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_TryGetComponent_TisThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_m076A4EE6283E216548C53288A97522E956E22E27_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MalbersAnimationsExtensions_FindComponent_TisCinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506_m0D2AEDF9B466CFCD9750FCA152B5BF3DC58500F5_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:48>
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_0;
+		L_0 = MalbersAnimationsExtensions_FindComponent_TisCinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506_m0D2AEDF9B466CFCD9750FCA152B5BF3DC58500F5(__this, MalbersAnimationsExtensions_FindComponent_TisCinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506_m0D2AEDF9B466CFCD9750FCA152B5BF3DC58500F5_RuntimeMethod_var);
+		__this->___TPF = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___TPF), (void*)L_0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:53>
+		bool L_1;
+		L_1 = Component_TryGetComponent_TisThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_m076A4EE6283E216548C53288A97522E956E22E27(__this, (&V_0), Component_TryGetComponent_TisThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_m076A4EE6283E216548C53288A97522E956E22E27_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:55>
+		ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* L_2 = V_0;
+		NullCheck(L_2);
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_3 = L_2->___CameraDistance;
+		float L_4;
+		L_4 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_3, NULL);
+		ThirdPersonFollowZoom_set_TargetZoom_mBFB92184A486A19664129945662B3C70F562BC43_inline(__this, L_4, NULL);
+	}
+
+IL_0027:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:57>
+		return;
+	}
+}
+// Method Definition Index: 122998
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_ZoomIn_mF6525E277A923BE6C31CF6F3333A5D7283072C8D (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:62>
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_0 = __this->___TPF;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		bool L_2;
+		L_2 = Behaviour_get_enabled_mAAC9F15E9EBF552217A5AE2681589CC0BFA300C1(__this, NULL);
+		if (!L_2)
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:63>
+		float L_3;
+		L_3 = ThirdPersonFollowZoom_get_TargetZoom_mE5C15906892028D08AB2ADBFADA2D840ACD8911A_inline(__this, NULL);
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_4 = __this->___ZoomStep;
+		float L_5;
+		L_5 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_4, NULL);
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_6 = __this->___ZoomMin;
+		float L_7;
+		L_7 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_6, NULL);
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_8 = __this->___ZoomMax;
+		float L_9;
+		L_9 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_8, NULL);
+		float L_10;
+		L_10 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(((float)il2cpp_codegen_subtract(L_3, L_5)), L_7, L_9, NULL);
+		ThirdPersonFollowZoom_set_TargetZoom_mBFB92184A486A19664129945662B3C70F562BC43_inline(__this, L_10, NULL);
+	}
+
+IL_0049:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:64>
+		return;
+	}
+}
+// Method Definition Index: 122999
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_ZoomOut_m1CF69B8E021077615E35CEAC111BC2766CADBB62 (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:68>
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_0 = __this->___TPF;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		bool L_2;
+		L_2 = Behaviour_get_enabled_mAAC9F15E9EBF552217A5AE2681589CC0BFA300C1(__this, NULL);
+		if (!L_2)
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:69>
+		float L_3;
+		L_3 = ThirdPersonFollowZoom_get_TargetZoom_mE5C15906892028D08AB2ADBFADA2D840ACD8911A_inline(__this, NULL);
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_4 = __this->___ZoomStep;
+		float L_5;
+		L_5 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_4, NULL);
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_6 = __this->___ZoomMin;
+		float L_7;
+		L_7 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_6, NULL);
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_8 = __this->___ZoomMax;
+		float L_9;
+		L_9 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_8, NULL);
+		float L_10;
+		L_10 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(((float)il2cpp_codegen_add(L_3, L_5)), L_7, L_9, NULL);
+		ThirdPersonFollowZoom_set_TargetZoom_mBFB92184A486A19664129945662B3C70F562BC43_inline(__this, L_10, NULL);
+	}
+
+IL_0049:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:70>
+		return;
+	}
+}
+// Method Definition Index: 123000
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_SetZoom_m782AE694B86FF49D858E02665E9A7A55F00A9B47 (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, bool ___0_zoom, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:75>
+		bool L_0 = ___0_zoom;
+		if (!L_0)
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:77>
+		ThirdPersonFollowZoom_ZoomOut_m1CF69B8E021077615E35CEAC111BC2766CADBB62(__this, NULL);
+		return;
+	}
+
+IL_000a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:81>
+		ThirdPersonFollowZoom_ZoomIn_mF6525E277A923BE6C31CF6F3333A5D7283072C8D(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:83>
+		return;
+	}
+}
+// Method Definition Index: 123001
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_SetZoom_m81BFB55DD866D89B327BA4C73920D2A8B02E56F2 (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, float ___0_zoom, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:85>
+		float L_0 = ___0_zoom;
+		ThirdPersonFollowZoom_SetZoom_m782AE694B86FF49D858E02665E9A7A55F00A9B47(__this, (bool)((((float)L_0) < ((float)(0.0f)))? 1 : 0), NULL);
+		return;
+	}
+}
+// Method Definition Index: 123002
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_FixedUpdate_m5730DA884EA54C88BEF4A58147E09228CE2FA1C4 (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, const RuntimeMethod* method) 
+{
+	ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* G_B3_0 = NULL;
+	ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* G_B2_0 = NULL;
+	float G_B4_0 = 0.0f;
+	ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* G_B4_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:90>
+		int32_t L_0 = __this->___updateMode;
+		if (L_0)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:92>
+		bool L_1;
+		L_1 = ThirdPersonFollowZoom_get_UnScaledTime_m76E091C234FB1A20B4551DD2E09A613A9969FE9B(__this, NULL);
+		if (L_1)
+		{
+			G_B3_0 = __this;
+			goto IL_0018;
+		}
+		G_B2_0 = __this;
+	}
+	{
+		float L_2;
+		L_2 = Time_get_fixedDeltaTime_m43136893D00AF5D5FE80AD05609558F6E2381381(NULL);
+		G_B4_0 = L_2;
+		G_B4_1 = G_B2_0;
+		goto IL_001d;
+	}
+
+IL_0018:
+	{
+		float L_3;
+		L_3 = Time_get_fixedUnscaledDeltaTime_m191DDD32A1915CD386CD89449F09C1E14E95A5AB(NULL);
+		G_B4_0 = L_3;
+		G_B4_1 = G_B3_0;
+	}
+
+IL_001d:
+	{
+		NullCheck(G_B4_1);
+		ThirdPersonFollowZoom_CalculateZoom_m87BCAD382FE3ED426CB6B9B95AC924C48DF7C026(G_B4_1, G_B4_0, NULL);
+	}
+
+IL_0022:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:94>
+		return;
+	}
+}
+// Method Definition Index: 123003
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_LateUpdate_mF0806F5FFAAE8E64DFAB952A460C03ED50057ADB (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, const RuntimeMethod* method) 
+{
+	ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* G_B3_0 = NULL;
+	ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* G_B2_0 = NULL;
+	float G_B4_0 = 0.0f;
+	ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* G_B4_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:98>
+		int32_t L_0 = __this->___updateMode;
+		if ((!(((uint32_t)L_0) == ((uint32_t)1))))
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:100>
+		bool L_1;
+		L_1 = ThirdPersonFollowZoom_get_UnScaledTime_m76E091C234FB1A20B4551DD2E09A613A9969FE9B(__this, NULL);
+		if (L_1)
+		{
+			G_B3_0 = __this;
+			goto IL_0019;
+		}
+		G_B2_0 = __this;
+	}
+	{
+		float L_2;
+		L_2 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		G_B4_0 = L_2;
+		G_B4_1 = G_B2_0;
+		goto IL_001e;
+	}
+
+IL_0019:
+	{
+		float L_3;
+		L_3 = Time_get_unscaledDeltaTime_mF057EECA857E5C0F90A3F910D26D3EE59F27C4B5(NULL);
+		G_B4_0 = L_3;
+		G_B4_1 = G_B3_0;
+	}
+
+IL_001e:
+	{
+		NullCheck(G_B4_1);
+		ThirdPersonFollowZoom_CalculateZoom_m87BCAD382FE3ED426CB6B9B95AC924C48DF7C026(G_B4_1, G_B4_0, NULL);
+	}
+
+IL_0023:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:102>
+		return;
+	}
+}
+// Method Definition Index: 123004
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_CalculateZoom_m87BCAD382FE3ED426CB6B9B95AC924C48DF7C026 (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, float ___0_deltaTime, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:106>
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_0 = __this->___TPF;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:107>
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_2 = __this->___TPF;
+		CinemachineThirdPersonFollow_tD12BD1B1EA53D73963737A6FD07F6228E12E3506* L_3 = __this->___TPF;
+		NullCheck(L_3);
+		float L_4 = L_3->___CameraDistance;
+		float L_5;
+		L_5 = ThirdPersonFollowZoom_get_TargetZoom_mE5C15906892028D08AB2ADBFADA2D840ACD8911A_inline(__this, NULL);
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_6 = __this->___ZoomLerp;
+		float L_7;
+		L_7 = FloatReference_op_Implicit_m67D6DA821B11C9876C4D84CA5C78A3A709A38D11(L_6, NULL);
+		float L_8 = ___0_deltaTime;
+		float L_9;
+		L_9 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline(L_4, L_5, ((float)il2cpp_codegen_multiply(L_7, L_8)), NULL);
+		NullCheck(L_2);
+		L_2->___CameraDistance = L_9;
+	}
+
+IL_003b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:108>
+		return;
+	}
+}
+// Method Definition Index: 123005
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom__ctor_mD7C7959B4962C7F094B85B2AB4C749AA98388843 (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:18>
+		BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761* L_0 = (BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761*)il2cpp_codegen_object_new(BoolReference_t0B9AA20A5F8B91CB2E4BA194DE0AF9DF5ED5B761_il2cpp_TypeInfo_var);
+		BoolReference__ctor_m9EE629A2DCD450400D53CADBF3126597EBFE9E8E(L_0, (bool)1, NULL);
+		__this->___unscaledTime = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___unscaledTime), (void*)L_0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:21>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_1 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_1, (1.0f), NULL);
+		__this->___ZoomMin = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ZoomMin), (void*)L_1);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:24>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_2 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_2, (12.0f), NULL);
+		__this->___ZoomMax = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ZoomMax), (void*)L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:27>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_3 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_3, (1.0f), NULL);
+		__this->___ZoomStep = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ZoomStep), (void*)L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:30>
+		FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1* L_4 = (FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1*)il2cpp_codegen_object_new(FloatReference_t77F4323478FBF859DF7563D85E81C652EAC268B1_il2cpp_TypeInfo_var);
+		FloatReference__ctor_m5252EFD9CCEF9012C3C39F4ABD500901C85C6454(L_4, (5.0f), NULL);
+		__this->___ZoomLerp = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ZoomLerp), (void*)L_4);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 56023
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Math.bindings.cs:151>
+		float L_0 = ___2_t;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_1;
+		L_1 = Quaternion_Internal_Slerp_mDD63B8384FB0F0AAD4B59635B1D66D6ECB49E763((&___0_a), (&___1_b), L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 56000
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:781>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 55984
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:688>
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		float L_4 = __this->___z;
+		float L_5 = __this->___z;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))));
+	}
+}
+// Method Definition Index: 55972
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:456>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		L_0 = Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 55993
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:745>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___upVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 56034
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_forward, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_upwards, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Math.bindings.cs:180>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0;
+		L_0 = Quaternion_Internal_LookRotation_m489E6A5E916949FFE91C0B11A60C6016D996C1E0((&___0_forward), (&___1_upwards), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 56002
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:787>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_d;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, L_2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_d;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_4, L_5));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
+		float L_7 = L_6.___z;
+		float L_8 = ___1_d;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_7, L_8));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_0;
+		return L_9;
+	}
+}
+// Method Definition Index: 55999
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:778>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_add(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_add(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_add(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 55952
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:37>
+		float L_0 = ___2_t;
+		float L_1;
+		L_1 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_0, NULL);
+		___2_t = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:40>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_a;
+		float L_3 = L_2.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___1_b;
+		float L_5 = L_4.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
+		float L_7 = L_6.___x;
+		float L_8 = ___2_t;
+		(&V_0)->___x = ((float)il2cpp_codegen_add(L_3, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_5, L_7)), L_8))));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:41>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = ___0_a;
+		float L_10 = L_9.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = ___1_b;
+		float L_12 = L_11.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = ___0_a;
+		float L_14 = L_13.___y;
+		float L_15 = ___2_t;
+		(&V_0)->___y = ((float)il2cpp_codegen_add(L_10, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_12, L_14)), L_15))));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:42>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = ___0_a;
+		float L_17 = L_16.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = ___1_b;
+		float L_19 = L_18.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = ___0_a;
+		float L_21 = L_20.___z;
+		float L_22 = ___2_t;
+		(&V_0)->___z = ((float)il2cpp_codegen_add(L_17, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_19, L_21)), L_22))));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:43>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_0;
+		return L_23;
+	}
+}
+// Method Definition Index: 122949
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float ThirdPersonFollowTarget_get_CameraSide_m6BC770D8F8EF3FFF939C42B4C154BFE80EE57E62_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:105>
+		float L_0 = __this->___cameraSide;
+		return L_0;
+	}
+}
+// Method Definition Index: 122933
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* ThirdPersonFollowTarget_get_TPFCameras_m7D2379B69C75FD5273E1C0F64EC69823140CC629_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:17>
+		HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* L_0 = ((ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_StaticFields*)il2cpp_codegen_static_fields_for(ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_il2cpp_TypeInfo_var))->___U3CTPFCamerasU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 122934
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_TPFCameras_m17C201E931063BE684DA25C4575D3ACBE65F5EC7_inline (HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:17>
+		HashSet_1_tD2874ECEA1A75D5FE33705333C1266967DDDE971* L_0 = ___0_value;
+		((ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_StaticFields*)il2cpp_codegen_static_fields_for(ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_il2cpp_TypeInfo_var))->___U3CTPFCamerasU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_StaticFields*)il2cpp_codegen_static_fields_for(ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952_il2cpp_TypeInfo_var))->___U3CTPFCamerasU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 122947
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ThirdPersonFollowTarget_get_CamPivot_m0AEEC38418587880B065E302FFB084D551EBE2DA_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:103>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___U3CCamPivotU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 122948
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_CamPivot_mDBBCA4ED7B1B86598983EFADA9ED3B703C2D8F47_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:103>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_value;
+		__this->___U3CCamPivotU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CCamPivotU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 13607
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MalbersAnimationsExtensions_ResetLocal_mDE360CD7D6CF98C248FE4308D160740B8498F907_inline (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_transform, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Scripts/Core/MalbersAnimationExtensions.cs:687>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_transform;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_2;
+		L_2 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
+		NullCheck(L_0);
+		Transform_SetLocalPositionAndRotation_m0FB0FCF462AB7CD21880042918BCC372A59E734D(L_0, L_1, L_2, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Scripts/Core/MalbersAnimationExtensions.cs:688>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = ___0_transform;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
+		NullCheck(L_3);
+		Transform_set_localScale_mBA79E811BAF6C47B80FF76414C12B47B3CD03633(L_3, L_4, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Scripts/Core/MalbersAnimationExtensions.cs:689>
+		return;
+	}
+}
+// Method Definition Index: 122955
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* ThirdPersonFollowTarget_get_BrainActiveCamera_m68E91CBED2AD9A592F5F632B464205ECDD3093C8_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:114>
+		RuntimeObject* L_0 = __this->___U3CBrainActiveCameraU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 122956
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_BrainActiveCamera_m8CA2741ACE9897193DD7E96B983955CEF8020391_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:114>
+		RuntimeObject* L_0 = ___0_value;
+		__this->___U3CBrainActiveCameraU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CBrainActiveCameraU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 122954
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_ActiveCM_NOT3rdPerson_mBDCA9760977B7D1553227B84D37E920A55BAEB75_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:111>
+		RuntimeObject* L_0 = ___0_value;
+		__this->___U3CActiveCM_NOT3rdPersonU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CActiveCM_NOT3rdPersonU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 122957
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ThirdPersonFollowTarget_get_Active_m85E7C84597BD701A06B7C4D040106D91FB9CE6BB_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:119>
+		bool L_0 = __this->___U3CActiveU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 122958
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_Active_mFAC12A594A37856B54F519FD5AA575396FAD7B57_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:119>
+		bool L_0 = ___0_value;
+		__this->___U3CActiveU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 122952
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_LastThirdPersonCamera_m0BE7C6EF69BA3974CE2F0F5660CDCD6FC4EF2837_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:108>
+		bool L_0 = ___0_value;
+		__this->___U3CLastThirdPersonCameraU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 56168
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:670>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 56149
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:282>
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3))));
+	}
+}
+// Method Definition Index: 56049
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Quaternion.cs:271>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		float L_0 = ___0_x;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_0, (0.0174532924f)));
+		float L_1 = ___1_y;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_1, (0.0174532924f)));
+		float L_2 = ___2_z;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_2, (0.0174532924f)));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_3;
+		L_3 = Quaternion_Internal_FromEulerRad_mD0C4C0EFE1D70EC0EA4A92B11F1A4D5B0A134E49((&V_0), NULL);
+		return L_3;
+	}
+}
+// Method Definition Index: 56015
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_FromToRotation_mCB3100F93637E72455388B901C36EF8A25DFDB9A_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_fromDirection, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_toDirection, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Math.bindings.cs:135>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0;
+		L_0 = Quaternion_Internal_FromToRotation_m4A801EE9080CD4CBCB9319FF12EB7934E885932F((&___0_fromDirection), (&___1_toDirection), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 56038
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_op_Multiply_mCB375FCCC12A2EC8F9EB824A1BFB4453B58C2012_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_lhs, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_rhs, const RuntimeMethod* method) 
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Quaternion.cs:81>
+		il2cpp_codegen_initobj((&V_0), sizeof(Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0 = ___0_lhs;
+		float L_1 = L_0.___w;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_2 = ___1_rhs;
+		float L_3 = L_2.___x;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_4 = ___0_lhs;
+		float L_5 = L_4.___x;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_6 = ___1_rhs;
+		float L_7 = L_6.___w;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_8 = ___0_lhs;
+		float L_9 = L_8.___y;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_10 = ___1_rhs;
+		float L_11 = L_10.___z;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_12 = ___0_lhs;
+		float L_13 = L_12.___z;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_14 = ___1_rhs;
+		float L_15 = L_14.___y;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11)))), ((float)il2cpp_codegen_multiply(L_13, L_15))));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_16 = ___0_lhs;
+		float L_17 = L_16.___w;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_18 = ___1_rhs;
+		float L_19 = L_18.___y;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_20 = ___0_lhs;
+		float L_21 = L_20.___y;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_22 = ___1_rhs;
+		float L_23 = L_22.___w;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_24 = ___0_lhs;
+		float L_25 = L_24.___z;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_26 = ___1_rhs;
+		float L_27 = L_26.___x;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_28 = ___0_lhs;
+		float L_29 = L_28.___x;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_30 = ___1_rhs;
+		float L_31 = L_30.___z;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_17, L_19)), ((float)il2cpp_codegen_multiply(L_21, L_23)))), ((float)il2cpp_codegen_multiply(L_25, L_27)))), ((float)il2cpp_codegen_multiply(L_29, L_31))));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_32 = ___0_lhs;
+		float L_33 = L_32.___w;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_34 = ___1_rhs;
+		float L_35 = L_34.___z;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_36 = ___0_lhs;
+		float L_37 = L_36.___z;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_38 = ___1_rhs;
+		float L_39 = L_38.___w;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_40 = ___0_lhs;
+		float L_41 = L_40.___x;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_42 = ___1_rhs;
+		float L_43 = L_42.___y;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_44 = ___0_lhs;
+		float L_45 = L_44.___y;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_46 = ___1_rhs;
+		float L_47 = L_46.___x;
+		(&V_0)->___z = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_33, L_35)), ((float)il2cpp_codegen_multiply(L_37, L_39)))), ((float)il2cpp_codegen_multiply(L_41, L_43)))), ((float)il2cpp_codegen_multiply(L_45, L_47))));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_48 = ___0_lhs;
+		float L_49 = L_48.___w;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_50 = ___1_rhs;
+		float L_51 = L_50.___w;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_52 = ___0_lhs;
+		float L_53 = L_52.___x;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_54 = ___1_rhs;
+		float L_55 = L_54.___x;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_56 = ___0_lhs;
+		float L_57 = L_56.___y;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_58 = ___1_rhs;
+		float L_59 = L_58.___y;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_60 = ___0_lhs;
+		float L_61 = L_60.___z;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_62 = ___1_rhs;
+		float L_63 = L_62.___z;
+		(&V_0)->___w = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_49, L_51)), ((float)il2cpp_codegen_multiply(L_53, L_55)))), ((float)il2cpp_codegen_multiply(L_57, L_59)))), ((float)il2cpp_codegen_multiply(L_61, L_63))));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_64 = V_0;
+		return L_64;
+	}
+}
+// Method Definition Index: 56025
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Lerp_m259606226726C2F46E079A5A688B9E24FF7E9A0D_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Math.bindings.cs:155>
+		float L_0 = ___2_t;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_1;
+		L_1 = Quaternion_Internal_Lerp_mB9D9E19C29CA86767758B70DCFF9DB7C65821B39((&___0_a), (&___1_b), L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 122953
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* ThirdPersonFollowTarget_get_ActiveCM_NOT3rdPerson_mA5C71D55AD3B355794DF2B20DC35CB86FE423BFE_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:111>
+		RuntimeObject* L_0 = __this->___U3CActiveCM_NOT3rdPersonU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 55991
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:734>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___forwardVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 55979
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_SignedAngle_m76C77F9D7BAF5969FA5B7500ED2D5FF9F9FA4153_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_from, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_to, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_axis, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	float V_3 = 0.0f;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:571>
+		float L_0;
+		L_0 = Vector3_Angle_m77FA4FE195D5A09AFA28304707DD4EA837874F34_inline((&___0_from), (&___1_to), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:573>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___0_from;
+		float L_2 = L_1.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___1_to;
+		float L_4 = L_3.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5 = ___0_from;
+		float L_6 = L_5.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = ___1_to;
+		float L_8 = L_7.___y;
+		V_0 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_2, L_4)), ((float)il2cpp_codegen_multiply(L_6, L_8))));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:574>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = ___0_from;
+		float L_10 = L_9.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = ___1_to;
+		float L_12 = L_11.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = ___0_from;
+		float L_14 = L_13.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = ___1_to;
+		float L_16 = L_15.___z;
+		V_1 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_10, L_12)), ((float)il2cpp_codegen_multiply(L_14, L_16))));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:575>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17 = ___0_from;
+		float L_18 = L_17.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = ___1_to;
+		float L_20 = L_19.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21 = ___0_from;
+		float L_22 = L_21.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = ___1_to;
+		float L_24 = L_23.___x;
+		V_2 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_18, L_20)), ((float)il2cpp_codegen_multiply(L_22, L_24))));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:576>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = ___2_axis;
+		float L_26 = L_25.___x;
+		float L_27 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28 = ___2_axis;
+		float L_29 = L_28.___y;
+		float L_30 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31 = ___2_axis;
+		float L_32 = L_31.___z;
+		float L_33 = V_2;
+		float L_34;
+		L_34 = Mathf_Sign_m42EE1F0BC041AF14F89DED7F762BE996E2C50D8A_inline(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_26, L_27)), ((float)il2cpp_codegen_multiply(L_29, L_30)))), ((float)il2cpp_codegen_multiply(L_32, L_33)))), NULL);
+		V_3 = L_34;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:577>
+		float L_35 = V_3;
+		return ((float)il2cpp_codegen_multiply(L_0, L_35));
+	}
+}
+// Method Definition Index: 122951
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ThirdPersonFollowTarget_get_LastThirdPersonCamera_m9F92B388510D25EA9FC84E8D0E3A132A7A6C85E6_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:108>
+		bool L_0 = __this->___U3CLastThirdPersonCameraU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 56110
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:287>
+		float L_0 = ___0_value;
+		float L_1 = ___1_min;
+		if ((((float)L_0) < ((float)L_1)))
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		float L_2 = ___0_value;
+		float L_3 = ___2_max;
+		if ((((float)L_2) > ((float)L_3)))
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		float L_4 = ___0_value;
+		return L_4;
+	}
+
+IL_000a:
+	{
+		float L_5 = ___2_max;
+		return L_5;
+	}
+
+IL_000c:
+	{
+		float L_6 = ___1_min;
+		return L_6;
+	}
+}
+// Method Definition Index: 122950
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowTarget_set_CameraSide_m82AD32AACA2A9E2C7F19E95E846DFF2357599938_inline (ThirdPersonFollowTarget_t6D5F778D97AD5D1E181F797E70A0EAF2422D9952* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowTarget.cs:105>
+		float L_0 = ___0_value;
+		__this->___cameraSide = L_0;
+		return;
+	}
+}
+// Method Definition Index: 55989
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:722>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 55827
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:753>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (1.0f), (0.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 122994
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ThirdPersonFollowZoom_set_TargetZoom_mBFB92184A486A19664129945662B3C70F562BC43_inline (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:33>
+		float L_0 = ___0_value;
+		__this->___U3CTargetZoomU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 122993
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float ThirdPersonFollowZoom_get_TargetZoom_mE5C15906892028D08AB2ADBFADA2D840ACD8911A_inline (ThirdPersonFollowZoom_tB23551C34050F77800E1F7E54AE53C77A1D9999E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Malbers Animations/Common/Cinemachine/Scripts/ThirdPersonFollowZoom.cs:33>
+		float L_0 = __this->___U3CTargetZoomU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 56113
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:308>
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		float L_2 = ___0_a;
+		float L_3 = ___2_t;
+		float L_4;
+		L_4 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_3, NULL);
+		return ((float)il2cpp_codegen_add(L_0, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_1, L_2)), L_4))));
+	}
+}
+// Method Definition Index: 95316
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumerator_get_Current_m06AE6B158E72B471CF5FC6BCF63AA55CE70CC9A4_gshared_inline (Enumerator_t21DE302BED6606A0927F65B97AD5C1633699E17B* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Il2CppSharedGenericObject* L_0 = __this->____current;
+		return L_0;
+	}
+}
+// Method Definition Index: 55970
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:429>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = ___0_value;
+		float L_1;
+		L_1 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:430>
+		float L_2 = V_0;
+		if ((((float)L_2) > ((float)(9.99999975E-06f))))
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_3;
+	}
+
+IL_0015:
+	{
+		il2cpp_codegen_initobj((&V_1), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = ___0_value;
+		float L_5 = L_4->___x;
+		float L_6 = V_0;
+		(&V_1)->___x = ((float)(L_5/L_6));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_7 = ___0_value;
+		float L_8 = L_7->___y;
+		float L_9 = V_0;
+		(&V_1)->___y = ((float)(L_8/L_9));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = ___0_value;
+		float L_11 = L_10->___z;
+		float L_12 = V_0;
+		(&V_1)->___z = ((float)(L_11/L_12));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_1;
+		return L_13;
+	}
+}
+// Method Definition Index: 56112
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:302>
+		float L_0 = ___0_value;
+		if ((((float)L_0) < ((float)(0.0f))))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		float L_1 = ___0_value;
+		if ((((float)L_1) > ((float)(1.0f))))
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		float L_2 = ___0_value;
+		return L_2;
+	}
+
+IL_0012:
+	{
+		return (1.0f);
+	}
+
+IL_0018:
+	{
+		return (0.0f);
+	}
+}
+// Method Definition Index: 56037
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Quaternion.cs:76>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0 = ((Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields*)il2cpp_codegen_static_fields_for(Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var))->___identityQuaternion;
+		return L_0;
+	}
+}
+// Method Definition Index: 55990
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:728>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___oneVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 55978
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Angle_m77FA4FE195D5A09AFA28304707DD4EA837874F34_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_from, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_to, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	float V_0 = 0.0f;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:557>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = ___0_from;
+		float L_1;
+		L_1 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline(L_0, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = ___1_to;
+		float L_3;
+		L_3 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline(L_2, NULL);
+		double L_4 = (il2cpp_codegen_conv<double,float,float,false,false>(((float)il2cpp_codegen_multiply(L_1, L_3)),NULL));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_5;
+		L_5 = sqrt(L_4);
+		float L_6 = (il2cpp_codegen_conv<float,double,double,false,false>(L_5,NULL));
+		V_0 = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:558>
+		float L_7 = V_0;
+		if ((!(((float)L_7) < ((float)(1.0E-15f)))))
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:559>
+		return (0.0f);
+	}
+
+IL_0023:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:561>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_8 = ___0_from;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_9 = ___1_to;
+		float L_10;
+		L_10 = Vector3_Dot_m9B5EBE36643126708DB3F444C59C11FA30803DBB_inline(L_8, L_9, NULL);
+		float L_11 = V_0;
+		float L_12;
+		L_12 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(((float)(L_10/L_11)), (-1.0f), (1.0f), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:562>
+		double L_13 = (il2cpp_codegen_conv<double,float,float,false,false>(L_12,NULL));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_14;
+		L_14 = acos(L_13);
+		float L_15 = (il2cpp_codegen_conv<float,double,double,false,false>(L_14,NULL));
+		return ((float)il2cpp_codegen_multiply(L_15, (57.2957802f)));
+	}
+}
+// Method Definition Index: 56109
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Sign_m42EE1F0BC041AF14F89DED7F762BE996E2C50D8A_inline (float ___0_f, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:258>
+		float L_0 = ___0_f;
+		if ((((float)L_0) >= ((float)(0.0f))))
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		return (-1.0f);
+	}
+
+IL_000e:
+	{
+		return (1.0f);
+	}
+}
+// Method Definition Index: 55795
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		float L_0 = ___0_r;
+		__this->___r = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		float L_1 = ___1_g;
+		__this->___g = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		float L_2 = ___2_b;
+		__this->___b = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		float L_3 = ___3_a;
+		__this->___a = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:40>
+		return;
+	}
+}
+// Method Definition Index: 55982
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:673>
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		float L_4 = __this->___z;
+		float L_5 = __this->___z;
+		double L_6 = (il2cpp_codegen_conv<double,float,float,false,false>(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5)))),NULL));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_7;
+		L_7 = sqrt(L_6);
+		float L_8 = (il2cpp_codegen_conv<float,double,double,false,false>(L_7,NULL));
+		return L_8;
+	}
+}
+// Method Definition Index: 55974
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_m9B5EBE36643126708DB3F444C59C11FA30803DBB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_rhs, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:465>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = ___0_lhs;
+		float L_1 = L_0->___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = ___1_rhs;
+		float L_3 = L_2->___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = ___0_lhs;
+		float L_5 = L_4->___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_6 = ___1_rhs;
+		float L_7 = L_6->___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_8 = ___0_lhs;
+		float L_9 = L_8->___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = ___1_rhs;
+		float L_11 = L_10->___z;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
+	}
+}

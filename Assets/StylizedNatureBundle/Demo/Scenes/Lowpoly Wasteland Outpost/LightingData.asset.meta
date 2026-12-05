@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f2d3c4bbeb2cc584d913ec59c4f52af8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 112000000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 132243
+  packageName: Lowpoly Wasteland Outpost
+  packageVersion: 1.5
+  assetPath: Assets/StylizedNatureBundle/Demo/Scenes/Lowpoly Wasteland Outpost/LightingData.asset
+  uploadId: 695802

@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c999fb77fd5c69d44819b06fd6a87132, type: 3}
+  m_Name: CorpseBloomEnchantment
+  m_EditorClassIdentifier: 
+  enchantmentId: malbers.v3.enchantment.corpse-bloom
+  displayName: Corpse Bloom
+  icon: {fileID: 21300000, guid: 92880867f88302d4b914ed035866bcee, type: 3}
+  description: 'Rot takes the fallen: half the time a kill bursts into a cloud of
+    poison.'
+  tooltipNote: 
+  stats:
+    stats: []
+    combat: []
+  permanent: 1
+  maxUses: 20
+  validCategories: 
+  materials:
+  - item: {fileID: 11400000, guid: 3f3410e49fb5cad48850618315005cd4, type: 2}
+    quantity: 4
+  currencyCosts:
+  - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+    amount: 120
+  requiredStationType: {fileID: 11400000, guid: 7a66b11297de6dc46a3a5ad0e1fa75f0, type: 2}
+  equippedEffect: {fileID: 0}
+  onHitEffects: []
+  grantsWhileEquipped: []
+  statusResistances: []
+  triggers: []
+  bonusDamage: []
+  chainTargets: 0
+  chainRadius: 5
+  projectilesPerShot: 1
+  extraProjectileDamage: 60
+  projectileSpread: 8
+  spell:
+    when: 5
+    spellName: Corpse Bloom
+    chance: 0.5
+    cooldown: 0
+    everyNth: 1
+    healthPercent: 0
+    minFallHeight: 3
+    fullFallHeight: 8
+    damagePercent: 10
+    flatDamage: 2
+    damageType: Poison
+    hitInterval: 1
+    onHitEffects:
+    - effect: {fileID: 11400000, guid: da744990dcb99f140bddcf95790554ae, type: 2}
+      chance: 1
+      durationOverride: 0
+      stacks: 1
+    endEffects: []
+    casterEffects: []
+    casterEffectsWhileInside: 0
+    radius: 3.5
+    pullRadius: 0
+    pullStrength: 0
+    pushStrength: 0
+    knockDown: 0
+    kind: 3
+    range: 10
+    lifetime: 5
+    speed: 18
+    count: 1
+    homing: 0
+    lob: 0
+    eruptions: 0
+    strikeNearest: 1
+    endRadius: 0
+    spacing: 1.5
+    delay: 0.5
+    patchSeconds: 0
+    endBlastPercent: 0
+    endBlastRadius: 3
+    look: {fileID: 1466966456148278797, guid: 6fa718c7457ec2a4da33d6ffea117416, type: 3}
+    lookScale: 1.9
+    impact: {fileID: 0}
+    patchLook: {fileID: 0}
+    castSound: {fileID: 0}
+    hitSound: {fileID: 0}

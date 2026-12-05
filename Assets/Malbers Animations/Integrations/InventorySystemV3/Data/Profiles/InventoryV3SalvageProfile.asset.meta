@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1b2b8ff8193268848abde394181197d9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Profiles/InventoryV3SalvageProfile.asset
+  uploadId: 1017690

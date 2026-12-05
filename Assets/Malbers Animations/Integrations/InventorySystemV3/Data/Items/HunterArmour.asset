@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f67cbf6759be86943b938c570b671534, type: 3}
+  m_Name: HunterArmour
+  m_EditorClassIdentifier: 
+  itemId: malbers.v3.demo.hunter-armour
+  displayName: Hunter Armour
+  subtitle: PROTECTIVE GEAR
+  description: Reinforced hunter armour offering reliable protection.
+  icon: {fileID: 21300000, guid: 9fe0a5f8044e6384dae79b906c0e1bb3, type: 3}
+  category: 3
+  rarity: 2
+  stackable: 0
+  stackLimit: 1
+  weight: 6.5
+  usable: 0
+  consumeOnUse: 1
+  canUseOnHotbar: 1
+  droppable: 1
+  discardable: 1
+  sellable: 1
+  buyPriceGold: 420
+  sellPriceGold: 180
+  sellCurrency: {fileID: 0}
+  maxDurability: 150
+  equipmentSlot: 2
+  equipmentSlotDefinition: {fileID: 11400000, guid: ee0799e549031164a871e6e306fe41c1, type: 2}
+  useDescription: 
+  worldPrefab: {fileID: 0}
+  equipmentPrefab: {fileID: 8363480177900208526, guid: c1d767827afbc914881d82f6a8bbe314, type: 3}
+  recipeToLearn: {fileID: 0}
+  useActions: []
+  equipActions: []
+  unequipActions: []
+  dropActions: []
+  removeActions: []
+  socketCount: 1
+  runeSlotCount: 2
+  canEnhance: 1
+  maxEnhancementLevel: 10
+  canEnchant: 1
+  salvageable: 1
+  salvageYields: []
+  baseStats:
+    stats: []
+    combat: []
+  onHitEffects: []
+  grantsWhileEquipped: []
+  statusResistances:
+  - effect: {fileID: 11400000, guid: 62dd3418341c75641a726940d57f1f92, type: 2}
+    tag: 
+    percent: 50

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b20f98622e44ebc44a66d6c5ff52746d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/ShatterBurstSmall.prefab
+  uploadId: 1017690

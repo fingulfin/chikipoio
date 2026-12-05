@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 0ea8a6b246c06dd46ad495ba6a674e81
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 150355
+  packageName: Lux URP Essentials
+  packageVersion: 2.07
+  assetPath: Assets/Lux URP Essentials/Core/Shaders/Human/Includes/Lux URP Hair DepthOnly Pass.hlsl
+  uploadId: 1022084

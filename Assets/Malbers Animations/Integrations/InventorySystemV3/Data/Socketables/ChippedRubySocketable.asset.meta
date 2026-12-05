@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4679f7e35e0f2e44197c91253fbf56fe
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Socketables/ChippedRubySocketable.asset
+  uploadId: 1017690

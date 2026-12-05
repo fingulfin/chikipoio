@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Plague
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.plague
+  displayName: Plague
+  icon: {fileID: 21300000, guid: 65f0b50e29180e54ab64c051da6e0573, type: 3}
+  color: {r: 0.46, g: 0.62, b: 0.26, a: 1}
+  description: 'A spreading sickness: poison damage every second, and it jumps to
+    others when the target dies.'
+  tooltipNote: 
+  category: 0
+  duration: 8
+  reapply: 0
+  maxStacks: 1
+  modifiers:
+  - kind: 1
+    value: 2
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+    tag: 
+    recharge: 0
+    timing: 0
+  damageType: Poison
+  tags:
+  - Poison
+  - Disease
+  activeEffect: {fileID: 5680133565721667524, guid: e31cc790059c63746b337bb83f93f1dc, type: 3}
+  appliedEffect: {fileID: 8977545855663721931, guid: 6eaac3531038a5e4bbdbd148845c04b5, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 0
+  endsAfter: 0
+  endsAfterHits: 1
+  curesOnApply: []
+  spreadOnDeath: 2
+  spreadRadius: 4

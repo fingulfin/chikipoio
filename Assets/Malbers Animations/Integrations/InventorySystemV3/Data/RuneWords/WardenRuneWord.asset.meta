@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7ba0b8e5c3bbf1445a1056f7a6c6f7a4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/RuneWords/WardenRuneWord.asset
+  uploadId: 1017690

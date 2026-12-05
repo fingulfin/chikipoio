@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0bfa16f3723b3a61f9edb3c62750322e
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 79902
+  packageName: Horse Animset Pro (Riding System)
+  packageVersion: 4.5.3c
+  assetPath: Assets/Malbers Animations/Common/Shaders/Shader Graph Editor/MalbersCoatSheen.hlsl
+  uploadId: 1045408

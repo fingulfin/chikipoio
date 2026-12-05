@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 73999b74a705fc04f856e2891a784cec
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/KeenEdgeEnchantment.asset
+  uploadId: 1017690

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 80df89ce01d10464bba5977212fbba33
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/RegenBurstSmall.prefab
+  uploadId: 1017690

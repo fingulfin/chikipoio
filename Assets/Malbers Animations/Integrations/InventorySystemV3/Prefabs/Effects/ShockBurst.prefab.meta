@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ea3572aa8cbf9b74a979abffc34d4d99
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/ShockBurst.prefab
+  uploadId: 1017690

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 72305156e8e9a194296b01fe3e7feba8
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 185057
+  packageName: 'HexTile: Nature Pack - URP/Standard'
+  packageVersion: 1.3
+  assetPath: Assets/HexTiles-Nature/StandardPipeline/Assets_Standard/Trees/Prefabs/PF_TreeStump.prefab
+  uploadId: 429761

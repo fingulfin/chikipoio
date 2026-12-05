@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 12b14111a7079ea46a1f6ab34689fd27
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/WitheringEnchantment.asset
+  uploadId: 1017690

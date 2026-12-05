@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5c3a2ce54088a37498e62a2a73febe4f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Items/TirRune.asset
+  uploadId: 1017690

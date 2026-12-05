@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7589572074664d34b8ceac2298ce5507
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/InventoryV3DemoRecipeCatalog.asset
+  uploadId: 1017690

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Doomed
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.doomed
+  displayName: Doomed
+  icon: {fileID: 21300000, guid: ffbb34a71443b294f83d7a5f0cae23ab, type: 3}
+  color: {r: 0.56, g: 0.34, b: 0.78, a: 1}
+  description: 'Marked by doom: when the time runs out, a heavy blow lands. A cure
+    in time cancels it.'
+  tooltipNote: 
+  category: 0
+  duration: 5
+  reapply: 2
+  maxStacks: 1
+  modifiers:
+  - kind: 27
+    value: 40
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+    tag: 
+    recharge: 0
+    timing: 1
+  damageType: Magic
+  tags:
+  - Curse
+  activeEffect: {fileID: 6385942173620675538, guid: 5bae8505a66ab594bb5173e6a22af9c8, type: 3}
+  appliedEffect: {fileID: 8602827452526900591, guid: c5791736dd7dcd34cb8aa3b8d1c0695a, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 0
+  endsAfter: 0
+  endsAfterHits: 1
+  curesOnApply: []
+  spreadOnDeath: 0
+  spreadRadius: 4

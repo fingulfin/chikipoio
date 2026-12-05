@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9b02c27dac2ae9e4a849494b7c4a898c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/StatusEffects/Overburdened.asset
+  uploadId: 1017690

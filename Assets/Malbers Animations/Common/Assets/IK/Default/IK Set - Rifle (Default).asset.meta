@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: ca7006030c1aaf143a5782929706d255
+labels:
+- Super
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 79902
+  packageName: Horse Animset Pro (Riding System)
+  packageVersion: 4.5.3c
+  assetPath: Assets/Malbers Animations/Common/Assets/IK/Default/IK Set - Rifle (Default).asset
+  uploadId: 1045408

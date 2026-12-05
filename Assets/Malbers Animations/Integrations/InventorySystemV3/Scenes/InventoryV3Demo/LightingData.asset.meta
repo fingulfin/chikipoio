@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5ad6bdcf0cc2ef4488636ee80c32a957
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 112000000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Scenes/InventoryV3Demo/LightingData.asset
+  uploadId: 1017690

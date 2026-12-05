@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c99bf4b8f43028e43b4dac77178562be
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/ElectrocuteBurst.prefab
+  uploadId: 1017690

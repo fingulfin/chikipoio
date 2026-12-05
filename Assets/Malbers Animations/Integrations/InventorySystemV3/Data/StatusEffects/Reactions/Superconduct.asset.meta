@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8fd67c1bbcb9e6447a3e71fe33f1aca3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/StatusEffects/Reactions/Superconduct.asset
+  uploadId: 1017690

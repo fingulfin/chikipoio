@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5600588fc32b78440bd8706a034b855a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Equipment/left-foot.asset
+  uploadId: 1017690

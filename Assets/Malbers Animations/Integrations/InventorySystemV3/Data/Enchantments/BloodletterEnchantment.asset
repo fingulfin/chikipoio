@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c999fb77fd5c69d44819b06fd6a87132, type: 3}
+  m_Name: BloodletterEnchantment
+  m_EditorClassIdentifier: 
+  enchantmentId: malbers.v3.demo.enchantment.bloodletter
+  displayName: Bloodletter
+  icon: {fileID: 21300000, guid: 424035cd0e1ebb247b8d5f34001c9ce9, type: 3}
+  description: 'A cruel serrated edge: +3 damage, and one hit in two opens a bleeding
+    wound (stacks up to five).'
+  stats:
+    stats: []
+    combat:
+    - modifier: 0
+      value: 3
+  permanent: 1
+  maxUses: 1
+  validCategories: 02000000
+  materials:
+  - item: {fileID: 11400000, guid: 3f3410e49fb5cad48850618315005cd4, type: 2}
+    quantity: 2
+  currencyCosts:
+  - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+    amount: 40
+  requiredStationType: {fileID: 11400000, guid: 7a66b11297de6dc46a3a5ad0e1fa75f0, type: 2}
+  equippedEffect: {fileID: 8474168672647441487, guid: 45b5dba95af551b4fa25047a45c451a9, type: 3}
+  onHitEffects:
+  - effect: {fileID: 11400000, guid: f7c767b6a89ab014e9350d51b538b3de, type: 2}
+    chance: 0.5
+    durationOverride: 0
+    stacks: 1
+  grantsWhileEquipped: []
+  statusResistances: []

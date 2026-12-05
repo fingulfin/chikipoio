@@ -1,0 +1,483 @@
+fileFormatVersion: 2
+guid: f52efa120541cff47aa7197c2bf5c954
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable:
+  - first:
+      74: -7366378717654659607
+    second: Elf_arbalester_Tpose
+  - first:
+      74: -119678563960161720
+    second: Elf_arbalester_Idle
+  - first:
+      74: -5248581432334518433
+    second: Elf_arbalester_Idle_long
+  - first:
+      74: 1946659407117300092
+    second: Elf_arbalester_Run
+  - first:
+      74: 7092439004482707478
+    second: Elf_arbalester_Shot
+  - first:
+      74: 776501014172576944
+    second: Elf_arbalester_Attack
+  - first:
+      74: -8244687459422708611
+    second: Elf_arbalester_Damage
+  - first:
+      74: -4124584508442763900
+    second: Elf_arbalester_Death
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Elf_arbalester1
+    second: {fileID: 2100000, guid: 7cc5c56ed1e6e0c4cafc83b638419f3f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: elf_ref_lambert28
+    second: {fileID: 2100000, guid: 7cc5c56ed1e6e0c4cafc83b638419f3f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: elf_ref_lambert3
+    second: {fileID: 2100000, guid: 7cc5c56ed1e6e0c4cafc83b638419f3f, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: "\nClip 'Elf_arbalester_Idle' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'body' has translation animation that will
+      be discarded.\n\t'body' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n\t'arm_1_L' has translation animation that will be
+      discarded.\n\t'arm_1_R' has translation animation that will be discarded.\n\nClip
+      'Elf_arbalester_Idle_long' has import animation warnings that might lower retargeting
+      quality:\nNote: Activate translation DOF on avatar to improve retargeting quality.\n\t'body'
+      has translation animation that will be discarded.\n\t'body' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\t'arm_1_L'
+      has translation animation that will be discarded.\n\t'arm_1_R' has translation
+      animation that will be discarded.\n\nClip 'Elf_arbalester_Run' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'body' has translation animation
+      that will be discarded.\n\t'body' is inbetween humanoid transforms and has
+      rotation animation that will be discarded.\n\nClip 'Elf_arbalester_Shot' has
+      import animation warnings that might lower retargeting quality:\nNote: Activate
+      translation DOF on avatar to improve retargeting quality.\n\t'body' has translation
+      animation that will be discarded.\n\t'body' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\t'arm_1_L' has translation
+      animation that will be discarded.\n\t'arm_1_R' has translation animation that
+      will be discarded.\n\nClip 'Elf_arbalester_Damage' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'body' has translation animation that will
+      be discarded.\n\t'body' is inbetween humanoid transforms and has rotation animation
+      that will be discarded.\n\t'arm_1_L' has translation animation that will be
+      discarded.\n\t'arm_1_R' has translation animation that will be discarded.\n\nClip
+      'Elf_arbalester_Death' has import animation warnings that might lower retargeting
+      quality:\nNote: Activate translation DOF on avatar to improve retargeting quality.\n\t'body'
+      has translation animation that will be discarded.\n\t'body' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\nClip 'Elf_arbalester_Attack'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'body'
+      has translation animation that will be discarded.\n\t'body' is inbetween humanoid
+      transforms and has rotation animation that will be discarded.\n\t'arm_1_L'
+      has translation animation that will be discarded.\n\t'arm_1_R' has translation
+      animation that will be discarded.\n"
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 2
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: bones
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: leg_1_L
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: leg_1_R
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: leg_2_L
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: leg_2_R
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: foot_L
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: foot_R
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: chest
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm_1_L
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm_1_R
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm_2_L
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm_2_R
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: hand_L_1
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: hand_R_1
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: toe_L
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: toe_R
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: Elf_arbalester(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Elf_arbalester
+      parentName: Elf_arbalester(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: bones
+      parentName: Elf_arbalester(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arbalet
+      parentName: bones
+      position: {x: -0.92738354, y: 1.3664216, z: 0.10193063}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: strela
+      parentName: arbalet
+      position: {x: -0.15013333, y: -0.20587593, z: -2.842171e-16}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: teteva
+      parentName: arbalet
+      position: {x: -0.043607067, y: -0.20587593, z: -2.842171e-16}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: body
+      parentName: bones
+      position: {x: -0, y: 0.98809814, z: 0.053037424}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: chest
+      parentName: body
+      position: {x: 4.915799e-16, y: 0.28548294, z: 0.0148348175}
+      rotation: {x: -0.09834571, y: 0, z: -0, w: 0.99515235}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm_1_L
+      parentName: chest
+      position: {x: -0.17434196, y: 0.21087241, z: -0.018196713}
+      rotation: {x: -0.6258899, y: -0.00352944, z: 0.035477266, w: 0.7790962}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm_2_L
+      parentName: arm_1_L
+      position: {x: -0.28841266, y: 0.021535039, z: -0.0031358101}
+      rotation: {x: 0.00001454353, y: 0.0020205101, z: 0.007142933, w: 0.9999725}
+      scale: {x: 1, y: 1, z: 1}
+    - name: hand_L_1
+      parentName: arm_2_L
+      position: {x: -0.28822458, y: 0.0014098239, z: -0.0031358101}
+      rotation: {x: 0, y: 0, z: 0.062598914, w: 0.99803877}
+      scale: {x: 1, y: 1, z: 1}
+    - name: hand_L_2
+      parentName: hand_L_1
+      position: {x: -0.10751579, y: 0.0022407754, z: -0.014238257}
+      rotation: {x: 0, y: 0, z: 0.062598914, w: 0.99803877}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm_1_R
+      parentName: chest
+      position: {x: 0.17434199, y: 0.21087176, z: -0.018196845}
+      rotation: {x: 0.7790962, y: -0.035477266, z: -0.00352944, w: 0.6258899}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm_2_R
+      parentName: arm_1_R
+      position: {x: 0.2884124, y: -0.02153502, z: 0.003136021}
+      rotation: {x: 0.000014513727, y: 0.0020194496, z: 0.007143896, w: 0.9999725}
+      scale: {x: 1, y: 1, z: 1}
+    - name: hand_R_1
+      parentName: arm_2_R
+      position: {x: 0.28822526, y: -0.0014098996, z: 0.0031346022}
+      rotation: {x: 0, y: 0, z: 0.062598914, w: 0.99803877}
+      scale: {x: 1, y: 1, z: 1}
+    - name: hand_R_2
+      parentName: hand_R_1
+      position: {x: 0.10751447, y: -0.002240515, z: 0.014238078}
+      rotation: {x: 0, y: 0, z: 0.062598914, w: 0.99803877}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head
+      parentName: chest
+      position: {x: -1.8501222e-16, y: 0.35860682, z: 0.00046383793}
+      rotation: {x: 0.24801031, y: -0, z: -0, w: 0.9687574}
+      scale: {x: 1, y: 1, z: 1}
+    - name: hood
+      parentName: chest
+      position: {x: -1.8501222e-16, y: 0.33724123, z: -0.07335324}
+      rotation: {x: 0.14340925, y: -0, z: -0, w: 0.9896635}
+      scale: {x: 1, y: 1, z: 1}
+    - name: joint1
+      parentName: chest
+      position: {x: -0.07198791, y: 0.20688446, z: -0.23660171}
+      rotation: {x: 0.09834572, y: -0, z: -0, w: 0.99515235}
+      scale: {x: 1, y: 1, z: 1}
+    - name: plash_L_1
+      parentName: chest
+      position: {x: -0.09959355, y: 0.25963223, z: -0.13751696}
+      rotation: {x: 0.24354851, y: 0.20034699, z: -0.010875245, w: 0.9489083}
+      scale: {x: 1, y: 1, z: 1}
+    - name: plash_L_2
+      parentName: plash_L_1
+      position: {x: -0.00092552573, y: -0.48246253, z: 0.073289104}
+      rotation: {x: -0.11528715, y: 0.030303877, z: 0.006588577, w: 0.99284804}
+      scale: {x: 1, y: 1, z: 1}
+    - name: plash_L_3
+      parentName: plash_L_2
+      position: {x: -0.020142192, y: -0.38985145, z: -0.13879684}
+      rotation: {x: 0.11186406, y: 0.058874365, z: -0.012305159, w: 0.99190164}
+      scale: {x: 1, y: 1, z: 1}
+    - name: plash_R_1
+      parentName: chest
+      position: {x: 0.0995936, y: 0.25963244, z: -0.13751704}
+      rotation: {x: 0.9489083, y: 0.010875239, z: 0.200347, w: -0.2435485}
+      scale: {x: 1, y: 1, z: 1}
+    - name: plash_R_2
+      parentName: plash_R_1
+      position: {x: 0.0009199999, y: 0.48245996, z: -0.07328}
+      rotation: {x: -0.11528715, y: 0.030303877, z: 0.006588577, w: 0.99284804}
+      scale: {x: 1, y: 1, z: 1}
+    - name: plash_R_3
+      parentName: plash_R_2
+      position: {x: 0.02014, y: 0.38985997, z: 0.1388}
+      rotation: {x: 0.11186406, y: 0.058874365, z: -0.012305159, w: 0.99190164}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg_1_L
+      parentName: body
+      position: {x: -0.12610123, y: -0.056136318, z: -0.006353391}
+      rotation: {x: 0.56577396, y: 0.550389, z: -0.35640013, w: -0.49995074}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg_2_L
+      parentName: leg_1_L
+      position: {x: -0.404108, y: -0.06318333, z: -2.842171e-16}
+      rotation: {x: 0, y: 0, z: 0.020696463, w: 0.99978584}
+      scale: {x: 1, y: 1, z: 1}
+    - name: foot_L
+      parentName: leg_2_L
+      position: {x: -0.40409997, y: 2.997602e-17, z: -2.842171e-16}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: toe_L
+      parentName: foot_L
+      position: {x: -0.078018956, y: -0.10429461, z: -0.016212666}
+      rotation: {x: -0.023529083, y: 0.6424531, z: 0.022660287, w: 0.76562846}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg_1_R
+      parentName: body
+      position: {x: 0.1261012, y: -0.05613615, z: -0.0063534295}
+      rotation: {x: 0.49995074, y: -0.35640013, z: -0.550389, w: 0.56577396}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg_2_R
+      parentName: leg_1_R
+      position: {x: 0.40410882, y: 0.06318357, z: 0.00000017611286}
+      rotation: {x: 0, y: 0, z: 0.020696463, w: 0.99978584}
+      scale: {x: 1, y: 1, z: 1}
+    - name: foot_R
+      parentName: leg_2_R
+      position: {x: 0.40409932, y: 0.00000002437989, z: -0.0000007539498}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: toe_R
+      parentName: foot_R
+      position: {x: 0.07801879, y: 0.10429424, z: 0.016213696}
+      rotation: {x: -0.023529083, y: 0.6424531, z: 0.022660287, w: 0.76562846}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 2
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

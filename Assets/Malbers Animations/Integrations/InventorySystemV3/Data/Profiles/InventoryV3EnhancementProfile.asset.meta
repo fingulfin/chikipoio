@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a3dc96bcb8a10404ba56b3e7c3318fc4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Profiles/InventoryV3EnhancementProfile.asset
+  uploadId: 1017690

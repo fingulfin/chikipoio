@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f67cbf6759be86943b938c570b671534, type: 3}
+  m_Name: BakedApple
+  m_EditorClassIdentifier: 
+  itemId: malbers.v3.demo.baked-apple
+  displayName: Baked Apple
+  subtitle: TRAVEL SUPPLY
+  description: A warm snack that restores health over time.
+  icon: {fileID: 21300000, guid: 571fa0ccb58bee64eb2cedff032f38b6, type: 3}
+  category: 1
+  rarity: 1
+  stackable: 1
+  stackLimit: 20
+  weight: 0.25
+  usable: 1
+  consumeOnUse: 1
+  canUseOnHotbar: 1
+  droppable: 1
+  discardable: 1
+  sellable: 1
+  junk: 0
+  buyPriceGold: 18
+  sellPriceGold: 7
+  sellCurrency: {fileID: 0}
+  maxDurability: 0
+  equipmentSlot: 0
+  equipmentSlotDefinition: {fileID: 0}
+  twoHanded: 0
+  useDescription: Restore 18 health over time.
+  worldPrefab: {fileID: 5747399512826526694, guid: ba51817054ae57c4aa0946ae412004f0, type: 3}
+  equipmentPrefab: {fileID: 0}
+  recipeToLearn: {fileID: 0}
+  useActions:
+  - {fileID: 11400000, guid: 80d6b74e2068e06409d80182d27f6d21, type: 2}
+  equipActions: []
+  unequipActions: []
+  dropActions: []
+  removeActions: []
+  acquireActions: []
+  sellActions: []
+  buyActions: []
+  craftActions: []
+  breakActions: []
+  socketCount: 0
+  runeSlotCount: 0
+  canEnhance: 0
+  maxEnhancementLevel: 10
+  canEnchant: 0
+  salvageable: 1
+  salvageYields: []
+  baseStats:
+    stats: []
+    combat: []
+  onHitEffects: []
+  grantsWhileEquipped: []
+  statusResistances: []

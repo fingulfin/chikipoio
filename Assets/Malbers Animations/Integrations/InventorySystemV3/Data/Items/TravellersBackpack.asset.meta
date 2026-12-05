@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2500d9a9c2e00e146ba0e25346ac7c85
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Items/TravellersBackpack.asset
+  uploadId: 1017690

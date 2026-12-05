@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2207c4e2cebb605479e629be51aac135
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Items/IthRune.asset
+  uploadId: 1017690

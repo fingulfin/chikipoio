@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 875028df4197d6144979c2f84e2b22de
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Stations/InventoryV3ForgeStation.asset
+  uploadId: 1017690

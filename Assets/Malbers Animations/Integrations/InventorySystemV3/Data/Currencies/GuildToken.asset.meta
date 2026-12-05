@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a4d7cccd74c0b0f48b98a719dd41d160
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Currencies/GuildToken.asset
+  uploadId: 1017690

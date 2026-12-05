@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 5688dd6910dbe9340a8fd2fdb033e7b6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 247767
+  packageName: Stylized Rocks Pack | Floating Islands | Set Of Sculpted Stones
+  packageVersion: 1.2
+  assetPath: Assets/Meanwhile On The Moon/Scripts/Editor/NextTextureTool.cs
+  uploadId: 1053448

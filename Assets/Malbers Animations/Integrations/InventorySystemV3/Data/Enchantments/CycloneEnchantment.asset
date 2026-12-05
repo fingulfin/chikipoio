@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c999fb77fd5c69d44819b06fd6a87132, type: 3}
+  m_Name: CycloneEnchantment
+  m_EditorClassIdentifier: 
+  enchantmentId: malbers.v3.enchantment.cyclone
+  displayName: Cyclone
+  icon: {fileID: 21300000, guid: 54c39f1e95108854bbc55317aef251aa, type: 3}
+  description: 'The wind answers the blade: a swing can send a tornado tearing across
+    the ground.'
+  tooltipNote: 
+  stats:
+    stats: []
+    combat: []
+  permanent: 1
+  maxUses: 20
+  validCategories: 02000000
+  materials:
+  - item: {fileID: 11400000, guid: 3f3410e49fb5cad48850618315005cd4, type: 2}
+    quantity: 4
+  currencyCosts:
+  - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+    amount: 120
+  requiredStationType: {fileID: 11400000, guid: 7a66b11297de6dc46a3a5ad0e1fa75f0, type: 2}
+  equippedEffect: {fileID: 0}
+  onHitEffects: []
+  grantsWhileEquipped: []
+  statusResistances: []
+  triggers: []
+  bonusDamage: []
+  chainTargets: 0
+  chainRadius: 5
+  projectilesPerShot: 1
+  extraProjectileDamage: 60
+  projectileSpread: 8
+  spell:
+    when: 1
+    spellName: Cyclone
+    chance: 1
+    cooldown: 4
+    everyNth: 1
+    healthPercent: 0
+    minFallHeight: 3
+    fullFallHeight: 8
+    damagePercent: 25
+    flatDamage: 5
+    damageType: Air
+    hitInterval: 0.5
+    onHitEffects: []
+    endEffects:
+    - effect: {fileID: 11400000, guid: 3fc2f779400780a4f833d7ef05684eaa, type: 2}
+      chance: 1
+      durationOverride: 3
+      stacks: 1
+    casterEffects: []
+    casterEffectsWhileInside: 0
+    radius: 1.4
+    pullRadius: 4
+    pullStrength: 5
+    pushStrength: 0
+    knockDown: 0
+    kind: 0
+    range: 10
+    lifetime: 3
+    speed: 18
+    count: 1
+    homing: 0
+    lob: 0
+    eruptions: 0
+    strikeNearest: 1
+    endRadius: 0
+    spacing: 1.5
+    delay: 0.5
+    patchSeconds: 0
+    endBlastPercent: 0
+    endBlastRadius: 3
+    look: {fileID: 9194177758493772980, guid: e322b28f001a69e49a42896963f78ae8, type: 3}
+    lookScale: 1
+    impact: {fileID: 0}
+    patchLook: {fileID: 0}
+    castSound: {fileID: 0}
+    hitSound: {fileID: 0}

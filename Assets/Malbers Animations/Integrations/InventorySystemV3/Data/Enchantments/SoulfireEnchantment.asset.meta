@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2360b15ef68468e40a50228e9bc08a8c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/SoulfireEnchantment.asset
+  uploadId: 1017690

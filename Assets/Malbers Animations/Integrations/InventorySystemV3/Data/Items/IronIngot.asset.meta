@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0d0a69f51828f244c8ca7fb2f84b30c9
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Items/IronIngot.asset
+  uploadId: 1017690

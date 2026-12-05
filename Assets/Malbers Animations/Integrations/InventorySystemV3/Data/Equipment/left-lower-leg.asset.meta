@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2e8f5be74b33074408149eed3190df55
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Equipment/left-lower-leg.asset
+  uploadId: 1017690

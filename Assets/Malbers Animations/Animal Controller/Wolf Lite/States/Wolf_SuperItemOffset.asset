@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b970820d222fa8a4b964f741721c33d4, type: 3}
+  m_Name: Wolf_SuperItemOffset
+  m_EditorClassIdentifier: 
+  Offsets:
+  - ID:
+      ID: {fileID: 11400000, guid: 9cec644d7cde1824b86fda367a3bfe5b, type: 2}
+      Value: {fileID: 11400000, guid: 1308646cb35d0004aa0a3f0a7d90e49c, type: 2}
+    Offset:
+      Position: {x: 0, y: 0, z: 0}
+      Rotation: {x: 0, y: 0, z: 0}
+      Scale: {x: 1, y: 1, z: 1}
+    ItemTypeOverride: {fileID: 0}
+  HolsterOffsets: []
+  EquipPointEquivalents:
+  - EquipPoint: {fileID: 11400000, guid: e07cb5dac4dfc86448f03d27ed3722fe, type: 2}
+    Equivalent: {fileID: 11400000, guid: 1308646cb35d0004aa0a3f0a7d90e49c, type: 2}
+  - EquipPoint: {fileID: 11400000, guid: 392d39d0030fdd746a854d997fb7d3c9, type: 2}
+    Equivalent: {fileID: 11400000, guid: 1308646cb35d0004aa0a3f0a7d90e49c, type: 2}
+  ActionEquivalents:
+  - Action: {fileID: 11400000, guid: 42ed51dbcd7b4294b8adc544b3731b1e, type: 2}
+    Equivalent: {fileID: 11400000, guid: 51c5e06e1e6d85740a0f219cb95f68a3, type: 2}

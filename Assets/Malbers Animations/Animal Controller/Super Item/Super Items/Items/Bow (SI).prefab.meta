@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: d8b5acba043f7a74ca5131a2f17d1eda
+labels:
+- Super
+- Weapon
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 79902
+  packageName: Horse Animset Pro (Riding System)
+  packageVersion: 4.5.3c
+  assetPath: Assets/Malbers Animations/Animal Controller/Super Item/Super Items/Items/Bow (SI).prefab
+  uploadId: 1045408

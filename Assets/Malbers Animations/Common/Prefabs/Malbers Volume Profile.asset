@@ -1,0 +1,1448 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7893295128165547882
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b2db86121404754db890f4c8dfe81b2, type: 3}
+  m_Name: Bloom
+  m_EditorClassIdentifier: 
+  active: 1
+  skipIterations:
+    m_OverrideState: 1
+    m_Value: 0
+  threshold:
+    m_OverrideState: 1
+    m_Value: 1
+  intensity:
+    m_OverrideState: 1
+    m_Value: 2
+  scatter:
+    m_OverrideState: 1
+    m_Value: 0.5
+  clamp:
+    m_OverrideState: 1
+    m_Value: 65472
+  tint:
+    m_OverrideState: 1
+    m_Value: {r: 1, g: 1, b: 1, a: 1}
+  highQualityFiltering:
+    m_OverrideState: 1
+    m_Value: 1
+  filter:
+    m_OverrideState: 1
+    m_Value: 0
+  downscale:
+    m_OverrideState: 1
+    m_Value: 0
+  maxIterations:
+    m_OverrideState: 1
+    m_Value: 6
+  dirtTexture:
+    m_OverrideState: 1
+    m_Value: {fileID: 0}
+    dimension: 1
+  dirtIntensity:
+    m_OverrideState: 1
+    m_Value: 0
+--- !u!114 &-7526407985085583914
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06437c1ff663d574d9447842ba0a72e4, type: 3}
+  m_Name: ScreenSpaceLensFlare
+  m_EditorClassIdentifier: 
+  active: 1
+  intensity:
+    m_OverrideState: 1
+    m_Value: 0.1
+  tintColor:
+    m_OverrideState: 1
+    m_Value: {r: 1, g: 1, b: 1, a: 1}
+  bloomMip:
+    m_OverrideState: 1
+    m_Value: 1
+  firstFlareIntensity:
+    m_OverrideState: 1
+    m_Value: 1
+  secondaryFlareIntensity:
+    m_OverrideState: 1
+    m_Value: 1
+  warpedFlareIntensity:
+    m_OverrideState: 1
+    m_Value: 1
+  warpedFlareScale:
+    m_OverrideState: 1
+    m_Value: {x: 1, y: 1}
+  samples:
+    m_OverrideState: 1
+    m_Value: 2
+  sampleDimmer:
+    m_OverrideState: 1
+    m_Value: 0.5
+  vignetteEffect:
+    m_OverrideState: 1
+    m_Value: 1
+  startingPosition:
+    m_OverrideState: 1
+    m_Value: 1.25
+  scale:
+    m_OverrideState: 1
+    m_Value: 1.5
+  streaksIntensity:
+    m_OverrideState: 1
+    m_Value: 0
+  streaksLength:
+    m_OverrideState: 1
+    m_Value: 0.5
+  streaksOrientation:
+    m_OverrideState: 1
+    m_Value: 0
+  streaksThreshold:
+    m_OverrideState: 1
+    m_Value: 0.25
+  resolution:
+    m_OverrideState: 1
+    m_Value: 4
+  chromaticAbberationIntensity:
+    m_OverrideState: 1
+    m_Value: 0.613
+--- !u!114 &-6990151746346207676
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 558a8e2b6826cf840aae193990ba9f2e, type: 3}
+  m_Name: ShadowsMidtonesHighlights
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.ShadowsMidtonesHighlights
+  active: 1
+  shadows:
+    m_OverrideState: 1
+    m_Value: {x: 1, y: 1, z: 1, w: 0}
+  midtones:
+    m_OverrideState: 1
+    m_Value: {x: 1, y: 1, z: 1, w: 0}
+  highlights:
+    m_OverrideState: 1
+    m_Value: {x: 1, y: 1, z: 1, w: 0}
+  shadowsStart:
+    m_OverrideState: 1
+    m_Value: 0
+  shadowsEnd:
+    m_OverrideState: 1
+    m_Value: 0.3
+  highlightsStart:
+    m_OverrideState: 1
+    m_Value: 0.55
+  highlightsEnd:
+    m_OverrideState: 1
+    m_Value: 1
+--- !u!114 &-4830634635729522389
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70afe9e12c7a7ed47911bb608a23a8ff, type: 3}
+  m_Name: SplitToning
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.SplitToning
+  active: 1
+  shadows:
+    m_OverrideState: 1
+    m_Value: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  highlights:
+    m_OverrideState: 1
+    m_Value: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  balance:
+    m_OverrideState: 1
+    m_Value: 0
+--- !u!114 &-4823451851058568863
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 374cf1a1ce1f4aadaf356dc22a113a88, type: 3}
+  m_Name: HTraceAOVolume
+  m_EditorClassIdentifier: 
+  active: 1
+  Enable:
+    m_OverrideState: 1
+    m_Value: 1
+  AmbientOcclusionMode:
+    m_OverrideState: 1
+    m_Value: 1
+  HBuffer:
+    m_OverrideState: 1
+    m_Value: 0
+  Intensity:
+    m_OverrideState: 1
+    m_Value: 1.9
+  DebugModeSSAO:
+    m_OverrideState: 1
+    m_Value: 0
+  Thickness:
+    m_OverrideState: 1
+    m_Value: 0
+  Radius:
+    m_OverrideState: 1
+    m_Value: 2
+  DirectLightingOcclusion:
+    m_OverrideState: 1
+    m_Value: 0
+  DebugModeGTAO:
+    m_OverrideState: 1
+    m_Value: 0
+  FullResolution:
+    m_OverrideState: 1
+    m_Value: 1
+  GTAOThickness:
+    m_OverrideState: 1
+    m_Value: 0.5
+  GTAOWorldSpaceRadius:
+    m_OverrideState: 1
+    m_Value: 1
+  GTAOSliceCount:
+    m_OverrideState: 1
+    m_Value: 2
+  GTAOStepCount:
+    m_OverrideState: 1
+    m_Value: 16
+  GTAOVisibilityBitmasks:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOFalloff:
+    m_OverrideState: 1
+    m_Value: 1
+  GTAOCheckerboarding:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOSampleCountTemporal:
+    m_OverrideState: 1
+    m_Value: 8
+  GTAOMotionRejection:
+    m_OverrideState: 1
+    m_Value: 0.75
+  GTAONormalRejectionTemporal:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAORejectionStrengthTemporal:
+    m_OverrideState: 1
+    m_Value: 0.25
+  GTAOReprojectionFilter:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOPixelRadius:
+    m_OverrideState: 1
+    m_Value: 1
+  GTAOFilterStrength:
+    m_OverrideState: 1
+    m_Value: 0.75
+  GTAONormalRejectionSpatial:
+    m_OverrideState: 1
+    m_Value: 1
+  GTAOUpscalingQuality:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOUpscalingNormalRejection:
+    m_OverrideState: 1
+    m_Value: 1
+  DebugModeRTAO:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOWorldSpaceRadius:
+    m_OverrideState: 1
+    m_Value: 1
+  RTAOMaxRayBias:
+    m_OverrideState: 1
+    m_Value: 0.002
+  RTAOLayerMask:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 2
+      m_Bits: 4294967295
+  RTAORayCount:
+    m_OverrideState: 1
+    m_Value: 4
+  RTAOFullResolution:
+    m_OverrideState: 1
+    m_Value: 1
+  RTAOCheckerboarding:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOSampleCountTemporal:
+    m_OverrideState: 1
+    m_Value: 12
+  RTAOMotionRejection:
+    m_OverrideState: 1
+    m_Value: 0.6
+  RTAONormalRejectionTemporal:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAORejectionStrengthTemporal:
+    m_OverrideState: 1
+    m_Value: 0.25
+  RTAOReprojectionFilter:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOPixelRadius:
+    m_OverrideState: 1
+    m_Value: 1
+  RTAOFilterStrength:
+    m_OverrideState: 1
+    m_Value: 0.75
+  RTAONormalRejectionSpatial:
+    m_OverrideState: 1
+    m_Value: 1
+  RTAOUpscalingQuality:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOUpscalingNormalRejection:
+    m_OverrideState: 1
+    m_Value: 1
+--- !u!114 &-4662596076118234591
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3eb4b772797da9440885e8bd939e9560, type: 3}
+  m_Name: ColorCurves
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.ColorCurves
+  active: 1
+  master:
+    m_OverrideState: 1
+    m_Value:
+      <length>k__BackingField: 2
+      m_Loop: 0
+      m_ZeroValue: 0
+      m_Range: 1
+      m_Curve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 1
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  red:
+    m_OverrideState: 1
+    m_Value:
+      <length>k__BackingField: 2
+      m_Loop: 0
+      m_ZeroValue: 0
+      m_Range: 1
+      m_Curve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 1
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  green:
+    m_OverrideState: 1
+    m_Value:
+      <length>k__BackingField: 2
+      m_Loop: 0
+      m_ZeroValue: 0
+      m_Range: 1
+      m_Curve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 1
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  blue:
+    m_OverrideState: 1
+    m_Value:
+      <length>k__BackingField: 2
+      m_Loop: 0
+      m_ZeroValue: 0
+      m_Range: 1
+      m_Curve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 1
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 1
+          outSlope: 1
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  hueVsHue:
+    m_OverrideState: 1
+    m_Value:
+      <length>k__BackingField: 0
+      m_Loop: 1
+      m_ZeroValue: 0.5
+      m_Range: 1
+      m_Curve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  hueVsSat:
+    m_OverrideState: 1
+    m_Value:
+      <length>k__BackingField: 0
+      m_Loop: 1
+      m_ZeroValue: 0.5
+      m_Range: 1
+      m_Curve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  satVsSat:
+    m_OverrideState: 1
+    m_Value:
+      <length>k__BackingField: 0
+      m_Loop: 0
+      m_ZeroValue: 0.5
+      m_Range: 1
+      m_Curve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+  lumVsSat:
+    m_OverrideState: 1
+    m_Value:
+      <length>k__BackingField: 0
+      m_Loop: 0
+      m_ZeroValue: 0.5
+      m_Range: 1
+      m_Curve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+--- !u!114 &-4573110989693994391
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e021b4c809a781e468c2988c016ebbea, type: 3}
+  m_Name: ColorLookup
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.ColorLookup
+  active: 1
+  texture:
+    m_OverrideState: 1
+    m_Value: {fileID: 0}
+    dimension: 1
+  contribution:
+    m_OverrideState: 1
+    m_Value: 0
+--- !u!114 &-4421119923829367315
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5e1dc532bcb41949b58bc4f2abfbb7e, type: 3}
+  m_Name: LensDistortion
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.LensDistortion
+  active: 1
+  intensity:
+    m_OverrideState: 1
+    m_Value: 0
+  xMultiplier:
+    m_OverrideState: 1
+    m_Value: 1
+  yMultiplier:
+    m_OverrideState: 1
+    m_Value: 1
+  center:
+    m_OverrideState: 1
+    m_Value: {x: 0.5, y: 0.5}
+  scale:
+    m_OverrideState: 1
+    m_Value: 1
+--- !u!114 &-3357603926938260329
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 899c54efeace73346a0a16faa3afe726, type: 3}
+  m_Name: Vignette
+  m_EditorClassIdentifier: 
+  active: 1
+  color:
+    m_OverrideState: 1
+    m_Value: {r: 0, g: 0, b: 0, a: 1}
+  center:
+    m_OverrideState: 1
+    m_Value: {x: 0.5, y: 0.5}
+  intensity:
+    m_OverrideState: 1
+    m_Value: 0.35
+  smoothness:
+    m_OverrideState: 1
+    m_Value: 0.298
+  rounded:
+    m_OverrideState: 1
+    m_Value: 0
+--- !u!114 &-2887099999348523307
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb60a22f311433c4c962b888d1393f88, type: 3}
+  m_Name: PaniniProjection
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.PaniniProjection
+  active: 1
+  distance:
+    m_OverrideState: 1
+    m_Value: 0
+  cropToFit:
+    m_OverrideState: 1
+    m_Value: 1
+--- !u!114 &-2672416458889410124
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c01700fd266d6914ababb731e09af2eb, type: 3}
+  m_Name: DepthOfField
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.DepthOfField
+  active: 1
+  mode:
+    m_OverrideState: 1
+    m_Value: 0
+  gaussianStart:
+    m_OverrideState: 1
+    m_Value: 10
+  gaussianEnd:
+    m_OverrideState: 1
+    m_Value: 30
+  gaussianMaxRadius:
+    m_OverrideState: 1
+    m_Value: 1
+  highQualitySampling:
+    m_OverrideState: 1
+    m_Value: 0
+  focusDistance:
+    m_OverrideState: 1
+    m_Value: 10
+  aperture:
+    m_OverrideState: 1
+    m_Value: 5.6
+  focalLength:
+    m_OverrideState: 1
+    m_Value: 50
+  bladeCount:
+    m_OverrideState: 1
+    m_Value: 5
+  bladeCurvature:
+    m_OverrideState: 1
+    m_Value: 1
+  bladeRotation:
+    m_OverrideState: 1
+    m_Value: 0
+--- !u!114 &-1751348616293771759
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 81180773991d8724ab7f2d216912b564, type: 3}
+  m_Name: ChromaticAberration
+  m_EditorClassIdentifier: 
+  active: 1
+  intensity:
+    m_OverrideState: 1
+    m_Value: 0.05
+--- !u!114 &-1100738402983101800
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66f335fb1ffd8684294ad653bf1c7564, type: 3}
+  m_Name: ColorAdjustments
+  m_EditorClassIdentifier: 
+  active: 1
+  postExposure:
+    m_OverrideState: 1
+    m_Value: 0.25
+  contrast:
+    m_OverrideState: 1
+    m_Value: 15
+  colorFilter:
+    m_OverrideState: 1
+    m_Value: {r: 1, g: 1, b: 1, a: 1}
+  hueShift:
+    m_OverrideState: 1
+    m_Value: 0
+  saturation:
+    m_OverrideState: 1
+    m_Value: 37
+--- !u!114 &-812311147560587791
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cdfbdbb87d3286943a057f7791b43141, type: 3}
+  m_Name: ChannelMixer
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.ChannelMixer
+  active: 1
+  redOutRedIn:
+    m_OverrideState: 1
+    m_Value: 100
+  redOutGreenIn:
+    m_OverrideState: 1
+    m_Value: 0
+  redOutBlueIn:
+    m_OverrideState: 1
+    m_Value: 0
+  greenOutRedIn:
+    m_OverrideState: 1
+    m_Value: 0
+  greenOutGreenIn:
+    m_OverrideState: 1
+    m_Value: 100
+  greenOutBlueIn:
+    m_OverrideState: 1
+    m_Value: 0
+  blueOutRedIn:
+    m_OverrideState: 1
+    m_Value: 0
+  blueOutGreenIn:
+    m_OverrideState: 1
+    m_Value: 0
+  blueOutBlueIn:
+    m_OverrideState: 1
+    m_Value: 100
+--- !u!114 &-420979245144746859
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c87ff93a90145e495f4ea994d8f730d, type: 3}
+  m_Name: AVLVolumeComponent
+  m_EditorClassIdentifier: Assembly-CSharp::AkiDevCat.AVL.Rendering.AVLVolumeComponent
+  active: 0
+  airDensity:
+    m_OverrideState: 1
+    m_Value: 0.368
+  fogDensityGlobal:
+    m_OverrideState: 1
+    m_Value: 0.041
+  fogDensityPerLightModifier:
+    m_OverrideState: 1
+    m_Value: 0.5
+  fogScattering:
+    m_OverrideState: 1
+    m_Value: 0
+  fogColor:
+    m_OverrideState: 1
+    m_Value: {r: 0.113296546, g: 0.23589359, b: 0.3584906, a: 1}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7fd9488000d3734a9e00ee676215985, type: 3}
+  m_Name: Malbers Volume Profile
+  m_EditorClassIdentifier: 
+  components:
+  - {fileID: 849379129802519247}
+  - {fileID: -7893295128165547882}
+  - {fileID: -3357603926938260329}
+  - {fileID: -7526407985085583914}
+  - {fileID: -1100738402983101800}
+  - {fileID: 917205425854349752}
+  - {fileID: -1751348616293771759}
+  - {fileID: -4662596076118234591}
+  - {fileID: -2672416458889410124}
+  - {fileID: 2867428218048100452}
+  - {fileID: -2887099999348523307}
+  - {fileID: 2491231287850401198}
+  - {fileID: -812311147560587791}
+  - {fileID: -4830634635729522389}
+  - {fileID: -4421119923829367315}
+  - {fileID: -4573110989693994391}
+  - {fileID: 3335552162301998190}
+  - {fileID: -6990151746346207676}
+  - {fileID: 2127574118132558832}
+  - {fileID: -420979245144746859}
+--- !u!114 &849379129802519247
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97c23e3b12dc18c42a140437e53d3951, type: 3}
+  m_Name: Tonemapping
+  m_EditorClassIdentifier: 
+  active: 1
+  mode:
+    m_OverrideState: 1
+    m_Value: 1
+  neutralHDRRangeReductionMode:
+    m_OverrideState: 1
+    m_Value: 2
+  acesPreset:
+    m_OverrideState: 1
+    m_Value: 3
+  hueShiftAmount:
+    m_OverrideState: 1
+    m_Value: 0
+  detectPaperWhite:
+    m_OverrideState: 1
+    m_Value: 0
+  paperWhite:
+    m_OverrideState: 1
+    m_Value: 234
+  detectBrightnessLimits:
+    m_OverrideState: 1
+    m_Value: 1
+  minNits:
+    m_OverrideState: 1
+    m_Value: 0.005
+  maxNits:
+    m_OverrideState: 1
+    m_Value: 647
+--- !u!114 &917205425854349752
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5485954d14dfb9a4c8ead8edb0ded5b1, type: 3}
+  m_Name: LiftGammaGain
+  m_EditorClassIdentifier: 
+  active: 1
+  lift:
+    m_OverrideState: 1
+    m_Value: {x: 0.9854532, y: 0.9785208, z: 1, w: 0}
+  gamma:
+    m_OverrideState: 1
+    m_Value: {x: 0.98185116, y: 0.98884755, z: 1, w: 0}
+  gain:
+    m_OverrideState: 1
+    m_Value: {x: 1, y: 0.9791559, z: 0.9830849, w: 0}
+--- !u!114 &2127574118132558832
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bd486065ce11414fa40e631affc4900, type: 3}
+  m_Name: ProbeVolumesOptions
+  m_EditorClassIdentifier: Unity.RenderPipelines.Core.Runtime::UnityEngine.Rendering.ProbeVolumesOptions
+  active: 1
+  normalBias:
+    m_OverrideState: 1
+    m_Value: 0.05
+  viewBias:
+    m_OverrideState: 1
+    m_Value: 0.1
+  scaleBiasWithMinProbeDistance:
+    m_OverrideState: 1
+    m_Value: 0
+  samplingNoise:
+    m_OverrideState: 1
+    m_Value: 0.1
+  animateSamplingNoise:
+    m_OverrideState: 1
+    m_Value: 1
+  leakReductionMode:
+    m_OverrideState: 1
+    m_Value: 2
+  minValidDotProductValue:
+    m_OverrideState: 1
+    m_Value: 0.1
+  occlusionOnlyReflectionNormalization:
+    m_OverrideState: 1
+    m_Value: 1
+  intensityMultiplier:
+    m_OverrideState: 1
+    m_Value: 1
+  skyOcclusionIntensityMultiplier:
+    m_OverrideState: 1
+    m_Value: 1
+  worldOffset:
+    m_OverrideState: 1
+    m_Value: {x: 0, y: 0, z: 0}
+--- !u!114 &2491231287850401198
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccf1aba9553839d41ae37dd52e9ebcce, type: 3}
+  m_Name: MotionBlur
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.MotionBlur
+  active: 1
+  mode:
+    m_OverrideState: 1
+    m_Value: 0
+  quality:
+    m_OverrideState: 1
+    m_Value: 0
+  intensity:
+    m_OverrideState: 1
+    m_Value: 0
+  clamp:
+    m_OverrideState: 1
+    m_Value: 0.05
+--- !u!114 &2867428218048100452
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29fa0085f50d5e54f8144f766051a691, type: 3}
+  m_Name: FilmGrain
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.FilmGrain
+  active: 1
+  type:
+    m_OverrideState: 1
+    m_Value: 0
+  intensity:
+    m_OverrideState: 1
+    m_Value: 0
+  response:
+    m_OverrideState: 1
+    m_Value: 0.8
+  texture:
+    m_OverrideState: 1
+    m_Value: {fileID: 0}
+--- !u!114 &3335552162301998190
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 221518ef91623a7438a71fef23660601, type: 3}
+  m_Name: WhiteBalance
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.WhiteBalance
+  active: 1
+  temperature:
+    m_OverrideState: 1
+    m_Value: 0
+  tint:
+    m_OverrideState: 1
+    m_Value: 0
+--- !u!114 &5284487878220210739
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fb62f424bdedbb4d9d1bbc1035f6ba2, type: 3}
+  m_Name: HTraceAOVolume
+  m_EditorClassIdentifier: 
+  active: 1
+  Enable:
+    m_OverrideState: 1
+    m_Value: 1
+  AmbientOcclusionMode:
+    m_OverrideState: 1
+    m_Value: 1
+  HBuffer:
+    m_OverrideState: 1
+    m_Value: 0
+  Fadeout:
+    m_OverrideState: 1
+    m_Value: 100
+  Intensity:
+    m_OverrideState: 1
+    m_Value: 1
+  InjectionPoint:
+    m_OverrideState: 1
+    m_Value: 1
+  ReconstructNormals:
+    m_OverrideState: 1
+    m_Value: 0
+  DebugModeSSAO:
+    m_OverrideState: 1
+    m_Value: 0
+  Thickness:
+    m_OverrideState: 1
+    m_Value: 0
+  Radius:
+    m_OverrideState: 1
+    m_Value: 2
+  SSAOExcludeCasting:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 0
+      m_Bits: 0
+  SSAOExcludeReceiving:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 0
+      m_Bits: 0
+  SSAOExcludedIntensity:
+    m_OverrideState: 1
+    m_Value: 0
+  DirectLightingOcclusion:
+    m_OverrideState: 1
+    m_Value: 0
+  DebugModeGTAO:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOResolution:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOThickness:
+    m_OverrideState: 1
+    m_Value: 0.2
+  GTAOWorldSpaceRadius:
+    m_OverrideState: 1
+    m_Value: 1
+  GTAOScreenSpaceRadius:
+    m_OverrideState: 1
+    m_Value: 25
+  GTAOSliceCount:
+    m_OverrideState: 1
+    m_Value: 2
+  GTAOStepCount:
+    m_OverrideState: 1
+    m_Value: 16
+  GTAOTracingMode:
+    m_OverrideState: 1
+    m_Value: 1
+  GTAODepthFormat:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOThicknessMode:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOUseAttenuation:
+    m_OverrideState: 1
+    m_Value: 1
+  GTAODenoising:
+    m_OverrideState: 1
+    m_Value: 3
+  GTAOSampleCountTemporal:
+    m_OverrideState: 1
+    m_Value: 8
+  GTAOUseSimpleRejection:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOTemporalRejection:
+    m_OverrideState: 1
+    m_Value: 0.8
+  GTAOReprojectionFilter:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOUseNormalWeightingTemporal:
+    m_OverrideState: 1
+    m_Value: 1
+  GTAOSpatialFilterType:
+    m_OverrideState: 1
+    m_Value: 1
+  GTAOFilterRadius:
+    m_OverrideState: 1
+    m_Value: 0.5
+  GTAOFilterAdaptivity:
+    m_OverrideState: 1
+    m_Value: 0.5
+  GTAOBoxPassCount:
+    m_OverrideState: 1
+    m_Value: 2
+  GTAODoubleSampleCount:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOExcludeCasting:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 0
+      m_Bits: 0
+  GTAOExcludeReceiving:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 0
+      m_Bits: 0
+  GTAOExcludedIntensity:
+    m_OverrideState: 1
+    m_Value: 0
+  DebugModeRTAO:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOWorldSpaceRadius:
+    m_OverrideState: 1
+    m_Value: 1
+  RTAOMaxRayBias:
+    m_OverrideState: 1
+    m_Value: 0.001
+  RTAORayCount:
+    m_OverrideState: 1
+    m_Value: 4
+  RTAOResolution:
+    m_OverrideState: 1
+    m_Value: 3
+  RTAODenoising:
+    m_OverrideState: 1
+    m_Value: 2
+  RTAOSampleCountTemporal:
+    m_OverrideState: 1
+    m_Value: 16
+  RTAOReprojectionFilter:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOUseNormalWeightingTemporal:
+    m_OverrideState: 1
+    m_Value: 1
+  RTAODisocclusionBoost:
+    m_OverrideState: 1
+    m_Value: 1
+  RTAOFilterRadius:
+    m_OverrideState: 1
+    m_Value: 0.5
+  RTAOScreenSpacePretrace:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOPretraceMask:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 0
+      m_Bits: 1
+  RTAOPretraceSamples:
+    m_OverrideState: 1
+    m_Value: 12
+  RTAOPretraceDistance:
+    m_OverrideState: 1
+    m_Value: 0.5
+  RTAOPretraceThickness:
+    m_OverrideState: 1
+    m_Value: 0.1
+  RTAOSampleRebalancing:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOCullBackfaces:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOCullAlphaCutout:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOCullingMask:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 2
+      m_Bits: 4294967295
+  RTAOCullingMode:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOCullingDistance:
+    m_OverrideState: 1
+    m_Value: 100
+  RTAOMinSolidAngle:
+    m_OverrideState: 1
+    m_Value: 1
+  RTAOStaticRejection:
+    m_OverrideState: 1
+    m_Value: 0.1
+  RTAODynamicRejection:
+    m_OverrideState: 1
+    m_Value: 0.3
+  RTAOContactOcclusion:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOContactOcclusionDenoise:
+    m_OverrideState: 1
+    m_Value: 1
+  RTAOExcludeReceiving:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 0
+      m_Bits: 0
+  RTAOExcludedIntensity:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAODebugSceneMismatch:
+    m_OverrideState: 1
+    m_Value: 0
+--- !u!114 &8134500487307072525
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bc6e19606b8c9a47afa7ce6c2347155, type: 3}
+  m_Name: HTraceAOVolume
+  m_EditorClassIdentifier: 
+  active: 1
+  Enable:
+    m_OverrideState: 1
+    m_Value: 0
+  AmbientOcclusionMode:
+    m_OverrideState: 1
+    m_Value: 1
+  HBuffer:
+    m_OverrideState: 1
+    m_Value: 0
+  Fadeout:
+    m_OverrideState: 1
+    m_Value: 100
+  Intensity:
+    m_OverrideState: 1
+    m_Value: 1
+  InjectionPoint:
+    m_OverrideState: 1
+    m_Value: 0
+  ReconstructNormals:
+    m_OverrideState: 1
+    m_Value: 1
+  DebugModeSSAO:
+    m_OverrideState: 1
+    m_Value: 0
+  Thickness:
+    m_OverrideState: 1
+    m_Value: 0
+  Radius:
+    m_OverrideState: 1
+    m_Value: 2
+  SSAOExcludeCasting:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 0
+      m_Bits: 0
+  SSAOExcludeReceiving:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 0
+      m_Bits: 0
+  SSAOExcludedIntensity:
+    m_OverrideState: 1
+    m_Value: 0
+  DirectLightingOcclusion:
+    m_OverrideState: 1
+    m_Value: 0.277
+  DebugModeGTAO:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOResolution:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOThickness:
+    m_OverrideState: 1
+    m_Value: 0.2
+  GTAOWorldSpaceRadius:
+    m_OverrideState: 1
+    m_Value: 1.37
+  GTAOScreenSpaceRadius:
+    m_OverrideState: 1
+    m_Value: 47
+  GTAOSliceCount:
+    m_OverrideState: 1
+    m_Value: 2
+  GTAOStepCount:
+    m_OverrideState: 1
+    m_Value: 16
+  GTAOTracingMode:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAODepthFormat:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOThicknessMode:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOUseAttenuation:
+    m_OverrideState: 1
+    m_Value: 1
+  GTAODenoising:
+    m_OverrideState: 1
+    m_Value: 3
+  GTAOSampleCountTemporal:
+    m_OverrideState: 1
+    m_Value: 8
+  GTAOUseSimpleRejection:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOTemporalRejection:
+    m_OverrideState: 1
+    m_Value: 0.8
+  GTAOReprojectionFilter:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOUseNormalWeightingTemporal:
+    m_OverrideState: 1
+    m_Value: 1
+  GTAOSpatialFilterType:
+    m_OverrideState: 1
+    m_Value: 1
+  GTAOFilterRadius:
+    m_OverrideState: 1
+    m_Value: 0.5
+  GTAOFilterAdaptivity:
+    m_OverrideState: 1
+    m_Value: 0.5
+  GTAOBoxPassCount:
+    m_OverrideState: 1
+    m_Value: 2
+  GTAODoubleSampleCount:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOExcludeCasting:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 0
+      m_Bits: 0
+  GTAOExcludeReceiving:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 0
+      m_Bits: 0
+  GTAOExcludedIntensity:
+    m_OverrideState: 1
+    m_Value: 0
+  GTAOEarlyOutExcludedReceivers:
+    m_OverrideState: 1
+    m_Value: 0
+  DebugModeRTAO:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOWorldSpaceRadius:
+    m_OverrideState: 1
+    m_Value: 1
+  RTAOMaxRayBias:
+    m_OverrideState: 1
+    m_Value: 0.001
+  RTAORayCount:
+    m_OverrideState: 1
+    m_Value: 4
+  RTAOResolution:
+    m_OverrideState: 1
+    m_Value: 3
+  RTAODenoising:
+    m_OverrideState: 1
+    m_Value: 2
+  RTAOSampleCountTemporal:
+    m_OverrideState: 1
+    m_Value: 16
+  RTAOReprojectionFilter:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOUseNormalWeightingTemporal:
+    m_OverrideState: 1
+    m_Value: 1
+  RTAODisocclusionBoost:
+    m_OverrideState: 1
+    m_Value: 1
+  RTAOFilterRadius:
+    m_OverrideState: 1
+    m_Value: 0.5
+  RTAOScreenSpacePretrace:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOPretraceMask:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 0
+      m_Bits: 1
+  RTAOPretraceSamples:
+    m_OverrideState: 1
+    m_Value: 12
+  RTAOPretraceDistance:
+    m_OverrideState: 1
+    m_Value: 0.5
+  RTAOPretraceThickness:
+    m_OverrideState: 1
+    m_Value: 0.1
+  RTAOSampleRebalancing:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOCullBackfaces:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOCullAlphaCutout:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOCullingMask:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 2
+      m_Bits: 4294967295
+  RTAOCullingMode:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOCullingDistance:
+    m_OverrideState: 1
+    m_Value: 100
+  RTAOMinSolidAngle:
+    m_OverrideState: 1
+    m_Value: 1
+  RTAOStaticRejection:
+    m_OverrideState: 1
+    m_Value: 0.1
+  RTAODynamicRejection:
+    m_OverrideState: 1
+    m_Value: 0.3
+  RTAOContactOcclusion:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOContactOcclusionDenoise:
+    m_OverrideState: 1
+    m_Value: 1
+  RTAOExcludeReceiving:
+    m_OverrideState: 1
+    m_Value:
+      serializedVersion: 0
+      m_Bits: 0
+  RTAOExcludedIntensity:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAOEarlyOutExcludedReceivers:
+    m_OverrideState: 1
+    m_Value: 0
+  RTAODebugSceneMismatch:
+    m_OverrideState: 1
+    m_Value: 0

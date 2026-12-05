@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c999fb77fd5c69d44819b06fd6a87132, type: 3}
+  m_Name: EmberstrideEnchantment
+  m_EditorClassIdentifier: 
+  enchantmentId: malbers.v3.enchantment.emberstride
+  displayName: Emberstride
+  icon: {fileID: 21300000, guid: b2291683aab056249bca4bc772f72371, type: 3}
+  description: 'Every stride catches fire: while sprinting you leave burning footsteps
+    behind you.'
+  tooltipNote: 
+  stats:
+    stats: []
+    combat: []
+  permanent: 1
+  maxUses: 20
+  validCategories: 
+  materials:
+  - item: {fileID: 11400000, guid: 3f3410e49fb5cad48850618315005cd4, type: 2}
+    quantity: 4
+  currencyCosts:
+  - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+    amount: 120
+  requiredStationType: {fileID: 11400000, guid: 7a66b11297de6dc46a3a5ad0e1fa75f0, type: 2}
+  equippedEffect: {fileID: 0}
+  onHitEffects: []
+  grantsWhileEquipped: []
+  statusResistances: []
+  triggers: []
+  bonusDamage: []
+  chainTargets: 0
+  chainRadius: 5
+  projectilesPerShot: 1
+  extraProjectileDamage: 60
+  projectileSpread: 8
+  spell:
+    when: 9
+    spellName: Emberstride
+    chance: 1
+    cooldown: 0
+    everyNth: 1
+    healthPercent: 0
+    minFallHeight: 3
+    fullFallHeight: 8
+    damagePercent: 15
+    flatDamage: 3
+    damageType: Fire
+    hitInterval: 0.5
+    onHitEffects:
+    - effect: {fileID: 11400000, guid: 92db96ff8cf059440872117271447ba6, type: 2}
+      chance: 1
+      durationOverride: 2
+      stacks: 1
+    endEffects: []
+    casterEffects: []
+    casterEffectsWhileInside: 0
+    radius: 0.9
+    pullRadius: 0
+    pullStrength: 0
+    pushStrength: 0
+    knockDown: 0
+    kind: 7
+    range: 10
+    lifetime: 2
+    speed: 18
+    count: 8
+    homing: 0
+    lob: 0
+    eruptions: 0
+    strikeNearest: 1
+    endRadius: 0
+    spacing: 1.2
+    delay: 0.5
+    patchSeconds: 2
+    endBlastPercent: 0
+    endBlastRadius: 3
+    look: {fileID: 0}
+    lookScale: 1
+    impact: {fileID: 0}
+    patchLook: {fileID: 6203671281408694004, guid: 0a7be6fff89b99a45bcf2de4df3bdf80, type: 3}
+    castSound: {fileID: 0}
+    hitSound: {fileID: 0}

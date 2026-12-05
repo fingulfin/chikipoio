@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be395e8e4b906454898f2e244de83a82, type: 3}
+  m_Name: InventoryV3QuestForgeTheme
+  m_EditorClassIdentifier: 
+  slotBackground: {fileID: 21300000, guid: b65ce7a68eb1fae4fa80791419b2fcd4, type: 3}
+  selectionCorners: {fileID: 21300000, guid: a124eb299edb00d418cecff230bcec41, type: 3}
+  emptySlotColor: {r: 1, g: 1, b: 1, a: 1}
+  hoverSlotColor: {r: 0.14901961, g: 0.16470589, b: 0.21176471, a: 1}
+  selectedSlotColor: {r: 1, g: 1, b: 1, a: 1}
+  disabledSlotColor: {r: 0.5568628, g: 0.54509807, b: 0.50980395, a: 0.45}
+  emptySlotAccentColor: {r: 0.14901961, g: 0.16470589, b: 0.21176471, a: 0.6}
+  commonColor: {r: 0.6627451, g: 0.6431373, b: 0.5882353, a: 1}
+  uncommonColor: {r: 0.4392157, g: 0.7607843, b: 0.4, a: 1}
+  rareColor: {r: 0.43529412, g: 0.7019608, b: 0.7882353, a: 1}
+  epicColor: {r: 0.7137255, g: 0.54901963, b: 0.9411765, a: 1}
+  legendaryColor: {r: 0.9490196, g: 0.627451, b: 0.2901961, a: 1}
+  primaryButtonColors:
+    m_NormalColor: {r: 1, g: 0.8509804, b: 0.2509804, a: 1}
+    m_HighlightedColor: {r: 1, g: 0.8901961, b: 0.43137255, a: 1}
+    m_PressedColor: {r: 0.8784314, g: 0.7372549, b: 0.16470589, a: 1}
+    m_SelectedColor: {r: 1, g: 0.8901961, b: 0.43137255, a: 1}
+    m_DisabledColor: {r: 0.09019608, g: 0.09803922, b: 0.12156863, a: 0.45}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  positiveButtonColors:
+    m_NormalColor: {r: 0.4392157, g: 0.7607843, b: 0.4, a: 1}
+    m_HighlightedColor: {r: 0.5254902, g: 0.8156863, b: 0.4862745, a: 1}
+    m_PressedColor: {r: 0.3529412, g: 0.6509804, b: 0.32156864, a: 1}
+    m_SelectedColor: {r: 0.5254902, g: 0.8156863, b: 0.4862745, a: 1}
+    m_DisabledColor: {r: 0.09019608, g: 0.09803922, b: 0.12156863, a: 0.45}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  neutralButtonColors:
+    m_NormalColor: {r: 0.09019608, g: 0.09803922, b: 0.12156863, a: 1}
+    m_HighlightedColor: {r: 0.14901961, g: 0.16470589, b: 0.21176471, a: 1}
+    m_PressedColor: {r: 0.06666667, g: 0.07450981, b: 0.101960786, a: 1}
+    m_SelectedColor: {r: 0.14901961, g: 0.16470589, b: 0.21176471, a: 1}
+    m_DisabledColor: {r: 0.09019608, g: 0.09803922, b: 0.12156863, a: 0.45}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  destructiveButtonColors:
+    m_NormalColor: {r: 0.85882354, g: 0.4, b: 0.32941177, a: 1}
+    m_HighlightedColor: {r: 0.8980392, g: 0.5019608, b: 0.43529412, a: 1}
+    m_PressedColor: {r: 0.7254902, g: 0.3137255, b: 0.24705882, a: 1}
+    m_SelectedColor: {r: 0.8980392, g: 0.5019608, b: 0.43529412, a: 1}
+    m_DisabledColor: {r: 0.09019608, g: 0.09803922, b: 0.12156863, a: 0.45}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  windowColor: {r: 0.043137256, g: 0.047058824, b: 0.05882353, a: 1}
+  surfaceColor: {r: 0.09019608, g: 0.09803922, b: 0.12156863, a: 1}
+  surfaceRaisedColor: {r: 0.14901961, g: 0.16470589, b: 0.21176471, a: 1}
+  ruleColor: {r: 0.925, g: 0.902, b: 0.839, a: 0.12}
+  dimColor: {r: 0, g: 0, b: 0, a: 0.9}
+  textPrimaryColor: {r: 0.9254902, g: 0.9019608, b: 0.8392157, a: 1}
+  textSecondaryColor: {r: 0.5568628, g: 0.54509807, b: 0.50980395, a: 1}
+  accentColor: {r: 1, g: 0.8509804, b: 0.2509804, a: 1}
+  gainColor: {r: 0.4392157, g: 0.7607843, b: 0.4, a: 1}
+  lossColor: {r: 0.85882354, g: 0.4, b: 0.32941177, a: 1}
+  infoColor: {r: 0.43529412, g: 0.7019608, b: 0.7882353, a: 1}
+  fontAsset: {fileID: 11400000, guid: 34a84318ed1ce794c9d1b838a8760651, type: 2}
+  typeScale:
+    title: 40
+    heading: 52
+    body: 23
+    row: 24
+    caption: 16
+    eyebrow: 17
+    eyebrowSpacing: 28
+    tally: 22
+  focusFrameColor: {r: 1, g: 0.8509804, b: 0.2509804, a: 1}
+  focusFrameThickness: 3
+  focusFramePadding: 3
+  focusPulseMinimumAlpha: 0.6
+  focusPulseSpeed: 6
+  diamondFilled: {fileID: 21300000, guid: 48123e7434a8f2e43b4b5872259202c1, type: 3}
+  diamondOutline: {fileID: 21300000, guid: 3fbe75739d222a84c8ea875c1c828169, type: 3}
+  diamondDashed: {fileID: 21300000, guid: 831675a97014b314da9df961ff1e48f6, type: 3}
+  diamondCheck: {fileID: 21300000, guid: d3d1a26fd57a0e749b33bccd979be0b2, type: 3}
+  chevron: {fileID: 21300000, guid: 52cc2d01706e4664081bde6722cbe81b, type: 3}
+  dottedLine: {fileID: 21300000, guid: ea1cb5a9fa6ea0248bf07324c2298346, type: 3}
+  pill: {fileID: 21300000, guid: d4ba45b827e54044ebd5e4bf5837a3c1, type: 3}
+  focusFrame: {fileID: 21300000, guid: 2ec4533129586214380b798faa6e12db, type: 3}
+  controlPromptSets:
+  - {fileID: 11400000, guid: b1abc721f221eef448ef5692764f6244, type: 2}
+  - {fileID: 11400000, guid: 94dd199422c0f804eac03f195b8fc069, type: 2}
+  - {fileID: 11400000, guid: 944e2f4262626a546bad598e2ab1f9e4, type: 2}
+  - {fileID: 11400000, guid: 8a11ba2ae34d2624a9c7b2e248c5b007, type: 2}
+  - {fileID: 11400000, guid: 68ee9224388759e4494c164021959974, type: 2}
+  durabilityLowColor: {r: 0.85882354, g: 0.4, b: 0.32941177, a: 1}
+  durabilityMidColor: {r: 1, g: 0.8509804, b: 0.2509804, a: 1}
+  durabilityHighColor: {r: 0.4392157, g: 0.7607843, b: 0.4, a: 1}
+  durabilityBanded: 1
+  durabilityLowThreshold: 0.25
+  durabilityHighThreshold: 0.75
+  hotbarEquippedEdgeColor: {r: 1, g: 0.8509804, b: 0.2509804, a: 1}
+  hotbarActiveEdgeColor: {r: 1, g: 0.8509804, b: 0.2509804, a: 1}
+  unavailableIconAlpha: 0.3
+  emptyCellColor: {r: 0.07058824, g: 0.07450981, b: 0.09411765, a: 1}
+  destructiveColor: {r: 0.85882354, g: 0.4, b: 0.32941177, a: 1}
+  onAccentTextColor: {r: 0.043137256, g: 0.047058824, b: 0.05882353, a: 1}
+  gemFallbackColor: {r: 0.43529412, g: 0.7019608, b: 0.7882353, a: 1}
+  enchantColor: {r: 0.43529412, g: 0.7019608, b: 0.7882353, a: 1}
+  shadeColor: {r: 0, g: 0, b: 0, a: 1}
+  reduceMotion: 0
+  reduceScreenEffects: 0
+  toastSlideSeconds: 0.28
+  hotbarLift: 8
+  showTooltips: 1
+  tooltipDelay: 0.35
+  tooltipSwapWindow: 0.3
+  tooltipMaxWidth: 440
+  tooltipFooter: 1
+  tooltipItems: 1
+  tooltipStatusEffects: 1
+  tooltipPrices: 1
+  tooltipCrafting: 1
+  tooltipActions: 1
+  tooltipEquipment: 1
+  tooltipCapacity: 1
+  tooltipHotbar: 1
+  tooltipSmallIcons: 1
+  showUpgradePopups: 1
+  upgradePopupEnhance: 1
+  upgradePopupEnchant: 1
+  upgradePopupSocket: 1
+  upgradePopupCraft: 1
+  upgradePopupFailures: 1
+  upgradePopupInputLock: 0.3
+  upgradePopupAutoClose: 0
+  upgradePopupMaxQueue: 8

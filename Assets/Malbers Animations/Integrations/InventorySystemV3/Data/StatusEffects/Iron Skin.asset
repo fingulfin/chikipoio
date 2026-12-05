@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Iron Skin
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.ironskin
+  displayName: Iron Skin
+  icon: {fileID: 21300000, guid: 9792e1a5073d6c844acf86f6f5b7b372, type: 3}
+  color: {r: 0.7, g: 0.72, b: 0.76, a: 1}
+  description: 'Skin hard as iron: physical blows are soaked up. Fire, ice and poison
+    still hurt.'
+  tooltipNote: 
+  category: 1
+  duration: 15
+  reapply: 0
+  maxStacks: 1
+  modifiers:
+  - kind: 20
+    value: 30
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+    tag: Physical
+    recharge: 0
+    timing: 0
+  damageType: 
+  tags:
+  - Shield
+  activeEffect: {fileID: 2401489510360695160, guid: b8c0946d86bb0b64a81619d9bd4c3087, type: 3}
+  appliedEffect: {fileID: 7424920662271801454, guid: cbb420308e31e7f47aace072f2021dc9, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 0
+  endsAfter: 0
+  endsAfterHits: 1
+  curesOnApply: []
+  spreadOnDeath: 0
+  spreadRadius: 4

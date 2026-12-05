@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d64acb934a1578459fdcd1ee9cbc8d8, type: 3}
+  m_Name: CommonMaterials
+  m_EditorClassIdentifier: 
+  tableId: malbers.v3.loot.common-materials
+  strategy: 0
+  entries:
+  - kind: 0
+    item: {fileID: 11400000, guid: 3bbf76d4ca13d7a4182c1b5514a0b125, type: 2}
+    currency: {fileID: 0}
+    table: {fileID: 0}
+    weight: 4
+    chance: 1
+    minimumQuantity: 2
+    maximumQuantity: 5
+    alwaysDrops: 0
+    upgrades:
+      enhancementChance: 0
+      minimumLevel: 1
+      maximumLevel: 3
+      gemChance: 0
+      gems: []
+      enchantmentChance: 0
+      enchantments: []
+  - kind: 0
+    item: {fileID: 11400000, guid: 3f3410e49fb5cad48850618315005cd4, type: 2}
+    currency: {fileID: 0}
+    table: {fileID: 0}
+    weight: 3
+    chance: 1
+    minimumQuantity: 1
+    maximumQuantity: 3
+    alwaysDrops: 0
+    upgrades:
+      enhancementChance: 0
+      minimumLevel: 1
+      maximumLevel: 3
+      gemChance: 0
+      gems: []
+      enchantmentChance: 0
+      enchantments: []
+  - kind: 0
+    item: {fileID: 11400000, guid: dd2b00bddeffef74ba6baacf73226a83, type: 2}
+    currency: {fileID: 0}
+    table: {fileID: 0}
+    weight: 2
+    chance: 1
+    minimumQuantity: 1
+    maximumQuantity: 2
+    alwaysDrops: 0
+    upgrades:
+      enhancementChance: 0
+      minimumLevel: 1
+      maximumLevel: 3
+      gemChance: 0
+      gems: []
+      enchantmentChance: 0
+      enchantments: []
+  - kind: 0
+    item: {fileID: 11400000, guid: 91814522722be0d43a4af49d09c3e699, type: 2}
+    currency: {fileID: 0}
+    table: {fileID: 0}
+    weight: 2
+    chance: 1
+    minimumQuantity: 1
+    maximumQuantity: 2
+    alwaysDrops: 0
+    upgrades:
+      enhancementChance: 0
+      minimumLevel: 1
+      maximumLevel: 3
+      gemChance: 0
+      gems: []
+      enchantmentChance: 0
+      enchantments: []
+  minimumRolls: 1
+  maximumRolls: 2
+  allowDuplicates: 1

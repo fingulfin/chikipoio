@@ -1,0 +1,1 @@
+### Current Version is 2.071 for Unity 6000.3.10f1 and URP 17.3.0 (February 17, 2026).

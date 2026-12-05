@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Bleeding
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.bleeding
+  displayName: Bleeding
+  icon: {fileID: 21300000, guid: 424035cd0e1ebb247b8d5f34001c9ce9, type: 3}
+  color: {r: 0.86, g: 0.18, b: 0.22, a: 1}
+  description: 'An open wound: takes damage every second. Stacks.'
+  tooltipNote: 
+  category: 0
+  duration: 5
+  reapply: 1
+  maxStacks: 5
+  modifiers:
+  - kind: 1
+    value: 2
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+    tag: 
+    recharge: 0
+    timing: 0
+  damageType: 
+  tags:
+  - Bleed
+  activeEffect: {fileID: 8474168672647441487, guid: 45b5dba95af551b4fa25047a45c451a9, type: 3}
+  appliedEffect: {fileID: 518137193378277987, guid: 11a92ab8ffc47fe4a874461ad6cdfdb1, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 0
+  endsAfter: 0
+  endsAfterHits: 1
+  curesOnApply: []
+  spreadOnDeath: 0
+  spreadRadius: 4

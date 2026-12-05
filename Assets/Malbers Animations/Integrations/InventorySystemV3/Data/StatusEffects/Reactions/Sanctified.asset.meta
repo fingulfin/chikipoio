@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d4f0735b9c0d582409e80307bd6c7b2b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/StatusEffects/Reactions/Sanctified.asset
+  uploadId: 1017690

@@ -1,0 +1,6353 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*,const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+struct InterfaceActionInvoker0
+{
+	typedef void (*Action)(void*,const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+template <typename T1>
+struct InterfaceActionInvoker1
+{
+	typedef void (*Action)(void*,T1,const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj,p1,invokeData.method);
+	}
+};
+template <typename T1, typename T2>
+struct InterfaceActionInvoker2
+{
+	typedef void (*Action)(void*,T1,T2,const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1, T2 p2)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj,p1,p2,invokeData.method);
+	}
+};
+template <typename T1, typename T2, typename T3>
+struct InterfaceActionInvoker3
+{
+	typedef void (*Action)(void*,T1,T2,T3,const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1, T2 p2, T3 p3)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj,p1,p2,p3,invokeData.method);
+	}
+};
+template <typename T1>
+struct GenericInterfaceActionInvoker1
+{
+	typedef void (*Action)(void*,T1,const RuntimeMethod*);
+
+	static inline void Invoke (const RuntimeMethod* method, RuntimeObject* obj, T1 p1)
+	{
+		VirtualInvokeData invokeData;
+		il2cpp_codegen_get_generic_interface_invoke_data(method, obj, &invokeData);
+		((Action)invokeData.methodPtr)(obj,p1,invokeData.method);
+	}
+};
+
+struct Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF;
+struct BaseRenderFunc_2_t6A57B1FE582E8C654CB210BB42CE0FED1FE63887;
+struct BaseRenderFunc_2_t6A8B4F783EF533E6DD58582E0D75354C57A4D7B0;
+struct BaseRenderFunc_2_tCEBBCE6B2B2F833E9D922969E7B13C4DBB40B9C0;
+struct BaseRenderFunc_2_t8B429DACF58E0FFB79F1DF0C3908A35BCEA46F0F;
+struct Dictionary_2_t21E090827BAF9D0D011CB55C02CA666756BF1AE7;
+struct Dictionary_2_t54101FB5AEA0292C95D30CFAB7909873BF26E0B9;
+struct Dictionary_2_tF2CA361C11DA75A3918E2B7E109B116AF019CE71;
+struct IEnumerator_1_t5926539DBBB2302C569D0A07AF3A95A874CEBE33;
+struct List_1_t1EFB69EBBF25AD12F3A9E56C62B12F01D63469CD;
+struct List_1_t67B4F73A05A1220FF45824DBE29F391490B25A0C;
+struct List_1_t9B68833848E4C4D7F623C05F6B77F0449396354A;
+struct List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5;
+struct List_1_tA20D0C89DE717B291A62C1385460D2D4A83C263C;
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E;
+struct List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A;
+struct List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct GraphicsFormatU5BU5D_tF6A3D90C430FA3F548B77E5D58D25D71F154E6C5;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+struct TextureHandleU5BU5D_t544FFA6F5A0E1E5F24EB3C5E5F8547CCE9498BD7;
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+struct UnderwaterAreaU5BU5D_t919A3739AE3305D3C638868C6021012FE039D911;
+struct Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct WaterObjectU5BU5D_t1F209EEAAAF926F446C46149E00CE38B5443ED72;
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979;
+struct __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC;
+struct ItemU5BU5D_t4AC8CDDFF9ED634B9ECE154F0C638C00B12B5CCB;
+struct LODU5BU5D_t9F60F644B78DCC382C4BC4CB345E4DCF2CD44DA6;
+struct ParticleEffectU5BU5D_t3A6AFF8EC2F624AEF16A468E03DE4AC86EB8AB24;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354;
+struct AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C;
+struct AudioMixer_tE2E8D79241711CDF9AB428C7FB96A35D80E40B04;
+struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
+struct BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23;
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76;
+struct CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C;
+struct ContextItem_tFC5ECB349F0410923AE6BC2A9CAACA3589B51086;
+struct DelegateAutoCleanup_tF4041A6DFD65AFBE2B6806A7247061B73214F6A0;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct Exception_t;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct IAsyncResult_t7B9B5A0ECB35DCEC31B8A8122C37D687369253B5;
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+struct IRasterRenderGraphBuilder_t607F94718848D836CFEEF0DE553E4A79CABD9372;
+struct InternalRenderGraphContext_t7197268EBA8C241EB895B070A5E0C71B111D7503;
+struct InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB;
+struct Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3;
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3;
+struct MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D;
+struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
+struct Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4;
+struct MeshFilter_t6D1CE2473A1E45AC73013400585A1163BF66B2F5;
+struct MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE;
+struct MethodInfo_t;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct NativePassCompiler_t4E5CE894AF5B8832B5828B22DAB0EA4FAC819E07;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1;
+struct ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE;
+struct RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8;
+struct ReflectionProbe_t7CFA63F0340447A0069E66DB261A8A1B79BA8A2D;
+struct RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E;
+struct RenderGraphBuilders_t899F9362CCFA453C5AF608B820107C9C37860D2A;
+struct RenderGraphCompilationCache_t25B996EBE41BF50CAE9A81E97B9BBE376AAB55D2;
+struct RenderGraphDebugParams_t36422B33508548E3E56CBAD04521104C2B3E669D;
+struct RenderGraphDefaultResources_tCE331152C84ED1A36CF186CA0092AE10E599E25D;
+struct RenderGraphObjectPool_t2F5488D55D836B54B6E85D2952105BA61AEE6437;
+struct RenderGraphPass_tEFB5BD685D417024760D82991EEEA4F4D0454A93;
+struct RenderGraphResourceRegistry_t87A07027B2175239DB5239913091B9D9FE7244D1;
+struct RenderGraphValidationLayer_tBF2C2015E4548F52F7C144F5B1FC3177250AC01C;
+struct RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27;
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A;
+struct ScriptableRenderPass_tEA38F6C7AD8D111A2251E4C2A7530BCEE7D6D2B0;
+struct ScriptableRenderer_tF15B95BB85F26BE4B4719901D909831B89DC8892;
+struct Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692;
+struct StpHistory_t9A3E110F0E97FE93E44838B51A330C2111F96081;
+struct String_t;
+struct TaaHistory_tA203D496A5F23B4717184375DEAA12944359B85D;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct Type_t;
+struct UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F;
+struct UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8;
+struct UnderwaterResources_t2EB21F9FABE6ADE155196B7FFF0CC6EC20532BBF;
+struct UnderwaterShadingPass_t14A370D39A25A4DDA4C00EDD50D71BA72A8ED976;
+struct UniversalCameraData_t7904AE9D68B973761A72DFAA7CA3DE915696E1C7;
+struct UniversalCameraHistory_t15D275DAE9AD5B608CE533D0FCE0884F07BB1E80;
+struct UniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405;
+struct WaterlinePass_tD2662A6C1BCCA67A16F31A85979B8D8417F7BD8A;
+struct XRPass_tFC4577E97B88E0EAAAB2EB387AB3A92E9EB9C6DF;
+struct CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD;
+struct OnExecutionRegisteredDelegate_tCCD234646691F298602408925867AE91256D2226;
+struct OnGraphRegisteredDelegate_t7DEB75DB071EA0F49C47E2617D72D40EF3A8188C;
+struct RenderTarget_tF166C9D2D03CF924F50D1F44B8DEF9AC2E086A14;
+struct PassData_tE22EBD35C3414839ED3FC38151F279AE7F9494C3;
+struct UnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70;
+struct UnderwaterRenderingSettings_t1C052AF71A2984406B40FEB3A7C9E6BF508D8677;
+struct UnderwaterSurface_t8A83FA45B247FB62D60B13E83FDD079EF07641E8;
+struct ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3;
+struct ShadingSettings_t1D43B3E2F05B8BB681BDABB55598D8760D3C853F;
+struct PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8;
+struct RenderTargetDebugContext_t6BCF34D2C23BE9AC3C68DFC4C0F4F02FDE3FDDFF;
+struct PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D;
+struct PassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C;
+
+IL2CPP_EXTERN_C RuntimeClass* BaseRenderFunc_2_t6A8B4F783EF533E6DD58582E0D75354C57A4D7B0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BaseRenderFunc_2_t8B429DACF58E0FFB79F1DF0C3908A35BCEA46F0F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BaseRenderFunc_2_tCEBBCE6B2B2F833E9D922969E7B13C4DBB40B9C0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Exception_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IBaseRenderGraphBuilder_tFFF84F72F862F1BE246A789AB6A59F959B490F3D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IRenderAttachmentRenderGraphBuilder_tA98DFE27A0742D0C5FF054F2785672CB2BB09F73_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Type_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UnderwaterUtilities_t2F3AA5C303CE87D346E2E1DF00D194CA52D2663A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UniversalRenderer_t31019D4AD52F646128E0D1649E7B87E33BA36D8A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral016B6A626D293932B4526EF1312FF4460752C0C0;
+IL2CPP_EXTERN_C String_t* _stringLiteral01A849374C26F36DBF4641EFCBB31ABDCEFF10D2;
+IL2CPP_EXTERN_C String_t* _stringLiteral17BEA8808B4AF636DC38E48BA8D38DA1F4AD033D;
+IL2CPP_EXTERN_C String_t* _stringLiteral33D053E56EE78CBEA07B0BD9080F526A23C65C38;
+IL2CPP_EXTERN_C String_t* _stringLiteral340459D332B370D10C763FB6869874A9423451DC;
+IL2CPP_EXTERN_C String_t* _stringLiteral34ED1B97895109266462E8A20322BD0A7B927EFE;
+IL2CPP_EXTERN_C String_t* _stringLiteral3D7C4D61306F3BE1366B781052CA3933CF9743BD;
+IL2CPP_EXTERN_C String_t* _stringLiteral46580D65357E6BC22728934BD6BC047227EFE0E6;
+IL2CPP_EXTERN_C String_t* _stringLiteral47E147CDEC6C588D49BA48355839AF814F6666BA;
+IL2CPP_EXTERN_C String_t* _stringLiteral49AE794C00022ECA141068DEA9531BF6E0D342B7;
+IL2CPP_EXTERN_C String_t* _stringLiteral6A590AEB12CC82EC2762AC483ED0E230A9F1C887;
+IL2CPP_EXTERN_C String_t* _stringLiteral7F0BEBDE84C6A71EB35A23EEA9A8B080FC5A3234;
+IL2CPP_EXTERN_C String_t* _stringLiteralA6B7A7F2ABD92AD9952A932E91E1EA9DBCBCB1FD;
+IL2CPP_EXTERN_C String_t* _stringLiteralB85D8E54326F26FE458EF6E7627BB1DFDEC972C4;
+IL2CPP_EXTERN_C String_t* _stringLiteralD7728838528D3FFE9101E6738DA8F9498575E4EA;
+IL2CPP_EXTERN_C String_t* _stringLiteralD8C240BACB1FCB9C1072E0BA24036BD5EA46ACCD;
+IL2CPP_EXTERN_C String_t* _stringLiteralFA256886F129D30471A29AD21E628F1A6C64821C;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m59698092F1230C6FB7F40D0F58F643A931A732D7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ContextContainer_Get_TisUnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70_mEC7CE80E5A74406C3973BDFFE18E0A9CB3EA14A9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ContextContainer_Get_TisUniversalCameraData_t7904AE9D68B973761A72DFAA7CA3DE915696E1C7_mE62F7903614384541B770CC0B9A99BD2E608A0F8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ContextContainer_Get_TisUniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626_m1CAD9250ED48A65B3DE774336F9221928EB054B4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_AddComponent_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m655518C8454E418FE8CF0E4770881B7A2B12BB23_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* IRasterRenderGraphBuilder_SetRenderFunc_TisPassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C_mAB4E877C7FC0DF894E7CDDE345BA7FC5551A2659_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* IRasterRenderGraphBuilder_SetRenderFunc_TisPassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8_mD19FDCBE64AEF443FD63651076FB39F6B446E6DB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* IRasterRenderGraphBuilder_SetRenderFunc_TisPassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D_m82E17118B737271D9CE245B0E255C6B763CA280F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_mA4FFBC1BDC39849668F8CD1B5C960922F8D1E62E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Remove_mAC65AB9E44C90A5E49DFD1C7FFCA1C0E8D7ED0A5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m464003A3C8678F59046438F49519A287F3A2B83E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mF946ACEFD78D5CFE6E10C56B1C60CE875C20F820_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* RenderGraph_AddRasterRenderPass_TisPassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C_m29E86BF84F70AA368CAAA010996A376698852C99_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* RenderGraph_AddRasterRenderPass_TisPassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8_mE93D5DB46D960D42A66640AC8EF8CBA68F2C34DA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* RenderGraph_AddRasterRenderPass_TisPassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D_mBD7F66E89297B194942FBF0CFC37808D9DEFD417_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnderwaterArea_ValidateRenderer_m9F3E67664471BDFA335446CB149667CA8D99BEF0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnderwaterMaskPass_U3CRecordRenderGraphU3Eb__8_0_m9787F93EA1BE10FBB7ACFF894C93D2B0DCA431FB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnderwaterShadingPass_U3CRecordRenderGraphU3Eb__5_0_mA6D161A55FCE5AFE8B831400A0E7DA7DF1B5662B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* WaterlinePass_U3CRecordRenderGraphU3Eb__4_0_m1CBB6603A922B3FBBCA73B51D6668122BF62085C_RuntimeMethod_var;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+
+struct ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C;
+struct Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979;
+struct ItemU5BU5D_t4AC8CDDFF9ED634B9ECE154F0C638C00B12B5CCB;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5  : public RuntimeObject
+{
+	UnderwaterAreaU5BU5D_t919A3739AE3305D3C638868C6021012FE039D911* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tA20D0C89DE717B291A62C1385460D2D4A83C263C  : public RuntimeObject
+{
+	WaterObjectU5BU5D_t1F209EEAAAF926F446C46149E00CE38B5443ED72* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E  : public RuntimeObject
+{
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A  : public RuntimeObject
+{
+	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F  : public RuntimeObject
+{
+	ParticleEffectU5BU5D_t3A6AFF8EC2F624AEF16A468E03DE4AC86EB8AB24* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct TypeId_1_tE871E3D998839394119381084FAB516D78C53198  : public RuntimeObject
+{
+};
+struct U3CPrivateImplementationDetailsU3E_t244CC4550BA2A8C67E2565750672CC22E448546A  : public RuntimeObject
+{
+};
+struct BaseCommandBuffer_tD67BB9B3F740537BD3F3A96FA17D06E6C3BFDC06  : public RuntimeObject
+{
+	CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7* ___m_WrappedCommandBuffer;
+	RenderGraphPass_tEFB5BD685D417024760D82991EEEA4F4D0454A93* ___m_ExecutingPass;
+};
+struct ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C  : public RuntimeObject
+{
+	ItemU5BU5D_t4AC8CDDFF9ED634B9ECE154F0C638C00B12B5CCB* ___m_Items;
+	List_1_t9B68833848E4C4D7F623C05F6B77F0449396354A* ___m_ActiveItemIndices;
+};
+struct ContextItem_tFC5ECB349F0410923AE6BC2A9CAACA3589B51086  : public RuntimeObject
+{
+};
+struct MemberInfo_t  : public RuntimeObject
+{
+};
+struct ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE  : public RuntimeObject
+{
+	String_t* ___U3CnameU3Ek__BackingField;
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct UnderwaterUtilities_t2F3AA5C303CE87D346E2E1DF00D194CA52D2663A  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct RenderTarget_tF166C9D2D03CF924F50D1F44B8DEF9AC2E086A14  : public RuntimeObject
+{
+	String_t* ___name;
+	int32_t ___order;
+	String_t* ___description;
+	String_t* ___textureName;
+	int32_t ___propertyID;
+};
+struct UnderwaterSurface_t8A83FA45B247FB62D60B13E83FDD079EF07641E8  : public RuntimeObject
+{
+	MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* ___meshRenderer;
+	MeshFilter_t6D1CE2473A1E45AC73013400585A1163BF66B2F5* ___meshFilter;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___shadingMaterial;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___waterlineMaterial;
+};
+struct ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3  : public RuntimeObject
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___particleSystem;
+	bool ___alignToSunRotation;
+	float ___minDepth;
+	float ___maxDepth;
+};
+struct ShadingSettings_t1D43B3E2F05B8BB681BDABB55598D8760D3C853F  : public RuntimeObject
+{
+	float ___fogDensity;
+	float ___fogStartDistance;
+	float ___fogBrightness;
+	float ___colorAbsorption;
+	float ___heightFogDensity;
+	float ___heightFogStart;
+	float ___heightFogEnd;
+	float ___heightFogBrightness;
+	float ___causticsBrightness;
+	float ___translucencyStrength;
+	float ___translucencyExponent;
+};
+struct PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D  : public RuntimeObject
+{
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___mesh;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+};
+struct PassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C  : public RuntimeObject
+{
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___mesh;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+};
+struct Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 
+{
+	bool ___hasValue;
+	bool ___value;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
+{
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+};
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	double ___m_value;
+};
+struct EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 
+{
+	union
+	{
+		struct
+		{
+			uint64_t ___m_rawData;
+		};
+		uint8_t EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8__padding[8];
+	};
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB 
+{
+	int32_t ___m_Mask;
+};
+struct Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682__padding[1];
+	};
+};
+struct Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 
+{
+	float ___m00;
+	float ___m10;
+	float ___m20;
+	float ___m30;
+	float ___m01;
+	float ___m11;
+	float ___m21;
+	float ___m31;
+	float ___m02;
+	float ___m12;
+	float ___m22;
+	float ___m32;
+	float ___m03;
+	float ___m13;
+	float ___m23;
+	float ___m33;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8  : public BaseCommandBuffer_tD67BB9B3F740537BD3F3A96FA17D06E6C3BFDC06
+{
+};
+struct RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 
+{
+	InternalRenderGraphContext_t7197268EBA8C241EB895B070A5E0C71B111D7503* ___wrappedContext;
+	RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* ___cmd;
+};
+struct RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147_marshaled_pinvoke
+{
+	InternalRenderGraphContext_t7197268EBA8C241EB895B070A5E0C71B111D7503* ___wrappedContext;
+	RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* ___cmd;
+};
+struct RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147_marshaled_com
+{
+	InternalRenderGraphContext_t7197268EBA8C241EB895B070A5E0C71B111D7503* ___wrappedContext;
+	RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* ___cmd;
+};
+struct Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D 
+{
+	float ___m_XMin;
+	float ___m_YMin;
+	float ___m_Width;
+	float ___m_Height;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B 
+{
+	uint32_t ___m_value;
+};
+struct UniversalResourceDataBase_t22F227228119E69F9151E30D6DC4BE0BAA0ADDE4  : public ContextItem_tFC5ECB349F0410923AE6BC2A9CAACA3589B51086
+{
+	bool ___U3CisAccessibleU3Ek__BackingField;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A 
+{
+	int32_t ___m_X;
+	int32_t ___m_Y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D32_tC22973D22A2CA5032664904DD55A7021FD2E8873 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D32_tC22973D22A2CA5032664904DD55A7021FD2E8873__padding[32];
+	};
+};
+#pragma pack(pop, tp)
+struct Item_tFA847F868B1ECD768A489638A61F7BC398DECDAC 
+{
+	ContextItem_tFC5ECB349F0410923AE6BC2A9CAACA3589B51086* ___storage;
+	bool ___isSet;
+};
+struct Item_tFA847F868B1ECD768A489638A61F7BC398DECDAC_marshaled_pinvoke
+{
+	ContextItem_tFC5ECB349F0410923AE6BC2A9CAACA3589B51086* ___storage;
+	int32_t ___isSet;
+};
+struct Item_tFA847F868B1ECD768A489638A61F7BC398DECDAC_marshaled_com
+{
+	ContextItem_tFC5ECB349F0410923AE6BC2A9CAACA3589B51086* ___storage;
+	int32_t ___isSet;
+};
+struct EmissionModule_t0F469FA4A08003F6D9C610D2F716A9DFDB9A3678 
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct EmissionModule_t0F469FA4A08003F6D9C610D2F716A9DFDB9A3678_marshaled_pinvoke
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct EmissionModule_t0F469FA4A08003F6D9C610D2F716A9DFDB9A3678_marshaled_com
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct ShapeModule_tAA38A0C5305DF2F9D96F89D4B8F762E2D034D8B2 
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct ShapeModule_tAA38A0C5305DF2F9D96F89D4B8F762E2D034D8B2_marshaled_pinvoke
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct ShapeModule_tAA38A0C5305DF2F9D96F89D4B8F762E2D034D8B2_marshaled_com
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct UnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70  : public ContextItem_tFC5ECB349F0410923AE6BC2A9CAACA3589B51086
+{
+	bool ___enabled;
+	bool ___fullySubmerged;
+	UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* ___volume;
+};
+struct RenderTargetDebugContext_t6BCF34D2C23BE9AC3C68DFC4C0F4F02FDE3FDDFF  : public RenderTarget_tF166C9D2D03CF924F50D1F44B8DEF9AC2E086A14
+{
+};
+struct AccessFlags_tB7D400C853C05A1DB9C6B56DF14E43721F0B1739 
+{
+	int32_t ___value__;
+};
+struct Allocator_t996642592271AAD9EE688F142741D512C07B5824 
+{
+	int32_t ___value__;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354  : public RuntimeObject
+{
+	intptr_t ___m_Ptr;
+	bool ___m_RequiresNativeCleanup;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_pinvoke
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct AntialiasingMode_tDF75AC7BDAF51FA550F528F7B798416ACB8D3487 
+{
+	int32_t ___value__;
+};
+struct AntialiasingQuality_t45B2A050F79EB8B705FED3F3F30A70942E71D605 
+{
+	int32_t ___value__;
+};
+struct Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Center;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Extents;
+};
+struct CameraRenderType_tC686ABD18F67CA30E6DF217007744F509606A41D 
+{
+	int32_t ___value__;
+};
+struct CameraType_tCA1017DBE96964E1D967942FB98F152F14121FCD 
+{
+	int32_t ___value__;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Exception_t  : public RuntimeObject
+{
+	String_t* ____className;
+	String_t* ____message;
+	RuntimeObject* ____data;
+	Exception_t* ____innerException;
+	String_t* ____helpURL;
+	RuntimeObject* ____stackTrace;
+	String_t* ____stackTraceString;
+	String_t* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	RuntimeObject* ____dynamicMethods;
+	int32_t ____HResult;
+	String_t* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className;
+	char* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_pinvoke* ____innerException;
+	char* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	char* ____stackTraceString;
+	char* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	char* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className;
+	Il2CppChar* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_com* ____innerException;
+	Il2CppChar* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	Il2CppChar* ____stackTraceString;
+	Il2CppChar* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	Il2CppChar* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct FilterMode_t4AD57F1A3FE272D650E0E688BA044AE872BD2A34 
+{
+	int32_t ___value__;
+};
+struct GraphicsFormat_tC3D1898F3F3F1F57256C7F3FFD6BA9A37AE7E713 
+{
+	int32_t ___value__;
+};
+struct HDRColorBufferPrecision_tEF57E1CB7C2B230E3AFF5D6628010DD456EA58C7 
+{
+	int32_t ___value__;
+};
+struct ImageScalingMode_tB7E238BD8F6E6D9CBC6C2C92E3E4C9DF72A4AF54 
+{
+	int32_t ___value__;
+};
+struct ImageUpscalingFilter_t6BAB8A7CB0216E88F69458503780865981937631 
+{
+	int32_t ___value__;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct ParticleSystemCurveMode_t8BE38B5D6B050709BAE31B5556CFC3DA69FC8405 
+{
+	int32_t ___value__;
+};
+struct RenderGraphResourceType_t5F552AF06E38DEC5775B77F13C8783A895FCD086 
+{
+	int32_t ___value__;
+};
+struct RenderGraphState_tFB60E034516492478A523A4D4EB7E380C799C1E3 
+{
+	int32_t ___value__;
+};
+struct RenderPassEvent_t65FBDDF314AC831A598C794FD81BB61AD3930353 
+{
+	int32_t ___value__;
+};
+struct RenderTextureCreationFlags_t1C01993691E5BA956575134696509089FE852F50 
+{
+	int32_t ___value__;
+};
+struct RenderTextureMemoryless_tE3B7F3AE353C3E9ACF86076376EB862131D19A69 
+{
+	int32_t ___value__;
+};
+struct RenderTextureUVOriginStrategy_tF0BD7F9A575F4903AF5B5C23DE87AF324D2442D7 
+{
+	int32_t ___value__;
+};
+struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
+{
+	intptr_t ___value;
+};
+struct ScriptableRenderPassInput_t2E28A5DE1B3B8001EE14298E0133EFF3204DE645 
+{
+	int32_t ___value__;
+};
+struct ShadowSamplingMode_t8BE740C4258CFEDDBAC01FDC0438D8EE3F776BA8 
+{
+	int32_t ___value__;
+};
+struct SortingCriteria_t4907D221CB6E6AA4A32C1ED7B5D17103FD3E7C39 
+{
+	int32_t ___value__;
+};
+struct TemporalAAQuality_t03A8B3F777D54108A9CE21E79AB4C022968AD5F5 
+{
+	int32_t ___value__;
+};
+struct TextureDimension_t8D7148B9168256EE1E9AF91378ABA148888CE642 
+{
+	int32_t ___value__;
+};
+struct TextureWrapMode_tF9851343029052ED45668D1C99BAE09B2CCC13AD 
+{
+	int32_t ___value__;
+};
+struct VRTextureUsage_t57FAA0077810142A461D74EDC5E33FC3D78BD2E8 
+{
+	int32_t ___value__;
+};
+struct WaterLevelSource_tC885C3540D921C36327AA50CF0F76BFF352C4069 
+{
+	int32_t ___value__;
+};
+struct ActiveID_t29AFD1C17603245BE41E1B8BAB21769900F7BB42 
+{
+	int32_t ___value__;
+};
+struct RenderMethod_tF3E79EE68C76055187A4D0D99599EAFBE78504F1 
+{
+	int32_t ___value__;
+};
+struct NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C 
+{
+	void* ___m_Buffer;
+	int32_t ___m_Length;
+	int32_t ___m_AllocatorLabel;
+};
+struct AudioMixer_tE2E8D79241711CDF9AB428C7FB96A35D80E40B04  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E  : public RuntimeObject
+{
+	NativePassCompiler_t4E5CE894AF5B8832B5828B22DAB0EA4FAC819E07* ___nativeCompiler;
+	bool ___U3CnativeRenderPassesEnabledU3Ek__BackingField;
+	RenderGraphResourceRegistry_t87A07027B2175239DB5239913091B9D9FE7244D1* ___m_Resources;
+	RenderGraphObjectPool_t2F5488D55D836B54B6E85D2952105BA61AEE6437* ___m_RenderGraphPool;
+	RenderGraphBuilders_t899F9362CCFA453C5AF608B820107C9C37860D2A* ___m_builderInstance;
+	RenderGraphValidationLayer_tBF2C2015E4548F52F7C144F5B1FC3177250AC01C* ___m_ValidationLayer;
+	List_1_t1EFB69EBBF25AD12F3A9E56C62B12F01D63469CD* ___m_RenderPasses;
+	List_1_t67B4F73A05A1220FF45824DBE29F391490B25A0C* ___m_RendererLists;
+	RenderGraphDebugParams_t36422B33508548E3E56CBAD04521104C2B3E669D* ___m_DebugParameters;
+	RenderGraphDefaultResources_tCE331152C84ED1A36CF186CA0092AE10E599E25D* ___m_DefaultResources;
+	Dictionary_2_t21E090827BAF9D0D011CB55C02CA666756BF1AE7* ___m_DefaultProfilingSamplers;
+	InternalRenderGraphContext_t7197268EBA8C241EB895B070A5E0C71B111D7503* ___m_RenderGraphContext;
+	CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7* ___m_PreviousCommandBuffer;
+	RenderGraphCompilationCache_t25B996EBE41BF50CAE9A81E97B9BBE376AAB55D2* ___m_CompilationCache;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___m_CurrentExecutionId;
+	bool ___m_CurrentExecutionCanGenerateDebugData;
+	int32_t ___m_ExecutionCount;
+	int32_t ___m_CurrentFrameIndex;
+	bool ___m_ExecutionExceptionWasRaised;
+	bool ___m_EnableCompilationCaching;
+	int32_t ___m_RenderGraphState;
+	int32_t ___m_renderTextureUVOriginStrategy;
+	String_t* ___U3CnameU3Ek__BackingField;
+	Dictionary_2_t54101FB5AEA0292C95D30CFAB7909873BF26E0B9* ___registeredGlobals;
+};
+struct RenderTargetInfo_tE4102A5736DF137E6520D13766B89F0EECEE8DEA 
+{
+	int32_t ___width;
+	int32_t ___height;
+	int32_t ___volumeDepth;
+	int32_t ___msaaSamples;
+	int32_t ___format;
+	bool ___bindMS;
+};
+struct RenderTargetInfo_tE4102A5736DF137E6520D13766B89F0EECEE8DEA_marshaled_pinvoke
+{
+	int32_t ___width;
+	int32_t ___height;
+	int32_t ___volumeDepth;
+	int32_t ___msaaSamples;
+	int32_t ___format;
+	int32_t ___bindMS;
+};
+struct RenderTargetInfo_tE4102A5736DF137E6520D13766B89F0EECEE8DEA_marshaled_com
+{
+	int32_t ___width;
+	int32_t ___height;
+	int32_t ___volumeDepth;
+	int32_t ___msaaSamples;
+	int32_t ___format;
+	int32_t ___bindMS;
+};
+struct RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46 
+{
+	int32_t ___U3CwidthU3Ek__BackingField;
+	int32_t ___U3CheightU3Ek__BackingField;
+	int32_t ___U3CmsaaSamplesU3Ek__BackingField;
+	int32_t ___U3CvolumeDepthU3Ek__BackingField;
+	int32_t ___U3CmipCountU3Ek__BackingField;
+	int32_t ____graphicsFormat;
+	int32_t ___U3CstencilFormatU3Ek__BackingField;
+	int32_t ___U3CdepthStencilFormatU3Ek__BackingField;
+	int32_t ___U3CdimensionU3Ek__BackingField;
+	int32_t ___U3CshadowSamplingModeU3Ek__BackingField;
+	int32_t ___U3CvrUsageU3Ek__BackingField;
+	int32_t ____flags;
+	int32_t ___U3CmemorylessU3Ek__BackingField;
+};
+struct ResourceHandle_tD3B1FFBD59EB9C23F0A020351836F834C4BD276C 
+{
+	uint32_t ___m_VersionIndex;
+	uint32_t ___m_Validity;
+	int32_t ___m_Type;
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_pinvoke : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+};
+struct ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A_marshaled_com : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+};
+struct Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
+{
+};
+struct Type_t  : public MemberInfo_t
+{
+	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl;
+};
+struct MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 
+{
+	int32_t ___m_Mode;
+	float ___m_CurveMultiplier;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___m_CurveMin;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___m_CurveMax;
+	float ___m_ConstantMin;
+	float ___m_ConstantMax;
+};
+struct MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_marshaled_pinvoke
+{
+	int32_t ___m_Mode;
+	float ___m_CurveMultiplier;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_pinvoke ___m_CurveMin;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_pinvoke ___m_CurveMax;
+	float ___m_ConstantMin;
+	float ___m_ConstantMax;
+};
+struct MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_marshaled_com
+{
+	int32_t ___m_Mode;
+	float ___m_CurveMultiplier;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com* ___m_CurveMin;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com* ___m_CurveMax;
+	float ___m_ConstantMin;
+	float ___m_ConstantMax;
+};
+struct UnderwaterRenderingSettings_t1C052AF71A2984406B40FEB3A7C9E6BF508D8677  : public RuntimeObject
+{
+	bool ___enable;
+	int32_t ___renderMethod;
+	bool ___ignoreSceneView;
+};
+struct Settings_t3BEFDFF2C1A3D3A215DAF7B76E735B1BFB946C92 
+{
+	int32_t ___m_Quality;
+	float ___m_FrameInfluence;
+	float ___m_JitterScale;
+	float ___m_MipBias;
+	float ___m_VarianceClampScale;
+	float ___m_ContrastAdaptiveSharpening;
+	int32_t ___resetHistoryFrames;
+	int32_t ___jitterFrameCountOffset;
+};
+struct BaseRenderFunc_2_t6A8B4F783EF533E6DD58582E0D75354C57A4D7B0  : public MulticastDelegate_t
+{
+};
+struct BaseRenderFunc_2_tCEBBCE6B2B2F833E9D922969E7B13C4DBB40B9C0  : public MulticastDelegate_t
+{
+};
+struct BaseRenderFunc_2_t8B429DACF58E0FFB79F1DF0C3908A35BCEA46F0F  : public MulticastDelegate_t
+{
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+struct ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct ScriptableRenderPass_tEA38F6C7AD8D111A2251E4C2A7530BCEE7D6D2B0  : public RuntimeObject
+{
+	int32_t ___U3CrenderPassEventU3Ek__BackingField;
+	bool ___U3CrequiresIntermediateTextureU3Ek__BackingField;
+	ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE* ___m_ProfingSampler;
+	String_t* ___m_PassName;
+	bool ___U3CisBlitRenderPassU3Ek__BackingField;
+	int32_t ___U3CrenderPassQueueIndexU3Ek__BackingField;
+	NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C ___m_ColorAttachmentIndices;
+	NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C ___m_InputAttachmentIndices;
+	GraphicsFormatU5BU5D_tF6A3D90C430FA3F548B77E5D58D25D71F154E6C5* ___U3CrenderTargetFormatU3Ek__BackingField;
+	int32_t ___m_Input;
+};
+struct TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 
+{
+	ResourceHandle_tD3B1FFBD59EB9C23F0A020351836F834C4BD276C ___handle;
+	bool ___builtin;
+};
+struct TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_marshaled_pinvoke
+{
+	ResourceHandle_tD3B1FFBD59EB9C23F0A020351836F834C4BD276C ___handle;
+	int32_t ___builtin;
+};
+struct TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_marshaled_com
+{
+	ResourceHandle_tD3B1FFBD59EB9C23F0A020351836F834C4BD276C ___handle;
+	int32_t ___builtin;
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct UnderwaterResources_t2EB21F9FABE6ADE155196B7FFF0CC6EC20532BBF  : public ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A
+{
+	Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692* ___underwaterShader;
+	Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692* ___waterlineShader;
+};
+struct UniversalCameraData_t7904AE9D68B973761A72DFAA7CA3DE915696E1C7  : public ContextItem_tFC5ECB349F0410923AE6BC2A9CAACA3589B51086
+{
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___m_ViewMatrix;
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___m_ProjectionMatrix;
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___m_JitterMatrix;
+	bool ___m_CachedRenderIntoTextureXR;
+	bool ___m_InitBuiltinXRConstants;
+	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___camera;
+	int32_t ___scaledWidth;
+	int32_t ___scaledHeight;
+	UniversalCameraHistory_t15D275DAE9AD5B608CE533D0FCE0884F07BB1E80* ___m_HistoryManager;
+	int32_t ___renderType;
+	RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* ___targetTexture;
+	RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46 ___cameraTargetDescriptor;
+	RenderTargetInfo_tE4102A5736DF137E6520D13766B89F0EECEE8DEA ___backbufferColor;
+	RenderTargetInfo_tE4102A5736DF137E6520D13766B89F0EECEE8DEA ___backbufferDepth;
+	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___pixelRect;
+	bool ___useScreenCoordOverride;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___screenSizeOverride;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___screenCoordScaleBias;
+	int32_t ___pixelWidth;
+	int32_t ___pixelHeight;
+	float ___aspectRatio;
+	float ___renderScale;
+	int32_t ___imageScalingMode;
+	int32_t ___upscalingFilter;
+	bool ___fsrOverrideSharpness;
+	float ___fsrSharpness;
+	int32_t ___hdrColorBufferPrecision;
+	bool ___clearDepth;
+	int32_t ___cameraType;
+	bool ___isDefaultViewport;
+	bool ___isHdrEnabled;
+	bool ___allowHDROutput;
+	bool ___isAlphaOutputEnabled;
+	bool ___requiresDepthTexture;
+	bool ___requiresOpaqueTexture;
+	bool ___postProcessingRequiresDepthTexture;
+	bool ___xrRendering;
+	bool ___useGPUOcclusionCulling;
+	bool ___stackLastCameraOutputToHDR;
+	bool ___rendersOffscreenUI;
+	bool ___blitsOffscreenUICover;
+	int32_t ___defaultOpaqueSortFlags;
+	XRPass_tFC4577E97B88E0EAAAB2EB387AB3A92E9EB9C6DF* ___U3CxrU3Ek__BackingField;
+	float ___maxShadowDistance;
+	bool ___postProcessEnabled;
+	bool ___stackAnyPostProcessingEnabled;
+	RuntimeObject* ___captureActions;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___volumeLayerMask;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___volumeTrigger;
+	bool ___isStopNaNEnabled;
+	bool ___isDitheringEnabled;
+	int32_t ___antialiasing;
+	int32_t ___antialiasingQuality;
+	ScriptableRenderer_tF15B95BB85F26BE4B4719901D909831B89DC8892* ___renderer;
+	bool ___resolveFinalTarget;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldSpaceCameraPos;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___backgroundColor;
+	TaaHistory_tA203D496A5F23B4717184375DEAA12944359B85D* ___taaHistory;
+	StpHistory_t9A3E110F0E97FE93E44838B51A330C2111F96081* ___stpHistory;
+	Settings_t3BEFDFF2C1A3D3A215DAF7B76E735B1BFB946C92 ___taaSettings;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___subpixelJitter;
+	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___baseCamera;
+	bool ___isLastBaseCamera;
+};
+struct BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23  : public Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76
+{
+};
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	uint32_t ___m_NonSerializedVersion;
+};
+struct Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8  : public ScriptableRenderPass_tEA38F6C7AD8D111A2251E4C2A7530BCEE7D6D2B0
+{
+};
+struct UnderwaterShadingPass_t14A370D39A25A4DDA4C00EDD50D71BA72A8ED976  : public ScriptableRenderPass_tEA38F6C7AD8D111A2251E4C2A7530BCEE7D6D2B0
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	UnderwaterRenderingSettings_t1C052AF71A2984406B40FEB3A7C9E6BF508D8677* ___settings;
+};
+struct UniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626  : public UniversalResourceDataBase_t22F227228119E69F9151E30D6DC4BE0BAA0ADDE4
+{
+	int32_t ___U3CactiveColorIDU3Ek__BackingField;
+	int32_t ___U3CactiveDepthIDU3Ek__BackingField;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____backBufferColor;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____backBufferDepth;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____cameraColor;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____cameraDepth;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____mainShadowsTexture;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____additionalShadowsTexture;
+	TextureHandleU5BU5D_t544FFA6F5A0E1E5F24EB3C5E5F8547CCE9498BD7* ____gBuffer;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____cameraOpaqueTexture;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____cameraDepthTexture;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____cameraNormalsTexture;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____motionVectorColor;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____motionVectorDepth;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____internalColorLut;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____bloom;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____afterPostProcessColor;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____overlayUITexture;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____renderingLayersTexture;
+	TextureHandleU5BU5D_t544FFA6F5A0E1E5F24EB3C5E5F8547CCE9498BD7* ____dBuffer;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____dBufferDepth;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____ssaoTexture;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____irradianceTexture;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____stpDebugView;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ____destinationCameraColor;
+};
+struct WaterlinePass_tD2662A6C1BCCA67A16F31A85979B8D8417F7BD8A  : public ScriptableRenderPass_tEA38F6C7AD8D111A2251E4C2A7530BCEE7D6D2B0
+{
+	UnderwaterRenderingSettings_t1C052AF71A2984406B40FEB3A7C9E6BF508D8677* ___settings;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+};
+struct PassData_tE22EBD35C3414839ED3FC38151F279AE7F9494C3  : public RuntimeObject
+{
+	bool ___cameraIntersecting;
+	bool ___submerged;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___parameters;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___cameraPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___cameraForward;
+	float ___nearPlaneDistance;
+	float ___lensOffset;
+	float ___waterlineWidth;
+	float ___waterLevel;
+	ShadingSettings_t1D43B3E2F05B8BB681BDABB55598D8760D3C853F* ___shadingSettings;
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ___skyboxCubemap;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___skyboxHDRDecodeValues;
+};
+struct PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8  : public RuntimeObject
+{
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ___renderTarget;
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___mesh;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	int32_t ___passIndex;
+};
+struct OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	bool ___enableInEditMode;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___followTarget;
+	LODU5BU5D_t9F60F644B78DCC382C4BC4CB345E4DCF2CD44DA6* ___lods;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___targetPosition;
+};
+struct UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___waterMaterial;
+	BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* ___boxCollider;
+	int32_t ___waterLevelSource;
+	float ___waterLevel;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___waterLevelTransform;
+	int32_t ___renderingOrder;
+	float ___waterlineOffset;
+	float ___waterlineThickness;
+	bool ___visualizeWaterLevel;
+	UnderwaterResources_t2EB21F9FABE6ADE155196B7FFF0CC6EC20532BBF* ___underwaterResources;
+	AudioMixer_tE2E8D79241711CDF9AB428C7FB96A35D80E40B04* ___environmentAudioMixer;
+	float ___lowPassCutoffFrequency;
+	ShadingSettings_t1D43B3E2F05B8BB681BDABB55598D8760D3C853F* ___shadingSettings;
+	List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F* ___particleEffects;
+};
+struct WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___material;
+	MeshFilter_t6D1CE2473A1E45AC73013400585A1163BF66B2F5* ___meshFilter;
+	MeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE* ___meshRenderer;
+	MaterialPropertyBlock_t2308669579033A857EFE6E4831909F638B27411D* ____props;
+};
+struct List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5_StaticFields
+{
+	UnderwaterAreaU5BU5D_t919A3739AE3305D3C638868C6021012FE039D911* ___s_emptyArray;
+};
+struct List_1_tA20D0C89DE717B291A62C1385460D2D4A83C263C_StaticFields
+{
+	WaterObjectU5BU5D_t1F209EEAAAF926F446C46149E00CE38B5443ED72* ___s_emptyArray;
+};
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E_StaticFields
+{
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___s_emptyArray;
+};
+struct List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A_StaticFields
+{
+	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___s_emptyArray;
+};
+struct List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F_StaticFields
+{
+	ParticleEffectU5BU5D_t3A6AFF8EC2F624AEF16A468E03DE4AC86EB8AB24* ___s_emptyArray;
+};
+struct TypeId_1_tE871E3D998839394119381084FAB516D78C53198_StaticFields
+{
+	uint32_t ___value;
+};
+struct U3CPrivateImplementationDetailsU3E_t244CC4550BA2A8C67E2565750672CC22E448546A_StaticFields
+{
+	__StaticArrayInitTypeSizeU3D32_tC22973D22A2CA5032664904DD55A7021FD2E8873 ___E61C2B4147E22D7510F89C4F579F51FA7A7F5748FEA12A91B6FE87BAFBB7842A;
+};
+struct ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C_StaticFields
+{
+	uint32_t ___s_TypeCount;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct UnderwaterUtilities_t2F3AA5C303CE87D346E2E1DF00D194CA52D2663A_StaticFields
+{
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ____WaterLineMesh;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields
+{
+	float ___Epsilon;
+	float ___ApproxEpsilon;
+};
+struct Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_StaticFields
+{
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___zeroMatrix;
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___identityMatrix;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___identityQuaternion;
+};
+struct RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147_StaticFields
+{
+	RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* ___rastercmd;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___zeroVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___oneVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___upVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___downVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___leftVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___rightVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___positiveInfinityVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___negativeInfinityVector;
+};
+struct Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A_StaticFields
+{
+	Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___s_Zero;
+	Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___s_One;
+	Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___s_Up;
+	Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___s_Down;
+	Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___s_Left;
+	Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A ___s_Right;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct Exception_t_StaticFields
+{
+	RuntimeObject* ___s_EDILock;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_StaticFields
+{
+	int32_t ___k_ColorId;
+	int32_t ___k_MainTexId;
+};
+struct RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E_StaticFields
+{
+	int32_t ___kMaxMRTCount;
+	Nullable_1_t78F453FADB4A9F50F267A4E349019C34410D1A01 ___s_EnableCompilationCachingForTests;
+	Dictionary_2_tF2CA361C11DA75A3918E2B7E109B116AF019CE71* ___s_RegisteredExecutions;
+	bool ___U3CenableValidityChecksU3Ek__BackingField;
+	OnGraphRegisteredDelegate_t7DEB75DB071EA0F49C47E2617D72D40EF3A8188C* ___onGraphRegistered;
+	OnGraphRegisteredDelegate_t7DEB75DB071EA0F49C47E2617D72D40EF3A8188C* ___onGraphUnregistered;
+	OnExecutionRegisteredDelegate_tCCD234646691F298602408925867AE91256D2226* ___onExecutionRegistered;
+	bool ___s_DebugSessionWasActive;
+};
+struct Type_t_StaticFields
+{
+	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder;
+	Il2CppChar ___Delimiter;
+	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___EmptyTypes;
+	RuntimeObject* ___Missing;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterAttribute;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase;
+};
+struct ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1_StaticFields
+{
+	Action_4_t5E26F98FAE41CE494A57D595077BBC659B6334DF* ___onEmit;
+	DelegateAutoCleanup_tF4041A6DFD65AFBE2B6806A7247061B73214F6A0* _____autoCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting;
+};
+struct TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388_StaticFields
+{
+	TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 ___s_NullHandle;
+};
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticFields
+{
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPreCull;
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPreRender;
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPostRender;
+};
+struct UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_StaticFields
+{
+	ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE* ___profilerSampler;
+	int32_t ____UnderwaterMask;
+};
+struct UnderwaterShadingPass_t14A370D39A25A4DDA4C00EDD50D71BA72A8ED976_StaticFields
+{
+	ReflectionProbe_t7CFA63F0340447A0069E66DB261A8A1B79BA8A2D* ___AmbientLightOverride;
+};
+struct OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_StaticFields
+{
+	OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA* ___Instance;
+	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___gridSizes;
+	bool ___ShowWireFrame;
+};
+struct UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticFields
+{
+	List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5* ___Instances;
+};
+struct WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405_StaticFields
+{
+	List_1_tA20D0C89DE717B291A62C1385460D2D4A83C263C* ___Instances;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___s_PositionOffset;
+	int32_t ____WaterPositionOffset;
+	float ___m_customTimeValue;
+	int32_t ___CustomTimeID;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 m_Items[1];
+
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) int32_t m_Items[1];
+
+	inline int32_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline int32_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, int32_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline int32_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline int32_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, int32_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 m_Items[1];
+
+	inline Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Color_tD001788D726C3A7F1379BEED0260B9591F440C1F m_Items[1];
+
+	inline Color_tD001788D726C3A7F1379BEED0260B9591F440C1F GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline Color_tD001788D726C3A7F1379BEED0260B9591F440C1F GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C  : public RuntimeArray
+{
+	ALIGN_FIELD (8) float m_Items[1];
+
+	inline float GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline float* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, float value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline float GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline float* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, float value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct ItemU5BU5D_t4AC8CDDFF9ED634B9ECE154F0C638C00B12B5CCB  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Item_tFA847F868B1ECD768A489638A61F7BC398DECDAC m_Items[1];
+
+	inline Item_tFA847F868B1ECD768A489638A61F7BC398DECDAC GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Item_tFA847F868B1ECD768A489638A61F7BC398DECDAC* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Item_tFA847F868B1ECD768A489638A61F7BC398DECDAC value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___storage), (void*)NULL);
+	}
+	inline Item_tFA847F868B1ECD768A489638A61F7BC398DECDAC GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Item_tFA847F868B1ECD768A489638A61F7BC398DECDAC* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Item_tFA847F868B1ECD768A489638A61F7BC398DECDAC value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)&((m_Items + index)->___storage), (void*)NULL);
+	}
+};
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Il2CppSharedGenericObject* m_Items[1];
+
+	inline Il2CppSharedGenericObject* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Il2CppSharedGenericObject** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Il2CppSharedGenericObject* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Il2CppSharedGenericObject* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Il2CppSharedGenericObject** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Il2CppSharedGenericObject* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* RenderGraph_AddRasterRenderPass_TisIl2CppSharedGenericObject_mDCE6FCBF913438ACBBDDD58FEEE98A5AB5C5C5FB_gshared (RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E* __this, String_t* ___0_passName, Il2CppSharedGenericObject** ___1_passData, String_t* ___2_file, int32_t ___3_line, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* ContextContainer_Get_TisIl2CppSharedGenericObject_m472009A0481035623C255E04E1A36993FC1A969F_gshared_inline (ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BaseRenderFunc_2__ctor_m429CC49E615654F2A9CC78257F16ECCCC495E4B7_gshared (BaseRenderFunc_2_t6A57B1FE582E8C654CB210BB42CE0FED1FE63887* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Component_GetComponent_TisIl2CppSharedGenericObject_mB7566A31421DEE164644EC1F96FB5EE487B96CC2_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* GameObject_AddComponent_TisIl2CppSharedGenericObject_mEC1C0E045A5A771DA12CB28C8523DB16596946AD_gshared (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Remove_m0AC731A08F1400089DD478E2D366804833660796_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+inline RuntimeObject* RenderGraph_AddRasterRenderPass_TisPassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8_mE93D5DB46D960D42A66640AC8EF8CBA68F2C34DA (RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E* __this, String_t* ___0_passName, PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8** ___1_passData, String_t* ___2_file, int32_t ___3_line, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E*, String_t*, PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8**, String_t*, int32_t, const RuntimeMethod*))RenderGraph_AddRasterRenderPass_TisIl2CppSharedGenericObject_mDCE6FCBF913438ACBBDDD58FEEE98A5AB5C5C5FB_gshared)(__this, ___0_passName, ___1_passData, ___2_file, ___3_line, method);
+}
+inline UniversalCameraData_t7904AE9D68B973761A72DFAA7CA3DE915696E1C7* ContextContainer_Get_TisUniversalCameraData_t7904AE9D68B973761A72DFAA7CA3DE915696E1C7_mE62F7903614384541B770CC0B9A99BD2E608A0F8_inline (ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* __this, const RuntimeMethod* method)
+{
+	return ((  UniversalCameraData_t7904AE9D68B973761A72DFAA7CA3DE915696E1C7* (*) (ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C*, const RuntimeMethod*))ContextContainer_Get_TisIl2CppSharedGenericObject_m472009A0481035623C255E04E1A36993FC1A969F_gshared_inline)(__this, method);
+}
+inline UnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70* ContextContainer_Get_TisUnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70_mEC7CE80E5A74406C3973BDFFE18E0A9CB3EA14A9_inline (ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* __this, const RuntimeMethod* method)
+{
+	return ((  UnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70* (*) (ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C*, const RuntimeMethod*))ContextContainer_Get_TisIl2CppSharedGenericObject_m472009A0481035623C255E04E1A36993FC1A969F_gshared_inline)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RenderTextureDescriptor_get_width_mB159E4EB08B23B19CCCFADB465864361FB840BFF_inline (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RenderTextureDescriptor_get_height_m1006F9AA45029715C552C8A8C2F102F63D3A91EC_inline (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderTextureDescriptor__ctor_m12E638C1D1D00D64015B37BD16841745629D7929 (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, int32_t ___0_width, int32_t ___1_height, int32_t ___2_colorFormat, int32_t ___3_depthBufferBits, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RenderTextureDescriptor_set_msaaSamples_m6910E09489372746391B14FBAF59A7237539D6C4_inline (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 UniversalRenderer_CreateRenderGraphTexture_m4BCA4F2339499873D3DE1C8562D3FB7B7DE21613 (RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E* ___0_renderGraph, RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46 ___1_desc, String_t* ___2_name, bool ___3_clear, int32_t ___4_filterMode, int32_t ___5_wrapMode, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* UnderwaterUtilities_get_WaterLineMesh_m1B1CAE7E27F73F0E44CA718C797FAD15CF79A0B9 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Material_FindPass_mCCAAC088EE0E39AD5950BA41E965371417DBCFBC (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* __this, String_t* ___0_passName, const RuntimeMethod* method) ;
+inline void BaseRenderFunc_2__ctor_m6C188B7719784D0E5F64759DBFA0F02A6F080493 (BaseRenderFunc_2_t6A8B4F783EF533E6DD58582E0D75354C57A4D7B0* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (BaseRenderFunc_2_t6A8B4F783EF533E6DD58582E0D75354C57A4D7B0*, RuntimeObject*, intptr_t, const RuntimeMethod*))BaseRenderFunc_2__ctor_m429CC49E615654F2A9CC78257F16ECCCC495E4B7_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RasterCommandBuffer_ClearRenderTarget_m90F72F1560A97DD89193B1AA7049E0E5D5710FB7 (RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* __this, bool ___0_clearDepth, bool ___1_clearColor, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___2_backgroundColor, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RasterCommandBuffer_DrawMesh_m56F6001D4DA4E6A1BBE01FD1E913369AACEEB393 (RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* __this, Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___0_mesh, Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___1_matrix, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___2_material, int32_t ___3_submeshIndex, int32_t ___4_shaderPass, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableRenderPass__ctor_mE49D4FF8E68A854367A4081E664B8DBA74E6B752 (ScriptableRenderPass_tEA38F6C7AD8D111A2251E4C2A7530BCEE7D6D2B0* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilingSampler__ctor_m26500989FCDB07FA33C9A3BB7F215CBD892F5BB7 (ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA (String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterMaskPass_Execute_mE5B6A12DE80E6338CEC9BB2C8403C55361013686 (UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8* __this, RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 ___0_context, PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* ___1_data, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderTarget__ctor_m8EE530FDF451442AB134C2D1C7CE276F0F962260 (RenderTarget_tF166C9D2D03CF924F50D1F44B8DEF9AC2E086A14* __this, const RuntimeMethod* method) ;
+inline UniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626* ContextContainer_Get_TisUniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626_m1CAD9250ED48A65B3DE774336F9221928EB054B4_inline (ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* __this, const RuntimeMethod* method)
+{
+	return ((  UniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626* (*) (ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C*, const RuntimeMethod*))ContextContainer_Get_TisIl2CppSharedGenericObject_m472009A0481035623C255E04E1A36993FC1A969F_gshared_inline)(__this, method);
+}
+inline RuntimeObject* RenderGraph_AddRasterRenderPass_TisPassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D_mBD7F66E89297B194942FBF0CFC37808D9DEFD417 (RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E* __this, String_t* ___0_passName, PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D** ___1_passData, String_t* ___2_file, int32_t ___3_line, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E*, String_t*, PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D**, String_t*, int32_t, const RuntimeMethod*))RenderGraph_AddRasterRenderPass_TisIl2CppSharedGenericObject_mDCE6FCBF913438ACBBDDD58FEEE98A5AB5C5C5FB_gshared)(__this, ___0_passName, ___1_passData, ___2_file, ___3_line, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Material_IsKeywordEnabled_m95EDB12868EBE7F404755CB79E5958B7DFA342D0 (Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* __this, String_t* ___0_keyword, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ScriptableRenderPass_ConfigureInput_m15D8C10FC37E33CD358F2E9665ECF5515CB9C687_inline (ScriptableRenderPass_tEA38F6C7AD8D111A2251E4C2A7530BCEE7D6D2B0* __this, int32_t ___0_passInput, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 UniversalResourceData_get_activeColorTexture_m1B7A0CE5B0282F05AEAE46AC7B45478199DF9188 (UniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626* __this, const RuntimeMethod* method) ;
+inline void BaseRenderFunc_2__ctor_m2B3F954019EEB43415A8658571045500B00B93DD (BaseRenderFunc_2_tCEBBCE6B2B2F833E9D922969E7B13C4DBB40B9C0* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (BaseRenderFunc_2_tCEBBCE6B2B2F833E9D922969E7B13C4DBB40B9C0*, RuntimeObject*, intptr_t, const RuntimeMethod*))BaseRenderFunc_2__ctor_m429CC49E615654F2A9CC78257F16ECCCC495E4B7_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RasterCommandBuffer_DrawMesh_mAD14B7CAFD4DEB3BA60848E80751631A89D34013 (RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* __this, Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___0_mesh, Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___1_matrix, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___2_material, int32_t ___3_submeshIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterShadingPass_Execute_m20AC316118AA40769998A4610E27AF749615526C (UnderwaterShadingPass_t14A370D39A25A4DDA4C00EDD50D71BA72A8ED976* __this, RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 ___0_context, PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D* ___1_data, const RuntimeMethod* method) ;
+inline RuntimeObject* RenderGraph_AddRasterRenderPass_TisPassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C_m29E86BF84F70AA368CAAA010996A376698852C99 (RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E* __this, String_t* ___0_passName, PassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C** ___1_passData, String_t* ___2_file, int32_t ___3_line, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E*, String_t*, PassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C**, String_t*, int32_t, const RuntimeMethod*))RenderGraph_AddRasterRenderPass_TisIl2CppSharedGenericObject_mDCE6FCBF913438ACBBDDD58FEEE98A5AB5C5C5FB_gshared)(__this, ___0_passName, ___1_passData, ___2_file, ___3_line, method);
+}
+inline void BaseRenderFunc_2__ctor_m0343E79E4B94AE79FC54EC659B469060222521A9 (BaseRenderFunc_2_t8B429DACF58E0FFB79F1DF0C3908A35BCEA46F0F* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (BaseRenderFunc_2_t8B429DACF58E0FFB79F1DF0C3908A35BCEA46F0F*, RuntimeObject*, intptr_t, const RuntimeMethod*))BaseRenderFunc_2__ctor_m429CC49E615654F2A9CC78257F16ECCCC495E4B7_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaterlinePass_Execute_mAC99AADC75F561BF4FF5CA230B62DAE75A8C651F (WaterlinePass_tD2662A6C1BCCA67A16F31A85979B8D8417F7BD8A* __this, RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 ___0_context, PassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C* ___1_data, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_exists, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UnderwaterArea_GetColliderPlaneHeight_m9F7FA1517AA2FD99FF74FDE3D561E0B262AD5013 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LayerMask_NameToLayer_m2764C530EDA9EC3226A36E3FD43E020B413AF139 (String_t* ___0_layerName, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_set_layer_m6E1AF478A2CC86BD222B96317BEB78B7D89B18D0 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+inline BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* Component_GetComponent_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m59698092F1230C6FB7F40D0F58F643A931A732D7 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisIl2CppSharedGenericObject_mB7566A31421DEE164644EC1F96FB5EE487B96CC2_gshared)(__this, method);
+}
+inline BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* GameObject_AddComponent_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m655518C8454E418FE8CF0E4770881B7A2B12BB23 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_AddComponent_TisIl2CppSharedGenericObject_mEC1C0E045A5A771DA12CB28C8523DB16596946AD_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Collider_set_isTrigger_mFCD22F3EB5E28C97863956AB725D53F7F4B7CA78 (Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoxCollider_set_size_m8374267FDE5DD628973E0E5E1331E781552B855A (BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BoxCollider_set_center_m0AB0482699735FEE8306A7FCAAE66A76C479F0F0 (BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_m4ECC78E433C74CE7D742E8639B21FFFDBBC6140E_inline (List_1_tA20D0C89DE717B291A62C1385460D2D4A83C263C* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tA20D0C89DE717B291A62C1385460D2D4A83C263C*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405* WaterObject_Find_mA537176A9E794BBDCF8CADEC94213EBB7A006E6A (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, bool ___1_rotationSupport, const RuntimeMethod* method) ;
+inline WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405* List_1_get_Item_m44A95DC1D070B05B8A07CC2A94EA36EE6273BFE7 (List_1_tA20D0C89DE717B291A62C1385460D2D4A83C263C* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405* (*) (List_1_tA20D0C89DE717B291A62C1385460D2D4A83C263C*, int32_t, const RuntimeMethod*))List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared)(__this, ___0_index, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_FindShaders_m18D64A46CCE9864E992CBEA7D958E56FD9D71E7A (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_ValidateRenderer_m9F3E67664471BDFA335446CB149667CA8D99BEF0 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) ;
+inline void List_1_Add_mA4FFBC1BDC39849668F8CD1B5C960922F8D1E62E_inline (List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5* __this, UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5*, UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F*, const RuntimeMethod*))List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline)(__this, ___0_item, method);
+}
+inline bool List_1_Remove_mAC65AB9E44C90A5E49DFD1C7FFCA1C0E8D7ED0A5 (List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5* __this, UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* ___0_item, const RuntimeMethod* method)
+{
+	return ((  bool (*) (List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5*, UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F*, const RuntimeMethod*))List_1_Remove_m0AC731A08F1400089DD478E2D366804833660796_gshared)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioMixer_ClearFloat_mD6FD7AE99760D83DA6ECBCCF9A0F07F10C12E665 (AudioMixer_tE2E8D79241711CDF9AB428C7FB96A35D80E40B04* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnderwaterArea_HasValidShader_m6E2C42D40BC3CCC9A3195752E3E16EAACD575E1E (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F (Exception_t* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_UpdateParticleEffects_m6015DF1B5554662ABE16000FC0DB0BE185AFDE57 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_cameraPosition, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_UpdateAudio_m43B83266B6A57E06E1D22A0EEDE16B7E91301D94 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_targetCamera, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UnderwaterArea_CameraSubmersionAmount_m5E6B15A89DF8EB41EF7E412B53ECEB0A05F15BCF (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_targetCamera, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioMixer_SetFloat_m4789959013BE79E4F84F446405914908ADC3F335 (AudioMixer_tE2E8D79241711CDF9AB428C7FB96A35D80E40B04* __this, String_t* ___0_name, float ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnderwaterResources_t2EB21F9FABE6ADE155196B7FFF0CC6EC20532BBF* UnderwaterResources_Find_m64B9FABD5A758814CDBF8BB49E9438D58F819D96 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UnderwaterArea_get_CurrentWaterLevel_mD035B0E4C9897467FC80E454302DAC1DB22C1CED (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) ;
+inline ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* List_1_get_Item_m63D39B7558C197D525F1BC2CCFF4246F853CC48F (List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* (*) (List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F*, int32_t, const RuntimeMethod*))List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared)(__this, ___0_index, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParticleSystem_get_isPlaying_mC5170DA3C904670B88200C8DA1E0F8FC1BC7C42B (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Play_m4A59E0A2C7CA49EF75287A067305ABB314A16E62 (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, bool ___0_withChildren, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EmissionModule_t0F469FA4A08003F6D9C610D2F716A9DFDB9A3678 ParticleSystem_get_emission_mD9402CE632A3607DA0B0486F9F58F7FB2B44CF08 (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 EmissionModule_get_rateOverDistance_m667AC2FE9C65E7D1B3F97FBB15A1F4C69296AF30 (EmissionModule_t0F469FA4A08003F6D9C610D2F716A9DFDB9A3678* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MinMaxCurve_get_constant_m4F2B7693C00CC9FAEDE1DAD32FEEE893414FBE91_inline (MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleSystem_Stop_m6CA855033D5CE2D3AF7927B6709BC65DBCD632DF (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, bool ___0_withChildren, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3* RenderSettings_get_sun_m5D3CDD2B31B8F48F77D5DC3830E3BB67A44869EC (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_eulerAngles_mCAAF48EFCF628F1ED91C2FFE75A4FD19C039DD6A (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_forward_mA178B5CF4F0F6133F9AF8ED3A4ECD2C604C60C26 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ShapeModule_tAA38A0C5305DF2F9D96F89D4B8F762E2D034D8B2 ParticleSystem_get_shape_mD7F072CC18587858138AA7B3A882995493AA7C80 (ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShapeModule_set_rotation_mC7C4460F6428F4680557054777FB4B91E2803679 (ShapeModule_tAA38A0C5305DF2F9D96F89D4B8F762E2D034D8B2* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_m647132B5695EC49C33B316E9A70A5FE13A7778B2_inline (List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+inline UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* List_1_get_Item_m6B37239A043FA360AE6BCEE057AE1C77D5FFFCE2 (List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* (*) (List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5*, int32_t, const RuntimeMethod*))List_1_get_Item_m02336594E8F76D7313E2BCB7A3ED5ABD13B4D515_gshared)(__this, ___0_index, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnderwaterArea_CameraIntersectsFast_mCC3AD4A2BDEDDDACAE6AE489C28C6BB4F5503076 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_targetCamera, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnderwaterArea_CameraIntersects_m3015DD875BD5FB30838DAC48017A2DA8AFF479C5 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_targetCamera, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_closestPoint, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_m7DA2CEB2CD76CBA169026C3B8DF6CE867E954A53_inline (List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5*, const RuntimeMethod*))List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Collider_get_enabled_mDBFB488088ADB14C8016A83EF445653AC5A4A12B (Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Collider_get_isTrigger_mFF457F6AA71D173F9A11BAF00C35E5AE12952F87 (Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 BoxCollider_get_size_mC1A2DD270B04DFF5961F9F90DC147C271F72258E (BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_TransformVector_mFA6FB7570442728CB15D03C696353148711CDD98 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_vector, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 BoxCollider_get_center_mC370C79F9FC9398D0DD080500FA2EE14FC6E36C7 (BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_TransformPoint_m05BFF013DB830D7BFE44A007703694AE1062EE44 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterUtilities_GetNearPlaneCorners_m25704B3DA4B0870A5795285325C119905E728D54 (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_camera, float ___1_nearPlaneOffset, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___2_bottomLeft, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___3_bottomRight, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___4_topLeft, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___5_topRight, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnderwaterArea_U3CCameraIntersectsU3Eg__PositionInsideVolumeU7C34_0_mFBB1773B00696FC53751EC84037E5339BC93D36F (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 UnderwaterUtilities_GetClosestPointOnSurface_m1AD042995158C24EC8571D3DFCFEA65F24CC11E2 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* ___1_boxCollider, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 UnderwaterUtilities_GetNearPlaneTopPosition_m18184EB3DC0CB9CD4F4EB05940CBA7A5779F47BE (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_targetCamera, float ___1_offset, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 UnderwaterUtilities_GetNearPlaneBottomPosition_m6989D39C4BCD993DBC4D2D0257B75EB467C31F3D (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_targetCamera, float ___1_offset, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 Collider_get_bounds_mCC32F749590E9A85C7930E5355661367F78E4CB4 (Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_extents_mFE6DC407FCE2341BE2C750CB554055D211281D25_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_pos, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_q, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_s, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gizmos_set_matrix_m100B4ACA7FBDFF65CE1BD0000E9E0D7566147A15 (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gizmos_set_color_m53927A2741937484180B20B55F7F20F8F60C5797 (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gizmos_DrawWireCube_m343533B3955A2D04A8638280D0EF537274A1FD8B (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_center, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_size, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gizmos_DrawCube_m4417EAEA479EF4AD52445810D840BA8FCBC6EF3F (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_center, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_size, const RuntimeMethod* method) ;
+inline void List_1__ctor_m464003A3C8678F59046438F49519A287F3A2B83E (List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+inline void List_1__ctor_mF946ACEFD78D5CFE6E10C56B1C60CE875C20F820 (List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnderwaterUtilities_PositionInsideVolume_m90E66FA489BBB20346D62F4E8D850BE4555EEA83 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* ___1_boxCollider, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF (ScriptableObject_tB3BFDB921A1B1795B38A5417D3B97A89A140436A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* UnderwaterUtilities_CreateMaskMesh_mFC1FBE690D482728FBB45DE5F73EC57E5D39FE6D (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_FloorToInt_m2A39AE881CAEE6B6A4B3BFEF9CA1ED40625F5AB7_inline (float ___0_f, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mesh__ctor_m5A9AECEDDAFFD84811ED8928012BDE97A9CEBD00 (Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mesh_set_vertices_m5BB814D89E9ACA00DBF19F7D8E22CB73AC73FE5C (Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* __this, Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mesh_set_uv_m6ED9C50E0DA8166DD48AC40FD6C828B9AD2E9617 (Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* __this, Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mesh_set_colors_m5558BAAA60676427B7954F1694A1765B000EB0FE (Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* __this, ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mesh_set_subMeshCount_m8E4DB392DB0621F7DFF8543FF3943A13072B8A28 (Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mesh_SetTriangles_mD97664344427EB85BB6DC2EF91479E03B9114258 (Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* __this, Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___0_triangles, int32_t ___1_submesh, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_center, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_size, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Mesh_set_bounds_m2E526E9B61ACA77D644C22A9D8EB49583012B54E (Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* __this, Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_set_name_mC79E6DC8FFD72479C90F0C4CC7F42A0FEAF5AE47 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Camera_get_nearClipPlane_m5E8FAF84326E3192CB036BD29DCCDAF6A9861013 (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Camera_get_projectionMatrix_m9B943EFDD6418528A055321E14F75F1511DD9B4A (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Camera_get_aspect_m48BF8820EA2D55BE0D154BC5546819FB65BE257D (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_up_mE47A9D9D96422224DD0539AA5524DA5440145BB2 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_get_inverse_m4F4A881CD789281EA90EB68CFD39F36C8A81E6BD_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UnderwaterUtilities_GetNearPlaneHeight_m3342D437DA2FBB89FA7A7A7360F51E0550D9C102 (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_camera, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_InverseTransformPoint_m18CD395144D9C78F30E15A5B82B6670E792DBA5D (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Collider_ClosestPoint_mFFF9B6F6CF9F18B22B325835A3E2E78A1C03BFCB (Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_mCE17F4139B7DF5BB96192C88AF390D3C99F11858_inline (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_values, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_Internal_TRS_m39AB7D4719528E75EAEC127019A36907AABE52B4 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_pos, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___1_q, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___2_s, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_Internal_Inverse_mD301299DCEF2139ADCA20FFE4222D065FAE582F1 (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* ___0_m, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ContextContainer_Contains_mD38FBF0FAC84169E395802CBF880BD0980490AF3_inline (ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* __this, uint32_t ___0_typeId, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___0_handle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162 (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+inline void List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81 (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E*, Il2CppSharedGenericObject*, const RuntimeMethod*))List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81_gshared)(__this, ___0_item, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 107587
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PassData__ctor_m9B31B921E12E66EE9F245DFB4BF2111E4B056DF7 (PassData_tE22EBD35C3414839ED3FC38151F279AE7F9494C3* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 107588
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterMaskPass_RecordRenderGraph_mE561E78C6F6E5B9868627908EEB9BCFA6AC2E12A (UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8* __this, RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E* ___0_renderGraph, ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* ___1_frameData, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BaseRenderFunc_2_t6A8B4F783EF533E6DD58582E0D75354C57A4D7B0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ContextContainer_Get_TisUnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70_mEC7CE80E5A74406C3973BDFFE18E0A9CB3EA14A9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ContextContainer_Get_TisUniversalCameraData_t7904AE9D68B973761A72DFAA7CA3DE915696E1C7_mE62F7903614384541B770CC0B9A99BD2E608A0F8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBaseRenderGraphBuilder_tFFF84F72F862F1BE246A789AB6A59F959B490F3D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IRasterRenderGraphBuilder_SetRenderFunc_TisPassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8_mD19FDCBE64AEF443FD63651076FB39F6B446E6DB_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IRenderAttachmentRenderGraphBuilder_tA98DFE27A0742D0C5FF054F2785672CB2BB09F73_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RenderGraph_AddRasterRenderPass_TisPassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8_mE93D5DB46D960D42A66640AC8EF8CBA68F2C34DA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnderwaterMaskPass_U3CRecordRenderGraphU3Eb__8_0_m9787F93EA1BE10FBB7ACFF894C93D2B0DCA431FB_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UniversalRenderer_t31019D4AD52F646128E0D1649E7B87E33BA36D8A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral340459D332B370D10C763FB6869874A9423451DC);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral34ED1B97895109266462E8A20322BD0A7B927EFE);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6A590AEB12CC82EC2762AC483ED0E230A9F1C887);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD8C240BACB1FCB9C1072E0BA24036BD5EA46ACCD);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(UniversalRenderer_t31019D4AD52F646128E0D1649E7B87E33BA36D8A_StaticInit);
+	CHECKED_LOCAL(UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_StaticInit);
+	RuntimeObject* V_0 = NULL;
+	PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* V_1 = NULL;
+	UniversalCameraData_t7904AE9D68B973761A72DFAA7CA3DE915696E1C7* V_2 = NULL;
+	UnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70* V_3 = NULL;
+	Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:49>
+		RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E* L_0 = ___0_renderGraph;
+		NullCheck(L_0);
+		RuntimeObject* L_1;
+		L_1 = RenderGraph_AddRasterRenderPass_TisPassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8_mE93D5DB46D960D42A66640AC8EF8CBA68F2C34DA(L_0, _stringLiteral6A590AEB12CC82EC2762AC483ED0E230A9F1C887, (&V_1), _stringLiteralD8C240BACB1FCB9C1072E0BA24036BD5EA46ACCD, ((int32_t)49), RenderGraph_AddRasterRenderPass_TisPassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8_mE93D5DB46D960D42A66640AC8EF8CBA68F2C34DA_RuntimeMethod_var);
+		V_0 = L_1;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_00ec:
+			{
+				{
+					RuntimeObject* L_2 = V_0;
+					if (!L_2)
+					{
+						goto IL_00f5;
+					}
+				}
+				{
+					RuntimeObject* L_3 = V_0;
+					NullCheck(L_3);
+					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_3);
+				}
+
+IL_00f5:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:51>
+			ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* L_4 = ___1_frameData;
+			NullCheck(L_4);
+			UniversalCameraData_t7904AE9D68B973761A72DFAA7CA3DE915696E1C7* L_5;
+			L_5 = ContextContainer_Get_TisUniversalCameraData_t7904AE9D68B973761A72DFAA7CA3DE915696E1C7_mE62F7903614384541B770CC0B9A99BD2E608A0F8_inline(L_4, ContextContainer_Get_TisUniversalCameraData_t7904AE9D68B973761A72DFAA7CA3DE915696E1C7_mE62F7903614384541B770CC0B9A99BD2E608A0F8_RuntimeMethod_var);
+			V_2 = L_5;
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:53>
+			ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* L_6 = ___1_frameData;
+			NullCheck(L_6);
+			UnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70* L_7;
+			L_7 = ContextContainer_Get_TisUnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70_mEC7CE80E5A74406C3973BDFFE18E0A9CB3EA14A9_inline(L_6, ContextContainer_Get_TisUnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70_mEC7CE80E5A74406C3973BDFFE18E0A9CB3EA14A9_RuntimeMethod_var);
+			V_3 = L_7;
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:55>
+			UniversalCameraData_t7904AE9D68B973761A72DFAA7CA3DE915696E1C7* L_8 = V_2;
+			NullCheck(L_8);
+			RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* L_9 = (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46*)(&L_8->___cameraTargetDescriptor);
+			int32_t L_10;
+			L_10 = RenderTextureDescriptor_get_width_mB159E4EB08B23B19CCCFADB465864361FB840BFF_inline(L_9, NULL);
+			UniversalCameraData_t7904AE9D68B973761A72DFAA7CA3DE915696E1C7* L_11 = V_2;
+			NullCheck(L_11);
+			RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* L_12 = (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46*)(&L_11->___cameraTargetDescriptor);
+			int32_t L_13;
+			L_13 = RenderTextureDescriptor_get_height_m1006F9AA45029715C552C8A8C2F102F63D3A91EC_inline(L_12, NULL);
+			Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline((&V_4), L_10, L_13, NULL);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:57>
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:58>
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:59>
+			int32_t L_14;
+			L_14 = Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline((&V_4), NULL);
+			int32_t L_15;
+			L_15 = Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline((&V_4), NULL);
+			RenderTextureDescriptor__ctor_m12E638C1D1D00D64015B37BD16841745629D7929((&V_5), ((int32_t)(L_14/4)), ((int32_t)(L_15/4)), 5, 0, NULL);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:60>
+			RenderTextureDescriptor_set_msaaSamples_m6910E09489372746391B14FBAF59A7237539D6C4_inline((&V_5), 1, NULL);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:62>
+			PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* L_16 = V_1;
+			RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E* L_17 = ___0_renderGraph;
+			RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46 L_18 = V_5;
+			CHECKED_LOCAL_INIT(UniversalRenderer_t31019D4AD52F646128E0D1649E7B87E33BA36D8A_StaticInit,(UniversalRenderer_t31019D4AD52F646128E0D1649E7B87E33BA36D8A_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+			TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_19;
+			L_19 = UniversalRenderer_CreateRenderGraphTexture_m4BCA4F2339499873D3DE1C8562D3FB7B7DE21613(L_17, L_18, _stringLiteral340459D332B370D10C763FB6869874A9423451DC, (bool)1, 1, 1, NULL);
+			NullCheck(L_16);
+			L_16->___renderTarget = L_19;
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:63>
+			PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* L_20 = V_1;
+			Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_21;
+			L_21 = UnderwaterUtilities_get_WaterLineMesh_m1B1CAE7E27F73F0E44CA718C797FAD15CF79A0B9(NULL);
+			NullCheck(L_20);
+			L_20->___mesh = L_21;
+			Il2CppCodeGenWriteBarrier((void**)(&L_20->___mesh), (void*)L_21);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:65>
+			PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* L_22 = V_1;
+			UnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70* L_23 = V_3;
+			NullCheck(L_23);
+			UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* L_24 = L_23->___volume;
+			NullCheck(L_24);
+			Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_25 = L_24->___waterMaterial;
+			NullCheck(L_22);
+			L_22->___material = L_25;
+			Il2CppCodeGenWriteBarrier((void**)(&L_22->___material), (void*)L_25);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:66>
+			PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* L_26 = V_1;
+			PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* L_27 = V_1;
+			NullCheck(L_27);
+			Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_28 = L_27->___material;
+			NullCheck(L_28);
+			int32_t L_29;
+			L_29 = Material_FindPass_mCCAAC088EE0E39AD5950BA41E965371417DBCFBC(L_28, _stringLiteral34ED1B97895109266462E8A20322BD0A7B927EFE, NULL);
+			NullCheck(L_26);
+			L_26->___passIndex = L_29;
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:77>
+			RuntimeObject* L_30 = V_0;
+			PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* L_31 = V_1;
+			NullCheck(L_31);
+			TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_32 = L_31->___renderTarget;
+			NullCheck(L_30);
+			InterfaceActionInvoker3< TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388, int32_t, int32_t >::Invoke(0, IRenderAttachmentRenderGraphBuilder_tA98DFE27A0742D0C5FF054F2785672CB2BB09F73_il2cpp_TypeInfo_var, L_30, L_32, 0, 2);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:78>
+			RuntimeObject* L_33 = V_0;
+			PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* L_34 = V_1;
+			NullCheck(L_34);
+			TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388* L_35 = (TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388*)(&L_34->___renderTarget);
+			CHECKED_LOCAL_INIT(UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_StaticInit,(UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+			int32_t L_36 = ((UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_il2cpp_TypeInfo_var))->____UnderwaterMask;
+			NullCheck(L_33);
+			InterfaceActionInvoker2< TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388*, int32_t >::Invoke(3, IBaseRenderGraphBuilder_tFFF84F72F862F1BE246A789AB6A59F959B490F3D_il2cpp_TypeInfo_var, L_33, L_35, L_36);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:80>
+			RuntimeObject* L_37 = V_0;
+			NullCheck(L_37);
+			InterfaceActionInvoker1< bool >::Invoke(11, IBaseRenderGraphBuilder_tFFF84F72F862F1BE246A789AB6A59F959B490F3D_il2cpp_TypeInfo_var, L_37, (bool)0);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:81>
+			RuntimeObject* L_38 = V_0;
+			NullCheck(L_38);
+			InterfaceActionInvoker1< bool >::Invoke(12, IBaseRenderGraphBuilder_tFFF84F72F862F1BE246A789AB6A59F959B490F3D_il2cpp_TypeInfo_var, L_38, (bool)1);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:83>
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:84>
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:85>
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:86>
+			RuntimeObject* L_39 = V_0;
+			BaseRenderFunc_2_t6A8B4F783EF533E6DD58582E0D75354C57A4D7B0* L_40 = (BaseRenderFunc_2_t6A8B4F783EF533E6DD58582E0D75354C57A4D7B0*)il2cpp_codegen_object_new(BaseRenderFunc_2_t6A8B4F783EF533E6DD58582E0D75354C57A4D7B0_il2cpp_TypeInfo_var);
+			BaseRenderFunc_2__ctor_m6C188B7719784D0E5F64759DBFA0F02A6F080493(L_40, __this, (intptr_t)((void*)UnderwaterMaskPass_U3CRecordRenderGraphU3Eb__8_0_m9787F93EA1BE10FBB7ACFF894C93D2B0DCA431FB_RuntimeMethod_var), NULL);
+			NullCheck(L_39);
+			GenericInterfaceActionInvoker1< BaseRenderFunc_2_t6A8B4F783EF533E6DD58582E0D75354C57A4D7B0* >::Invoke(IRasterRenderGraphBuilder_SetRenderFunc_TisPassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8_mD19FDCBE64AEF443FD63651076FB39F6B446E6DB_RuntimeMethod_var, L_39, L_40);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:87>
+			goto IL_00f6;
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_00f6:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:88>
+		return;
+	}
+}
+// Method Definition Index: 107589
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterMaskPass_Execute_mE5B6A12DE80E6338CEC9BB2C8403C55361013686 (UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8* __this, RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 ___0_context, PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* ___1_data, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:92>
+		RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 L_0 = ___0_context;
+		RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* L_1 = L_0.___cmd;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_2;
+		L_2 = Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline(NULL);
+		NullCheck(L_1);
+		RasterCommandBuffer_ClearRenderTarget_m90F72F1560A97DD89193B1AA7049E0E5D5710FB7(L_1, (bool)1, (bool)1, L_2, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:93>
+		RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 L_3 = ___0_context;
+		RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* L_4 = L_3.___cmd;
+		PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* L_5 = ___1_data;
+		NullCheck(L_5);
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_6 = L_5->___mesh;
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_7;
+		L_7 = Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline(NULL);
+		PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* L_8 = ___1_data;
+		NullCheck(L_8);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_9 = L_8->___material;
+		PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* L_10 = ___1_data;
+		NullCheck(L_10);
+		int32_t L_11 = L_10->___passIndex;
+		NullCheck(L_4);
+		RasterCommandBuffer_DrawMesh_m56F6001D4DA4E6A1BBE01FD1E913369AACEEB393(L_4, L_6, L_7, L_9, 0, L_11, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:97>
+		return;
+	}
+}
+// Method Definition Index: 107590
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterMaskPass_Dispose_mA4B124BB2C183BBE26CFB566899B71EB5C60AFF9 (UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:102>
+		return;
+	}
+}
+// Method Definition Index: 107591
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterMaskPass__ctor_mD6CD09E1A0C231111493D61C7FDF991C81B5E918 (UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		ScriptableRenderPass__ctor_mE49D4FF8E68A854367A4081E664B8DBA74E6B752(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 107592
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterMaskPass__cctor_m11F78A63DC9A1EFB0273D233500739D6C9B45235 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral340459D332B370D10C763FB6869874A9423451DC);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA6B7A7F2ABD92AD9952A932E91E1EA9DBCBCB1FD);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:18>
+		ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE* L_0 = (ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE*)il2cpp_codegen_object_new(ProfilingSampler_t420D4672EDB44E0EF980B31ADFD9E5747200FECE_il2cpp_TypeInfo_var);
+		ProfilingSampler__ctor_m26500989FCDB07FA33C9A3BB7F215CBD892F5BB7(L_0, _stringLiteralA6B7A7F2ABD92AD9952A932E91E1EA9DBCBCB1FD, NULL);
+		((UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_il2cpp_TypeInfo_var))->___profilerSampler = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_il2cpp_TypeInfo_var))->___profilerSampler), (void*)L_0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:24>
+		int32_t L_1;
+		L_1 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral340459D332B370D10C763FB6869874A9423451DC, NULL);
+		((UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_il2cpp_TypeInfo_var))->____UnderwaterMask = L_1;
+		return;
+	}
+}
+// Method Definition Index: 107593
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterMaskPass_U3CRecordRenderGraphU3Eb__8_0_m9787F93EA1BE10FBB7ACFF894C93D2B0DCA431FB (UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8* __this, PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* ___0_data, RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 ___1_context, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:85>
+		RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 L_0 = ___1_context;
+		PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* L_1 = ___0_data;
+		UnderwaterMaskPass_Execute_mE5B6A12DE80E6338CEC9BB2C8403C55361013686(__this, L_0, L_1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:86>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 107594
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RenderTargetDebugContext__ctor_m125F915DF872FF7971308F4461E6F7580ADC3002 (RenderTargetDebugContext_t6BCF34D2C23BE9AC3C68DFC4C0F4F02FDE3FDDFF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral340459D332B370D10C763FB6869874A9423451DC);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral34ED1B97895109266462E8A20322BD0A7B927EFE);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB85D8E54326F26FE458EF6E7627BB1DFDEC972C4);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:30>
+		RenderTarget__ctor_m8EE530FDF451442AB134C2D1C7CE276F0F962260(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:32>
+		((RenderTarget_tF166C9D2D03CF924F50D1F44B8DEF9AC2E086A14*)__this)->___name = _stringLiteral34ED1B97895109266462E8A20322BD0A7B927EFE;
+		Il2CppCodeGenWriteBarrier((void**)(&((RenderTarget_tF166C9D2D03CF924F50D1F44B8DEF9AC2E086A14*)__this)->___name), (void*)_stringLiteral34ED1B97895109266462E8A20322BD0A7B927EFE);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:33>
+		((RenderTarget_tF166C9D2D03CF924F50D1F44B8DEF9AC2E086A14*)__this)->___description = _stringLiteralB85D8E54326F26FE458EF6E7627BB1DFDEC972C4;
+		Il2CppCodeGenWriteBarrier((void**)(&((RenderTarget_tF166C9D2D03CF924F50D1F44B8DEF9AC2E086A14*)__this)->___description), (void*)_stringLiteralB85D8E54326F26FE458EF6E7627BB1DFDEC972C4);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:34>
+		((RenderTarget_tF166C9D2D03CF924F50D1F44B8DEF9AC2E086A14*)__this)->___textureName = _stringLiteral340459D332B370D10C763FB6869874A9423451DC;
+		Il2CppCodeGenWriteBarrier((void**)(&((RenderTarget_tF166C9D2D03CF924F50D1F44B8DEF9AC2E086A14*)__this)->___textureName), (void*)_stringLiteral340459D332B370D10C763FB6869874A9423451DC);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:35>
+		CHECKED_LOCAL_INIT(UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_StaticInit,(UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		int32_t L_0 = ((UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterMaskPass_t02BD3FD7258B1D502C173AAEA16B3860C5E53AE8_il2cpp_TypeInfo_var))->____UnderwaterMask;
+		((RenderTarget_tF166C9D2D03CF924F50D1F44B8DEF9AC2E086A14*)__this)->___propertyID = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterMaskPass.cs:36>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 107595
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PassData__ctor_m0C557A0F0379E4BEA20526C4B4B361A48207B87F (PassData_t8AAD1604A0B65F277C7CA7F7D54A2817E2CF9BA8* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 107596
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterShadingPass_Setup_mB44B0E0898DF74BCEEE10828A2477047AE4C1DD0 (UnderwaterShadingPass_t14A370D39A25A4DDA4C00EDD50D71BA72A8ED976* __this, UnderwaterRenderingSettings_t1C052AF71A2984406B40FEB3A7C9E6BF508D8677* ___0_m_settings, UnderwaterSurface_t8A83FA45B247FB62D60B13E83FDD079EF07641E8* ___1_surface, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:30>
+		UnderwaterRenderingSettings_t1C052AF71A2984406B40FEB3A7C9E6BF508D8677* L_0 = ___0_m_settings;
+		__this->___settings = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___settings), (void*)L_0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:31>
+		UnderwaterSurface_t8A83FA45B247FB62D60B13E83FDD079EF07641E8* L_1 = ___1_surface;
+		NullCheck(L_1);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_2 = L_1->___shadingMaterial;
+		__this->___material = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___material), (void*)L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:32>
+		return;
+	}
+}
+// Method Definition Index: 107597
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterShadingPass_RecordRenderGraph_mB0E0F5115BB6399D67D986FF037A527CC91122E1 (UnderwaterShadingPass_t14A370D39A25A4DDA4C00EDD50D71BA72A8ED976* __this, RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E* ___0_renderGraph, ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* ___1_frameData, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BaseRenderFunc_2_tCEBBCE6B2B2F833E9D922969E7B13C4DBB40B9C0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ContextContainer_Get_TisUnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70_mEC7CE80E5A74406C3973BDFFE18E0A9CB3EA14A9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ContextContainer_Get_TisUniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626_m1CAD9250ED48A65B3DE774336F9221928EB054B4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBaseRenderGraphBuilder_tFFF84F72F862F1BE246A789AB6A59F959B490F3D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IRasterRenderGraphBuilder_SetRenderFunc_TisPassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D_m82E17118B737271D9CE245B0E255C6B763CA280F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IRenderAttachmentRenderGraphBuilder_tA98DFE27A0742D0C5FF054F2785672CB2BB09F73_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RenderGraph_AddRasterRenderPass_TisPassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D_mBD7F66E89297B194942FBF0CFC37808D9DEFD417_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnderwaterShadingPass_U3CRecordRenderGraphU3Eb__5_0_mA6D161A55FCE5AFE8B831400A0E7DA7DF1B5662B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral17BEA8808B4AF636DC38E48BA8D38DA1F4AD033D);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral47E147CDEC6C588D49BA48355839AF814F6666BA);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFA256886F129D30471A29AD21E628F1A6C64821C);
+		s_Il2CppMethodInitialized = true;
+	}
+	UniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D* V_2 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:42>
+		ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* L_0 = ___1_frameData;
+		NullCheck(L_0);
+		UniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626* L_1;
+		L_1 = ContextContainer_Get_TisUniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626_m1CAD9250ED48A65B3DE774336F9221928EB054B4_inline(L_0, ContextContainer_Get_TisUniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626_m1CAD9250ED48A65B3DE774336F9221928EB054B4_RuntimeMethod_var);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:44>
+		RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E* L_2 = ___0_renderGraph;
+		NullCheck(L_2);
+		RuntimeObject* L_3;
+		L_3 = RenderGraph_AddRasterRenderPass_TisPassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D_mBD7F66E89297B194942FBF0CFC37808D9DEFD417(L_2, _stringLiteral17BEA8808B4AF636DC38E48BA8D38DA1F4AD033D, (&V_2), _stringLiteral47E147CDEC6C588D49BA48355839AF814F6666BA, ((int32_t)44), RenderGraph_AddRasterRenderPass_TisPassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D_mBD7F66E89297B194942FBF0CFC37808D9DEFD417_RuntimeMethod_var);
+		V_1 = L_3;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0085:
+			{
+				{
+					RuntimeObject* L_4 = V_1;
+					if (!L_4)
+					{
+						goto IL_008e;
+					}
+				}
+				{
+					RuntimeObject* L_5 = V_1;
+					NullCheck(L_5);
+					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_5);
+				}
+
+IL_008e:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:46>
+				ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* L_6 = ___1_frameData;
+				NullCheck(L_6);
+				UnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70* L_7;
+				L_7 = ContextContainer_Get_TisUnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70_mEC7CE80E5A74406C3973BDFFE18E0A9CB3EA14A9_inline(L_6, ContextContainer_Get_TisUnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70_mEC7CE80E5A74406C3973BDFFE18E0A9CB3EA14A9_RuntimeMethod_var);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:48>
+				PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D* L_8 = V_2;
+				Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_9;
+				L_9 = UnderwaterUtilities_get_WaterLineMesh_m1B1CAE7E27F73F0E44CA718C797FAD15CF79A0B9(NULL);
+				NullCheck(L_8);
+				L_8->___mesh = L_9;
+				Il2CppCodeGenWriteBarrier((void**)(&L_8->___mesh), (void*)L_9);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:49>
+				PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D* L_10 = V_2;
+				Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_11 = __this->___material;
+				NullCheck(L_10);
+				L_10->___material = L_11;
+				Il2CppCodeGenWriteBarrier((void**)(&L_10->___material), (void*)L_11);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:52>
+				PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D* L_12 = V_2;
+				NullCheck(L_12);
+				Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_13 = L_12->___material;
+				NullCheck(L_13);
+				bool L_14;
+				L_14 = Material_IsKeywordEnabled_m95EDB12868EBE7F404755CB79E5958B7DFA342D0(L_13, _stringLiteralFA256886F129D30471A29AD21E628F1A6C64821C, NULL);
+				if (!L_14)
+				{
+					goto IL_0055_1;
+				}
+			}
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:54>
+				ScriptableRenderPass_ConfigureInput_m15D8C10FC37E33CD358F2E9665ECF5515CB9C687_inline(__this, 5, NULL);
+				goto IL_005c_1;
+			}
+
+IL_0055_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:58>
+				ScriptableRenderPass_ConfigureInput_m15D8C10FC37E33CD358F2E9665ECF5515CB9C687_inline(__this, 1, NULL);
+			}
+
+IL_005c_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:61>
+				RuntimeObject* L_15 = V_1;
+				NullCheck(L_15);
+				InterfaceActionInvoker1< bool >::Invoke(11, IBaseRenderGraphBuilder_tFFF84F72F862F1BE246A789AB6A59F959B490F3D_il2cpp_TypeInfo_var, L_15, (bool)0);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:64>
+				RuntimeObject* L_16 = V_1;
+				UniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626* L_17 = V_0;
+				NullCheck(L_17);
+				TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_18;
+				L_18 = UniversalResourceData_get_activeColorTexture_m1B7A0CE5B0282F05AEAE46AC7B45478199DF9188(L_17, NULL);
+				NullCheck(L_16);
+				InterfaceActionInvoker3< TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388, int32_t, int32_t >::Invoke(0, IRenderAttachmentRenderGraphBuilder_tA98DFE27A0742D0C5FF054F2785672CB2BB09F73_il2cpp_TypeInfo_var, L_16, L_18, 0, 2);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:66>
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:67>
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:68>
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:69>
+				RuntimeObject* L_19 = V_1;
+				BaseRenderFunc_2_tCEBBCE6B2B2F833E9D922969E7B13C4DBB40B9C0* L_20 = (BaseRenderFunc_2_tCEBBCE6B2B2F833E9D922969E7B13C4DBB40B9C0*)il2cpp_codegen_object_new(BaseRenderFunc_2_tCEBBCE6B2B2F833E9D922969E7B13C4DBB40B9C0_il2cpp_TypeInfo_var);
+				BaseRenderFunc_2__ctor_m2B3F954019EEB43415A8658571045500B00B93DD(L_20, __this, (intptr_t)((void*)UnderwaterShadingPass_U3CRecordRenderGraphU3Eb__5_0_mA6D161A55FCE5AFE8B831400A0E7DA7DF1B5662B_RuntimeMethod_var), NULL);
+				NullCheck(L_19);
+				GenericInterfaceActionInvoker1< BaseRenderFunc_2_tCEBBCE6B2B2F833E9D922969E7B13C4DBB40B9C0* >::Invoke(IRasterRenderGraphBuilder_SetRenderFunc_TisPassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D_m82E17118B737271D9CE245B0E255C6B763CA280F_RuntimeMethod_var, L_19, L_20);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:70>
+				goto IL_008f;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_008f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:71>
+		return;
+	}
+}
+// Method Definition Index: 107598
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterShadingPass_Execute_m20AC316118AA40769998A4610E27AF749615526C (UnderwaterShadingPass_t14A370D39A25A4DDA4C00EDD50D71BA72A8ED976* __this, RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 ___0_context, PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D* ___1_data, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:75>
+		RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 L_0 = ___0_context;
+		RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* L_1 = L_0.___cmd;
+		PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D* L_2 = ___1_data;
+		NullCheck(L_2);
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_3 = L_2->___mesh;
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_4;
+		L_4 = Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline(NULL);
+		PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D* L_5 = ___1_data;
+		NullCheck(L_5);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_6 = L_5->___material;
+		NullCheck(L_1);
+		RasterCommandBuffer_DrawMesh_mAD14B7CAFD4DEB3BA60848E80751631A89D34013(L_1, L_3, L_4, L_6, 0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:76>
+		return;
+	}
+}
+// Method Definition Index: 107599
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterShadingPass__ctor_m4B4D0BF09663B0285F4D6446E1E4B545AADEA458 (UnderwaterShadingPass_t14A370D39A25A4DDA4C00EDD50D71BA72A8ED976* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		ScriptableRenderPass__ctor_mE49D4FF8E68A854367A4081E664B8DBA74E6B752(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 107600
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterShadingPass_U3CRecordRenderGraphU3Eb__5_0_mA6D161A55FCE5AFE8B831400A0E7DA7DF1B5662B (UnderwaterShadingPass_t14A370D39A25A4DDA4C00EDD50D71BA72A8ED976* __this, PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D* ___0_data, RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 ___1_context, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:68>
+		RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 L_0 = ___1_context;
+		PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D* L_1 = ___0_data;
+		UnderwaterShadingPass_Execute_m20AC316118AA40769998A4610E27AF749615526C(__this, L_0, L_1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/UnderwaterShadingPass.cs:69>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 107601
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PassData__ctor_m1197E1BC8FB44EA46322A1FE323D1E50672CD01D (PassData_tE0DF09ACEDF8C1F771D91DE3B94B79025A23456D* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 107602
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaterlinePass_Setup_mFD778DB3FDA07E94EA027B88ABA4D9BF19AC3C95 (WaterlinePass_tD2662A6C1BCCA67A16F31A85979B8D8417F7BD8A* __this, UnderwaterRenderingSettings_t1C052AF71A2984406B40FEB3A7C9E6BF508D8677* ___0_m_settings, UnderwaterSurface_t8A83FA45B247FB62D60B13E83FDD079EF07641E8* ___1_surface, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:25>
+		UnderwaterRenderingSettings_t1C052AF71A2984406B40FEB3A7C9E6BF508D8677* L_0 = ___0_m_settings;
+		__this->___settings = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___settings), (void*)L_0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:26>
+		UnderwaterSurface_t8A83FA45B247FB62D60B13E83FDD079EF07641E8* L_1 = ___1_surface;
+		NullCheck(L_1);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_2 = L_1->___waterlineMaterial;
+		__this->___material = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___material), (void*)L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:27>
+		return;
+	}
+}
+// Method Definition Index: 107603
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaterlinePass_RecordRenderGraph_mDFA131F4B55C3219E0F65C790DCE0B53D9519182 (WaterlinePass_tD2662A6C1BCCA67A16F31A85979B8D8417F7BD8A* __this, RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E* ___0_renderGraph, ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* ___1_frameData, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BaseRenderFunc_2_t8B429DACF58E0FFB79F1DF0C3908A35BCEA46F0F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ContextContainer_Get_TisUnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70_mEC7CE80E5A74406C3973BDFFE18E0A9CB3EA14A9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ContextContainer_Get_TisUniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626_m1CAD9250ED48A65B3DE774336F9221928EB054B4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBaseRenderGraphBuilder_tFFF84F72F862F1BE246A789AB6A59F959B490F3D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IRasterRenderGraphBuilder_SetRenderFunc_TisPassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C_mAB4E877C7FC0DF894E7CDDE345BA7FC5551A2659_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IRenderAttachmentRenderGraphBuilder_tA98DFE27A0742D0C5FF054F2785672CB2BB09F73_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RenderGraph_AddRasterRenderPass_TisPassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C_m29E86BF84F70AA368CAAA010996A376698852C99_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaterlinePass_U3CRecordRenderGraphU3Eb__4_0_m1CBB6603A922B3FBBCA73B51D6668122BF62085C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral016B6A626D293932B4526EF1312FF4460752C0C0);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral33D053E56EE78CBEA07B0BD9080F526A23C65C38);
+		s_Il2CppMethodInitialized = true;
+	}
+	UniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	PassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C* V_2 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:37>
+		ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* L_0 = ___1_frameData;
+		NullCheck(L_0);
+		UniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626* L_1;
+		L_1 = ContextContainer_Get_TisUniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626_m1CAD9250ED48A65B3DE774336F9221928EB054B4_inline(L_0, ContextContainer_Get_TisUniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626_m1CAD9250ED48A65B3DE774336F9221928EB054B4_RuntimeMethod_var);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:40>
+		RenderGraph_t73ECE03B3CA3D0D17F1448D64AE020E81592AA1E* L_2 = ___0_renderGraph;
+		NullCheck(L_2);
+		RuntimeObject* L_3;
+		L_3 = RenderGraph_AddRasterRenderPass_TisPassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C_m29E86BF84F70AA368CAAA010996A376698852C99(L_2, _stringLiteral016B6A626D293932B4526EF1312FF4460752C0C0, (&V_2), _stringLiteral33D053E56EE78CBEA07B0BD9080F526A23C65C38, ((int32_t)40), RenderGraph_AddRasterRenderPass_TisPassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C_m29E86BF84F70AA368CAAA010996A376698852C99_RuntimeMethod_var);
+		V_1 = L_3;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0063:
+			{
+				{
+					RuntimeObject* L_4 = V_1;
+					if (!L_4)
+					{
+						goto IL_006c;
+					}
+				}
+				{
+					RuntimeObject* L_5 = V_1;
+					NullCheck(L_5);
+					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_5);
+				}
+
+IL_006c:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:42>
+			ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* L_6 = ___1_frameData;
+			NullCheck(L_6);
+			UnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70* L_7;
+			L_7 = ContextContainer_Get_TisUnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70_mEC7CE80E5A74406C3973BDFFE18E0A9CB3EA14A9_inline(L_6, ContextContainer_Get_TisUnderwaterRenderingData_t07347FFBCA8CB09FA7466D84D99AB344F6F5BC70_mEC7CE80E5A74406C3973BDFFE18E0A9CB3EA14A9_RuntimeMethod_var);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:44>
+			PassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C* L_8 = V_2;
+			Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_9;
+			L_9 = UnderwaterUtilities_get_WaterLineMesh_m1B1CAE7E27F73F0E44CA718C797FAD15CF79A0B9(NULL);
+			NullCheck(L_8);
+			L_8->___mesh = L_9;
+			Il2CppCodeGenWriteBarrier((void**)(&L_8->___mesh), (void*)L_9);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:45>
+			PassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C* L_10 = V_2;
+			Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_11 = __this->___material;
+			NullCheck(L_10);
+			L_10->___material = L_11;
+			Il2CppCodeGenWriteBarrier((void**)(&L_10->___material), (void*)L_11);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:47>
+			RuntimeObject* L_12 = V_1;
+			NullCheck(L_12);
+			InterfaceActionInvoker1< bool >::Invoke(11, IBaseRenderGraphBuilder_tFFF84F72F862F1BE246A789AB6A59F959B490F3D_il2cpp_TypeInfo_var, L_12, (bool)0);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:50>
+			RuntimeObject* L_13 = V_1;
+			UniversalResourceData_t1F1DE4101BE122578EAA5E4750D00ACAF1042626* L_14 = V_0;
+			NullCheck(L_14);
+			TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388 L_15;
+			L_15 = UniversalResourceData_get_activeColorTexture_m1B7A0CE5B0282F05AEAE46AC7B45478199DF9188(L_14, NULL);
+			NullCheck(L_13);
+			InterfaceActionInvoker3< TextureHandle_t680ABA3F8B50859351BA5DD66220084F87F37388, int32_t, int32_t >::Invoke(0, IRenderAttachmentRenderGraphBuilder_tA98DFE27A0742D0C5FF054F2785672CB2BB09F73_il2cpp_TypeInfo_var, L_13, L_15, 0, 2);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:52>
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:53>
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:54>
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:55>
+			RuntimeObject* L_16 = V_1;
+			BaseRenderFunc_2_t8B429DACF58E0FFB79F1DF0C3908A35BCEA46F0F* L_17 = (BaseRenderFunc_2_t8B429DACF58E0FFB79F1DF0C3908A35BCEA46F0F*)il2cpp_codegen_object_new(BaseRenderFunc_2_t8B429DACF58E0FFB79F1DF0C3908A35BCEA46F0F_il2cpp_TypeInfo_var);
+			BaseRenderFunc_2__ctor_m0343E79E4B94AE79FC54EC659B469060222521A9(L_17, __this, (intptr_t)((void*)WaterlinePass_U3CRecordRenderGraphU3Eb__4_0_m1CBB6603A922B3FBBCA73B51D6668122BF62085C_RuntimeMethod_var), NULL);
+			NullCheck(L_16);
+			GenericInterfaceActionInvoker1< BaseRenderFunc_2_t8B429DACF58E0FFB79F1DF0C3908A35BCEA46F0F* >::Invoke(IRasterRenderGraphBuilder_SetRenderFunc_TisPassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C_mAB4E877C7FC0DF894E7CDDE345BA7FC5551A2659_RuntimeMethod_var, L_16, L_17);
+			//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:56>
+			goto IL_006d;
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_006d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:57>
+		return;
+	}
+}
+// Method Definition Index: 107604
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaterlinePass_Execute_mAC99AADC75F561BF4FF5CA230B62DAE75A8C651F (WaterlinePass_tD2662A6C1BCCA67A16F31A85979B8D8417F7BD8A* __this, RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 ___0_context, PassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C* ___1_data, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:61>
+		RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 L_0 = ___0_context;
+		RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* L_1 = L_0.___cmd;
+		PassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C* L_2 = ___1_data;
+		NullCheck(L_2);
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_3 = L_2->___mesh;
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_4;
+		L_4 = Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline(NULL);
+		PassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C* L_5 = ___1_data;
+		NullCheck(L_5);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_6 = L_5->___material;
+		NullCheck(L_1);
+		RasterCommandBuffer_DrawMesh_mAD14B7CAFD4DEB3BA60848E80751631A89D34013(L_1, L_3, L_4, L_6, 1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:62>
+		return;
+	}
+}
+// Method Definition Index: 107605
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaterlinePass__ctor_m4E9312A0BF294B19D9DC2FACB7569970F2BB9DFB (WaterlinePass_tD2662A6C1BCCA67A16F31A85979B8D8417F7BD8A* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		ScriptableRenderPass__ctor_mE49D4FF8E68A854367A4081E664B8DBA74E6B752(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 107606
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WaterlinePass_U3CRecordRenderGraphU3Eb__4_0_m1CBB6603A922B3FBBCA73B51D6668122BF62085C (WaterlinePass_tD2662A6C1BCCA67A16F31A85979B8D8417F7BD8A* __this, PassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C* ___0_data, RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 ___1_context, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:54>
+		RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 L_0 = ___1_context;
+		PassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C* L_1 = ___0_data;
+		WaterlinePass_Execute_mAC99AADC75F561BF4FF5CA230B62DAE75A8C651F(__this, L_0, L_1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/Passes/WaterlinePass.cs:55>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 107607
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PassData__ctor_m6826D5DE31D069890A6815960A08C8C4BC949FAA (PassData_t1D3BC0D32458F0668CD6C973D2E3844878B8271C* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 107608
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UnderwaterArea_get_CurrentWaterLevel_mD035B0E4C9897467FC80E454302DAC1DB22C1CED (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CHECKED_LOCAL(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:69>
+		int32_t L_0 = __this->___waterLevelSource;
+		if ((!(((uint32_t)L_0) == ((uint32_t)1))))
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = __this->___waterLevelTransform;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_2;
+		L_2 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_1, NULL);
+		if (!L_2)
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:69>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___waterLevelTransform;
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_3, NULL);
+		float L_5 = L_4.___y;
+		return L_5;
+	}
+
+IL_0027:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:70>
+		int32_t L_6 = __this->___waterLevelSource;
+		if ((!(((uint32_t)L_6) == ((uint32_t)2))))
+		{
+			goto IL_0044;
+		}
+	}
+	{
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_7 = __this->___boxCollider;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_8;
+		L_8 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_7, NULL);
+		if (!L_8)
+		{
+			goto IL_0044;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:70>
+		float L_9;
+		L_9 = UnderwaterArea_GetColliderPlaneHeight_m9F7FA1517AA2FD99FF74FDE3D561E0B262AD5013(__this, NULL);
+		return L_9;
+	}
+
+IL_0044:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:71>
+		int32_t L_10 = __this->___waterLevelSource;
+		if ((!(((uint32_t)L_10) == ((uint32_t)3))))
+		{
+			goto IL_007a;
+		}
+	}
+	{
+		CHECKED_LOCAL_INIT(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_StaticInit,(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA* L_11 = ((OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_StaticFields*)il2cpp_codegen_static_fields_for(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_il2cpp_TypeInfo_var))->___Instance;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_12;
+		L_12 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_11, NULL);
+		if (!L_12)
+		{
+			goto IL_007a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:74>
+		CHECKED_LOCAL_INIT(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_StaticInit,(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA* L_13 = ((OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_StaticFields*)il2cpp_codegen_static_fields_for(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_13);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14;
+		L_14 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_13, NULL);
+		NullCheck(L_14);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
+		L_15 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_14, NULL);
+		float L_16 = L_15.___y;
+		__this->___waterLevel = L_16;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:75>
+		float L_17 = __this->___waterLevel;
+		return L_17;
+	}
+
+IL_007a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:78>
+		float L_18 = __this->___waterLevel;
+		return L_18;
+	}
+}
+// Method Definition Index: 107609
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_Reset_mDC13D40EA216860D8B1B618E5346A8E63EBC696C (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m59698092F1230C6FB7F40D0F58F643A931A732D7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_AddComponent_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m655518C8454E418FE8CF0E4770881B7A2B12BB23_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral46580D65357E6BC22728934BD6BC047227EFE0E6);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CHECKED_LOCAL(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_StaticInit);
+	CHECKED_LOCAL(WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405_StaticInit);
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405* V_1 = NULL;
+	WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405* G_B9_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:141>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
+		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		int32_t L_1;
+		L_1 = LayerMask_NameToLayer_m2764C530EDA9EC3226A36E3FD43E020B413AF139(_stringLiteral46580D65357E6BC22728934BD6BC047227EFE0E6, NULL);
+		NullCheck(L_0);
+		GameObject_set_layer_m6E1AF478A2CC86BD222B96317BEB78B7D89B18D0(L_0, L_1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:143>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_2;
+		L_2 = Component_GetComponent_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m59698092F1230C6FB7F40D0F58F643A931A732D7(__this, Component_GetComponent_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m59698092F1230C6FB7F40D0F58F643A931A732D7_RuntimeMethod_var);
+		__this->___boxCollider = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___boxCollider), (void*)L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:144>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_3 = __this->___boxCollider;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_4;
+		L_4 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_3, NULL);
+		if (L_4)
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:144>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
+		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		NullCheck(L_5);
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_6;
+		L_6 = GameObject_AddComponent_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m655518C8454E418FE8CF0E4770881B7A2B12BB23(L_5, GameObject_AddComponent_TisBoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23_m655518C8454E418FE8CF0E4770881B7A2B12BB23_RuntimeMethod_var);
+		__this->___boxCollider = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___boxCollider), (void*)L_6);
+	}
+
+IL_003f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:146>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_7 = __this->___boxCollider;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_8;
+		L_8 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_7, NULL);
+		if (!L_8)
+		{
+			goto IL_0096;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:148>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_9 = __this->___boxCollider;
+		NullCheck(L_9);
+		Collider_set_isTrigger_mFCD22F3EB5E28C97863956AB725D53F7F4B7CA78(L_9, (bool)1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:149>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_10 = __this->___boxCollider;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		memset((&L_11), 0, sizeof(L_11));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_11), (100.0f), (50.0f), (100.0f), NULL);
+		NullCheck(L_10);
+		BoxCollider_set_size_m8374267FDE5DD628973E0E5E1331E781552B855A(L_10, L_11, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:150>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_12 = __this->___boxCollider;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		memset((&L_13), 0, sizeof(L_13));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_13), (0.0f), (-22.0f), (0.0f), NULL);
+		NullCheck(L_12);
+		BoxCollider_set_center_m0AB0482699735FEE8306A7FCAAE66A76C479F0F0(L_12, L_13, NULL);
+	}
+
+IL_0096:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:153>
+		CHECKED_LOCAL_INIT(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_StaticInit,(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA* L_14 = ((OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_StaticFields*)il2cpp_codegen_static_fields_for(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_il2cpp_TypeInfo_var))->___Instance;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_15;
+		L_15 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_14, NULL);
+		if (!L_15)
+		{
+			goto IL_012f;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:155>
+		CHECKED_LOCAL_INIT(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_StaticInit,(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA* L_16 = ((OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_StaticFields*)il2cpp_codegen_static_fields_for(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_16);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_17 = L_16->___material;
+		__this->___waterMaterial = L_17;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___waterMaterial), (void*)L_17);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:156>
+		__this->___waterLevelSource = 3;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:158>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18;
+		L_18 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_18);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_18, NULL);
+		V_0 = L_19;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:159>
+		OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA* L_20 = ((OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_StaticFields*)il2cpp_codegen_static_fields_for(OceanFollowBehaviour_t09FBA6DCC90E94B563F5F86103E8D2F21642A9FA_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_20);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21;
+		L_21 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_20, NULL);
+		NullCheck(L_21);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		L_22 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_21, NULL);
+		float L_23 = L_22.___y;
+		(&V_0)->___y = L_23;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:160>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_24;
+		L_24 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = V_0;
+		NullCheck(L_24);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_24, L_25, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:162>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_26 = __this->___boxCollider;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
+		memset((&L_27), 0, sizeof(L_27));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_27), (1000.0f), (500.0f), (1000.0f), NULL);
+		NullCheck(L_26);
+		BoxCollider_set_size_m8374267FDE5DD628973E0E5E1331E781552B855A(L_26, L_27, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:163>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_28 = __this->___boxCollider;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29;
+		memset((&L_29), 0, sizeof(L_29));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_29), (0.0f), (-247.0f), (0.0f), NULL);
+		NullCheck(L_28);
+		BoxCollider_set_center_m0AB0482699735FEE8306A7FCAAE66A76C479F0F0(L_28, L_29, NULL);
+		goto IL_0185;
+	}
+
+IL_012f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:167>
+		CHECKED_LOCAL_INIT(WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405_StaticInit,(WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tA20D0C89DE717B291A62C1385460D2D4A83C263C* L_30 = ((WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405_StaticFields*)il2cpp_codegen_static_fields_for(WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405_il2cpp_TypeInfo_var))->___Instances;
+		NullCheck(L_30);
+		int32_t L_31;
+		L_31 = List_1_get_Count_m4ECC78E433C74CE7D742E8639B21FFFDBBC6140E_inline(L_30, NULL);
+		if ((((int32_t)L_31) == ((int32_t)1)))
+		{
+			goto IL_014f;
+		}
+	}
+	{
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_32;
+		L_32 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_32);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33;
+		L_33 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_32, NULL);
+		CHECKED_LOCAL_INIT(WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405_StaticInit,(WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405* L_34;
+		L_34 = WaterObject_Find_mA537176A9E794BBDCF8CADEC94213EBB7A006E6A(L_33, (bool)1, NULL);
+		G_B9_0 = L_34;
+		goto IL_015a;
+	}
+
+IL_014f:
+	{
+		CHECKED_LOCAL_INIT(WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405_StaticInit,(WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tA20D0C89DE717B291A62C1385460D2D4A83C263C* L_35 = ((WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405_StaticFields*)il2cpp_codegen_static_fields_for(WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405_il2cpp_TypeInfo_var))->___Instances;
+		NullCheck(L_35);
+		WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405* L_36;
+		L_36 = List_1_get_Item_m44A95DC1D070B05B8A07CC2A94EA36EE6273BFE7(L_35, 0, NULL);
+		G_B9_0 = L_36;
+	}
+
+IL_015a:
+	{
+		V_1 = G_B9_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:168>
+		WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405* L_37 = V_1;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_38;
+		L_38 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_37, NULL);
+		if (!L_38)
+		{
+			goto IL_0185;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:170>
+		WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405* L_39 = V_1;
+		NullCheck(L_39);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_40 = L_39->___material;
+		__this->___waterMaterial = L_40;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___waterMaterial), (void*)L_40);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:171>
+		WaterObject_t1F0E91671812A2A0AF420367F44F9D83841C9405* L_41 = V_1;
+		NullCheck(L_41);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_42;
+		L_42 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_41, NULL);
+		NullCheck(L_42);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43;
+		L_43 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_42, NULL);
+		float L_44 = L_43.___y;
+		__this->___waterLevel = L_44;
+	}
+
+IL_0185:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:175>
+		UnderwaterArea_FindShaders_m18D64A46CCE9864E992CBEA7D958E56FD9D71E7A(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:177>
+		UnderwaterArea_ValidateRenderer_m9F3E67664471BDFA335446CB149667CA8D99BEF0(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:178>
+		return;
+	}
+}
+// Method Definition Index: 107610
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_OnEnable_mC1AB9FD2C833BB0BBB3FDFB3116D3CDAD79CF50D (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mA4FFBC1BDC39849668F8CD1B5C960922F8D1E62E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:186>
+		UnderwaterArea_ValidateRenderer_m9F3E67664471BDFA335446CB149667CA8D99BEF0(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:188>
+		CHECKED_LOCAL_INIT(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticInit,(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5* L_0 = ((UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var))->___Instances;
+		NullCheck(L_0);
+		List_1_Add_mA4FFBC1BDC39849668F8CD1B5C960922F8D1E62E_inline(L_0, __this, List_1_Add_mA4FFBC1BDC39849668F8CD1B5C960922F8D1E62E_RuntimeMethod_var);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:189>
+		return;
+	}
+}
+// Method Definition Index: 107611
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_OnDisable_m0414D04A525D6D9810F051BBDC57EDDE88852161 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Remove_mAC65AB9E44C90A5E49DFD1C7FFCA1C0E8D7ED0A5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3D7C4D61306F3BE1366B781052CA3933CF9743BD);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:193>
+		CHECKED_LOCAL_INIT(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticInit,(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5* L_0 = ((UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var))->___Instances;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = List_1_Remove_mAC65AB9E44C90A5E49DFD1C7FFCA1C0E8D7ED0A5(L_0, __this, List_1_Remove_mAC65AB9E44C90A5E49DFD1C7FFCA1C0E8D7ED0A5_RuntimeMethod_var);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:195>
+		AudioMixer_tE2E8D79241711CDF9AB428C7FB96A35D80E40B04* L_2 = __this->___environmentAudioMixer;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:197>
+		AudioMixer_tE2E8D79241711CDF9AB428C7FB96A35D80E40B04* L_4 = __this->___environmentAudioMixer;
+		NullCheck(L_4);
+		bool L_5;
+		L_5 = AudioMixer_ClearFloat_mD6FD7AE99760D83DA6ECBCCF9A0F07F10C12E665(L_4, _stringLiteral3D7C4D61306F3BE1366B781052CA3933CF9743BD, NULL);
+	}
+
+IL_002a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:199>
+		return;
+	}
+}
+// Method Definition Index: 107612
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnderwaterArea_HasValidShader_m6E2C42D40BC3CCC9A3195752E3E16EAACD575E1E (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:203>
+		UnderwaterResources_t2EB21F9FABE6ADE155196B7FFF0CC6EC20532BBF* L_0 = __this->___underwaterResources;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		UnderwaterResources_t2EB21F9FABE6ADE155196B7FFF0CC6EC20532BBF* L_2 = __this->___underwaterResources;
+		NullCheck(L_2);
+		Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692* L_3 = L_2->___underwaterShader;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_4;
+		L_4 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_3, NULL);
+		if (!L_4)
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		UnderwaterResources_t2EB21F9FABE6ADE155196B7FFF0CC6EC20532BBF* L_5 = __this->___underwaterResources;
+		NullCheck(L_5);
+		Shader_tADC867D36B7876EE22427FAA2CE485105F4EE692* L_6 = L_5->___waterlineShader;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_7;
+		L_7 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_6, NULL);
+		return L_7;
+	}
+
+IL_0030:
+	{
+		return (bool)0;
+	}
+}
+// Method Definition Index: 107613
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_ValidateRenderer_m9F3E67664471BDFA335446CB149667CA8D99BEF0 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:208>
+		bool L_0;
+		L_0 = UnderwaterArea_HasValidShader_m6E2C42D40BC3CCC9A3195752E3E16EAACD575E1E(__this, NULL);
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:210>
+		Exception_t* L_1 = (Exception_t*)il2cpp_codegen_object_new(Exception_t_il2cpp_TypeInfo_var);
+		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralD7728838528D3FFE9101E6738DA8F9498575E4EA)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&UnderwaterArea_ValidateRenderer_m9F3E67664471BDFA335446CB149667CA8D99BEF0_RuntimeMethod_var)));
+	}
+
+IL_0013:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:212>
+		return;
+	}
+}
+// Method Definition Index: 107614
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_UpdateWithCamera_mAF02C287DCAEB75A122966BFFF725452D3541CA5 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_targetCamera, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:220>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = ___0_targetCamera;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_0, NULL);
+		NullCheck(L_1);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_1, NULL);
+		UnderwaterArea_UpdateParticleEffects_m6015DF1B5554662ABE16000FC0DB0BE185AFDE57(__this, L_2, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:221>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_3 = ___0_targetCamera;
+		UnderwaterArea_UpdateAudio_m43B83266B6A57E06E1D22A0EEDE16B7E91301D94(__this, L_3, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:222>
+		return;
+	}
+}
+// Method Definition Index: 107615
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_UpdateAudio_m43B83266B6A57E06E1D22A0EEDE16B7E91301D94 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_targetCamera, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3D7C4D61306F3BE1366B781052CA3933CF9743BD);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	bool V_0 = false;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:226>
+		AudioMixer_tE2E8D79241711CDF9AB428C7FB96A35D80E40B04* L_0 = __this->___environmentAudioMixer;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:232>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_2 = ___0_targetCamera;
+		float L_3;
+		L_3 = UnderwaterArea_CameraSubmersionAmount_m5E6B15A89DF8EB41EF7E412B53ECEB0A05F15BCF(__this, L_2, NULL);
+		V_1 = L_3;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:234>
+		float L_4 = __this->___lowPassCutoffFrequency;
+		float L_5 = V_1;
+		float L_6;
+		L_6 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline((22000.0f), L_4, L_5, NULL);
+		V_2 = L_6;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:238>
+		AudioMixer_tE2E8D79241711CDF9AB428C7FB96A35D80E40B04* L_7 = __this->___environmentAudioMixer;
+		bool L_8;
+		L_8 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_7, NULL);
+		bool L_9 = V_0;
+		if (!((int32_t)((int32_t)L_8&(int32_t)L_9)))
+		{
+			goto IL_0047;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:240>
+		AudioMixer_tE2E8D79241711CDF9AB428C7FB96A35D80E40B04* L_10 = __this->___environmentAudioMixer;
+		float L_11 = V_2;
+		NullCheck(L_10);
+		bool L_12;
+		L_12 = AudioMixer_SetFloat_m4789959013BE79E4F84F446405914908ADC3F335(L_10, _stringLiteral3D7C4D61306F3BE1366B781052CA3933CF9743BD, L_11, NULL);
+	}
+
+IL_0047:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:246>
+		return;
+	}
+}
+// Method Definition Index: 107616
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_FindShaders_m18D64A46CCE9864E992CBEA7D958E56FD9D71E7A (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:251>
+		UnderwaterResources_t2EB21F9FABE6ADE155196B7FFF0CC6EC20532BBF* L_0;
+		L_0 = UnderwaterResources_Find_m64B9FABD5A758814CDBF8BB49E9438D58F819D96(NULL);
+		__this->___underwaterResources = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___underwaterResources), (void*)L_0);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:252>
+		return;
+	}
+}
+// Method Definition Index: 107617
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_UpdateParticleEffects_m6015DF1B5554662ABE16000FC0DB0BE185AFDE57 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_cameraPosition, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	float V_0 = 0.0f;
+	int32_t V_1 = 0;
+	ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* V_2 = NULL;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	float V_4 = 0.0f;
+	float V_5 = 0.0f;
+	EmissionModule_t0F469FA4A08003F6D9C610D2F716A9DFDB9A3678 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_9;
+	memset((&V_9), 0, sizeof(V_9));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_10;
+	memset((&V_10), 0, sizeof(V_10));
+	ShapeModule_tAA38A0C5305DF2F9D96F89D4B8F762E2D034D8B2 V_11;
+	memset((&V_11), 0, sizeof(V_11));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:256>
+		float L_0;
+		L_0 = UnderwaterArea_get_CurrentWaterLevel_mD035B0E4C9897467FC80E454302DAC1DB22C1CED(__this, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:258>
+		V_1 = 0;
+		goto IL_017c;
+	}
+
+IL_000e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:260>
+		List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F* L_1 = __this->___particleEffects;
+		int32_t L_2 = V_1;
+		NullCheck(L_1);
+		ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* L_3;
+		L_3 = List_1_get_Item_m63D39B7558C197D525F1BC2CCFF4246F853CC48F(L_1, L_2, NULL);
+		V_2 = L_3;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:262>
+		ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* L_4 = V_2;
+		NullCheck(L_4);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_5 = L_4->___particleSystem;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_6;
+		L_6 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_6)
+		{
+			goto IL_0178;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:273>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = ___0_cameraPosition;
+		V_3 = L_7;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:275>
+		float L_8 = V_0;
+		ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* L_9 = V_2;
+		NullCheck(L_9);
+		float L_10 = L_9->___maxDepth;
+		V_4 = ((float)il2cpp_codegen_subtract(L_8, L_10));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:276>
+		float L_11 = V_0;
+		ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* L_12 = V_2;
+		NullCheck(L_12);
+		float L_13 = L_12->___minDepth;
+		V_5 = ((float)il2cpp_codegen_subtract(L_11, L_13));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:278>
+		ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* L_14 = V_2;
+		NullCheck(L_14);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_15 = L_14->___particleSystem;
+		NullCheck(L_15);
+		bool L_16;
+		L_16 = ParticleSystem_get_isPlaying_mC5170DA3C904670B88200C8DA1E0F8FC1BC7C42B(L_15, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:280>
+		if (L_16)
+		{
+			goto IL_005b;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:280>
+		ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* L_17 = V_2;
+		NullCheck(L_17);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_18 = L_17->___particleSystem;
+		NullCheck(L_18);
+		ParticleSystem_Play_m4A59E0A2C7CA49EF75287A067305ABB314A16E62(L_18, (bool)1, NULL);
+	}
+
+IL_005b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:283>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = V_3;
+		float L_20 = L_19.___y;
+		float L_21 = V_4;
+		float L_22 = V_5;
+		float L_23;
+		L_23 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_20, L_21, L_22, NULL);
+		(&V_3)->___y = L_23;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:286>
+		ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* L_24 = V_2;
+		NullCheck(L_24);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_25 = L_24->___particleSystem;
+		NullCheck(L_25);
+		EmissionModule_t0F469FA4A08003F6D9C610D2F716A9DFDB9A3678 L_26;
+		L_26 = ParticleSystem_get_emission_mD9402CE632A3607DA0B0486F9F58F7FB2B44CF08(L_25, NULL);
+		V_6 = L_26;
+		MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 L_27;
+		L_27 = EmissionModule_get_rateOverDistance_m667AC2FE9C65E7D1B3F97FBB15A1F4C69296AF30((&V_6), NULL);
+		V_7 = L_27;
+		float L_28;
+		L_28 = MinMaxCurve_get_constant_m4F2B7693C00CC9FAEDE1DAD32FEEE893414FBE91_inline((&V_7), NULL);
+		if ((!(((float)L_28) > ((float)(0.0f)))))
+		{
+			goto IL_00f8;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:288>
+		ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* L_29 = V_2;
+		NullCheck(L_29);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_30 = L_29->___particleSystem;
+		NullCheck(L_30);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_31;
+		L_31 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_30, NULL);
+		NullCheck(L_31);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32;
+		L_32 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_31, NULL);
+		V_8 = L_32;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:290>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33 = V_3;
+		float L_34 = L_33.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_35 = V_3;
+		float L_36 = L_35.___z;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_37;
+		memset((&L_37), 0, sizeof(L_37));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_37), L_34, L_36, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_38 = V_8;
+		float L_39 = L_38.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40 = V_8;
+		float L_41 = L_40.___z;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_42;
+		memset((&L_42), 0, sizeof(L_42));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_42), L_39, L_41, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_43;
+		L_43 = Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline(L_37, L_42, NULL);
+		V_9 = L_43;
+		float L_44;
+		L_44 = Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline((&V_9), NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:293>
+		if ((!(((float)L_44) > ((float)(4.0f)))))
+		{
+			goto IL_00f8;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:297>
+		ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* L_45 = V_2;
+		NullCheck(L_45);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_46 = L_45->___particleSystem;
+		NullCheck(L_46);
+		ParticleSystem_Stop_m6CA855033D5CE2D3AF7927B6709BC65DBCD632DF(L_46, (bool)1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:298>
+		ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* L_47 = V_2;
+		NullCheck(L_47);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_48 = L_47->___particleSystem;
+		NullCheck(L_48);
+		ParticleSystem_Play_m4A59E0A2C7CA49EF75287A067305ABB314A16E62(L_48, (bool)1, NULL);
+	}
+
+IL_00f8:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:302>
+		ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* L_49 = V_2;
+		NullCheck(L_49);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_50 = L_49->___particleSystem;
+		NullCheck(L_50);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_51;
+		L_51 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_50, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_52 = V_3;
+		NullCheck(L_51);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_51, L_52, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:304>
+		ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* L_53 = V_2;
+		NullCheck(L_53);
+		bool L_54 = L_53->___alignToSunRotation;
+		if (!L_54)
+		{
+			goto IL_0178;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:306>
+		Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3* L_55;
+		L_55 = RenderSettings_get_sun_m5D3CDD2B31B8F48F77D5DC3830E3BB67A44869EC(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_56;
+		L_56 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_55, NULL);
+		if (!L_56)
+		{
+			goto IL_0178;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:308>
+		Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3* L_57;
+		L_57 = RenderSettings_get_sun_m5D3CDD2B31B8F48F77D5DC3830E3BB67A44869EC(NULL);
+		NullCheck(L_57);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_58;
+		L_58 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_57, NULL);
+		NullCheck(L_58);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_59;
+		L_59 = Transform_get_eulerAngles_mCAAF48EFCF628F1ED91C2FFE75A4FD19C039DD6A(L_58, NULL);
+		V_10 = L_59;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:309>
+		ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* L_60 = V_2;
+		NullCheck(L_60);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_61 = L_60->___particleSystem;
+		NullCheck(L_61);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_62;
+		L_62 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_61, NULL);
+		Light_t1E68479B7782AF2050FAA02A5DC612FD034F18F3* L_63;
+		L_63 = RenderSettings_get_sun_m5D3CDD2B31B8F48F77D5DC3830E3BB67A44869EC(NULL);
+		NullCheck(L_63);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_64;
+		L_64 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_63, NULL);
+		NullCheck(L_64);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_65;
+		L_65 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_64, NULL);
+		NullCheck(L_62);
+		Transform_set_forward_mA178B5CF4F0F6133F9AF8ED3A4ECD2C604C60C26(L_62, L_65, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:311>
+		ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* L_66 = V_2;
+		NullCheck(L_66);
+		ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* L_67 = L_66->___particleSystem;
+		NullCheck(L_67);
+		ShapeModule_tAA38A0C5305DF2F9D96F89D4B8F762E2D034D8B2 L_68;
+		L_68 = ParticleSystem_get_shape_mD7F072CC18587858138AA7B3A882995493AA7C80(L_67, NULL);
+		V_11 = L_68;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:312>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_69 = V_10;
+		float L_70 = L_69.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_71;
+		memset((&L_71), 0, sizeof(L_71));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_71), ((-L_70)), (0.0f), (0.0f), NULL);
+		ShapeModule_set_rotation_mC7C4460F6428F4680557054777FB4B91E2803679((&V_11), L_71, NULL);
+	}
+
+IL_0178:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:258>
+		int32_t L_72 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_72, 1));
+	}
+
+IL_017c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:258>
+		int32_t L_73 = V_1;
+		List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F* L_74 = __this->___particleEffects;
+		NullCheck(L_74);
+		int32_t L_75;
+		L_75 = List_1_get_Count_m647132B5695EC49C33B316E9A70A5FE13A7778B2_inline(L_74, NULL);
+		if ((((int32_t)L_73) < ((int32_t)L_75)))
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:316>
+		return;
+	}
+}
+// Method Definition Index: 107618
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* UnderwaterArea_GetFirstIntersecting_m0A87224602B06B0ED97CF5D10BBB7DB5BBF6200B (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_camera, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	int32_t V_0 = 0;
+	float V_1 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	int32_t V_3 = 0;
+	UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* V_4 = NULL;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	float V_6 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_7;
+	memset((&V_7), 0, sizeof(V_7));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:325>
+		V_0 = (-1);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:326>
+		V_1 = ((std::numeric_limits<float>::max)());
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:327>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = ___0_camera;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_0, NULL);
+		NullCheck(L_1);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_1, NULL);
+		V_2 = L_2;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:329>
+		V_3 = 0;
+		goto IL_0078;
+	}
+
+IL_0018:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:331>
+		CHECKED_LOCAL_INIT(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticInit,(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5* L_3 = ((UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var))->___Instances;
+		int32_t L_4 = V_3;
+		NullCheck(L_3);
+		UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* L_5;
+		L_5 = List_1_get_Item_m6B37239A043FA360AE6BCEE057AE1C77D5FFFCE2(L_3, L_4, NULL);
+		V_4 = L_5;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:333>
+		UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* L_6 = V_4;
+		NullCheck(L_6);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_7 = L_6->___waterMaterial;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_8;
+		L_8 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_7, NULL);
+		if (!L_8)
+		{
+			goto IL_0074;
+		}
+	}
+	{
+		UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* L_9 = V_4;
+		NullCheck(L_9);
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_10 = L_9->___boxCollider;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_11;
+		L_11 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_10, NULL);
+		if (!L_11)
+		{
+			goto IL_0074;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:336>
+		UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* L_12 = V_4;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_13 = ___0_camera;
+		NullCheck(L_12);
+		bool L_14;
+		L_14 = UnderwaterArea_CameraIntersectsFast_mCC3AD4A2BDEDDDACAE6AE489C28C6BB4F5503076(L_12, L_13, NULL);
+		if (!L_14)
+		{
+			goto IL_0074;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:338>
+		UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* L_15 = V_4;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_16 = ___0_camera;
+		NullCheck(L_15);
+		bool L_17;
+		L_17 = UnderwaterArea_CameraIntersects_m3015DD875BD5FB30838DAC48017A2DA8AFF479C5(L_15, L_16, (&V_5), NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:340>
+		if (!L_17)
+		{
+			goto IL_0074;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:343>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = V_5;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		L_20 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_18, L_19, NULL);
+		V_7 = L_20;
+		float L_21;
+		L_21 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_7), NULL);
+		V_6 = L_21;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:345>
+		float L_22 = V_6;
+		float L_23 = V_1;
+		if ((!(((float)L_22) < ((float)L_23))))
+		{
+			goto IL_0074;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:347>
+		float L_24 = V_6;
+		V_1 = L_24;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:348>
+		int32_t L_25 = V_3;
+		V_0 = L_25;
+	}
+
+IL_0074:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:329>
+		int32_t L_26 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_26, 1));
+	}
+
+IL_0078:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:329>
+		int32_t L_27 = V_3;
+		CHECKED_LOCAL_INIT(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticInit,(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5* L_28 = ((UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var))->___Instances;
+		NullCheck(L_28);
+		int32_t L_29;
+		L_29 = List_1_get_Count_m7DA2CEB2CD76CBA169026C3B8DF6CE867E954A53_inline(L_28, NULL);
+		if ((((int32_t)L_27) < ((int32_t)L_29)))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:354>
+		int32_t L_30 = V_0;
+		if ((((int32_t)L_30) < ((int32_t)0)))
+		{
+			goto IL_0095;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:358>
+		CHECKED_LOCAL_INIT(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticInit,(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5* L_31 = ((UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var))->___Instances;
+		int32_t L_32 = V_0;
+		NullCheck(L_31);
+		UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* L_33;
+		L_33 = List_1_get_Item_m6B37239A043FA360AE6BCEE057AE1C77D5FFFCE2(L_31, L_32, NULL);
+		return L_33;
+	}
+
+IL_0095:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:361>
+		return (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F*)NULL;
+	}
+}
+// Method Definition Index: 107619
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnderwaterArea_CameraIntersectsFast_mCC3AD4A2BDEDDDACAE6AE489C28C6BB4F5503076 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_targetCamera, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	float V_2 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:370>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_0 = __this->___boxCollider;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_2 = __this->___boxCollider;
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = Collider_get_enabled_mDBFB488088ADB14C8016A83EF445653AC5A4A12B(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_4 = __this->___boxCollider;
+		NullCheck(L_4);
+		bool L_5;
+		L_5 = Collider_get_isTrigger_mFF457F6AA71D173F9A11BAF00C35E5AE12952F87(L_4, NULL);
+		if (L_5)
+		{
+			goto IL_0029;
+		}
+	}
+
+IL_0027:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:370>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:372>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
+		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_7 = __this->___boxCollider;
+		NullCheck(L_7);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = BoxCollider_get_size_mC1A2DD270B04DFF5961F9F90DC147C271F72258E(L_7, NULL);
+		NullCheck(L_6);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Transform_TransformVector_mFA6FB7570442728CB15D03C696353148711CDD98(L_6, L_8, NULL);
+		V_0 = L_9;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:373>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = V_0;
+		float L_11 = L_10.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		float L_13 = L_12.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14 = V_0;
+		float L_15 = L_14.___z;
+		float L_16;
+		L_16 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_13, L_15, NULL);
+		float L_17;
+		L_17 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_11, L_16, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:375>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_18;
+		L_18 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_19 = __this->___boxCollider;
+		NullCheck(L_19);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		L_20 = BoxCollider_get_center_mC370C79F9FC9398D0DD080500FA2EE14FC6E36C7(L_19, NULL);
+		NullCheck(L_18);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
+		L_21 = Transform_TransformPoint_m05BFF013DB830D7BFE44A007703694AE1062EE44(L_18, L_20, NULL);
+		V_1 = L_21;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:376>
+		V_2 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_17, (0.5f))), (10.0f)));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:378>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_22 = ___0_targetCamera;
+		NullCheck(L_22);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23;
+		L_23 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_22, NULL);
+		NullCheck(L_23);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
+		L_24 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_23, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26;
+		L_26 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_24, L_25, NULL);
+		V_3 = L_26;
+		float L_27;
+		L_27 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_3), NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:380>
+		float L_28 = V_2;
+		float L_29 = V_2;
+		return (bool)((((int32_t)((!(((float)L_27) <= ((float)((float)il2cpp_codegen_multiply(L_28, L_29)))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 107620
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnderwaterArea_CameraIntersects_m3015DD875BD5FB30838DAC48017A2DA8AFF479C5 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_targetCamera, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_closestPoint, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	int32_t G_B11_0 = 0;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:391>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = ___1_closestPoint;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:393>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_2 = __this->___boxCollider;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_2, NULL);
+		if (L_3)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:393>
+		return (bool)0;
+	}
+
+IL_001a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:394>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_4 = __this->___boxCollider;
+		NullCheck(L_4);
+		bool L_5;
+		L_5 = Collider_get_isTrigger_mFF457F6AA71D173F9A11BAF00C35E5AE12952F87(L_4, NULL);
+		if (L_5)
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:394>
+		return (bool)0;
+	}
+
+IL_0029:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:395>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_6 = __this->___boxCollider;
+		NullCheck(L_6);
+		bool L_7;
+		L_7 = Collider_get_enabled_mDBFB488088ADB14C8016A83EF445653AC5A4A12B(L_6, NULL);
+		if (L_7)
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:395>
+		return (bool)0;
+	}
+
+IL_0038:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:397>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_8 = ___0_targetCamera;
+		float L_9 = __this->___waterlineOffset;
+		UnderwaterUtilities_GetNearPlaneCorners_m25704B3DA4B0870A5795285325C119905E728D54(L_8, L_9, (&V_0), (&V_1), (&V_2), (&V_3), NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:400>
+		float* L_10 = (float*)(&(&V_0)->___y);
+		float* L_11 = L_10;
+		float L_12 = *(L_11);
+		*(L_11) = ((float)il2cpp_codegen_subtract(L_12, (3.0f)));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:401>
+		float* L_13 = (float*)(&(&V_1)->___y);
+		float* L_14 = L_13;
+		float L_15 = *(L_14);
+		*(L_14) = ((float)il2cpp_codegen_subtract(L_15, (3.0f)));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:405>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = V_0;
+		bool L_17;
+		L_17 = UnderwaterArea_U3CCameraIntersectsU3Eg__PositionInsideVolumeU7C34_0_mFBB1773B00696FC53751EC84037E5339BC93D36F(__this, L_16, NULL);
+		if (L_17)
+		{
+			goto IL_0090;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = V_1;
+		bool L_19;
+		L_19 = UnderwaterArea_U3CCameraIntersectsU3Eg__PositionInsideVolumeU7C34_0_mFBB1773B00696FC53751EC84037E5339BC93D36F(__this, L_18, NULL);
+		if (L_19)
+		{
+			goto IL_0090;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = V_2;
+		bool L_21;
+		L_21 = UnderwaterArea_U3CCameraIntersectsU3Eg__PositionInsideVolumeU7C34_0_mFBB1773B00696FC53751EC84037E5339BC93D36F(__this, L_20, NULL);
+		if (L_21)
+		{
+			goto IL_0090;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = V_3;
+		bool L_23;
+		L_23 = UnderwaterArea_U3CCameraIntersectsU3Eg__PositionInsideVolumeU7C34_0_mFBB1773B00696FC53751EC84037E5339BC93D36F(__this, L_22, NULL);
+		G_B11_0 = ((int32_t)(L_23));
+		goto IL_0091;
+	}
+
+IL_0090:
+	{
+		G_B11_0 = 1;
+	}
+
+IL_0091:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:407>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_24 = ___1_closestPoint;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_25 = ___0_targetCamera;
+		NullCheck(L_25);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_26;
+		L_26 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_25, NULL);
+		NullCheck(L_26);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
+		L_27 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_26, NULL);
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_28 = __this->___boxCollider;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29;
+		L_29 = UnderwaterUtilities_GetClosestPointOnSurface_m1AD042995158C24EC8571D3DFCFEA65F24CC11E2(L_27, L_28, NULL);
+		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_24 = L_29;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:409>
+		return (bool)G_B11_0;
+	}
+}
+// Method Definition Index: 107621
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnderwaterArea_CameraSubmerged_m5D2AE296F435722248329BE49CB6B35C9A1DA053 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_targetCamera, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:414>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = ___0_targetCamera;
+		float L_1 = __this->___waterlineOffset;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = UnderwaterUtilities_GetNearPlaneTopPosition_m18184EB3DC0CB9CD4F4EB05940CBA7A5779F47BE(L_0, L_1, NULL);
+		float L_3 = L_2.___y;
+		float L_4;
+		L_4 = UnderwaterArea_get_CurrentWaterLevel_mD035B0E4C9897467FC80E454302DAC1DB22C1CED(__this, NULL);
+		return (bool)((((float)((float)il2cpp_codegen_add(L_3, (3.0f)))) < ((float)((float)il2cpp_codegen_subtract(L_4, (3.0f)))))? 1 : 0);
+	}
+}
+// Method Definition Index: 107622
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UnderwaterArea_CameraSubmersionAmount_m5E6B15A89DF8EB41EF7E412B53ECEB0A05F15BCF (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_targetCamera, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:425>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = ___0_targetCamera;
+		float L_1 = __this->___waterlineOffset;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = UnderwaterUtilities_GetNearPlaneTopPosition_m18184EB3DC0CB9CD4F4EB05940CBA7A5779F47BE(L_0, L_1, NULL);
+		float L_3 = L_2.___y;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:426>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_4 = ___0_targetCamera;
+		float L_5 = __this->___waterlineOffset;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = UnderwaterUtilities_GetNearPlaneBottomPosition_m6989D39C4BCD993DBC4D2D0257B75EB467C31F3D(L_4, L_5, NULL);
+		float L_7 = L_6.___y;
+		V_0 = L_7;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:428>
+		float L_8 = V_0;
+		V_1 = ((float)il2cpp_codegen_subtract(L_3, L_8));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:430>
+		float L_9;
+		L_9 = UnderwaterArea_get_CurrentWaterLevel_mD035B0E4C9897467FC80E454302DAC1DB22C1CED(__this, NULL);
+		float L_10 = V_0;
+		float L_11 = V_1;
+		float L_12;
+		L_12 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(((float)il2cpp_codegen_subtract(L_9, L_10)), (0.0f), L_11, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:432>
+		float L_13 = V_1;
+		return ((float)(L_12/L_13));
+	}
+}
+// Method Definition Index: 107623
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UnderwaterArea_GetColliderPlaneHeight_m9F7FA1517AA2FD99FF74FDE3D561E0B262AD5013 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) 
+{
+	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:437>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_0 = __this->___boxCollider;
+		NullCheck(L_0);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_1;
+		L_1 = Collider_get_bounds_mCC32F749590E9A85C7930E5355661367F78E4CB4(L_0, NULL);
+		V_0 = L_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline((&V_0), NULL);
+		float L_3 = L_2.___y;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_4 = __this->___boxCollider;
+		NullCheck(L_4);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_5;
+		L_5 = Collider_get_bounds_mCC32F749590E9A85C7930E5355661367F78E4CB4(L_4, NULL);
+		V_0 = L_5;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Bounds_get_extents_mFE6DC407FCE2341BE2C750CB554055D211281D25_inline((&V_0), NULL);
+		float L_7 = L_6.___y;
+		return ((float)il2cpp_codegen_add(L_3, L_7));
+	}
+}
+// Method Definition Index: 107624
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_SetColliderPlaneHeight_m84764902C12FA0640D3DD10C3ECD239C829886AF (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, float ___0_height, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:443>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_0 = __this->___boxCollider;
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = BoxCollider_get_center_mC370C79F9FC9398D0DD080500FA2EE14FC6E36C7(L_0, NULL);
+		float L_2 = L_1.___y;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_3 = __this->___boxCollider;
+		NullCheck(L_3);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_3, NULL);
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_4, NULL);
+		float L_6 = L_5.___y;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_7 = __this->___boxCollider;
+		NullCheck(L_7);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = BoxCollider_get_size_mC1A2DD270B04DFF5961F9F90DC147C271F72258E(L_7, NULL);
+		float L_9 = L_8.___y;
+		V_0 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_subtract(L_2, L_6)), ((float)il2cpp_codegen_multiply(L_9, (0.5f)))));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:444>
+		float L_10 = ___0_height;
+		float L_11 = V_0;
+		V_1 = ((float)il2cpp_codegen_subtract(L_10, L_11));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:445>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_12 = __this->___boxCollider;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_13 = __this->___boxCollider;
+		NullCheck(L_13);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = BoxCollider_get_size_mC1A2DD270B04DFF5961F9F90DC147C271F72258E(L_13, NULL);
+		float L_15 = L_14.___x;
+		float L_16 = V_1;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_17 = __this->___boxCollider;
+		NullCheck(L_17);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = BoxCollider_get_size_mC1A2DD270B04DFF5961F9F90DC147C271F72258E(L_17, NULL);
+		float L_19 = L_18.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		memset((&L_20), 0, sizeof(L_20));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_20), L_15, L_16, L_19, NULL);
+		NullCheck(L_12);
+		BoxCollider_set_size_m8374267FDE5DD628973E0E5E1331E781552B855A(L_12, L_20, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:446>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_21 = __this->___boxCollider;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_22 = __this->___boxCollider;
+		NullCheck(L_22);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
+		L_23 = BoxCollider_get_center_mC370C79F9FC9398D0DD080500FA2EE14FC6E36C7(L_22, NULL);
+		float L_24 = L_23.___x;
+		float L_25 = V_0;
+		float L_26 = V_1;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_27 = __this->___boxCollider;
+		NullCheck(L_27);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28;
+		L_28 = BoxCollider_get_center_mC370C79F9FC9398D0DD080500FA2EE14FC6E36C7(L_27, NULL);
+		float L_29 = L_28.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_30;
+		memset((&L_30), 0, sizeof(L_30));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_30), L_24, ((float)il2cpp_codegen_add(L_25, ((float)il2cpp_codegen_multiply(L_26, (0.5f))))), L_29, NULL);
+		NullCheck(L_21);
+		BoxCollider_set_center_m0AB0482699735FEE8306A7FCAAE66A76C479F0F0(L_21, L_30, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:447>
+		return;
+	}
+}
+// Method Definition Index: 107625
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_SetColliderPlaneDepth_m5510D96BB8F6AA7874F83388454A4DBB1FF680A5 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, float ___0_depth, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:452>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_0 = __this->___boxCollider;
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = BoxCollider_get_center_mC370C79F9FC9398D0DD080500FA2EE14FC6E36C7(L_0, NULL);
+		float L_2 = L_1.___y;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_3 = __this->___boxCollider;
+		NullCheck(L_3);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_3, NULL);
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_4, NULL);
+		float L_6 = L_5.___y;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_7 = __this->___boxCollider;
+		NullCheck(L_7);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = BoxCollider_get_size_mC1A2DD270B04DFF5961F9F90DC147C271F72258E(L_7, NULL);
+		float L_9 = L_8.___y;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:453>
+		float L_10 = ___0_depth;
+		V_0 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_2, L_6)), ((float)il2cpp_codegen_multiply(L_9, (0.5f))))), L_10));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:454>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_11 = __this->___boxCollider;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_12 = __this->___boxCollider;
+		NullCheck(L_12);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = BoxCollider_get_size_mC1A2DD270B04DFF5961F9F90DC147C271F72258E(L_12, NULL);
+		float L_14 = L_13.___x;
+		float L_15 = V_0;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_16 = __this->___boxCollider;
+		NullCheck(L_16);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = BoxCollider_get_size_mC1A2DD270B04DFF5961F9F90DC147C271F72258E(L_16, NULL);
+		float L_18 = L_17.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		memset((&L_19), 0, sizeof(L_19));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_19), L_14, L_15, L_18, NULL);
+		NullCheck(L_11);
+		BoxCollider_set_size_m8374267FDE5DD628973E0E5E1331E781552B855A(L_11, L_19, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:455>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_20 = __this->___boxCollider;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_21 = __this->___boxCollider;
+		NullCheck(L_21);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		L_22 = BoxCollider_get_center_mC370C79F9FC9398D0DD080500FA2EE14FC6E36C7(L_21, NULL);
+		float L_23 = L_22.___x;
+		float L_24 = ___0_depth;
+		float L_25 = V_0;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_26 = __this->___boxCollider;
+		NullCheck(L_26);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
+		L_27 = BoxCollider_get_center_mC370C79F9FC9398D0DD080500FA2EE14FC6E36C7(L_26, NULL);
+		float L_28 = L_27.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29;
+		memset((&L_29), 0, sizeof(L_29));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_29), L_23, ((float)il2cpp_codegen_add(L_24, ((float)il2cpp_codegen_multiply(L_25, (0.5f))))), L_28, NULL);
+		NullCheck(L_20);
+		BoxCollider_set_center_m0AB0482699735FEE8306A7FCAAE66A76C479F0F0(L_20, L_29, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:456>
+		return;
+	}
+}
+// Method Definition Index: 107626
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea_OnDrawGizmosSelected_m1AD43F3C174FBEBFA872653F59663C173263D786 (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:460>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_0 = __this->___boxCollider;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:460>
+		return;
+	}
+
+IL_000e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:462>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_2 = __this->___boxCollider;
+		NullCheck(L_2);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
+		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_2, NULL);
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_3, NULL);
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_5 = __this->___boxCollider;
+		NullCheck(L_5);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
+		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_5, NULL);
+		NullCheck(L_6);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_7;
+		L_7 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_6, NULL);
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_8 = __this->___boxCollider;
+		NullCheck(L_8);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
+		L_9 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_8, NULL);
+		NullCheck(L_9);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
+		L_10 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_9, NULL);
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_11;
+		L_11 = Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline(L_4, L_7, L_10, NULL);
+		Gizmos_set_matrix_m100B4ACA7FBDFF65CE1BD0000E9E0D7566147A15(L_11, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:463>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_12;
+		memset((&L_12), 0, sizeof(L_12));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_12), (0.75999999f), (1.0f), (0.50999999f), (0.150000006f), NULL);
+		Gizmos_set_color_m53927A2741937484180B20B55F7F20F8F60C5797(L_12, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:464>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_13 = __this->___boxCollider;
+		NullCheck(L_13);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = BoxCollider_get_center_mC370C79F9FC9398D0DD080500FA2EE14FC6E36C7(L_13, NULL);
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_15 = __this->___boxCollider;
+		NullCheck(L_15);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = BoxCollider_get_size_mC1A2DD270B04DFF5961F9F90DC147C271F72258E(L_15, NULL);
+		Gizmos_DrawWireCube_m343533B3955A2D04A8638280D0EF537274A1FD8B(L_14, L_16, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:468>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_17 = __this->___boxCollider;
+		NullCheck(L_17);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_18;
+		L_18 = Collider_get_bounds_mCC32F749590E9A85C7930E5355661367F78E4CB4(L_17, NULL);
+		V_2 = L_18;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline((&V_2), NULL);
+		float L_20 = L_19.___x;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_21 = __this->___boxCollider;
+		NullCheck(L_21);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_22;
+		L_22 = Collider_get_bounds_mCC32F749590E9A85C7930E5355661367F78E4CB4(L_21, NULL);
+		V_2 = L_22;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
+		L_23 = Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline((&V_2), NULL);
+		float L_24 = L_23.___z;
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_0), L_20, (0.0f), L_24, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:469>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_25;
+		L_25 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_25);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26;
+		L_26 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_25, NULL);
+		V_1 = L_26;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:471>
+		bool L_27 = __this->___visualizeWaterLevel;
+		if (!L_27)
+		{
+			goto IL_010d;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:473>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_28;
+		memset((&L_28), 0, sizeof(L_28));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_28), (0.75999999f), (1.0f), (0.50999999f), (0.5f), NULL);
+		Gizmos_set_color_m53927A2741937484180B20B55F7F20F8F60C5797(L_28, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:475>
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_29;
+		L_29 = Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline(NULL);
+		Gizmos_set_matrix_m100B4ACA7FBDFF65CE1BD0000E9E0D7566147A15(L_29, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:476>
+		float L_30;
+		L_30 = UnderwaterArea_get_CurrentWaterLevel_mD035B0E4C9897467FC80E454302DAC1DB22C1CED(__this, NULL);
+		(&V_1)->___y = L_30;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:477>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32 = V_0;
+		Gizmos_DrawCube_m4417EAEA479EF4AD52445810D840BA8FCBC6EF3F(L_31, L_32, NULL);
+	}
+
+IL_010d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:483>
+		return;
+	}
+}
+// Method Definition Index: 107627
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea__ctor_mD8608AF8CE4035A948CFEC619DEE2107D13B828E (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m464003A3C8678F59046438F49519A287F3A2B83E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:42>
+		__this->___waterlineOffset = (0.100000001f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:44>
+		__this->___waterlineThickness = (0.0500000007f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:63>
+		__this->___lowPassCutoffFrequency = (800.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:137>
+		List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F* L_0 = (List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F*)il2cpp_codegen_object_new(List_1_t8F43F82F3F08355526F253B6F5EDEE8836239D9F_il2cpp_TypeInfo_var);
+		List_1__ctor_m464003A3C8678F59046438F49519A287F3A2B83E(L_0, List_1__ctor_m464003A3C8678F59046438F49519A287F3A2B83E_RuntimeMethod_var);
+		__this->___particleEffects = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___particleEffects), (void*)L_0);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 107628
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterArea__cctor_mB0FB824E57F9997563331C140C2CC1817AAE5338 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mF946ACEFD78D5CFE6E10C56B1C60CE875C20F820_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:53>
+		List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5* L_0 = (List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5*)il2cpp_codegen_object_new(List_1_tE1794DF0C141B59A8AFAADDD208622E6D7DFC1F5_il2cpp_TypeInfo_var);
+		List_1__ctor_mF946ACEFD78D5CFE6E10C56B1C60CE875C20F820(L_0, List_1__ctor_mF946ACEFD78D5CFE6E10C56B1C60CE875C20F820_RuntimeMethod_var);
+		((UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var))->___Instances = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F_il2cpp_TypeInfo_var))->___Instances), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 107629
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnderwaterArea_U3CCameraIntersectsU3Eg__PositionInsideVolumeU7C34_0_mFBB1773B00696FC53751EC84037E5339BC93D36F (UnderwaterArea_tEEACFF75652E67A59BEFCF92B4B1BCED52A38D1F* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:403>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_position;
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_1 = __this->___boxCollider;
+		bool L_2;
+		L_2 = UnderwaterUtilities_PositionInsideVolume_m90E66FA489BBB20346D62F4E8D850BE4555EEA83(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 107630
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ShadingSettings__ctor_m94CF867E3CA80FD69FFBD1499065EC68E53DBBA4 (ShadingSettings_t1D43B3E2F05B8BB681BDABB55598D8760D3C853F* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:86>
+		__this->___fogDensity = (0.25f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:87>
+		__this->___fogStartDistance = (1.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:89>
+		__this->___fogBrightness = (1.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:91>
+		__this->___colorAbsorption = (0.00999999978f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:95>
+		__this->___heightFogDensity = (4.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:97>
+		__this->___heightFogStart = (1.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:99>
+		__this->___heightFogEnd = (20.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:101>
+		__this->___heightFogBrightness = (0.5f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:105>
+		__this->___causticsBrightness = (1.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:107>
+		__this->___translucencyStrength = (0.5f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:109>
+		__this->___translucencyExponent = (2.0f);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 107631
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleEffect__ctor_m1121E687A1BE9AEE17BF1AAC0813F7EDD392349C (ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:123>
+		__this->___minDepth = (3.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:125>
+		__this->___maxDepth = (10.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:127>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:127>
+		return;
+	}
+}
+// Method Definition Index: 107632
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParticleEffect__ctor_m9A803194842A32B762E19FD1B36FC3E6367A0CF3 (ParticleEffect_t34126CCBDB1E85B0052E67BB075AB8CD5AEABDC3* __this, float ___0_minDepth, float ___1_maxDepth, bool ___2_alignToSunRotation, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:123>
+		__this->___minDepth = (3.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:125>
+		__this->___maxDepth = (10.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:129>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:131>
+		float L_0 = ___0_minDepth;
+		__this->___minDepth = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:132>
+		float L_1 = ___1_maxDepth;
+		__this->___maxDepth = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:133>
+		bool L_2 = ___2_alignToSunRotation;
+		__this->___alignToSunRotation = L_2;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterArea.cs:134>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 107633
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnderwaterResources_t2EB21F9FABE6ADE155196B7FFF0CC6EC20532BBF* UnderwaterResources_Find_m64B9FABD5A758814CDBF8BB49E9438D58F819D96 (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterResources.cs:37>
+		return (UnderwaterResources_t2EB21F9FABE6ADE155196B7FFF0CC6EC20532BBF*)NULL;
+	}
+}
+// Method Definition Index: 107634
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterResources__ctor_m354B5254D0332EE546D8A3E1A0FA01A8B20DE60A (UnderwaterResources_t2EB21F9FABE6ADE155196B7FFF0CC6EC20532BBF* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		ScriptableObject__ctor_mD037FDB0B487295EA47F79A4DB1BF1846C9087FF(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 107635
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* UnderwaterUtilities_get_WaterLineMesh_m1B1CAE7E27F73F0E44CA718C797FAD15CF79A0B9 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnderwaterUtilities_t2F3AA5C303CE87D346E2E1DF00D194CA52D2663A_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:23>
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_0 = ((UnderwaterUtilities_t2F3AA5C303CE87D346E2E1DF00D194CA52D2663A_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterUtilities_t2F3AA5C303CE87D346E2E1DF00D194CA52D2663A_il2cpp_TypeInfo_var))->____WaterLineMesh;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Implicit_m93896EF7D68FA113C42D3FE2BC6F661FC7EF514A(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:25>
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_2;
+		L_2 = UnderwaterUtilities_CreateMaskMesh_mFC1FBE690D482728FBB45DE5F73EC57E5D39FE6D(NULL);
+		((UnderwaterUtilities_t2F3AA5C303CE87D346E2E1DF00D194CA52D2663A_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterUtilities_t2F3AA5C303CE87D346E2E1DF00D194CA52D2663A_il2cpp_TypeInfo_var))->____WaterLineMesh = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&((UnderwaterUtilities_t2F3AA5C303CE87D346E2E1DF00D194CA52D2663A_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterUtilities_t2F3AA5C303CE87D346E2E1DF00D194CA52D2663A_il2cpp_TypeInfo_var))->____WaterLineMesh), (void*)L_2);
+	}
+
+IL_0016:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:28>
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_3 = ((UnderwaterUtilities_t2F3AA5C303CE87D346E2E1DF00D194CA52D2663A_StaticFields*)il2cpp_codegen_static_fields_for(UnderwaterUtilities_t2F3AA5C303CE87D346E2E1DF00D194CA52D2663A_il2cpp_TypeInfo_var))->____WaterLineMesh;
+		return L_3;
+	}
+}
+// Method Definition Index: 107636
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* UnderwaterUtilities_CreateMaskMesh_mFC1FBE690D482728FBB45DE5F73EC57E5D39FE6D (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7F0BEBDE84C6A71EB35A23EEA9A8B080FC5A3234);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* V_4 = NULL;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_5 = NULL;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* V_6 = NULL;
+	ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* V_7 = NULL;
+	float V_8 = 0.0f;
+	float V_9 = 0.0f;
+	int32_t V_10 = 0;
+	int32_t V_11 = 0;
+	int32_t V_12 = 0;
+	int32_t V_13 = 0;
+	int32_t V_14 = 0;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:34>
+		int32_t L_0;
+		L_0 = Mathf_FloorToInt_m2A39AE881CAEE6B6A4B3BFEF9CA1ED40625F5AB7_inline((50.0f), NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:36>
+		int32_t L_1 = V_0;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_1, 1));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:37>
+		V_2 = 2;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:38>
+		int32_t L_2 = V_0;
+		V_3 = ((int32_t)il2cpp_codegen_multiply(L_2, 6));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:39>
+		int32_t L_3 = V_1;
+		int32_t L_4 = V_2;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:41>
+		int32_t L_5 = ((int32_t)il2cpp_codegen_multiply(L_3, L_4));
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_6 = (Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C*)SZArrayNew(Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C_il2cpp_TypeInfo_var, (uint32_t)L_5);
+		V_4 = L_6;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:42>
+		int32_t L_7 = V_3;
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_8 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)L_7);
+		V_5 = L_8;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:43>
+		int32_t L_9 = L_5;
+		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_10 = (Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA*)(Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA*)SZArrayNew(Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA_il2cpp_TypeInfo_var, (uint32_t)L_9);
+		V_6 = L_10;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:44>
+		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_11 = (ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389*)(ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389*)SZArrayNew(ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389_il2cpp_TypeInfo_var, (uint32_t)L_9);
+		V_7 = L_11;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:46>
+		int32_t L_12 = V_0;
+		float L_13 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_12,NULL));
+		V_8 = ((float)((1.0f)/L_13));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:47>
+		V_9 = (1.0f);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:49>
+		V_10 = 0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:50>
+		V_11 = 0;
+		goto IL_00d7;
+	}
+
+IL_0053:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:52>
+		V_12 = 0;
+		goto IL_00cc;
+	}
+
+IL_0058:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:54>
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_14 = V_4;
+		int32_t L_15 = V_10;
+		int32_t L_16 = V_12;
+		float L_17 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_16,NULL));
+		float L_18 = V_8;
+		int32_t L_19 = V_11;
+		float L_20 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_19,NULL));
+		float L_21 = V_9;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		memset((&L_22), 0, sizeof(L_22));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_22), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_17, L_18)), (0.5f))), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_20, L_21)), (0.5f))), (0.0f), NULL);
+		NullCheck(L_14);
+		(L_14)->SetAt(static_cast<il2cpp_array_size_t>(L_15), (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2)L_22);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:55>
+		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_23 = V_6;
+		int32_t L_24 = V_10;
+		int32_t L_25 = V_12;
+		float L_26 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_25,NULL));
+		float L_27 = V_8;
+		int32_t L_28 = V_11;
+		float L_29 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_28,NULL));
+		float L_30 = V_9;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_31;
+		memset((&L_31), 0, sizeof(L_31));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_31), ((float)il2cpp_codegen_multiply(L_26, L_27)), ((float)il2cpp_codegen_multiply(L_29, L_30)), NULL);
+		NullCheck(L_23);
+		(L_23)->SetAt(static_cast<il2cpp_array_size_t>(L_24), (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7)L_31);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:56>
+		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_32 = V_7;
+		int32_t L_33 = V_10;
+		int32_t L_34 = V_11;
+		float L_35 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_34,NULL));
+		float L_36 = V_9;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_37;
+		memset((&L_37), 0, sizeof(L_37));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_37), (0.0f), (0.0f), ((float)il2cpp_codegen_multiply(L_35, L_36)), (1.0f), NULL);
+		NullCheck(L_32);
+		(L_32)->SetAt(static_cast<il2cpp_array_size_t>(L_33), (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F)L_37);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:57>
+		int32_t L_38 = V_10;
+		V_10 = ((int32_t)il2cpp_codegen_add(L_38, 1));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:52>
+		int32_t L_39 = V_12;
+		V_12 = ((int32_t)il2cpp_codegen_add(L_39, 1));
+	}
+
+IL_00cc:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:52>
+		int32_t L_40 = V_12;
+		int32_t L_41 = V_1;
+		if ((((int32_t)L_40) < ((int32_t)L_41)))
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:50>
+		int32_t L_42 = V_11;
+		V_11 = ((int32_t)il2cpp_codegen_add(L_42, 1));
+	}
+
+IL_00d7:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:50>
+		int32_t L_43 = V_11;
+		int32_t L_44 = V_2;
+		if ((((int32_t)L_43) < ((int32_t)L_44)))
+		{
+			goto IL_0053;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:61>
+		V_10 = 0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:62>
+		V_13 = 0;
+		goto IL_0161;
+	}
+
+IL_00e7:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:64>
+		V_14 = 0;
+		goto IL_0156;
+	}
+
+IL_00ec:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:66>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_45 = V_5;
+		int32_t L_46 = V_10;
+		int32_t L_47 = V_13;
+		int32_t L_48 = V_1;
+		int32_t L_49 = V_14;
+		NullCheck(L_45);
+		(L_45)->SetAt(static_cast<il2cpp_array_size_t>(L_46), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_47, L_48)), L_49)));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:67>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_50 = V_5;
+		int32_t L_51 = V_10;
+		int32_t L_52 = V_13;
+		int32_t L_53 = V_1;
+		int32_t L_54 = V_14;
+		NullCheck(L_50);
+		(L_50)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_51, 1))), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_add(L_52, 1)), L_53)), L_54)));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:68>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_55 = V_5;
+		int32_t L_56 = V_10;
+		int32_t L_57 = V_13;
+		int32_t L_58 = V_1;
+		int32_t L_59 = V_14;
+		NullCheck(L_55);
+		(L_55)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_56, 2))), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_57, L_58)), L_59)), 1)));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:70>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_60 = V_5;
+		int32_t L_61 = V_10;
+		int32_t L_62 = V_13;
+		int32_t L_63 = V_1;
+		int32_t L_64 = V_14;
+		NullCheck(L_60);
+		(L_60)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_61, 3))), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_add(L_62, 1)), L_63)), L_64)));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:71>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_65 = V_5;
+		int32_t L_66 = V_10;
+		int32_t L_67 = V_13;
+		int32_t L_68 = V_1;
+		int32_t L_69 = V_14;
+		NullCheck(L_65);
+		(L_65)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_66, 4))), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_add(L_67, 1)), L_68)), L_69)), 1)));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:72>
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_70 = V_5;
+		int32_t L_71 = V_10;
+		int32_t L_72 = V_13;
+		int32_t L_73 = V_1;
+		int32_t L_74 = V_14;
+		NullCheck(L_70);
+		(L_70)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_71, 5))), (int32_t)((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_72, L_73)), L_74)), 1)));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:73>
+		int32_t L_75 = V_10;
+		V_10 = ((int32_t)il2cpp_codegen_add(L_75, 6));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:64>
+		int32_t L_76 = V_14;
+		V_14 = ((int32_t)il2cpp_codegen_add(L_76, 1));
+	}
+
+IL_0156:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:64>
+		int32_t L_77 = V_14;
+		int32_t L_78 = V_0;
+		if ((((int32_t)L_77) < ((int32_t)L_78)))
+		{
+			goto IL_00ec;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:62>
+		int32_t L_79 = V_13;
+		V_13 = ((int32_t)il2cpp_codegen_add(L_79, 1));
+	}
+
+IL_0161:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:62>
+		int32_t L_80 = V_13;
+		if ((((int32_t)L_80) < ((int32_t)1)))
+		{
+			goto IL_00e7;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:77>
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_81 = (Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4*)il2cpp_codegen_object_new(Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4_il2cpp_TypeInfo_var);
+		Mesh__ctor_m5A9AECEDDAFFD84811ED8928012BDE97A9CEBD00(L_81, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:79>
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_82 = L_81;
+		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_83 = V_4;
+		NullCheck(L_82);
+		Mesh_set_vertices_m5BB814D89E9ACA00DBF19F7D8E22CB73AC73FE5C(L_82, L_83, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:80>
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_84 = L_82;
+		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_85 = V_6;
+		NullCheck(L_84);
+		Mesh_set_uv_m6ED9C50E0DA8166DD48AC40FD6C828B9AD2E9617(L_84, L_85, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:81>
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_86 = L_84;
+		ColorU5BU5D_t612261CF293F6FFC3D80AB52259FF0DC2B2CC389* L_87 = V_7;
+		NullCheck(L_86);
+		Mesh_set_colors_m5558BAAA60676427B7954F1694A1765B000EB0FE(L_86, L_87, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:83>
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_88 = L_86;
+		NullCheck(L_88);
+		Mesh_set_subMeshCount_m8E4DB392DB0621F7DFF8543FF3943A13072B8A28(L_88, 2, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:84>
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_89 = L_88;
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_90 = V_5;
+		NullCheck(L_89);
+		Mesh_SetTriangles_mD97664344427EB85BB6DC2EF91479E03B9114258(L_89, L_90, 0, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:85>
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_91 = L_89;
+		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_92 = V_5;
+		NullCheck(L_91);
+		Mesh_SetTriangles_mD97664344427EB85BB6DC2EF91479E03B9114258(L_91, L_92, 1, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:88>
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_93 = L_91;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_94;
+		L_94 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_95;
+		memset((&L_95), 0, sizeof(L_95));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_95), (10000.0f), (10000.0f), (10000.0f), NULL);
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_96;
+		memset((&L_96), 0, sizeof(L_96));
+		Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline((&L_96), L_94, L_95, NULL);
+		NullCheck(L_93);
+		Mesh_set_bounds_m2E526E9B61ACA77D644C22A9D8EB49583012B54E(L_93, L_96, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:90>
+		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_97 = L_93;
+		NullCheck(L_97);
+		Object_set_name_mC79E6DC8FFD72479C90F0C4CC7F42A0FEAF5AE47(L_97, _stringLiteral7F0BEBDE84C6A71EB35A23EEA9A8B080FC5A3234, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:92>
+		return L_97;
+	}
+}
+// Method Definition Index: 107637
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnderwaterUtilities_GetNearPlaneCorners_m25704B3DA4B0870A5795285325C119905E728D54 (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_camera, float ___1_nearPlaneOffset, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___2_bottomLeft, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___3_bottomRight, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___4_topLeft, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___5_topRight, const RuntimeMethod* method) 
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_0 = NULL;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	float V_3 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:97>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = ___0_camera;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:99>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_2 = ___0_camera;
+		NullCheck(L_2);
+		float L_3;
+		L_3 = Camera_get_nearClipPlane_m5E8FAF84326E3192CB036BD29DCCDAF6A9861013(L_2, NULL);
+		float L_4 = ___1_nearPlaneOffset;
+		V_1 = ((float)il2cpp_codegen_add(L_3, L_4));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:100>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_5 = ___0_camera;
+		NullCheck(L_5);
+		float L_6;
+		L_6 = Camera_get_nearClipPlane_m5E8FAF84326E3192CB036BD29DCCDAF6A9861013(L_5, NULL);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_7 = ___0_camera;
+		NullCheck(L_7);
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_8;
+		L_8 = Camera_get_projectionMatrix_m9B943EFDD6418528A055321E14F75F1511DD9B4A(L_7, NULL);
+		float L_9 = L_8.___m11;
+		V_2 = ((float)(L_6/L_9));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:101>
+		float L_10 = V_2;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_11 = ___0_camera;
+		NullCheck(L_11);
+		float L_12;
+		L_12 = Camera_get_aspect_m48BF8820EA2D55BE0D154BC5546819FB65BE257D(L_11, NULL);
+		V_3 = ((float)il2cpp_codegen_multiply(L_10, L_12));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:103>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13 = V_0;
+		NullCheck(L_13);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_13, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_15 = V_0;
+		NullCheck(L_15);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_15, NULL);
+		float L_17 = V_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_16, L_17, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_14, L_18, NULL);
+		V_4 = L_19;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:104>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20 = V_0;
+		NullCheck(L_20);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
+		L_21 = Transform_get_up_mE47A9D9D96422224DD0539AA5524DA5440145BB2(L_20, NULL);
+		float L_22 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
+		L_23 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_21, L_22, NULL);
+		V_5 = L_23;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:105>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_24 = V_0;
+		NullCheck(L_24);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25;
+		L_25 = Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4(L_24, NULL);
+		float L_26 = V_3;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
+		L_27 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_25, L_26, NULL);
+		V_6 = L_27;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:107>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_28 = ___4_topLeft;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29 = V_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_30 = V_5;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31;
+		L_31 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_29, L_30, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32 = V_6;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33;
+		L_33 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_31, L_32, NULL);
+		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_28 = L_33;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:108>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_34 = ___5_topRight;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_35 = V_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36 = V_5;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_37;
+		L_37 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_35, L_36, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_38 = V_6;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_39;
+		L_39 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_37, L_38, NULL);
+		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_34 = L_39;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:109>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_40 = ___2_bottomLeft;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41 = V_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_42 = V_5;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43;
+		L_43 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_41, L_42, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_44 = V_6;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_45;
+		L_45 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_43, L_44, NULL);
+		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_40 = L_45;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:110>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_46 = ___3_bottomRight;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_47 = V_4;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_48 = V_5;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_49;
+		L_49 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_47, L_48, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_50 = V_6;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_51;
+		L_51 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_49, L_50, NULL);
+		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_46 = L_51;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:111>
+		return;
+	}
+}
+// Method Definition Index: 107638
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float UnderwaterUtilities_GetNearPlaneHeight_m3342D437DA2FBB89FA7A7A7360F51E0550D9C102 (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_camera, const RuntimeMethod* method) 
+{
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:115>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = ___0_camera;
+		NullCheck(L_0);
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_1;
+		L_1 = Camera_get_projectionMatrix_m9B943EFDD6418528A055321E14F75F1511DD9B4A(L_0, NULL);
+		V_0 = L_1;
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_2;
+		L_2 = Matrix4x4_get_inverse_m4F4A881CD789281EA90EB68CFD39F36C8A81E6BD_inline((&V_0), NULL);
+		float L_3 = L_2.___m11;
+		return L_3;
+	}
+}
+// Method Definition Index: 107639
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 UnderwaterUtilities_GetNearPlaneBottomPosition_m6989D39C4BCD993DBC4D2D0257B75EB467C31F3D (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_targetCamera, float ___1_offset, const RuntimeMethod* method) 
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:120>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = ___0_targetCamera;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:122>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:123>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = V_0;
+		NullCheck(L_2);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_2, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = V_0;
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_4, NULL);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_6 = ___0_targetCamera;
+		NullCheck(L_6);
+		float L_7;
+		L_7 = Camera_get_nearClipPlane_m5E8FAF84326E3192CB036BD29DCCDAF6A9861013(L_6, NULL);
+		float L_8 = ___1_offset;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_5, ((float)il2cpp_codegen_add(L_7, L_8)), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
+		L_10 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_3, L_9, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = V_0;
+		NullCheck(L_11);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Transform_get_up_mE47A9D9D96422224DD0539AA5524DA5440145BB2(L_11, NULL);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_13 = ___0_targetCamera;
+		NullCheck(L_13);
+		float L_14;
+		L_14 = Camera_get_nearClipPlane_m5E8FAF84326E3192CB036BD29DCCDAF6A9861013(L_13, NULL);
+		float L_15 = ___1_offset;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_16 = ___0_targetCamera;
+		float L_17;
+		L_17 = UnderwaterUtilities_GetNearPlaneHeight_m3342D437DA2FBB89FA7A7A7360F51E0550D9C102(L_16, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_12, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_14, L_15)), L_17)), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_10, L_18, NULL);
+		return L_19;
+	}
+}
+// Method Definition Index: 107640
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 UnderwaterUtilities_GetNearPlaneTopPosition_m18184EB3DC0CB9CD4F4EB05940CBA7A5779F47BE (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_targetCamera, float ___1_offset, const RuntimeMethod* method) 
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:128>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_0 = ___0_targetCamera;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:130>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:131>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = V_0;
+		NullCheck(L_2);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_2, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = V_0;
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_4, NULL);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_6 = ___0_targetCamera;
+		NullCheck(L_6);
+		float L_7;
+		L_7 = Camera_get_nearClipPlane_m5E8FAF84326E3192CB036BD29DCCDAF6A9861013(L_6, NULL);
+		float L_8 = ___1_offset;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_5, ((float)il2cpp_codegen_add(L_7, L_8)), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
+		L_10 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_3, L_9, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = V_0;
+		NullCheck(L_11);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Transform_get_up_mE47A9D9D96422224DD0539AA5524DA5440145BB2(L_11, NULL);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_13 = ___0_targetCamera;
+		NullCheck(L_13);
+		float L_14;
+		L_14 = Camera_get_nearClipPlane_m5E8FAF84326E3192CB036BD29DCCDAF6A9861013(L_13, NULL);
+		float L_15 = ___1_offset;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_16 = ___0_targetCamera;
+		float L_17;
+		L_17 = UnderwaterUtilities_GetNearPlaneHeight_m3342D437DA2FBB89FA7A7A7360F51E0550D9C102(L_16, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_12, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_14, L_15)), L_17)), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_10, L_18, NULL);
+		return L_19;
+	}
+}
+// Method Definition Index: 107641
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool UnderwaterUtilities_PositionInsideVolume_m90E66FA489BBB20346D62F4E8D850BE4555EEA83 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* ___1_boxCollider, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:142>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_0 = ___1_boxCollider;
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = BoxCollider_get_center_mC370C79F9FC9398D0DD080500FA2EE14FC6E36C7(L_0, NULL);
+		V_0 = L_1;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:143>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_2 = ___1_boxCollider;
+		NullCheck(L_2);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = BoxCollider_get_size_mC1A2DD270B04DFF5961F9F90DC147C271F72258E(L_2, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_3, (0.5f), NULL);
+		V_1 = L_4;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:146>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_5 = ___1_boxCollider;
+		NullCheck(L_5);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
+		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_5, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = ___0_position;
+		NullCheck(L_6);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Transform_InverseTransformPoint_m18CD395144D9C78F30E15A5B82B6670E792DBA5D(L_6, L_7, NULL);
+		___0_position = L_8;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:148>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:149>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:150>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:151>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = ___0_position;
+		float L_10 = L_9.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = V_0;
+		float L_12 = L_11.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_1;
+		float L_14 = L_13.___x;
+		if ((!(((float)L_10) >= ((float)((float)il2cpp_codegen_subtract(L_12, L_14))))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = ___0_position;
+		float L_16 = L_15.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17 = V_0;
+		float L_18 = L_17.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = V_1;
+		float L_20 = L_19.___x;
+		if ((!(((float)L_16) <= ((float)((float)il2cpp_codegen_add(L_18, L_20))))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21 = ___0_position;
+		float L_22 = L_21.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_0;
+		float L_24 = L_23.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = V_1;
+		float L_26 = L_25.___y;
+		if ((!(((float)L_22) >= ((float)((float)il2cpp_codegen_subtract(L_24, L_26))))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27 = ___0_position;
+		float L_28 = L_27.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29 = V_0;
+		float L_30 = L_29.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31 = V_1;
+		float L_32 = L_31.___y;
+		if ((!(((float)L_28) <= ((float)((float)il2cpp_codegen_add(L_30, L_32))))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33 = ___0_position;
+		float L_34 = L_33.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_35 = V_0;
+		float L_36 = L_35.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_37 = V_1;
+		float L_38 = L_37.___z;
+		if ((!(((float)L_34) >= ((float)((float)il2cpp_codegen_subtract(L_36, L_38))))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_39 = ___0_position;
+		float L_40 = L_39.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41 = V_0;
+		float L_42 = L_41.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43 = V_1;
+		float L_44 = L_43.___z;
+		return (bool)((((int32_t)((!(((float)L_40) <= ((float)((float)il2cpp_codegen_add(L_42, L_44)))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+
+IL_00a8:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:153>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 107642
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 UnderwaterUtilities_GetClosestPointOnSurface_m1AD042995158C24EC8571D3DFCFEA65F24CC11E2 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* ___1_boxCollider, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	float V_3 = 0.0f;
+	float V_4 = 0.0f;
+	float V_5 = 0.0f;
+	float V_6 = 0.0f;
+	float V_7 = 0.0f;
+	float V_8 = 0.0f;
+	float V_9 = 0.0f;
+	int32_t G_B7_0 = 0;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:159>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_0 = ___1_boxCollider;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_0, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_position;
+		NullCheck(L_1);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Transform_InverseTransformPoint_m18CD395144D9C78F30E15A5B82B6670E792DBA5D(L_1, L_2, NULL);
+		V_0 = L_3;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:160>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_4 = ___1_boxCollider;
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = BoxCollider_get_center_mC370C79F9FC9398D0DD080500FA2EE14FC6E36C7(L_4, NULL);
+		V_1 = L_5;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:161>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_6 = ___1_boxCollider;
+		NullCheck(L_6);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = BoxCollider_get_size_mC1A2DD270B04DFF5961F9F90DC147C271F72258E(L_6, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_7, (0.5f), NULL);
+		V_2 = L_8;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:164>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:165>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:166>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:167>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_0;
+		float L_10 = L_9.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = V_1;
+		float L_12 = L_11.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_2;
+		float L_14 = L_13.___x;
+		if ((!(((float)L_10) >= ((float)((float)il2cpp_codegen_subtract(L_12, L_14))))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = V_0;
+		float L_16 = L_15.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17 = V_1;
+		float L_18 = L_17.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = V_2;
+		float L_20 = L_19.___x;
+		if ((!(((float)L_16) <= ((float)((float)il2cpp_codegen_add(L_18, L_20))))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21 = V_0;
+		float L_22 = L_21.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_1;
+		float L_24 = L_23.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = V_2;
+		float L_26 = L_25.___y;
+		if ((!(((float)L_22) >= ((float)((float)il2cpp_codegen_subtract(L_24, L_26))))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27 = V_0;
+		float L_28 = L_27.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29 = V_1;
+		float L_30 = L_29.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31 = V_2;
+		float L_32 = L_31.___y;
+		if ((!(((float)L_28) <= ((float)((float)il2cpp_codegen_add(L_30, L_32))))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33 = V_0;
+		float L_34 = L_33.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_35 = V_1;
+		float L_36 = L_35.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_37 = V_2;
+		float L_38 = L_37.___z;
+		if ((!(((float)L_34) >= ((float)((float)il2cpp_codegen_subtract(L_36, L_38))))))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_39 = V_0;
+		float L_40 = L_39.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41 = V_1;
+		float L_42 = L_41.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43 = V_2;
+		float L_44 = L_43.___z;
+		G_B7_0 = ((((int32_t)((!(((float)L_40) <= ((float)((float)il2cpp_codegen_add(L_42, L_44)))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_00a9;
+	}
+
+IL_00a8:
+	{
+		G_B7_0 = 0;
+	}
+
+IL_00a9:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:169>
+		if (G_B7_0)
+		{
+			goto IL_00b3;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:172>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_45 = ___1_boxCollider;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_46 = ___0_position;
+		NullCheck(L_45);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_47;
+		L_47 = Collider_ClosestPoint_mFFF9B6F6CF9F18B22B325835A3E2E78A1C03BFCB(L_45, L_46, NULL);
+		return L_47;
+	}
+
+IL_00b3:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:176>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_48 = V_1;
+		float L_49 = L_48.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_50 = V_2;
+		float L_51 = L_50.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_52 = V_0;
+		float L_53 = L_52.___x;
+		V_3 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_49, L_51)), L_53));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:177>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_54 = V_0;
+		float L_55 = L_54.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_56 = V_1;
+		float L_57 = L_56.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_58 = V_2;
+		float L_59 = L_58.___x;
+		V_4 = ((float)il2cpp_codegen_subtract(L_55, ((float)il2cpp_codegen_subtract(L_57, L_59))));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:178>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_60 = V_1;
+		float L_61 = L_60.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_62 = V_2;
+		float L_63 = L_62.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_64 = V_0;
+		float L_65 = L_64.___y;
+		V_5 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_61, L_63)), L_65));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:179>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_66 = V_0;
+		float L_67 = L_66.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_68 = V_1;
+		float L_69 = L_68.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_70 = V_2;
+		float L_71 = L_70.___y;
+		V_6 = ((float)il2cpp_codegen_subtract(L_67, ((float)il2cpp_codegen_subtract(L_69, L_71))));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:180>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_72 = V_1;
+		float L_73 = L_72.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_74 = V_2;
+		float L_75 = L_74.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_76 = V_0;
+		float L_77 = L_76.___z;
+		V_7 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_73, L_75)), L_77));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:181>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_78 = V_0;
+		float L_79 = L_78.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_80 = V_1;
+		float L_81 = L_80.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_82 = V_2;
+		float L_83 = L_82.___z;
+		V_8 = ((float)il2cpp_codegen_subtract(L_79, ((float)il2cpp_codegen_subtract(L_81, L_83))));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:184>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:185>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:186>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:187>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:188>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_84 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)6);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_85 = L_84;
+		float L_86 = V_3;
+		NullCheck(L_85);
+		(L_85)->SetAt(static_cast<il2cpp_array_size_t>(0), (float)L_86);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_87 = L_85;
+		float L_88 = V_4;
+		NullCheck(L_87);
+		(L_87)->SetAt(static_cast<il2cpp_array_size_t>(1), (float)L_88);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_89 = L_87;
+		float L_90 = V_5;
+		NullCheck(L_89);
+		(L_89)->SetAt(static_cast<il2cpp_array_size_t>(2), (float)L_90);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_91 = L_89;
+		float L_92 = V_6;
+		NullCheck(L_91);
+		(L_91)->SetAt(static_cast<il2cpp_array_size_t>(3), (float)L_92);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_93 = L_91;
+		float L_94 = V_7;
+		NullCheck(L_93);
+		(L_93)->SetAt(static_cast<il2cpp_array_size_t>(4), (float)L_94);
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_95 = L_93;
+		float L_96 = V_8;
+		NullCheck(L_95);
+		(L_95)->SetAt(static_cast<il2cpp_array_size_t>(5), (float)L_96);
+		float L_97;
+		L_97 = Mathf_Min_mCE17F4139B7DF5BB96192C88AF390D3C99F11858_inline(L_95, NULL);
+		V_9 = L_97;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:191>
+		float L_98 = V_9;
+		float L_99 = V_3;
+		bool L_100;
+		L_100 = Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline(L_98, L_99, NULL);
+		if (!L_100)
+		{
+			goto IL_0183;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:192>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_101 = V_1;
+		float L_102 = L_101.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_103 = V_2;
+		float L_104 = L_103.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_add(L_102, L_104));
+		goto IL_021b;
+	}
+
+IL_0183:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:193>
+		float L_105 = V_9;
+		float L_106 = V_4;
+		bool L_107;
+		L_107 = Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline(L_105, L_106, NULL);
+		if (!L_107)
+		{
+			goto IL_01a4;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:194>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_108 = V_1;
+		float L_109 = L_108.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_110 = V_2;
+		float L_111 = L_110.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(L_109, L_111));
+		goto IL_021b;
+	}
+
+IL_01a4:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:195>
+		float L_112 = V_9;
+		float L_113 = V_5;
+		bool L_114;
+		L_114 = Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline(L_112, L_113, NULL);
+		if (!L_114)
+		{
+			goto IL_01c5;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:196>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_115 = V_1;
+		float L_116 = L_115.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_117 = V_2;
+		float L_118 = L_117.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_add(L_116, L_118));
+		goto IL_021b;
+	}
+
+IL_01c5:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:197>
+		float L_119 = V_9;
+		float L_120 = V_6;
+		bool L_121;
+		L_121 = Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline(L_119, L_120, NULL);
+		if (!L_121)
+		{
+			goto IL_01e6;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:198>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_122 = V_1;
+		float L_123 = L_122.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_124 = V_2;
+		float L_125 = L_124.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(L_123, L_125));
+		goto IL_021b;
+	}
+
+IL_01e6:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:199>
+		float L_126 = V_9;
+		float L_127 = V_7;
+		bool L_128;
+		L_128 = Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline(L_126, L_127, NULL);
+		if (!L_128)
+		{
+			goto IL_0207;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:200>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_129 = V_1;
+		float L_130 = L_129.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_131 = V_2;
+		float L_132 = L_131.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_add(L_130, L_132));
+		goto IL_021b;
+	}
+
+IL_0207:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:202>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_133 = V_1;
+		float L_134 = L_133.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_135 = V_2;
+		float L_136 = L_135.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_subtract(L_134, L_136));
+	}
+
+IL_021b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Stylized Water 3/Runtime/Underwater/UnderwaterUtilities.cs:205>
+		BoxCollider_tFA5D239388334D6DE0B8FFDAD6825C5B03786E23* L_137 = ___1_boxCollider;
+		NullCheck(L_137);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_138;
+		L_138 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_137, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_139 = V_0;
+		NullCheck(L_138);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_140;
+		L_140 = Transform_TransformPoint_m05BFF013DB830D7BFE44A007703694AE1062EE44(L_138, L_139, NULL);
+		return L_140;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 55654
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RenderTextureDescriptor_get_width_mB159E4EB08B23B19CCCFADB465864361FB840BFF_inline (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Texture.cs:14>
+		int32_t L_0 = __this->___U3CwidthU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 55656
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t RenderTextureDescriptor_get_height_m1006F9AA45029715C552C8A8C2F102F63D3A91EC_inline (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Texture.cs:15>
+		int32_t L_0 = __this->___U3CheightU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 56182
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2Int__ctor_mC20D1312133EB8CB63EC11067088B043660F11CE_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2Int.cs:43>
+		int32_t L_0 = ___0_x;
+		__this->___m_X = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2Int.cs:44>
+		int32_t L_1 = ___1_y;
+		__this->___m_Y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2Int.cs:45>
+		return;
+	}
+}
+// Method Definition Index: 56178
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_x_mA2CACB1B6E6B5AD0CCC32B2CD2EDCE3ECEB50576_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2Int.cs:21>
+		int32_t L_0 = __this->___m_X;
+		return L_0;
+	}
+}
+// Method Definition Index: 56180
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector2Int_get_y_m48454163ECF0B463FB5A16A0C4FC4B14DB0768B3_inline (Vector2Int_t69B2886EBAB732D9B880565E18E7568F3DE0CE6A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2Int.cs:31>
+		int32_t L_0 = __this->___m_Y;
+		return L_0;
+	}
+}
+// Method Definition Index: 55659
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void RenderTextureDescriptor_set_msaaSamples_m6910E09489372746391B14FBAF59A7237539D6C4_inline (RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Texture.cs:16>
+		int32_t L_0 = ___0_value;
+		__this->___U3CmsaaSamplesU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 55820
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_black_mB50217951591A045844C61E7FF31EEE3FEF16737_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:591>
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (0.0f), (0.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 55930
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:587>
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_0 = ((Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_StaticFields*)il2cpp_codegen_static_fields_for(Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_il2cpp_TypeInfo_var))->___identityMatrix;
+		return L_0;
+	}
+}
+// Method Definition Index: 69525
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ScriptableRenderPass_ConfigureInput_m15D8C10FC37E33CD358F2E9665ECF5515CB9C687_inline (ScriptableRenderPass_tEA38F6C7AD8D111A2251E4C2A7530BCEE7D6D2B0* __this, int32_t ___0_passInput, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@2a6014b851d8/Runtime/Passes/ScriptableRenderPass.cs:296>
+		int32_t L_0 = ___0_passInput;
+		__this->___m_Input = L_0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@2a6014b851d8/Runtime/Passes/ScriptableRenderPass.cs:297>
+		return;
+	}
+}
+// Method Definition Index: 55959
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		return;
+	}
+}
+// Method Definition Index: 56113
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:308>
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		float L_2 = ___0_a;
+		float L_3 = ___2_t;
+		float L_4;
+		L_4 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_3, NULL);
+		return ((float)il2cpp_codegen_add(L_0, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_1, L_2)), L_4))));
+	}
+}
+// Method Definition Index: 56110
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:287>
+		float L_0 = ___0_value;
+		float L_1 = ___1_min;
+		if ((((float)L_0) < ((float)L_1)))
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		float L_2 = ___0_value;
+		float L_3 = ___2_max;
+		if ((((float)L_2) > ((float)L_3)))
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		float L_4 = ___0_value;
+		return L_4;
+	}
+
+IL_000a:
+	{
+		float L_5 = ___2_max;
+		return L_5;
+	}
+
+IL_000c:
+	{
+		float L_6 = ___1_min;
+		return L_6;
+	}
+}
+// Method Definition Index: 115400
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MinMaxCurve_get_constant_m4F2B7693C00CC9FAEDE1DAD32FEEE893414FBE91_inline (MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/ParticleSystem/Managed/ParticleSystemStructs.cs:92>
+		float L_0 = __this->___m_ConstantMax;
+		return L_0;
+	}
+}
+// Method Definition Index: 56133
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
+		return;
+	}
+}
+// Method Definition Index: 56157
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:562>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = V_0;
+		return L_8;
+	}
+}
+// Method Definition Index: 56149
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:282>
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3))));
+	}
+}
+// Method Definition Index: 56000
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:781>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 55984
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:688>
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		float L_4 = __this->___z;
+		float L_5 = __this->___z;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))));
+	}
+}
+// Method Definition Index: 56095
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:148>
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		if ((((float)L_0) > ((float)L_1)))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		float L_2 = ___1_b;
+		return L_2;
+	}
+
+IL_0006:
+	{
+		float L_3 = ___0_a;
+		return L_3;
+	}
+}
+// Method Definition Index: 55989
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:722>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 53843
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:71>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Center;
+		return L_0;
+	}
+}
+// Method Definition Index: 53847
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_extents_mFE6DC407FCE2341BE2C750CB554055D211281D25_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:85>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Extents;
+		return L_0;
+	}
+}
+// Method Definition Index: 55888
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_TRS_mCC04FD47347234B451ACC6CCD2CE6D02E1E0E1E3_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_pos, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_q, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_s, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Math.bindings.cs:48>
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_0;
+		L_0 = Matrix4x4_Internal_TRS_m39AB7D4719528E75EAEC127019A36907AABE52B4((&___0_pos), (&___1_q), (&___2_s), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 55795
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		float L_0 = ___0_r;
+		__this->___r = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		float L_1 = ___1_g;
+		__this->___g = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		float L_2 = ___2_b;
+		__this->___b = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		float L_3 = ___3_a;
+		__this->___a = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:40>
+		return;
+	}
+}
+// Method Definition Index: 53845
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_size_m0699A53A55A78B3201D7270D6F338DFA91B6FAD4_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:78>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		float L_1 = L_0->___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, (2.0f)));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		float L_3 = L_2->___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_3, (2.0f)));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		float L_5 = L_4->___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_5, (2.0f)));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 56107
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_FloorToInt_m2A39AE881CAEE6B6A4B3BFEF9CA1ED40625F5AB7_inline (float ___0_f, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:248>
+		float L_0 = ___0_f;
+		double L_1 = (il2cpp_codegen_conv<double,float,float,false,false>(L_0,NULL));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_2;
+		L_2 = floor(L_1);
+		int32_t L_3 = (il2cpp_codegen_conv<int32_t,double,double,false,false>(L_2,NULL));
+		return L_3;
+	}
+}
+// Method Definition Index: 53838
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds__ctor_mAF7B238B9FBF90C495E5D7951760085A93119C5A_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_center, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_size, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:28>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Center);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___0_center;
+		float L_2 = L_1.___x;
+		L_0->___x = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:29>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_3 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Center);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_center;
+		float L_5 = L_4.___y;
+		L_3->___y = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:30>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_6 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Center);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = ___0_center;
+		float L_8 = L_7.___z;
+		L_6->___z = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:31>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_9 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_size;
+		float L_11 = L_10.___x;
+		L_9->___x = ((float)il2cpp_codegen_multiply(L_11, (0.5f)));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:32>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_12 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = ___1_size;
+		float L_14 = L_13.___y;
+		L_12->___y = ((float)il2cpp_codegen_multiply(L_14, (0.5f)));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:33>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_15 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Extents);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = ___1_size;
+		float L_17 = L_16.___z;
+		L_15->___z = ((float)il2cpp_codegen_multiply(L_17, (0.5f)));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:34>
+		return;
+	}
+}
+// Method Definition Index: 56002
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:787>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_d;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, L_2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_d;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_4, L_5));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
+		float L_7 = L_6.___z;
+		float L_8 = ___1_d;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_7, L_8));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_0;
+		return L_9;
+	}
+}
+// Method Definition Index: 55999
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:778>
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_add(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_add(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_add(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 55896
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_get_inverse_m4F4A881CD789281EA90EB68CFD39F36C8A81E6BD_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Math.bindings.cs:69>
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_0;
+		L_0 = Matrix4x4_Internal_Inverse_mD301299DCEF2139ADCA20FFE4222D065FAE582F1(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 56092
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_mCE17F4139B7DF5BB96192C88AF390D3C99F11858_inline (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_values, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	float V_1 = 0.0f;
+	int32_t V_2 = 0;
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:109>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = ___0_values;
+		NullCheck(L_0);
+		int32_t L_1 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_0)->max_length),NULL));
+		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:110>
+		int32_t L_2 = V_0;
+		if (L_2)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:111>
+		return (0.0f);
+	}
+
+IL_000d:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:112>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_3 = ___0_values;
+		NullCheck(L_3);
+		int32_t L_4 = 0;
+		float L_5 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		V_1 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:113>
+		V_2 = 1;
+		goto IL_0023;
+	}
+
+IL_0015:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:115>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_6 = ___0_values;
+		int32_t L_7 = V_2;
+		NullCheck(L_6);
+		int32_t L_8 = L_7;
+		float L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
+		float L_10 = V_1;
+		if ((!(((float)L_9) < ((float)L_10))))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:116>
+		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_11 = ___0_values;
+		int32_t L_12 = V_2;
+		NullCheck(L_11);
+		int32_t L_13 = L_12;
+		float L_14 = (L_11)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
+		V_1 = L_14;
+	}
+
+IL_001f:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:113>
+		int32_t L_15 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_15, 1));
+	}
+
+IL_0023:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:113>
+		int32_t L_16 = V_2;
+		int32_t L_17 = V_0;
+		if ((((int32_t)L_16) < ((int32_t)L_17)))
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:118>
+		float L_18 = V_1;
+		return L_18;
+	}
+}
+// Method Definition Index: 56118
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Mathf_Approximately_m1DADD012A8FC82E11FB282501AE2EBBF9A77150B_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:392>
+		float L_0 = ___1_b;
+		float L_1 = ___0_a;
+		float L_2;
+		L_2 = fabsf(((float)il2cpp_codegen_subtract(L_0, L_1)));
+		float L_3 = ___0_a;
+		float L_4;
+		L_4 = fabsf(L_3);
+		float L_5 = ___1_b;
+		float L_6;
+		L_6 = fabsf(L_5);
+		float L_7;
+		L_7 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_4, L_6, NULL);
+		float L_8 = ((Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_StaticFields*)il2cpp_codegen_static_fields_for(Mathf_tE284D016E3B297B72311AAD9EB8F0E643F6A4682_il2cpp_TypeInfo_var))->___ApproxEpsilon;
+		float L_9;
+		L_9 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)il2cpp_codegen_multiply((9.99999997E-07f), L_7)), L_8, NULL);
+		return (bool)((((float)L_2) < ((float)L_9))? 1 : 0);
+	}
+}
+// Method Definition Index: 42279
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* ContextContainer_Get_TisIl2CppSharedGenericObject_m472009A0481035623C255E04E1A36993FC1A969F_gshared_inline (ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* __this, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	CHECKED_LOCAL(TypeId_1_tE99A11CD2F4A1B1025AFA102960151D11345C907_StaticInit);
+	CHECKED_LOCAL(Type_t_StaticInit);
+	uint32_t V_0 = 0;
+	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@77e675a23c5f/Runtime/Common/ContextContainer.cs:27>
+		CHECKED_LOCAL_INIT(TypeId_1_tE99A11CD2F4A1B1025AFA102960151D11345C907_StaticInit,(il2cpp_rgctx_data(method->rgctx_data, 0)),il2cpp_codegen_runtime_class_init_inline);
+		uint32_t L_0 = ((TypeId_1_tE871E3D998839394119381084FAB516D78C53198_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(method->rgctx_data, 0)))->___value;
+		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@77e675a23c5f/Runtime/Common/ContextContainer.cs:28>
+		uint32_t L_1 = V_0;
+		bool L_2;
+		L_2 = ContextContainer_Contains_mD38FBF0FAC84169E395802CBF880BD0980490AF3_inline(__this, L_1, NULL);
+		if (L_2)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@77e675a23c5f/Runtime/Common/ContextContainer.cs:30>
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(method->rgctx_data, 1)) };
+		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		NullCheck(L_4);
+		String_t* L_5;
+		L_5 = VirtualFuncInvoker0< String_t* >::Invoke(28, L_4);
+		String_t* L_6;
+		L_6 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral49AE794C00022ECA141068DEA9531BF6E0D342B7)), L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral01A849374C26F36DBF4641EFCBB31ABDCEFF10D2)), NULL);
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_7 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_7, L_6, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_7, method);
+	}
+
+IL_0033:
+	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@77e675a23c5f/Runtime/Common/ContextContainer.cs:33>
+		ItemU5BU5D_t4AC8CDDFF9ED634B9ECE154F0C638C00B12B5CCB* L_8 = __this->___m_Items;
+		uint32_t L_9 = V_0;
+		NullCheck(L_8);
+		ContextItem_tFC5ECB349F0410923AE6BC2A9CAACA3589B51086* L_10 = ((L_8)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_9)))->___storage;
+		return ((Il2CppSharedGenericObject*)Castclass((RuntimeObject*)L_10, il2cpp_rgctx_data(method->rgctx_data, 2)));
+	}
+}
+// Method Definition Index: 11417
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_mD2ED26ACAF3BAF386FFEA83893BA51DB9FD8BA30_fshared_inline (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->____size;
+		return L_0;
+	}
+}
+// Method Definition Index: 11428
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_4 = V_0;
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		if ((!(((uint32_t)L_3) < ((uint32_t)L_5))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_6 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_7 = V_0;
+		int32_t L_8 = V_1;
+		Il2CppSharedGenericObject* L_9 = ___0_item;
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (Il2CppSharedGenericObject*)L_9);
+		return;
+	}
+
+IL_0034:
+	{
+		Il2CppSharedGenericObject* L_10 = ___0_item;
+		List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81(__this, L_10, il2cpp_rgctx_method(il2cpp_codegen_method_rgctx(method), 11));
+		return;
+	}
+}
+// Method Definition Index: 56112
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:302>
+		float L_0 = ___0_value;
+		if ((((float)L_0) < ((float)(0.0f))))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		float L_1 = ___0_value;
+		if ((((float)L_1) > ((float)(1.0f))))
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		float L_2 = ___0_value;
+		return L_2;
+	}
+
+IL_0012:
+	{
+		return (1.0f);
+	}
+
+IL_0018:
+	{
+		return (0.0f);
+	}
+}
+// Method Definition Index: 42283
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ContextContainer_Contains_mD38FBF0FAC84169E395802CBF880BD0980490AF3_inline (ContextContainer_t384E08F63FABEFF6A7F1A753F5EF02699DAD414C* __this, uint32_t ___0_typeId, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@77e675a23c5f/Runtime/Common/ContextContainer.cs:109>
+		uint32_t L_0 = ___0_typeId;
+		uint64_t L_1 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_0,NULL));
+		ItemU5BU5D_t4AC8CDDFF9ED634B9ECE154F0C638C00B12B5CCB* L_2 = __this->___m_Items;
+		NullCheck(L_2);
+		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
+		int64_t L_4 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_3,NULL));
+		if ((((int64_t)L_1) >= ((int64_t)L_4)))
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		ItemU5BU5D_t4AC8CDDFF9ED634B9ECE154F0C638C00B12B5CCB* L_5 = __this->___m_Items;
+		uint32_t L_6 = ___0_typeId;
+		NullCheck(L_5);
+		bool L_7 = ((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6)))->___isSet;
+		return L_7;
+	}
+
+IL_001f:
+	{
+		return (bool)0;
+	}
+}

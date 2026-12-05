@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0a77e7fb5909d1d46874fafe8286e8c0
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Items/LuckyClover.asset
+  uploadId: 1017690

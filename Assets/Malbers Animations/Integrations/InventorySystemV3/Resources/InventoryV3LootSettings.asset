@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54ea07d4d8b27074b86a4a4b2f1e83c5, type: 3}
+  m_Name: InventoryV3LootSettings
+  m_EditorClassIdentifier: 
+  lootBagPrefab: {fileID: 62405893716856156, guid: f039fd2d450410c4da8737a838adf698, type: 3}
+  otherBagPrefabs: []
+  modificationCatalog: {fileID: 0}
+  beacons: 1
+  uncommonGlow: 1
+  rareBeam: 1
+  epicBeam: 1
+  legendaryBeam: 1
+  strength: 3
+  glowSize: 1.75
+  beamWidth: 1.66
+  useThemeColours: 1
+  uncommonColour: {r: 0.44, g: 0.76, b: 0.4, a: 1}
+  rareColour: {r: 0.44, g: 0.7, b: 0.79, a: 1}
+  epicColour: {r: 0.71, g: 0.55, b: 0.94, a: 1}
+  legendaryColour: {r: 0.95, g: 0.63, b: 0.29, a: 1}
+  beamHeight: 2.6
+  legendaryBeamHeight: 4.2
+  legendarySound: {fileID: 8300000, guid: 1c26147096656aa41b9fdb334e69193d, type: 3}
+  legendaryVolume: 0.55
+  maxBeacons: 16
+  glowMaterial: {fileID: 2100000, guid: 60a604189a8803448abb7752354516d2, type: 2}
+  beamMaterial: {fileID: 2100000, guid: 3e54352956ff68b48937bb4d1d789d0c, type: 2}
+  pickupEffect: {fileID: 6127661976880695551, guid: e1c3a5f16e79a924ebe5611329147a45, type: 3}
+  landingEffect: {fileID: 1756806309550930517, guid: 8126ed17f1814d243937207480c6c051, type: 3}
+  legendaryEffect: {fileID: 7635476783130885740, guid: b8ba4ea215fb35f44bd570f5e5f546a0, type: 3}
+  beaconGlints: {fileID: 2463551655819800685, guid: 1d387451202f2b74a8d471750798b41a, type: 3}
+  burstDuration: 0.6
+  arcHeight: 1.4
+  scatterRadius: 1.5
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 1
+  holdToTakeAll: 0.5

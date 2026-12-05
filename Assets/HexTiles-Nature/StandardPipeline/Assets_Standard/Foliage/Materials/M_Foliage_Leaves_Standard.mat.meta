@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ee0f6fb8520a0194c8cf60ebaec86c1a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 185057
+  packageName: 'HexTile: Nature Pack - URP/Standard'
+  packageVersion: 1.3
+  assetPath: Assets/HexTiles-Nature/StandardPipeline/Assets_Standard/Foliage/Materials/M_Foliage_Leaves_Standard.mat
+  uploadId: 429761

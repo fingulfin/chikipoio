@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 13d119a4dbe79a749b4338e2e637f2c5
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/MireEnchantment.asset
+  uploadId: 1017690

@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 911db887ccc908a4f9daa4935d8f5579, type: 3}
+  m_Name: WeaponSmith
+  m_EditorClassIdentifier: 
+  vendorId: malbers.v3.vendor.weapon-smith
+  displayName: Weapon Smith
+  portrait: {fileID: 0}
+  stock:
+  - item: {fileID: 11400000, guid: fdbabb50ef818fc4abafd302ed8af908, type: 2}
+    initialStock: 4
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 150
+    - currency: {fileID: 11400000, guid: d3f9e7bd288bec546b92a98f0556021a, type: 2}
+      amount: 1500
+    sellPriceGold: 0
+    restock: 1
+    restockIntervalSeconds: 600
+    restockMode: 0
+    restockAmount: 1
+  - item: {fileID: 11400000, guid: 532caf2705a66fc4d91734b358e3b0ce, type: 2}
+    initialStock: 3
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 120
+    - currency: {fileID: 11400000, guid: a4d7cccd74c0b0f48b98a719dd41d160, type: 2}
+      amount: 1
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 0
+    restockMode: 0
+    restockAmount: 0
+  - item: {fileID: 11400000, guid: be227fd72c21aa847b304c50388b58c0, type: 2}
+    initialStock: 40
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 6
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 3600
+    restockMode: 0
+    restockAmount: 1
+  - item: {fileID: 11400000, guid: a734c0e157d2e3e4e81d24b6ca5cf1df, type: 2}
+    initialStock: 3
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 90
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 3600
+    restockMode: 0
+    restockAmount: 1
+  - item: {fileID: 11400000, guid: cc3139f2f83803f46ac4e949156a7e8a, type: 2}
+    initialStock: 3
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 60
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 3600
+    restockMode: 0
+    restockAmount: 1
+  buyMarkupPercent: 15
+  sellRatePercent: 0

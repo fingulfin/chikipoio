@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f6e270b610b89b245b9c4abe88d84b97
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Items/Lightning Sword.asset
+  uploadId: 1017690

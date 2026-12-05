@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f67cbf6759be86943b938c570b671534, type: 3}
+  m_Name: LeatherBoots
+  m_EditorClassIdentifier: 
+  itemId: malbers.v3.demo.leather-boots
+  displayName: Leather Boots
+  subtitle: PROTECTIVE GEAR
+  description: Oiled leather. Keeps the cold out.
+  tooltipNote: 
+  icon: {fileID: 21300000, guid: f1d211c8373db2143a76a45b9be76325, type: 3}
+  category: 3
+  rarity: 1
+  stackable: 0
+  stackLimit: 1
+  weight: 1.2
+  usable: 0
+  consumeOnUse: 1
+  canUseOnHotbar: 1
+  droppable: 1
+  discardable: 1
+  sellable: 1
+  junk: 0
+  buyPriceGold: 90
+  sellPriceGold: 35
+  sellCurrency: {fileID: 0}
+  maxDurability: 120
+  equipmentSlot: 0
+  equipmentSlotDefinition: {fileID: 11400000, guid: 5600588fc32b78440bd8706a034b855a, type: 2}
+  twoHanded: 0
+  alsoCovers:
+  - {fileID: 11400000, guid: b562b1d27a5967644962380fca947485, type: 2}
+  sideVisuals: []
+  useDescription: 
+  worldPrefab: {fileID: 0}
+  equipmentPrefab: {fileID: 7248480405092519890, guid: 43e2cd27b31b49449b84d13fbfb46b5e, type: 3}
+  recipeToLearn: {fileID: 0}
+  useActions: []
+  equipActions: []
+  unequipActions: []
+  dropActions: []
+  removeActions: []
+  acquireActions: []
+  sellActions: []
+  buyActions: []
+  craftActions: []
+  breakActions: []
+  socketCount: 0
+  runeSlotCount: 1
+  canEnhance: 1
+  maxEnhancementLevel: 5
+  canEnchant: 1
+  startingEnchantment: {fileID: 0}
+  salvageable: 1
+  salvageYields: []
+  baseStats:
+    stats: []
+    combat: []
+  onHitEffects: []
+  grantsWhileEquipped: []
+  statusResistances:
+  - effect: {fileID: 11400000, guid: 62dd3418341c75641a726940d57f1f92, type: 2}
+    tag: 
+    percent: 15
+  triggers: []
+  bonusDamage: []
+  chainTargets: 0
+  chainRadius: 5
+  ammoType: {fileID: 0}
+  recoverChance: 0.5
+  brokenResult: {fileID: 0}
+  firesAmmo: {fileID: 0}
+  durabilityPerShot: 0

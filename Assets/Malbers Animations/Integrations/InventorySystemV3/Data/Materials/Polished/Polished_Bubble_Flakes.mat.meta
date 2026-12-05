@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 44455989e72607e40b8287b17e548ce3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Materials/Polished/Polished_Bubble_Flakes.mat
+  uploadId: 1017690

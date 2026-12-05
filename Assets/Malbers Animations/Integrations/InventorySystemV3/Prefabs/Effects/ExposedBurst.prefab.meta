@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d70b60aed55d6664e8f4b1dbf5dfddfd
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/ExposedBurst.prefab
+  uploadId: 1017690

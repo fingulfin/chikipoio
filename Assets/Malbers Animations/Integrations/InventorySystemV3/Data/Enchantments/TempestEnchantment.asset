@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c999fb77fd5c69d44819b06fd6a87132, type: 3}
+  m_Name: TempestEnchantment
+  m_EditorClassIdentifier: 
+  enchantmentId: malbers.v3.enchantment.tempest
+  displayName: Tempest
+  icon: {fileID: 21300000, guid: fef609a7b2592074383f670fe587f973, type: 3}
+  description: 'The last strike calls the storm: lightning falls on the nearest enemies.'
+  tooltipNote: 
+  stats:
+    stats: []
+    combat: []
+  permanent: 1
+  maxUses: 20
+  validCategories: 02000000
+  materials:
+  - item: {fileID: 11400000, guid: 3f3410e49fb5cad48850618315005cd4, type: 2}
+    quantity: 4
+  currencyCosts:
+  - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+    amount: 120
+  requiredStationType: {fileID: 11400000, guid: 7a66b11297de6dc46a3a5ad0e1fa75f0, type: 2}
+  equippedEffect: {fileID: 0}
+  onHitEffects: []
+  grantsWhileEquipped: []
+  statusResistances: []
+  triggers: []
+  bonusDamage: []
+  chainTargets: 0
+  chainRadius: 5
+  projectilesPerShot: 1
+  extraProjectileDamage: 60
+  projectileSpread: 8
+  spell:
+    when: 4
+    spellName: Tempest
+    chance: 1
+    cooldown: 6
+    everyNth: 1
+    healthPercent: 0
+    minFallHeight: 3
+    fullFallHeight: 8
+    damagePercent: 80
+    flatDamage: 16
+    damageType: Electric
+    hitInterval: 0.5
+    onHitEffects:
+    - effect: {fileID: 11400000, guid: a1e4317ca1c3f834891462c34353f6cd, type: 2}
+      chance: 1
+      durationOverride: 0
+      stacks: 1
+    endEffects: []
+    casterEffects: []
+    casterEffectsWhileInside: 0
+    radius: 0.8
+    pullRadius: 0
+    pullStrength: 0
+    pushStrength: 0
+    knockDown: 0
+    kind: 4
+    range: 10
+    lifetime: 1
+    speed: 18
+    count: 3
+    homing: 0
+    lob: 0
+    eruptions: 0
+    strikeNearest: 1
+    endRadius: 0
+    spacing: 1.5
+    delay: 0.15
+    patchSeconds: 0
+    endBlastPercent: 0
+    endBlastRadius: 3
+    look: {fileID: 0}
+    lookScale: 1
+    impact: {fileID: 1130710481497352630, guid: ea3572aa8cbf9b74a979abffc34d4d99, type: 3}
+    patchLook: {fileID: 0}
+    castSound: {fileID: 0}
+    hitSound: {fileID: 0}

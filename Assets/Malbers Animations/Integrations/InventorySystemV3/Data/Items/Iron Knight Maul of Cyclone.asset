@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f67cbf6759be86943b938c570b671534, type: 3}
+  m_Name: Iron Knight Maul of Cyclone
+  m_EditorClassIdentifier: 
+  itemId: 91fe63672dcc40fcb7539b3d6aa0c29f
+  displayName: Iron Knight Maul of Cyclone
+  subtitle: FIELD-READY EQUIPMENT
+  description: 'A iron maul in the knightly style, its fuller still warm from the
+    forge. It carries Cyclone: the wind answers the blade: a swing can send a tornado
+    tearing across the ground.'
+  tooltipNote: 
+  icon: {fileID: 21300000, guid: e5426a7073df2e4409dce8fb8a044c76, type: 3}
+  category: 2
+  rarity: 1
+  stackable: 0
+  stackLimit: 1
+  weight: 3.2
+  usable: 0
+  consumeOnUse: 1
+  canUseOnHotbar: 1
+  droppable: 1
+  discardable: 1
+  sellable: 1
+  junk: 0
+  buyPriceGold: 135
+  sellPriceGold: 52
+  sellCurrency: {fileID: 0}
+  maxDurability: 80
+  equipmentSlot: 5
+  equipmentSlotDefinition: {fileID: 11400000, guid: 791297f5ab8e2d349b0fd042aba27fc0, type: 2}
+  twoHanded: 1
+  alsoCovers: []
+  sideVisuals: []
+  useDescription: 
+  worldPrefab: {fileID: 1794507075406224012, guid: bfad18d8bb379d14ba83bb69f21f1efb, type: 3}
+  equipmentPrefab: {fileID: 5128626542699012942, guid: 83364d8ef3eed3744be88f6eaab08977, type: 3}
+  recipeToLearn: {fileID: 0}
+  useActions: []
+  equipActions: []
+  unequipActions: []
+  dropActions: []
+  removeActions: []
+  acquireActions: []
+  sellActions: []
+  buyActions: []
+  craftActions: []
+  breakActions: []
+  socketCount: 0
+  runeSlotCount: 0
+  canEnhance: 1
+  maxEnhancementLevel: 5
+  canEnchant: 1
+  startingEnchantment: {fileID: 11400000, guid: 476d1ca97a2885e42ae792fe4ff12b79, type: 2}
+  salvageable: 1
+  salvageYields: []
+  baseStats:
+    stats: []
+    combat:
+    - modifier: 0
+      value: 10
+  onHitEffects: []
+  grantsWhileEquipped: []
+  statusResistances: []
+  triggers: []
+  bonusDamage: []
+  chainTargets: 0
+  chainRadius: 5
+  ammoType: {fileID: 0}
+  recoverChance: 0.5
+  brokenResult: {fileID: 0}
+  firesAmmo: {fileID: 0}
+  durabilityPerShot: 0

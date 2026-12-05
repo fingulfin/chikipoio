@@ -1,0 +1,836 @@
+﻿key,english
+inventory-v3.action.bag.both,Gives the bag +{0} slots and +{1:0.#} kg.
+inventory-v3.action.bag.cap,Your bag is as big as it gets (+{0} slots)
+inventory-v3.action.bag.done-slots,Bag +{0} slots · now {1}
+inventory-v3.action.bag.done-weight,Carry limit +{0:0.#} kg · now {1:0.#} kg
+inventory-v3.action.bag.no-limit,There's no carry limit to raise
+inventory-v3.action.bag.none,Makes the bag bigger (set slots or kilograms).
+inventory-v3.action.bag.slots,Gives the bag +{0} slots.
+inventory-v3.action.bag.weight,Raises the carry limit by {0:0.#} kg.
+inventory-v3.action.currency.full,Your wallet can't hold more {0}
+inventory-v3.action.currency.give,Gives {0} {1}.
+inventory-v3.action.currency.none,Gives or takes money (choose a currency).
+inventory-v3.action.currency.short,"Not enough {0}: needs {1}, you have {2}"
+inventory-v3.action.currency.take,Takes {0} {1}.
+inventory-v3.action.delete,Delete
+inventory-v3.action.drop,Drop
+inventory-v3.action.equip,Equip
+inventory-v3.action.event,Raises {0}.
+inventory-v3.action.event.none,Raises a Malbers event (choose one).
+inventory-v3.action.give,Gives {0}.
+inventory-v3.action.give.both,Gives {0} and rolls {1}.
+inventory-v3.action.give.dropped,{0} {1} dropped at your feet: bag full
+inventory-v3.action.give.heavy,Too heavy to carry it all
+inventory-v3.action.give.none,Gives nothing yet.
+inventory-v3.action.give.roll,Rolls {0}.
+inventory-v3.action.hotbar,Add to Hotbar
+inventory-v3.action.nock,Nock
+inventory-v3.action.off-hand,Off Hand
+inventory-v3.action.quest,Starts {0}.
+inventory-v3.action.quest.active,{0} is already under way
+inventory-v3.action.quest.done,You've already done {0}
+inventory-v3.action.quest.failed,Couldn't start {0}
+inventory-v3.action.quest.locked,You can't start {0} yet
+inventory-v3.action.quest.no-manager,Quests aren't running here
+inventory-v3.action.quest.none,Starts a quest (choose one).
+inventory-v3.action.quest.started,Quest started: {0}
+inventory-v3.action.random.chance,{0:0.#}%: {1}.
+inventory-v3.action.random.none,Picks one of nothing yet.
+inventory-v3.action.random.nothing,nothing yet
+inventory-v3.action.random.pick,One of: {0}.
+inventory-v3.action.reason.empty,no item selected
+inventory-v3.action.reason.none,All actions available.
+inventory-v3.action.reason.prefix,Unavailable:
+inventory-v3.action.reason.refused,not possible right now
+inventory-v3.action.sell,Sell
+inventory-v3.action.spawn,Places {0}.
+inventory-v3.action.spawn.none,Places a prefab (choose one).
+inventory-v3.action.split,Split Stack
+inventory-v3.action.teleport,Teleports to {0}.
+inventory-v3.action.teleport.done,Teleported to {0}
+inventory-v3.action.teleport.none,Teleports (choose a Teleport Point).
+inventory-v3.action.teleport.nowhere,Nowhere to go from here: there's no {0} point in this area
+inventory-v3.action.teleport.wait,You've only just arrived: wait a moment
+inventory-v3.action.turn,Turns into {0}.
+inventory-v3.action.turn.heavy,Too heavy to carry what it becomes
+inventory-v3.action.turn.lost,Lost: {0}
+inventory-v3.action.turn.none,Turns into another item (choose one).
+inventory-v3.action.turn.roll,Turns into something from {0}.
+inventory-v3.action.turn.room,Not enough room for {0}
+inventory-v3.action.unequip,Unequip
+inventory-v3.action.upgrade.already,Already has {0}
+inventory-v3.action.upgrade.cant-enchant,Can't be enchanted
+inventory-v3.action.upgrade.cant-enhance,Can't be enhanced
+inventory-v3.action.upgrade.done-enchant,{0} · Enchanted ✦ {1}
+inventory-v3.action.upgrade.done-enhance,{0} · Sharpened to +{1}
+inventory-v3.action.upgrade.done-repair,{0} · Repaired to {1} / {2}
+inventory-v3.action.upgrade.done-socket,{0} · Socketed {1}
+inventory-v3.action.upgrade.enchant,Enchants with {0} ({1}).
+inventory-v3.action.upgrade.enhance,Enhances by +{0} ({1}).
+inventory-v3.action.upgrade.equipped,the item in {0}
+inventory-v3.action.upgrade.full,Already at full durability
+inventory-v3.action.upgrade.gem,Sets {0} in a socket ({1}).
+inventory-v3.action.upgrade.max,Already at its highest level (+{0})
+inventory-v3.action.upgrade.no-runes,No rune slots
+inventory-v3.action.upgrade.no-sockets,No sockets
+inventory-v3.action.upgrade.no-target,Nothing in your bag can take {0}
+inventory-v3.action.upgrade.no-wear,Doesn't wear out
+inventory-v3.action.upgrade.nothing-equipped,Nothing is equipped in {0}
+inventory-v3.action.upgrade.repair,Repairs {0} durability ({1}).
+inventory-v3.action.upgrade.repair-full,Repairs fully ({0}).
+inventory-v3.action.upgrade.replace,{0} is already enchanted with {1}. Enchanting it with {2} removes {1} for good.
+inventory-v3.action.upgrade.runes-full,Its rune slots are full
+inventory-v3.action.upgrade.self,That's the item you're using
+inventory-v3.action.upgrade.sockets-full,Its sockets are full
+inventory-v3.action.upgrade.stack,Only single items can be upgraded
+inventory-v3.action.upgrade.verb-enchant,Enchant
+inventory-v3.action.upgrade.verb-enhance,Sharpen
+inventory-v3.action.upgrade.verb-repair,Repair
+inventory-v3.action.upgrade.verb-socket,Socket
+inventory-v3.action.upgrade.wrong-kind,{0} can't take {1}
+inventory-v3.action.upgrade.you-choose,you choose the item
+inventory-v3.action.use,Use
+inventory-v3.ammo.empty.body,The {0} has nothing to fire.
+inventory-v3.ammo.none.body,Nothing in your bag fits the {0}.
+inventory-v3.ammo.none.title,No {0}
+inventory-v3.ammo.only.body,{0} are the only {1} you carry.
+inventory-v3.ammo.switched.body,Now firing {0} ({1})
+inventory-v3.ammo.switched.title,Ammo
+inventory-v3.bonus.effect,+{0}% damage against {1} targets.
+inventory-v3.bonus.low,+{0}% damage against targets under {1}% health.
+inventory-v3.bonus.tag,+{0}% damage against anything with a {1} effect.
+inventory-v3.buyback.buy,Buy back · {0:N0} {1}
+inventory-v3.buyback.buy-label,Buy back
+inventory-v3.buyback.durability,Durability {0:0}%
+inventory-v3.buyback.empty-text,"Items you sell to {0} appear here, up to 10."
+inventory-v3.buyback.empty-title,Nothing to buy back
+inventory-v3.buyback.gems,{0} gems
+inventory-v3.buyback.go-to-sell,Go to Sell
+inventory-v3.buyback.none,Nothing to buy back
+inventory-v3.buyback.paid,You were paid
+inventory-v3.buyback.price,Price {0:N0} {1}
+inventory-v3.buyback.same-item,The same item you sold. It comes back exactly as it was.
+inventory-v3.buyback.sold-earlier,sold earlier
+inventory-v3.buyback.sold-hours,sold {0} h ago
+inventory-v3.buyback.sold-min,sold {0} min ago
+inventory-v3.buyback.sold-now,sold just now
+inventory-v3.buyback.subtitle,Your last sales here · up to 10
+inventory-v3.buyback.title,Vendor
+inventory-v3.capacity.full,Inventory full
+inventory-v3.capacity.help,"Store, drop or sell an item to pick this up."
+inventory-v3.cart.add,Add to cart
+inventory-v3.cart.balance-after,Balance after
+inventory-v3.cart.checkout,Hold to check out · {0}
+inventory-v3.cart.clear,Clear cart
+inventory-v3.cart.costs-all,costs all
+inventory-v3.cart.empty,The cart is empty
+inventory-v3.cart.eyebrow,Cart
+inventory-v3.cart.keep-shopping,Keep shopping
+inventory-v3.cart.note,Nothing is charged until you check out
+inventory-v3.cart.paying,paying {0}
+inventory-v3.cart.title,Cart · {0} lines
+inventory-v3.cart.total,Total
+inventory-v3.cart.view,Cart · {0}
+inventory-v3.chest.amount,Move amount
+inventory-v3.chest.amount-one,inventory-v3.chest.amount-half
+inventory-v3.chest.backpack,Backpack · {0} / {1}
+inventory-v3.chest.carry,Carry {0:0.#} / {1:0.#} kg
+inventory-v3.chest.carry-unlimited,Carry {0:0.#} kg
+inventory-v3.chest.carrying,Carrying · choose a slot
+inventory-v3.chest.contents,{0} · {1} / {2}
+inventory-v3.chest.default-name,Wooden Chest
+inventory-v3.chest.empty-slot,Empty slot
+inventory-v3.chest.last-move,Last move
+inventory-v3.chest.last-moved,Moved {0} ×{1}
+inventory-v3.chest.last-stored,Stored {0} resource stacks
+inventory-v3.chest.last-stored-item,Stored {0} ×{1}
+inventory-v3.chest.last-took,Took {0} stacks
+inventory-v3.chest.last-took-item,Took {0} ×{1}
+inventory-v3.chest.locked,Locked
+inventory-v3.chest.moved,{0} items moved
+inventory-v3.chest.moved-partial,{0} items moved · {1}
+inventory-v3.chest.moves,×{0} · {1:0.#} kg · moves {2}
+inventory-v3.chest.needs,Needs {0}
+inventory-v3.chest.no-moves,Nothing moved yet.
+inventory-v3.chest.nothing-moved,Nothing moved
+inventory-v3.chest.selected,Selected
+inventory-v3.chest.stayed,{0} stayed · no room
+inventory-v3.chest.store-resources,Store resources
+inventory-v3.chest.stored-resources,Resources stored
+inventory-v3.chest.subtitle,Chest · {0} / {1}
+inventory-v3.chest.subtitle-id,Chest · {0} / {1} · saved as {2}
+inventory-v3.chest.take-all,Take all
+inventory-v3.chest.title,Chest
+inventory-v3.chest.took-all,Took all
+inventory-v3.chest.whole,×{0} · {1:0.#} kg · moves whole
+inventory-v3.chest.whole-note,Tools and armour move whole.
+inventory-v3.codex.tab-effects,Status Effects
+inventory-v3.codex.tab-enchantments,Enchantments
+inventory-v3.codex.tab-reactions,Reactions
+inventory-v3.codex.title,Effects Codex
+inventory-v3.codex.try,TRY IT
+inventory-v3.compare.bare,{0} will be bare.
+inventory-v3.controls.context-menus,Menus
+inventory-v3.controls.context-station,Crafting
+inventory-v3.controls.context-world,World
+inventory-v3.controls.product,Inventory
+inventory-v3.detail.durability,Durability
+inventory-v3.detail.enchantment,Enchantment
+inventory-v3.detail.enhancement,Enhancement
+inventory-v3.detail.modifications,Modifications
+inventory-v3.detail.sockets,Sockets
+inventory-v3.details.damage,Damage
+inventory-v3.details.durability,Durability
+inventory-v3.details.empty-description,Choose an occupied slot to inspect its item.
+inventory-v3.details.empty-name,EMPTY SLOT
+inventory-v3.details.empty-tab,This category is empty.
+inventory-v3.details.equipped,Equipped
+inventory-v3.details.fires,Fires {0} · {1} ({2})
+inventory-v3.details.fires-none,Fires {0} · none in your bag
+inventory-v3.details.fits,{0} · fits {1}
+inventory-v3.details.fits-none,{0} · nothing you carry fires it
+inventory-v3.details.hotbar,Hotbar
+inventory-v3.details.nocked,Nocked
+inventory-v3.details.not-equipped,Not equipped
+inventory-v3.details.protected,"Protected. It can’t be dropped, sold or deleted."
+inventory-v3.details.quantity,Quantity
+inventory-v3.details.repair-soon,repair soon
+inventory-v3.details.select-item,Select an item
+inventory-v3.details.socket-empty,Empty
+inventory-v3.details.uses,uses
+inventory-v3.details.weight,Weight
+inventory-v3.developer.encrypt-off,Encrypt · off
+inventory-v3.developer.encrypt-on,Encrypt · on
+inventory-v3.developer.encrypt-unavailable,Encrypt · needs a key provider
+inventory-v3.developer.file,World snapshot · {0}
+inventory-v3.developer.idle,Not saved in this session
+inventory-v3.developer.load,Load world
+inventory-v3.developer.load-failed,Load failed · {0}
+inventory-v3.developer.loaded,Loaded at {0:HH:mm:ss}
+inventory-v3.developer.no-coordinator,No world coordinator
+inventory-v3.developer.save,Save world
+inventory-v3.developer.save-failed,Save failed · {0}
+inventory-v3.developer.saved,Saved at {0:HH:mm:ss}
+inventory-v3.developer.theme,Theme · {0}
+inventory-v3.developer.title,Save and load
+inventory-v3.enchant.multishot,Ranged: fires {0} projectiles a shot for one ammo. The extra ones deal {1}% damage and can't be picked up.
+inventory-v3.features.subtitle,Demo only · opens each showcase feature
+inventory-v3.features.title,Feature index
+inventory-v3.filter.all,All
+inventory-v3.filter.armour,Armour
+inventory-v3.filter.consumables,Consumables
+inventory-v3.filter.general,General
+inventory-v3.filter.junk,Junk
+inventory-v3.filter.key-items,Key items
+inventory-v3.filter.more,More
+inventory-v3.filter.recipes,Recipes
+inventory-v3.filter.resources,Resources
+inventory-v3.filter.weapons,Weapons
+inventory-v3.first-time.eyebrow,New item · {0}
+inventory-v3.hotbar.empty,Empty
+inventory-v3.hotbar.equipped,Equipped
+inventory-v3.hotbar.key,Slot {0}
+inventory-v3.hotbar.remove,Remove
+inventory-v3.hotbar.subtitle,Assign from the inventory window
+inventory-v3.hotbar.title,Hotbar
+inventory-v3.hud.currency-gain,+{0:N0} {1}
+inventory-v3.kit.max,Max
+inventory-v3.loadout.ammo,Ammo
+inventory-v3.loadout.ammo-none,No {0}
+inventory-v3.loadout.and,and
+inventory-v3.loadout.both,Both {0}
+inventory-v3.loadout.cancel,Cancel
+inventory-v3.loadout.change,Change item
+inventory-v3.loadout.covers,Covers
+inventory-v3.loadout.dual,Off hand
+inventory-v3.loadout.durability,Durability
+inventory-v3.loadout.empty,Empty
+inventory-v3.loadout.equipped-count,Equipped
+inventory-v3.loadout.equipped-here,Equipped
+inventory-v3.loadout.equipped-items,{0} items · {1} of {2} slots
+inventory-v3.loadout.low,{0} is at {1}% durability. At zero it breaks.
+inventory-v3.loadout.lowest-first,Lowest first
+inventory-v3.loadout.more,{0} more anchor slots: {1}
+inventory-v3.loadout.pair-covers,Pair · {0}
+inventory-v3.loadout.picker,Change {0}
+inventory-v3.loadout.picker-empty,Nothing you carry fits this slot.
+inventory-v3.loadout.picker-eyebrow,Loadout
+inventory-v3.loadout.show-all,Show all
+inventory-v3.loadout.show-figure,Show figure
+inventory-v3.loadout.slot-empty,Nothing equipped. Change item to choose one you carry.
+inventory-v3.loadout.subtitle,{0} · <color=#{1}>{2} slots</color>
+inventory-v3.loadout.summary,Summary
+inventory-v3.loadout.swap,Swap hands
+inventory-v3.loadout.swap.empty,Both hands are empty.
+inventory-v3.loadout.swap.main-hand-only,{0} can only be held in the main hand.
+inventory-v3.loadout.swap.off-hand-only,{0} can only be held in the off hand.
+inventory-v3.loadout.swap.title,Can't swap hands
+inventory-v3.loadout.swap.two-handed,{0} needs both hands.
+inventory-v3.loadout.taken-off.bare,Back in your bag. {0} now covers only {1}.
+inventory-v3.loadout.taken-off.body,Back in your bag. {0} covers {1}.
+inventory-v3.loadout.taken-off.title,Took off {0}
+inventory-v3.loadout.takes-off,Takes off {0}
+inventory-v3.loadout.title,Loadout
+inventory-v3.loadout.two-handed.body,{0} needs both hands.
+inventory-v3.loadout.two-handed.title,{0} put away
+inventory-v3.loadout.unequip,Unequip
+inventory-v3.loadout.unequip-both,Unequip both
+inventory-v3.loadout.weight,Equipped weight
+inventory-v3.lock.available,Inventory available
+inventory-v3.lock.available-text,Inventory access is available.
+inventory-v3.lock.eyebrow,Interaction lock
+inventory-v3.lock.ok,OK
+inventory-v3.lock.title,Inventory unavailable
+inventory-v3.loot.body-tag,BODY
+inventory-v3.loot.close,Close
+inventory-v3.loot.currency,Currency · no weight
+inventory-v3.loot.default-title,Loot
+inventory-v3.loot.discard-all,Discard all
+inventory-v3.loot.empty,Nothing left to take.
+inventory-v3.loot.empty-subtitle,Empty
+inventory-v3.loot.more,+{0} more
+inventory-v3.loot.projection,Taking all: carry {0:0.#} / {1:0.#} kg
+inventory-v3.loot.projection-unlimited,Taking all: carry {0:0.#} kg
+inventory-v3.loot.reason-full,no room in your bag
+inventory-v3.loot.reason-heavy,too heavy to carry
+inventory-v3.loot.reason-wallet,your wallet is full
+inventory-v3.loot.take,Take
+inventory-v3.loot.take-all,Take all
+inventory-v3.loot.took-some,Took {0} of {1}
+inventory-v3.notifications.empty,No notifications right now.
+inventory-v3.notifications.sample,Sample notification
+inventory-v3.notifications.subtitle,Demo · the live feed
+inventory-v3.notifications.title,Notifications
+inventory-v3.notify.added-to-cart,ADDED TO CART
+inventory-v3.notify.bought-back,BOUGHT BACK
+inventory-v3.notify.buyback-failed,BUYBACK FAILED
+inventory-v3.notify.cannot-cancel,Cannot cancel
+inventory-v3.notify.cannot-collect,Cannot collect
+inventory-v3.notify.cannot-craft,Cannot craft
+inventory-v3.notify.cannot-queue,Cannot queue
+inventory-v3.notify.collected,Collected
+inventory-v3.notify.crafted,CRAFTED
+inventory-v3.notify.crafting-finished,Crafting finished
+inventory-v3.notify.currency-collected,CURRENCY COLLECTED
+inventory-v3.notify.deleted,DESTROYED
+inventory-v3.notify.dropped,DROPPED
+inventory-v3.notify.enchantment-faded,Enchantment faded
+inventory-v3.notify.enchantment-faded.body,{0} has run out.
+inventory-v3.notify.equipped,EQUIPPED
+inventory-v3.notify.handed-in,HANDED IN
+inventory-v3.notify.inventory-full,INVENTORY FULL
+inventory-v3.notify.item-acquired,ITEM ACQUIRED
+inventory-v3.notify.item-broken,ITEM BROKEN
+inventory-v3.notify.item-broken.body,{0} can no longer be used
+inventory-v3.notify.item-broken.unknown,A durable item broke
+inventory-v3.notify.item-crafted,Item crafted
+inventory-v3.notify.item-equipped,ITEM EQUIPPED
+inventory-v3.notify.item-sold,ITEM SOLD
+inventory-v3.notify.item-sold.body,+{0} Gold
+inventory-v3.notify.items-sold,ITEMS SOLD
+inventory-v3.notify.items-sold.body,Sold {0} stacks • +{1:N0} Gold
+inventory-v3.notify.money-in,MONEY RECEIVED
+inventory-v3.notify.money-out,MONEY SPENT
+inventory-v3.notify.order-queued,Order queued
+inventory-v3.notify.perfect-craft,Perfect craft
+inventory-v3.notify.purchase-complete,PURCHASE COMPLETE
+inventory-v3.notify.purchase-complete.body,Bought {0} lines
+inventory-v3.notify.purchase-failed,PURCHASE FAILED
+inventory-v3.notify.quest-reward,QUEST REWARD
+inventory-v3.notify.recipe-learned,RECIPE LEARNED
+inventory-v3.notify.sale-failed,SALE FAILED
+inventory-v3.notify.sample.acquired,Health Potion x3
+inventory-v3.notify.sample.equipped,Iron Sword
+inventory-v3.notify.sample.full,"Store, drop or sell an item"
+inventory-v3.notify.sample.recipe,Perfect Roast available
+inventory-v3.notify.sold,SOLD
+inventory-v3.pick.cancel,Cancel
+inventory-v3.pick.cancel-game,Cancel goes back to the game.
+inventory-v3.pick.cancel-keeps,Cancel keeps it.
+inventory-v3.pick.cant,<color=#{0}>{1}: {2}</color>
+inventory-v3.pick.confirm-question,<color=#{0}>{1}</color> Press again to confirm.
+inventory-v3.pick.confirm-replace,Confirm: replace it
+inventory-v3.pick.from-hotbar,from the hotbar
+inventory-v3.pick.subtitle,for <color=#{0}>{1}</color> · {2} left{3}
+inventory-v3.pick.title,Choose an item
+inventory-v3.pick.uses,Uses 1 {0} ({1} → {2} left). {3}
+inventory-v3.pick.will-change,{0} will change
+inventory-v3.pickup.durability, · {0} / {1}
+inventory-v3.pickup.facts,{0} · {1} · {2:0.#} kg
+inventory-v3.price.base,Base price
+inventory-v3.price.durability,Durability {0:0}%
+inventory-v3.price.enchantment,{0} enchantment
+inventory-v3.price.enhancement,Enhancement +{0}
+inventory-v3.price.more,{0} more
+inventory-v3.price.socketed,{0} socketed
+inventory-v3.price.vendor-buy,{0} prices
+inventory-v3.price.vendor-sell,{0} pays
+inventory-v3.price.you-pay,You pay
+inventory-v3.price.you-receive,You receive
+inventory-v3.prompt.actions,Actions
+inventory-v3.prompt.add-to-cart,Add to cart
+inventory-v3.prompt.amount,Amount
+inventory-v3.prompt.back,Back
+inventory-v3.prompt.buy-buyback-tabs,Buy · Buyback
+inventory-v3.prompt.buyback,Buy back
+inventory-v3.prompt.carry,Carry
+inventory-v3.prompt.categories,Categories
+inventory-v3.prompt.change,Change item
+inventory-v3.prompt.chest,Chest · {0} / {1}
+inventory-v3.prompt.choose,Choose
+inventory-v3.prompt.close,Close
+inventory-v3.prompt.close-cart,Close cart
+inventory-v3.prompt.discard-all,Discard all
+inventory-v3.prompt.exchange,Exchange
+inventory-v3.prompt.hold-buy,Hold: Buy
+inventory-v3.prompt.hold-checkout,Hold: Check out
+inventory-v3.prompt.hold-take-all,Hold · Take all
+inventory-v3.prompt.interact,Interact
+inventory-v3.prompt.inventory,Inventory
+inventory-v3.prompt.leave,Leave
+inventory-v3.prompt.loot-bag,Loot
+inventory-v3.prompt.loot-best,best:
+inventory-v3.prompt.needs,Needs {0}
+inventory-v3.prompt.next,Next line
+inventory-v3.prompt.open,Open
+inventory-v3.prompt.pages,Pages
+inventory-v3.prompt.payment,Payment
+inventory-v3.prompt.quantity,Quantity
+inventory-v3.prompt.queue,{0} in the queue
+inventory-v3.prompt.remove-line,Remove line
+inventory-v3.prompt.select,Select
+inventory-v3.prompt.select-carry,Select / carry
+inventory-v3.prompt.sell,Sell
+inventory-v3.prompt.sell-buyback-tabs,Sell · Buyback
+inventory-v3.prompt.side,Switch side
+inventory-v3.prompt.sort,Sort
+inventory-v3.prompt.swap,Swap hands
+inventory-v3.prompt.swap-currencies,Swap
+inventory-v3.prompt.tabs,Tabs
+inventory-v3.prompt.take,Take
+inventory-v3.prompt.take-all,Take all
+inventory-v3.prompt.toggle,Select
+inventory-v3.prompt.transfer,Quick transfer
+inventory-v3.prompt.unequip,Unequip
+inventory-v3.prompt.use,Use
+inventory-v3.prompt.vendor-tabs,Buy · Sell
+inventory-v3.quest.missing-currency,Needs {0} {1} (you have {2}).
+inventory-v3.quest.missing-items,Needs {0} x{1} (you have {2}).
+inventory-v3.quest.no-room,Not enough room for {0} x{1}.
+inventory-v3.quest.too-heavy,Too heavy: you can't carry {0} x{1} as well.
+inventory-v3.reaction.applies,Applies {0}.
+inventory-v3.reaction.area,Leaves a {0} m area for {1} that applies {2} to anyone inside.
+inventory-v3.reaction.blocks,The {0} never lands.
+inventory-v3.reaction.damage,{0} damage.
+inventory-v3.reaction.damage-type,{0} {1} damage.
+inventory-v3.reaction.either,Works in either order.
+inventory-v3.reaction.removes,Removes {0}.
+inventory-v3.reaction.summary,{0}: {1} + {2}.
+inventory-v3.reaction.weapon-hit,a weapon hit
+inventory-v3.sell.after,Balance after sale  {0:N0} {1}
+inventory-v3.sell.back,Back
+inventory-v3.sell.buyback-note,Changed your mind? Buy them back from the Buyback tab.
+inventory-v3.sell.cancel,Cancel
+inventory-v3.sell.confirm,Confirm
+inventory-v3.sell.confirm-eyebrow,Confirm sale
+inventory-v3.sell.confirm-many-to,Sell {0} items to {1}?
+inventory-v3.sell.confirm-one,Sell {0}?
+inventory-v3.sell.each,×{0} · {1:N0} {2} each
+inventory-v3.sell.each-worn,×{0} · Durability {1:0}%
+inventory-v3.sell.empty,Empty
+inventory-v3.sell.equipped,Equipped · {0}
+inventory-v3.sell.equipped-slot,equipment
+inventory-v3.sell.how-many,How many?
+inventory-v3.sell.junk,Junk
+inventory-v3.sell.key-item,Protected key item
+inventory-v3.sell.more,and {0} more
+inventory-v3.sell.no-value,No sale value
+inventory-v3.sell.none,Nothing selected
+inventory-v3.sell.not-sellable,Can't be sold
+inventory-v3.sell.of,{0} of {1}
+inventory-v3.sell.price-eyebrow,Price
+inventory-v3.sell.price-of,{0} · price
+inventory-v3.sell.receive,You receive  {0:N0} {1}
+inventory-v3.sell.select-junk,Select junk · {0}
+inventory-v3.sell.sell,Sell
+inventory-v3.sell.sell-many,Sell {0} items
+inventory-v3.sell.sell-one,Sell 1 item
+inventory-v3.sell.subtitle,{0} sellable
+inventory-v3.sell.summary,Sale summary
+inventory-v3.sell.title,Vendor
+inventory-v3.sell.total,Selected total  {0:N0} {1}
+inventory-v3.sell.worn,Worn
+inventory-v3.shop.balance,Balance {0}
+inventory-v3.shop.buy,Buy
+inventory-v3.shop.cant-afford,Can't afford
+inventory-v3.shop.cant-equip,Can't equip
+inventory-v3.shop.choose,Choose an item
+inventory-v3.shop.downgrade,Downgrade
+inventory-v3.shop.empty-text,This vendor has nothing in stock.
+inventory-v3.shop.empty-title,Nothing for sale
+inventory-v3.shop.equipped,Equipped
+inventory-v3.shop.hold-buy,Hold to buy ×{0}
+inventory-v3.shop.left,{0} left
+inventory-v3.shop.needed-for,Needed for {0}
+inventory-v3.shop.no-space,No bag space
+inventory-v3.shop.no-space-hint,No space
+inventory-v3.shop.not-enough,Not enough {0}
+inventory-v3.shop.out-of-stock,Out of stock
+inventory-v3.shop.owned,Owned
+inventory-v3.shop.owned-count,Owned ×{0}
+inventory-v3.shop.pay-all,Costs all of these
+inventory-v3.shop.pay-any,Pay with one
+inventory-v3.shop.payment,Payment
+inventory-v3.shop.quantity,Quantity
+inventory-v3.shop.restock-hours,Restocks in {0} h
+inventory-v3.shop.restock-hours-min,Restocks in {0} h {1} min
+inventory-v3.shop.restock-min,Restocks in {0} min
+inventory-v3.shop.restock-soon,Restocks in under a minute
+inventory-v3.shop.sold-out,Sold out
+inventory-v3.shop.subtitle,{0} items in stock
+inventory-v3.shop.title,Vendor
+inventory-v3.shop.total,Total {0}
+inventory-v3.shop.unavailable,Unavailable
+inventory-v3.shop.upgrade,Upgrade
+inventory-v3.shop.weight,Weight
+inventory-v3.sort.button,Sort
+inventory-v3.sort.category,Category
+inventory-v3.sort.manual,Manual
+inventory-v3.sort.name,Name A–Z
+inventory-v3.sort.name-descending,Name Z–A
+inventory-v3.sort.newest,Newest
+inventory-v3.sort.quantity,Quantity
+inventory-v3.sort.rarity,"Rarity, highest first"
+inventory-v3.sort.type,Item type
+inventory-v3.sort.weight,Weight
+inventory-v3.spell.blast,", then a {0}% blast"
+inventory-v3.spell.casts,casts {0}
+inventory-v3.spell.chance, {0}% chance.
+inventory-v3.spell.cooldown, At most once every {0}.
+inventory-v3.spell.damage,", hitting for {0}% weapon damage{1}"
+inventory-v3.spell.every, every {0}
+inventory-v3.spell.knocks,", knocking them down"
+inventory-v3.spell.leaves,", and leaving them {0}"
+inventory-v3.spell.nth, Every {0} times.
+inventory-v3.spell.on-hit,", applying {0}"
+inventory-v3.spell.patches,", leaving the ground burning for {0} (half damage)"
+inventory-v3.spell.pulls,", pulling enemies in"
+inventory-v3.spell.pushes,", pushing enemies away"
+inventory-v3.spell.self,; you get {0}
+inventory-v3.spell.self-inside,; standing in it gives you {0}
+inventory-v3.spell.trail,", leaving burning ground behind you for {0}"
+inventory-v3.spell.unnamed,a spell
+inventory-v3.spell.when.bow,When an arrow hits
+inventory-v3.spell.when.charged,On a charged or heavy attack
+inventory-v3.spell.when.combo,On a combo finisher
+inventory-v3.spell.when.hit,On hit
+inventory-v3.spell.when.kill,On kill
+inventory-v3.spell.when.land,On landing from {0} m or more
+inventory-v3.spell.when.low,When your health falls below {0}%
+inventory-v3.spell.when.sprint,While sprinting
+inventory-v3.spell.when.struck,When struck
+inventory-v3.spell.when.struck-below,When struck below {0}% health
+inventory-v3.spell.when.swing,On swing
+inventory-v3.split.amount,{0} of {1}
+inventory-v3.split.cancel,Cancel
+inventory-v3.split.confirm,Confirm
+inventory-v3.split.eyebrow,Stack splitting · {0}
+inventory-v3.split.eyebrow-default,Stack splitting
+inventory-v3.split.free,Needs 1 free slot · {0} free
+inventory-v3.split.full,"No free slot. Store, drop or sell an item first."
+inventory-v3.split.one,inventory-v3.split.half
+inventory-v3.split.question,How many should move to a new stack?
+inventory-v3.split.result,New stack
+inventory-v3.split.source,Source stack
+inventory-v3.split.title,Split stack
+inventory-v3.standing.buy-more,{0:0.#}% dearer
+inventory-v3.standing.buy-off,{0:0.#}% off
+inventory-v3.standing.label,{0} with {1}
+inventory-v3.standing.notice-body,{0} +{1}
+inventory-v3.standing.notice-title,STANDING IMPROVED
+inventory-v3.standing.refused,They won't trade with you.
+inventory-v3.standing.refused-by,{0} won't trade with you.
+inventory-v3.standing.requires,Requires {0}
+inventory-v3.standing.sell-less,pays {0:0.#}% less
+inventory-v3.standing.sell-more,pays {0:0.#}% more
+inventory-v3.standing.trade-reason,Traded with {0}
+inventory-v3.standing.with,with {0}
+inventory-v3.station.cannot-verb,Cannot {0}
+inventory-v3.station.collected-many,{0} items from the tray
+inventory-v3.station.collected-one,1 item from the tray
+inventory-v3.station.no-room,There is no room in the inventory.
+inventory-v3.stats.base,base
+inventory-v3.stats.compare,Compared with {0}
+inventory-v3.stats.enchantment,enchantment
+inventory-v3.stats.enhancement,enhancement
+inventory-v3.stats.sockets,gems and runes
+inventory-v3.stats.weapon,weapon
+inventory-v3.status.absorbed,Absorbed {0}
+inventory-v3.status.an-effect,An effect
+inventory-v3.status.block-use,cannot use items
+inventory-v3.status.block-use-tag,cannot use {0} items
+inventory-v3.status.burst,{0} damage
+inventory-v3.status.burst-end,{0} when it runs out
+inventory-v3.status.burst-now,{0} when it lands
+inventory-v3.status.burst-type,{0} {1} damage
+inventory-v3.status.buy-price,{0}{1}% buy prices
+inventory-v3.status.carry,{0}{1}% carry weight
+inventory-v3.status.chain,They also jump to up to {0} more within {1} m.
+inventory-v3.status.cheated-death,Saved!
+inventory-v3.status.crafting,+{0}% byproduct chance
+inventory-v3.status.cures-on-apply,Removes {0} effects when it lands.
+inventory-v3.status.damage-to-stat,{0}% of damage taken comes out of {1}
+inventory-v3.status.dealt,{0}{1}% damage dealt
+inventory-v3.status.dot,{0} damage a second
+inventory-v3.status.dot-type,{0} {1} damage a second
+inventory-v3.status.drain,equipped items lose {0} durability a second
+inventory-v3.status.ends-dealt,Ends after {0} hits.
+inventory-v3.status.ends-dealt-one,Ends after your next hit.
+inventory-v3.status.ends-taken,Ends after {0} hits taken.
+inventory-v3.status.ends-taken-one,Ends after the next hit taken.
+inventory-v3.status.evaded,Evaded
+inventory-v3.status.evasion,{0}% chance to ignore a hit
+inventory-v3.status.faster,{0}% faster
+inventory-v3.status.for-seconds,for {0}
+inventory-v3.status.from-equipment,from equipment
+inventory-v3.status.grant-immune,immune to {0} effects
+inventory-v3.status.grant-resist,{0} effects last {1}% shorter
+inventory-v3.status.grants,Grants {0} while equipped.
+inventory-v3.status.grip,{0}% chance to lose grip of the weapon when hit
+inventory-v3.status.grip-drop,{0}% chance to drop the weapon when hit
+inventory-v3.status.grip.bagged,{0} slipped from your hands.
+inventory-v3.status.grip.dropped,{0} fell to the ground.
+inventory-v3.status.grip.title,Lost your grip
+inventory-v3.status.healing,{0}{1}% healing received
+inventory-v3.status.hot,restores {0} {1} a second
+inventory-v3.status.immune,Immune to {0}.
+inventory-v3.status.input-drift,unsteady on your feet
+inventory-v3.status.input-reverse,movement controls reversed
+inventory-v3.status.left,{0} left
+inventory-v3.status.lifesteal,heals {0}% of damage dealt
+inventory-v3.status.lock-equipped,cursed gear can't be removed
+inventory-v3.status.locked.body,{0} can't be removed while cursed.
+inventory-v3.status.locked.title,Cursed
+inventory-v3.status.luck,{0}{1}% loot chance
+inventory-v3.status.max-stat,{0}{1}% maximum {2}
+inventory-v3.status.minutes,{0} min
+inventory-v3.status.missing,(no effect)
+inventory-v3.status.muffle,muffled hearing
+inventory-v3.status.no-change,no change
+inventory-v3.status.on-hit,Hits apply {0}.
+inventory-v3.status.on-use,Applies {0}.
+inventory-v3.status.player-only,Affects the player only.
+inventory-v3.status.reaction-toast,{0} + {1}
+inventory-v3.status.reapply-ignore,Cannot be reapplied while active.
+inventory-v3.status.reapply-longer,Keeps the longer duration.
+inventory-v3.status.reapply-refresh,Applying it again restarts the timer.
+inventory-v3.status.reapply-stack,Stacks up to {0}.
+inventory-v3.status.regen,{0}{1}% {2} regeneration
+inventory-v3.status.remove,Removes {0}.
+inventory-v3.status.remove-none,Removes nothing yet.
+inventory-v3.status.resist-own,Natural
+inventory-v3.status.resists,Resists {0} ({1}%).
+inventory-v3.status.root,cannot move
+inventory-v3.status.screen-dark,darkens the view
+inventory-v3.status.screen-sway,the view sways
+inventory-v3.status.screen-tint,colours the view
+inventory-v3.status.seconds,{0} s
+inventory-v3.status.sell-price,{0}{1}% sell prices
+inventory-v3.status.shield,absorbs {0} damage
+inventory-v3.status.shield-left,Shield {0}
+inventory-v3.status.shield-physical,absorbs {0} physical damage
+inventory-v3.status.shield-recharge, (refills after {0} without a hit)
+inventory-v3.status.shield-type,absorbs {0} {1} damage
+inventory-v3.status.slower,{0}% slower
+inventory-v3.status.spread,Spreads to up to {0} others within {1} m when the target dies.
+inventory-v3.status.stun,cannot act
+inventory-v3.status.summary,{0}: {1} {2}.
+inventory-v3.status.tag-effects,{0} effects
+inventory-v3.status.taken,{0}{1}% damage taken
+inventory-v3.status.use-blocked.body,{0} stops you using items.
+inventory-v3.status.use-blocked.title,Can't use items
+inventory-v3.status.while-equipped,while it lasts
+inventory-v3.status.wore-off,{0} wore off
+inventory-v3.tab.armour,Armour
+inventory-v3.tab.general,General
+inventory-v3.tab.inventory,Inventory
+inventory-v3.tab.key-items,Key Items
+inventory-v3.tab.loadout,Loadout
+inventory-v3.tab.resources,Resources
+inventory-v3.tab.weapons,Weapons
+inventory-v3.tooltip.accepts,Accepts
+inventory-v3.tooltip.ammo-for,Ammo for
+inventory-v3.tooltip.ammo-none,nothing you carry
+inventory-v3.tooltip.balance,Balance
+inventory-v3.tooltip.broken,Broken: it gives nothing until it is repaired.
+inventory-v3.tooltip.buff,Buff
+inventory-v3.tooltip.buy-price,Buy price
+inventory-v3.tooltip.cant,Can't {0}
+inventory-v3.tooltip.cant-swap,Can't swap hands
+inventory-v3.tooltip.cant-yet,Can't do this yet
+inventory-v3.tooltip.carry,Carry weight
+inventory-v3.tooltip.carry-left,{0} kg to spare
+inventory-v3.tooltip.check-cost,{0} {1}  (you have {2})
+inventory-v3.tooltip.check-item,{0}  {1} / {2}
+inventory-v3.tooltip.compare-same,No stat differences.
+inventory-v3.tooltip.cured-by,Cured by
+inventory-v3.tooltip.cursed,Cursed: it can't be unequipped until the curse ends.
+inventory-v3.tooltip.debuff,Debuff
+inventory-v3.tooltip.enchant-uses,Wears off after {0} uses.
+inventory-v3.tooltip.enchantment,Enchantment
+inventory-v3.tooltip.enhancement,Enhancement
+inventory-v3.tooltip.fires,Fires
+inventory-v3.tooltip.fit-count,{0} that fit
+inventory-v3.tooltip.for-n,For {0}
+inventory-v3.tooltip.gems,Gems
+inventory-v3.tooltip.gems-owned,{0} gems
+inventory-v3.tooltip.have-enough,{0} of {1}
+inventory-v3.tooltip.have-short,{0} of {1} · short {2}
+inventory-v3.tooltip.heaviest,Heaviest
+inventory-v3.tooltip.hotbar-none,None left in your bag.
+inventory-v3.tooltip.in-bag,In your bag
+inventory-v3.tooltip.lasts,Lasts
+inventory-v3.tooltip.limit-base,Base limit
+inventory-v3.tooltip.limit-bonus,Bag upgrades
+inventory-v3.tooltip.limit-status,Status effects
+inventory-v3.tooltip.make-from,You can make it: {0}
+inventory-v3.tooltip.max,(max)
+inventory-v3.tooltip.max-balance,You can carry up to {0}.
+inventory-v3.tooltip.more,More
+inventory-v3.tooltip.next-ammo,Next ammo
+inventory-v3.tooltip.nocked,Nocked: this is the ammo your weapon uses now.
+inventory-v3.tooltip.none,None
+inventory-v3.tooltip.none-fit,Nothing that fits
+inventory-v3.tooltip.on-hit,On hit
+inventory-v3.tooltip.over-block,"New items that would go over it are refused, and you move more slowly."
+inventory-v3.tooltip.over-encumber,You move more slowly until you drop or stash some.
+inventory-v3.tooltip.over-limit,Over your carry limit
+inventory-v3.tooltip.part-base,Base
+inventory-v3.tooltip.part-enchantment,Enchantment
+inventory-v3.tooltip.part-enhancement,Enhancement
+inventory-v3.tooltip.part-sockets,Gems and runes
+inventory-v3.tooltip.part-weapon,Weapon
+inventory-v3.tooltip.per-stack,Per stack
+inventory-v3.tooltip.pick-one,Pick one
+inventory-v3.tooltip.resistance,Your resistance
+inventory-v3.tooltip.rune-bonus,Completing it adds {0}.
+inventory-v3.tooltip.rune-next,Next in order: {0}.
+inventory-v3.tooltip.rune-word,Rune word: {0}
+inventory-v3.tooltip.runes,Runes
+inventory-v3.tooltip.sell-price,Sell price
+inventory-v3.tooltip.sells-back,Sells back for
+inventory-v3.tooltip.sells-for,Sells for
+inventory-v3.tooltip.shield,Shield left
+inventory-v3.tooltip.slot-empty,{0} · empty
+inventory-v3.tooltip.slot-locked,{0} · locked
+inventory-v3.tooltip.slots,Slots
+inventory-v3.tooltip.socket-empty,Empty socket
+inventory-v3.tooltip.socket-of,Socket {0} of {1}
+inventory-v3.tooltip.sockets,Sockets
+inventory-v3.tooltip.sockets-filled,{0} / {1} filled
+inventory-v3.tooltip.sort,Sort
+inventory-v3.tooltip.sort-body,Choose the order of the items in your bag.
+inventory-v3.tooltip.source,From
+inventory-v3.tooltip.stacks,Stacks
+inventory-v3.tooltip.takes-off,Takes off {0} items.
+inventory-v3.tooltip.time-left,Time left
+inventory-v3.tooltip.too-heavy,{0} kg too heavy
+inventory-v3.tooltip.total,Total
+inventory-v3.tooltip.two-handed,Your {0} uses both hands. Unequip it to use this slot.
+inventory-v3.tooltip.unbind,Remove
+inventory-v3.tooltip.until-removed,Until removed
+inventory-v3.tooltip.use,Use
+inventory-v3.tooltip.uses-left,{0} uses left
+inventory-v3.tooltip.value,Value
+inventory-v3.tooltip.while-equipped,While equipped
+inventory-v3.tooltip.while-worn,While the item is worn
+inventory-v3.tooltip.you-get,You get
+inventory-v3.tooltip.you-have,You have
+inventory-v3.tooltip.you-own,You own
+inventory-v3.tooltip.you-pay,You pay
+inventory-v3.trigger.cooldown, At most once every {0}.
+inventory-v3.trigger.hit-me,When you hit: you get {0}{1}.
+inventory-v3.trigger.hit-other,When you hit: the target gets {0}{1}.
+inventory-v3.trigger.kill,When you kill: you get {0}{1}.
+inventory-v3.trigger.lethal,When a hit would kill you: you stay on 1 health and get {0}.
+inventory-v3.trigger.low,When your health falls below {0}%: you get {1}{2}.
+inventory-v3.trigger.struck-me,When struck: you get {0}{1}.
+inventory-v3.trigger.struck-other,When struck: the attacker gets {0}{1}.
+inventory-v3.upgrade-popup.also-made,Also made  {0}
+inventory-v3.upgrade-popup.chance,Chance {0}  ·  Level +{1} → +{2}
+inventory-v3.upgrade-popup.charm-used,{0} USED
+inventory-v3.upgrade-popup.close,Close
+inventory-v3.upgrade-popup.crafted,CRAFTED
+inventory-v3.upgrade-popup.destroyed,ITEM DESTROYED
+inventory-v3.upgrade-popup.dismiss,Dismiss
+inventory-v3.upgrade-popup.enchanted,ENCHANTED
+inventory-v3.upgrade-popup.enhanced,ENHANCED
+inventory-v3.upgrade-popup.failed,ENHANCEMENT FAILED
+inventory-v3.upgrade-popup.filled,{0} / {1} filled
+inventory-v3.upgrade-popup.full,FULL
+inventory-v3.upgrade-popup.gem-socketed,GEM SOCKETED
+inventory-v3.upgrade-popup.level,ENHANCEMENT LEVEL
+inventory-v3.upgrade-popup.perfect-craft,PERFECT CRAFT
+inventory-v3.upgrade-popup.reason-charm,"The attempt failed, but your {0} kept the item at +{1}. The {0} was used up."
+inventory-v3.upgrade-popup.reason-destroyed,The attempt failed and {0} was destroyed.
+inventory-v3.upgrade-popup.reason-dropped,The attempt failed and the item dropped from +{0} to +{1}.{2}
+inventory-v3.upgrade-popup.reason-kept,"The attempt failed. The materials were used, but the item keeps +{0}."
+inventory-v3.upgrade-popup.reason-kept-safe,"The attempt failed. The materials were used, but the item keeps +{0}. Below +{1} a failure never lowers the level."
+inventory-v3.upgrade-popup.reason-prevent,A {0} prevents this.
+inventory-v3.upgrade-popup.replaced,Replaced <s><color=#{0}>{1}</color></s>. Only one enchantment per item.
+inventory-v3.upgrade-popup.rune-slots,RUNE SLOTS
+inventory-v3.upgrade-popup.rune-socketed,RUNE SOCKETED
+inventory-v3.upgrade-popup.rune-word,RUNE WORD
+inventory-v3.upgrade-popup.rune-word-complete,RUNE WORD COMPLETE
+inventory-v3.upgrade-popup.sockets,SOCKETS
+inventory-v3.upgrade-popup.title-enchanted,{0} <color={2}>of {1}</color>
+inventory-v3.upgrade-popup.used,Used  {0}
+inventory-v3.use.nothing-used,Nothing was used up.
+inventory-v3.use.refused,Can't use {0}
+inventory-v3.vendor-sort.default,Default
+inventory-v3.vendor-sort.label,Sort
+inventory-v3.vendor-sort.name,Name
+inventory-v3.vendor-sort.price,Price
+inventory-v3.vendor-sort.rarity,Rarity
+inventory-v3.vendor.buy,Buy
+inventory-v3.vendor.buyback,Buyback
+inventory-v3.vendor.leave,Leave
+inventory-v3.vendor.refused,Won't trade with you
+inventory-v3.vendor.sell,Sell
+inventory-v3.vendor.sellable,{0} sellable
+inventory-v3.wallet.after,After: {0:N0}
+inventory-v3.wallet.balances,Balances
+inventory-v3.wallet.cap,Cap {0:N0}
+inventory-v3.wallet.choose,Choose two different currencies
+inventory-v3.wallet.exchange,Exchange
+inventory-v3.wallet.exchange-button,Exchange
+inventory-v3.wallet.exchange-reason,Currency exchange
+inventory-v3.wallet.get,Get
+inventory-v3.wallet.history,History
+inventory-v3.wallet.history-empty,No transactions yet.
+inventory-v3.wallet.no-cap,No cap
+inventory-v3.wallet.not-enough,Not enough {0}
+inventory-v3.wallet.over-cap,{0} would pass its cap of {1:N0}
+inventory-v3.wallet.pay,Pay
+inventory-v3.wallet.rate,1 = {0:0.####} Gold
+inventory-v3.wallet.rate-pair,1 {0} = {1:0.####} {2} · rounded down
+inventory-v3.wallet.subtitle,"Balances, exchange, and history"
+inventory-v3.wallet.swap,Swap
+inventory-v3.wallet.title,Wallet
+inventory-v3.wallet.too-small,Too little to get any {0}
+inventory-v3.weight.encumbered.body,You are carrying {0:0.#} of {1:0.#} kg. Drop or store something to run again.
+inventory-v3.weight.encumbered.title,Over-encumbered
+inventory-v3.weight.over.body,You are carrying {0:0.#} of {1:0.#} kg.
+inventory-v3.weight.recovered.body,You can run again.
+inventory-v3.weight.recovered.title,No longer over-encumbered
+inventory-v3.weight.too-heavy,Too heavy: {0} weighs {1:0.#} kg and you can carry {2:0.#} kg more.
+inventory-v3.weight.too-heavy-short,Too heavy to carry.
+inventory-v3.window.actions,Actions
+inventory-v3.window.at-station,At a station
+inventory-v3.window.carry,Carry weight
+inventory-v3.window.controls,Controls
+inventory-v3.window.features,Features
+inventory-v3.window.grid,Backpack · {0} · page {1} / {2}
+inventory-v3.window.loadout,Loadout
+inventory-v3.window.subtitle,Field inventory · <color=#{0}>{1} / {2}</color> slots
+inventory-v3.window.title,Inventory

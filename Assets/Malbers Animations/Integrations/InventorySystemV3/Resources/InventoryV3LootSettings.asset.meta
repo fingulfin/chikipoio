@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4e1834963c9bc4147bcc8fc63c088a50
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Resources/InventoryV3LootSettings.asset
+  uploadId: 1017690

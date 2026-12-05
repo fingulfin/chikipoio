@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: fee59d213eee4e84d9d3adf2b7755b43
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Materials/Polished/Polished_Spike_Sparks.mat
+  uploadId: 1017690

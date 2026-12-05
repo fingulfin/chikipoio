@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f55c8ee68f2d1ea46a823aa93f9d3eb4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/FrostHitBurst.prefab
+  uploadId: 1017690

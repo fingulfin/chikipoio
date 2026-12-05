@@ -1,0 +1,6873 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+struct VirtualActionInvoker0
+{
+	typedef void (*Action)(void*,const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+template <typename T1>
+struct VirtualActionInvoker1
+{
+	typedef void (*Action)(void*,T1,const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj,p1,invokeData.method);
+	}
+};
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*,const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+template <typename T1>
+struct GenericVirtualActionInvoker1
+{
+	typedef void (*Action)(void*,T1,const RuntimeMethod*);
+
+	static inline void Invoke (const RuntimeMethod* method, RuntimeObject* obj, T1 p1)
+	{
+		VirtualInvokeData invokeData;
+		il2cpp_codegen_get_generic_virtual_invoke_data(method, obj, &invokeData);
+		((Action)invokeData.methodPtr)(obj,p1,invokeData.method);
+	}
+};
+template <typename T1, typename T2>
+struct GenericVirtualActionInvoker2
+{
+	typedef void (*Action)(void*,T1,T2,const RuntimeMethod*);
+
+	static inline void Invoke (const RuntimeMethod* method, RuntimeObject* obj, T1 p1, T2 p2)
+	{
+		VirtualInvokeData invokeData;
+		il2cpp_codegen_get_generic_virtual_invoke_data(method, obj, &invokeData);
+		((Action)invokeData.methodPtr)(obj,p1,p2,invokeData.method);
+	}
+};
+template <typename R>
+struct GenericVirtualFuncInvoker0
+{
+	typedef R (*Func)(void*,const RuntimeMethod*);
+
+	static inline R Invoke (const RuntimeMethod* method, RuntimeObject* obj)
+	{
+		VirtualInvokeData invokeData;
+		il2cpp_codegen_get_generic_virtual_invoke_data(method, obj, &invokeData);
+		return ((Func)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+template <typename R, typename T1>
+struct GenericVirtualFuncInvoker1
+{
+	typedef R (*Func)(void*,T1,const RuntimeMethod*);
+
+	static inline R Invoke (const RuntimeMethod* method, RuntimeObject* obj, T1 p1)
+	{
+		VirtualInvokeData invokeData;
+		il2cpp_codegen_get_generic_virtual_invoke_data(method, obj, &invokeData);
+		return ((Func)invokeData.methodPtr)(obj,p1,invokeData.method);
+	}
+};
+struct InterfaceActionInvoker0
+{
+	typedef void (*Action)(void*,const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+template <typename R>
+struct InterfaceFuncInvoker0
+{
+	typedef R (*Func)(void*,const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+
+struct Action_1_tD91E4D0ED3C2E385D3BDD4B3EA48B5F99D39F1DC;
+struct HashSet_1_t0158E5AAE7FB98897A8BB7020CDE5326B1451AF0;
+struct List_1_tE486319846BE0263BA39D26C970BF7F6BF000992;
+struct List_1_tE6BB71ABF15905EFA2BE92C38A2716547AEADB19;
+struct List_1_t9A2E2984B23260AECDFA90CEB1F2887075FA4DF3;
+struct TweenRunner_1_t5BB0582F926E75E2FE795492679A6CF55A4B4BC4;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct ES3MemberU5BU5D_t5320E3A904B7810CCE7F613C15284E403EAEF8DC;
+struct GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF;
+struct GradientAlphaKeyU5BU5D_tA5D7ED787780B5C01635C8C59B15B2BC01AEC50E;
+struct GradientColorKeyU5BU5D_tB8929E6EE130CA1F3C1664B300BE83A95A642C18;
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct SecondarySpriteTextureU5BU5D_tC322D73EA4B9A8B747013A3584DEFEAFC0D87192;
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+struct Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354;
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA;
+struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26;
+struct CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860;
+struct ES3IdRefDictionary_t43D9EA30B527E8A846606DB754AC2A0B679C3F35;
+struct ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B;
+struct ES3RefIdDictionary_t0D669FD883AC932EA94C96AF5F5B3CA217019068;
+struct ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9;
+struct ES3Settings_t65AC4582C03C21A9D3090FE498071C470A130BF2;
+struct ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE;
+struct ES3Type_ExternalForcesModule_t3D5A7D401FE57983BC2743FC03F202A8666572E9;
+struct ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7;
+struct ES3Type_Font_tBB4EA28B840654C77F9CA483649C2EA817EFB23B;
+struct ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D;
+struct ES3Type_GameObject_tC1960F2F6CCFE9F26418AD22D1D18870BE1DE6A4;
+struct ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5;
+struct ES3Type_GradientAlphaKey_t0212776FD0B7E7C3A18C21CE96AFAB85B1934AA1;
+struct ES3Type_GradientColorKey_tB03021E575CD75D019172CE503F059182FBF6F10;
+struct ES3Type_Guid_t553F823E27702F70E75509526E62DA7260BC2104;
+struct ES3Type_Image_tBEED0B311D283C92E02A6E7629ACAF4040D06386;
+struct ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D;
+struct ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C;
+struct Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8;
+struct Font_tC95270EA3198038970422D78B74A7F2E218A96B6;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E;
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+struct IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5;
+struct IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA;
+struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E;
+struct InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB;
+struct InvokableCallList_t309E1C8C7CE885A0D2F98C84CEA77A8935688382;
+struct MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E;
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3;
+struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
+struct Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1;
+struct PersistentCallGroup_tB826EDF15DC80F71BCBCD8E410FD959A04C33F25;
+struct Random_t79716069EDE67D1D7734F60AE402D0CA3FB6B4C8;
+struct RectMask2D_tACF92BE999C791A665BD1ADEABF5BCEB82846670;
+struct RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5;
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+struct Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99;
+struct String_t;
+struct Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct Type_t;
+struct UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7;
+struct VertexHelper_tB905FCB02AE67CBEE5F265FE37A5938FC5D136FE;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct ES3ReaderPropertyEnumerator_tF9A132CC74810289A45CB0F31DFD50B506CED09A;
+struct FontTextureRebuildCallback_t76D5E172DF8AA57E67763D453AAC40F0961D09B1;
+struct CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8;
+
+IL2CPP_EXTERN_C RuntimeClass* Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ES3TypeMgr_t2059E7C8FA1F7EAE15CE82B787581AA45D1BCC54_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ES3Type_Color_t60CD5EDAC4EDBF16914820CB856E256A44B01E41_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ES3Type_GradientAlphaKeyArray_tD3BF6BC1FCF6CC2CF86F2A2A2E858C0C2C77E687_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ES3Type_GradientColorKeyArray_t568E9AC1D7082D700EB5E88C9912192540A8AA98_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ES3Type_Material_t60AA0029AE3738375B427D1D6C5004D0B4728BC6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ES3Type_MinMaxCurve_t46EA458CABE82AABDDFB4CA64BEB72718ABD10A2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ES3Type_Sprite_t12CE66318CA9CEBA9F08514B630AE12F23266F10_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ES3Type_enum_tDDA9DC1B8A325D31B6542A0EC3D419A7E01C9FED_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ES3Type_int_tF162EC158F9804A932A1C53DBFDF1D16EBD94C24_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ES3Type_string_tEE4C8F55053F345064CB52CE0C28F6E31830D3D3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Font_tC95270EA3198038970422D78B74A7F2E218A96B6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GradientColorKey_tBD03A613338639E3774A10265CC5F3619C13421A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Guid_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IntPtr_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* String_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral00EE2035D1C1084808BE268F9D59D68FF8B3154B;
+IL2CPP_EXTERN_C String_t* _stringLiteral0CC00500118DA98B6C014B8C1B86E718F29753C1;
+IL2CPP_EXTERN_C String_t* _stringLiteral14726239567BD9C665FF32AAD1C578583B8D23E5;
+IL2CPP_EXTERN_C String_t* _stringLiteral14D90B05F1E6A953500F5EA60AB1C8785F81FDC9;
+IL2CPP_EXTERN_C String_t* _stringLiteral227C22F51E4B6583CFC54387461605DDBBB00D14;
+IL2CPP_EXTERN_C String_t* _stringLiteral2DF6BE039619B8C79CFE5623304A49915B93C4F8;
+IL2CPP_EXTERN_C String_t* _stringLiteral2F8690361553406965679AEF125F896BC5FC61F5;
+IL2CPP_EXTERN_C String_t* _stringLiteral3450A2BB8216F70D528215A296AEDB3D212C7EED;
+IL2CPP_EXTERN_C String_t* _stringLiteral3D90276AC22457A8BF64ADE21D38391EA08E282A;
+IL2CPP_EXTERN_C String_t* _stringLiteral4B247C13053AB16D1668B60F2A407C881E8EEC64;
+IL2CPP_EXTERN_C String_t* _stringLiteral4B289DF8867DF87B3704A5D40028776AE05B2CFB;
+IL2CPP_EXTERN_C String_t* _stringLiteral61E82DA0446E729A1FD7BFC40790DE0A9C8C65EA;
+IL2CPP_EXTERN_C String_t* _stringLiteral6BB583963232F37A0FF4AE07B9A25FBD839D39A3;
+IL2CPP_EXTERN_C String_t* _stringLiteral6C9DED8087C891AE33ACFFCE806DBFF63795F56F;
+IL2CPP_EXTERN_C String_t* _stringLiteral72A731D064EB75DC3D80E1718EA650C90C3D0EA9;
+IL2CPP_EXTERN_C String_t* _stringLiteral734D834219E25F6AC949E3C4A33AA80BB578DC1A;
+IL2CPP_EXTERN_C String_t* _stringLiteral85548395928C7261DFC929F8E4DCA42310D46F8F;
+IL2CPP_EXTERN_C String_t* _stringLiteral8C6F88DEE0DFE3513BB8B44A8CF0FEE437F4EFFB;
+IL2CPP_EXTERN_C String_t* _stringLiteral9E61658953B4F9BB4A05E3D2D2BC18990BADE934;
+IL2CPP_EXTERN_C String_t* _stringLiteral9FF7A8A0CF603B20A1F5510A7D95439FF5AF3A56;
+IL2CPP_EXTERN_C String_t* _stringLiteralA7BDB785A56A806C6EBDCF6CE22AC54527D67A72;
+IL2CPP_EXTERN_C String_t* _stringLiteralA9413020658A8681359298E8E06E78CF41D9BEA0;
+IL2CPP_EXTERN_C String_t* _stringLiteralA98E672ED641AEA08A8850750D1C4209730D7A4B;
+IL2CPP_EXTERN_C String_t* _stringLiteralAF248E82BE9EBA1ADBF067429FAEE5A5B6E05A74;
+IL2CPP_EXTERN_C String_t* _stringLiteralC08A81FD0B1F594C912F014D5D09A0BEB83D7C73;
+IL2CPP_EXTERN_C String_t* _stringLiteralC220E5ABB03B498FA9E8AE08256C71E0C463D910;
+IL2CPP_EXTERN_C String_t* _stringLiteralC2D2CD4FCE3637EFAB02ED989C6D1CD37B7FDC2F;
+IL2CPP_EXTERN_C String_t* _stringLiteralCE18B047107AA23D1AA9B2ED32D316148E02655F;
+IL2CPP_EXTERN_C String_t* _stringLiteralD371FEA00B101AB2FB495A225FA5DA7018CDC09C;
+IL2CPP_EXTERN_C String_t* _stringLiteralD42593B36009988B7DFCED5665C5E429C09E1B1B;
+IL2CPP_EXTERN_C String_t* _stringLiteralD6CDC595B4AC4C195FE6D150D773C11621CB1B0B;
+IL2CPP_EXTERN_C String_t* _stringLiteralD89836A6E8D87268C1D78D21683335C964F2ECCB;
+IL2CPP_EXTERN_C String_t* _stringLiteralDD0F04E0A3F0BA1F904E0E27720F367F4228C69D;
+IL2CPP_EXTERN_C String_t* _stringLiteralDDDFAED6662866BB4093459B94D0D0AFC4756ED6;
+IL2CPP_EXTERN_C String_t* _stringLiteralE1291C4D47635E327ECFE39842BD1A93F58C61A2;
+IL2CPP_EXTERN_C String_t* _stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7;
+IL2CPP_EXTERN_C String_t* _stringLiteralF7C03E97995F6950303A46C204A216735E6B4582;
+IL2CPP_EXTERN_C String_t* _stringLiteralF900D2C2B9AD6C75C96601DCADFFB287B8ACB8EA;
+IL2CPP_EXTERN_C String_t* _stringLiteralF9D225733E1D10F9344C755C4A9C0870CD1DE97B;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_ReadInto_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m181EE4054D416078E82D9A47DC2A0AB4AC28E018_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_ReadProperty_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_mA0D5236E234ACE008B8E9189830C61FEDCFA5C24_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_ReadProperty_TisGradientAlphaKeyU5BU5D_tA5D7ED787780B5C01635C8C59B15B2BC01AEC50E_mF242DF77FD3F7F1334F020B6FABE4A10E9D880C2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_ReadProperty_TisGradientColorKeyU5BU5D_tB8929E6EE130CA1F3C1664B300BE83A95A642C18_m54B71742779B9F9E65BE6EB051ED62877A2ED88A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_ReadProperty_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m61C4943658D8B3FDA7FF458940ACA56A727031B3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_ReadProperty_TisString_t_m3F39A4B1CB3E98162E7636CBAB12F69DAE28E5F6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m77227FA072C22A6F641058C12C51A665507C6B98_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m4F0C804BD0F5FA42269F9DBFA1860A6F17E8E780_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisCullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8_m73F51B57F02EAF4411CA7269B8B36FFB61A710E9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisFillMethod_t36837ED12068DF1582CC20489D571B0BCAA7AD19_mC7D08B29E57468299E9FC2AA0F6E2F38B46E2DE6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisGameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF_m34A1A8D80B254890396A8CFE24D06B5864CC1F96_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m88F5AE4F47F57108F2D11503B0CF0F3A8B39DE95_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisGradientMode_t135269499DA9DDC9186011F26704EBCEE6E8033C_mFB0948FDC5873E5BE5687F54ABEF59744B4C7F2F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisHideFlags_tC514182ACEFD3B847988C45D5DB812FF6DB1BF4A_m4CE4E7FFBFD072F67381630FE2B482D488B7513D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisHideFlags_tC514182ACEFD3B847988C45D5DB812FF6DB1BF4A_mAD145C79A94F1FF793F1788ECCFDAD436FAAF5B1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m08D298C3E1EAE20F03BD82E6186AE9BD49E6DBC1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisMaterial_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_m7FEA24B84D907CF156B4011CB6208112FA4AFD52_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisMinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_mDE155EADAD2AF04ADBCFBD8333B8BDC21CCD4B3B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisParticleSystemInheritVelocityMode_tEFEBF61C842DBA3D2B2A02250E9342B9E9BB8550_mCF366260E58A77C2BB5842986A9297EEC0C94679_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisParticleSystemSimulationSpace_tB3693D8A3C0FCE63D060546071006AC4ABC60B05_m053F1F4CA188B1945189ACC22015EDAB6E2C89E3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m82389A988E440B10B0D4B846EAD361D5DB450E37_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisSprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99_m57987108AA25694462069F74A68455A0721D37BC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisString_t_m8512BF9EA1392BE2CA7E9A116D833D533495E1D6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ES3Reader_Read_TisType_t81D6F138C2FC745112D5247CD91BD483EDFFC041_m770E52A527A852F2C3D2E60B61720529827C345F_RuntimeMethod_var;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+
+struct GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF;
+struct GradientAlphaKeyU5BU5D_tA5D7ED787780B5C01635C8C59B15B2BC01AEC50E;
+struct GradientColorKeyU5BU5D_tB8929E6EE130CA1F3C1664B300BE83A95A642C18;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B  : public RuntimeObject
+{
+	ES3Settings_t65AC4582C03C21A9D3090FE498071C470A130BF2* ___settings;
+	int32_t ___serializationDepth;
+	String_t* ___overridePropertiesName;
+};
+struct ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE  : public RuntimeObject
+{
+	ES3MemberU5BU5D_t5320E3A904B7810CCE7F613C15284E403EAEF8DC* ___members;
+	Type_t* ___type;
+	bool ___isPrimitive;
+	bool ___isValueType;
+	bool ___isCollection;
+	bool ___isDictionary;
+	bool ___isTuple;
+	bool ___isEnum;
+	bool ___isES3TypeUnityObject;
+	bool ___isReflectedType;
+	bool ___isUnsupported;
+	int32_t ___priority;
+};
+struct MemberInfo_t  : public RuntimeObject
+{
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct UnityEventBase_t4968A4C72559F35C0923E4BD9C042C3A842E1DB8  : public RuntimeObject
+{
+	InvokableCallList_t309E1C8C7CE885A0D2F98C84CEA77A8935688382* ___m_Calls;
+	PersistentCallGroup_tB826EDF15DC80F71BCBCD8E410FD959A04C33F25* ___m_PersistentCalls;
+	bool ___m_CallsDirty;
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct ES3ReaderPropertyEnumerator_tF9A132CC74810289A45CB0F31DFD50B506CED09A  : public RuntimeObject
+{
+	ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___reader;
+};
+struct UnityEvent_1_tEEB36A367DCB5867E93AAF6BECAF3558CA71BECB  : public UnityEventBase_t4968A4C72559F35C0923E4BD9C042C3A842E1DB8
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___m_InvokeArray;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Char_t521A6F19B456D956AF452D926C32709DC03D6B17 
+{
+	Il2CppChar ___m_value;
+};
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
+{
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+};
+struct ES3CollectionType_t44F700ABD9762AA11192E0508699C23DBF3DE151  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___elementType;
+};
+struct ES3ObjectType_tED2C85C0990B4C915D41A74652D5396676911EB6  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_Color_t60CD5EDAC4EDBF16914820CB856E256A44B01E41  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_ExternalForcesModule_t3D5A7D401FE57983BC2743FC03F202A8666572E9  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_GradientAlphaKey_t0212776FD0B7E7C3A18C21CE96AFAB85B1934AA1  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_GradientColorKey_tB03021E575CD75D019172CE503F059182FBF6F10  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_Guid_t553F823E27702F70E75509526E62DA7260BC2104  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_MinMaxCurve_t46EA458CABE82AABDDFB4CA64BEB72718ABD10A2  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_enum_tDDA9DC1B8A325D31B6542A0EC3D419A7E01C9FED  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+	Type_t* ___underlyingType;
+};
+struct ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_int_tF162EC158F9804A932A1C53DBFDF1D16EBD94C24  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct ES3Type_string_tEE4C8F55053F345064CB52CE0C28F6E31830D3D3  : public ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0 
+{
+	float ___alpha;
+	float ___time;
+};
+struct Guid_t 
+{
+	int32_t ____a;
+	int16_t ____b;
+	int16_t ____c;
+	uint8_t ____d;
+	uint8_t ____e;
+	uint8_t ____f;
+	uint8_t ____g;
+	uint8_t ____h;
+	uint8_t ____i;
+	uint8_t ____j;
+	uint8_t ____k;
+};
+struct Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175 
+{
+	int16_t ___m_value;
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3 
+{
+	int64_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB 
+{
+	int32_t ___m_Mask;
+};
+struct Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 
+{
+	float ___m00;
+	float ___m10;
+	float ___m20;
+	float ___m30;
+	float ___m01;
+	float ___m11;
+	float ___m21;
+	float ___m31;
+	float ___m02;
+	float ___m12;
+	float ___m22;
+	float ___m32;
+	float ___m03;
+	float ___m13;
+	float ___m23;
+	float ___m33;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D 
+{
+	float ___m_XMin;
+	float ___m_YMin;
+	float ___m_Width;
+	float ___m_Height;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7 
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7_marshaled_pinvoke
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7_marshaled_com
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_marshaled_pinvoke
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_marshaled_com
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_marshaled_pinvoke
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_marshaled_com
+{
+	ParticleSystem_tB19986EE308BD63D36FB6025EEEAFBEDB97C67C1* ___m_ParticleSystem;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354  : public RuntimeObject
+{
+	intptr_t ___m_Ptr;
+	bool ___m_RequiresNativeCleanup;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_pinvoke
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Center;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Extents;
+};
+struct ES3ArrayType_t0E80C9BB43D4F280B99885B413307C9403534535  : public ES3CollectionType_t44F700ABD9762AA11192E0508699C23DBF3DE151
+{
+};
+struct ES3UnityObjectType_t90799BAE6E6A8C07FDA0BC9DD339D71C31C5ADB6  : public ES3ObjectType_tED2C85C0990B4C915D41A74652D5396676911EB6
+{
+};
+struct Exception_t  : public RuntimeObject
+{
+	String_t* ____className;
+	String_t* ____message;
+	RuntimeObject* ____data;
+	Exception_t* ____innerException;
+	String_t* ____helpURL;
+	RuntimeObject* ____stackTrace;
+	String_t* ____stackTraceString;
+	String_t* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	RuntimeObject* ____dynamicMethods;
+	int32_t ____HResult;
+	String_t* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className;
+	char* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_pinvoke* ____innerException;
+	char* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	char* ____stackTraceString;
+	char* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	char* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className;
+	Il2CppChar* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_com* ____innerException;
+	Il2CppChar* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	Il2CppChar* ____stackTraceString;
+	Il2CppChar* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	Il2CppChar* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E  : public RuntimeObject
+{
+	intptr_t ___m_Ptr;
+	bool ___m_RequiresNativeCleanup;
+};
+struct Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_marshaled_pinvoke
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_marshaled_com
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct GradientColorKey_tBD03A613338639E3774A10265CC5F3619C13421A 
+{
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color;
+	float ___time;
+};
+struct GradientMode_t135269499DA9DDC9186011F26704EBCEE6E8033C 
+{
+	int32_t ___value__;
+};
+struct GraphicsFormat_tC3D1898F3F3F1F57256C7F3FFD6BA9A37AE7E713 
+{
+	int32_t ___value__;
+};
+struct HideFlags_tC514182ACEFD3B847988C45D5DB812FF6DB1BF4A 
+{
+	int32_t ___value__;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct ParticleSystemCurveMode_t8BE38B5D6B050709BAE31B5556CFC3DA69FC8405 
+{
+	int32_t ___value__;
+};
+struct ParticleSystemInheritVelocityMode_tEFEBF61C842DBA3D2B2A02250E9342B9E9BB8550 
+{
+	int32_t ___value__;
+};
+struct ParticleSystemSimulationSpace_tB3693D8A3C0FCE63D060546071006AC4ABC60B05 
+{
+	int32_t ___value__;
+};
+struct RenderTextureCreationFlags_t1C01993691E5BA956575134696509089FE852F50 
+{
+	int32_t ___value__;
+};
+struct RenderTextureMemoryless_tE3B7F3AE353C3E9ACF86076376EB862131D19A69 
+{
+	int32_t ___value__;
+};
+struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
+{
+	intptr_t ___value;
+};
+struct ShadowSamplingMode_t8BE740C4258CFEDDBAC01FDC0438D8EE3F776BA8 
+{
+	int32_t ___value__;
+};
+struct TextureDimension_t8D7148B9168256EE1E9AF91378ABA148888CE642 
+{
+	int32_t ___value__;
+};
+struct VRTextureUsage_t57FAA0077810142A461D74EDC5E33FC3D78BD2E8 
+{
+	int32_t ___value__;
+};
+struct FillMethod_t36837ED12068DF1582CC20489D571B0BCAA7AD19 
+{
+	int32_t ___value__;
+};
+struct Type_t81D6F138C2FC745112D5247CD91BD483EDFFC041 
+{
+	int32_t ___value__;
+};
+struct CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8  : public UnityEvent_1_tEEB36A367DCB5867E93AAF6BECAF3558CA71BECB
+{
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct ES3ComponentType_t426927F5E0B9C7305FEF235C02C4FADD592255F0  : public ES3UnityObjectType_t90799BAE6E6A8C07FDA0BC9DD339D71C31C5ADB6
+{
+};
+struct ES3Type_Font_tBB4EA28B840654C77F9CA483649C2EA817EFB23B  : public ES3UnityObjectType_t90799BAE6E6A8C07FDA0BC9DD339D71C31C5ADB6
+{
+};
+struct ES3Type_GameObject_tC1960F2F6CCFE9F26418AD22D1D18870BE1DE6A4  : public ES3UnityObjectType_t90799BAE6E6A8C07FDA0BC9DD339D71C31C5ADB6
+{
+	bool ___saveChildren;
+};
+struct ES3Type_GradientAlphaKeyArray_tD3BF6BC1FCF6CC2CF86F2A2A2E858C0C2C77E687  : public ES3ArrayType_t0E80C9BB43D4F280B99885B413307C9403534535
+{
+};
+struct ES3Type_GradientColorKeyArray_t568E9AC1D7082D700EB5E88C9912192540A8AA98  : public ES3ArrayType_t0E80C9BB43D4F280B99885B413307C9403534535
+{
+};
+struct ES3Type_Material_t60AA0029AE3738375B427D1D6C5004D0B4728BC6  : public ES3UnityObjectType_t90799BAE6E6A8C07FDA0BC9DD339D71C31C5ADB6
+{
+};
+struct ES3Type_Sprite_t12CE66318CA9CEBA9F08514B630AE12F23266F10  : public ES3UnityObjectType_t90799BAE6E6A8C07FDA0BC9DD339D71C31C5ADB6
+{
+};
+struct Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Font_tC95270EA3198038970422D78B74A7F2E218A96B6  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+	FontTextureRebuildCallback_t76D5E172DF8AA57E67763D453AAC40F0961D09B1* ___m_FontTextureRebuildCallback;
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46 
+{
+	int32_t ___U3CwidthU3Ek__BackingField;
+	int32_t ___U3CheightU3Ek__BackingField;
+	int32_t ___U3CmsaaSamplesU3Ek__BackingField;
+	int32_t ___U3CvolumeDepthU3Ek__BackingField;
+	int32_t ___U3CmipCountU3Ek__BackingField;
+	int32_t ____graphicsFormat;
+	int32_t ___U3CstencilFormatU3Ek__BackingField;
+	int32_t ___U3CdepthStencilFormatU3Ek__BackingField;
+	int32_t ___U3CdimensionU3Ek__BackingField;
+	int32_t ___U3CshadowSamplingModeU3Ek__BackingField;
+	int32_t ___U3CvrUsageU3Ek__BackingField;
+	int32_t ____flags;
+	int32_t ___U3CmemorylessU3Ek__BackingField;
+};
+struct Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
+{
+};
+struct Type_t  : public MemberInfo_t
+{
+	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl;
+};
+struct MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 
+{
+	int32_t ___m_Mode;
+	float ___m_CurveMultiplier;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___m_CurveMin;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___m_CurveMax;
+	float ___m_ConstantMin;
+	float ___m_ConstantMax;
+};
+struct MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_marshaled_pinvoke
+{
+	int32_t ___m_Mode;
+	float ___m_CurveMultiplier;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_pinvoke ___m_CurveMin;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_pinvoke ___m_CurveMax;
+	float ___m_ConstantMin;
+	float ___m_ConstantMax;
+};
+struct MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_marshaled_com
+{
+	int32_t ___m_Mode;
+	float ___m_CurveMultiplier;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com* ___m_CurveMin;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com* ___m_CurveMax;
+	float ___m_ConstantMin;
+	float ___m_ConstantMax;
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct ES3Type_Image_tBEED0B311D283C92E02A6E7629ACAF4040D06386  : public ES3ComponentType_t426927F5E0B9C7305FEF235C02C4FADD592255F0
+{
+};
+struct InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	RuntimeObject* ____lock;
+	List_1_t9A2E2984B23260AECDFA90CEB1F2887075FA4DF3* ___excludeObjects;
+	bool ___openPrefabs;
+	List_1_tE486319846BE0263BA39D26C970BF7F6BF000992* ___prefabs;
+	ES3IdRefDictionary_t43D9EA30B527E8A846606DB754AC2A0B679C3F35* ___idRef;
+	ES3RefIdDictionary_t0D669FD883AC932EA94C96AF5F5B3CA217019068* ____refId;
+};
+struct UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931  : public UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_Material;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_Color;
+	bool ___m_SkipLayoutUpdate;
+	bool ___m_SkipMaterialUpdate;
+	bool ___m_RaycastTarget;
+	bool ___m_RaycastTargetCache;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___m_RaycastPadding;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_RectTransform;
+	CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860* ___m_CanvasRenderer;
+	Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* ___m_Canvas;
+	bool ___m_VertsDirty;
+	bool ___m_MaterialDirty;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyLayoutCallback;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyVertsCallback;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyMaterialCallback;
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___m_CachedMesh;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___m_CachedUvs;
+	TweenRunner_1_t5BB0582F926E75E2FE795492679A6CF55A4B4BC4* ___m_ColorTweenRunner;
+	bool ___U3CuseLegacyMeshGenerationU3Ek__BackingField;
+};
+struct MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E  : public Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931
+{
+	bool ___m_ShouldRecalculateStencil;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_MaskMaterial;
+	RectMask2D_tACF92BE999C791A665BD1ADEABF5BCEB82846670* ___m_ParentMask;
+	bool ___m_Maskable;
+	bool ___m_IsMaskingGraphic;
+	CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8* ___m_OnCullStateChanged;
+	int32_t ___m_StencilValue;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___m_Corners;
+};
+struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E  : public MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E
+{
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_Sprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_OverrideSprite;
+	int32_t ___m_Type;
+	bool ___m_PreserveAspect;
+	bool ___m_FillCenter;
+	int32_t ___m_FillMethod;
+	float ___m_FillAmount;
+	bool ___m_FillClockwise;
+	int32_t ___m_FillOrigin;
+	float ___m_AlphaHitTestMinimumThreshold;
+	bool ___m_Tracked;
+	bool ___m_TooManyTilesErrorLogged;
+	bool ___m_UseSpriteMesh;
+	float ___m_PixelsPerUnitMultiplier;
+	float ___m_CachedReferencePixelsPerUnit;
+	SecondarySpriteTextureU5BU5D_tC322D73EA4B9A8B747013A3584DEFEAFC0D87192* ___m_SecondaryTextures;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticFields
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___s_categoryForLatin1;
+};
+struct ES3Type_Color_t60CD5EDAC4EDBF16914820CB856E256A44B01E41_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_ExternalForcesModule_t3D5A7D401FE57983BC2743FC03F202A8666572E9_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_GradientAlphaKey_t0212776FD0B7E7C3A18C21CE96AFAB85B1934AA1_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_GradientColorKey_tB03021E575CD75D019172CE503F059182FBF6F10_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_Guid_t553F823E27702F70E75509526E62DA7260BC2104_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_MinMaxCurve_t46EA458CABE82AABDDFB4CA64BEB72718ABD10A2_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_enum_tDDA9DC1B8A325D31B6542A0EC3D419A7E01C9FED_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_int_tF162EC158F9804A932A1C53DBFDF1D16EBD94C24_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_string_tEE4C8F55053F345064CB52CE0C28F6E31830D3D3_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct Guid_t_StaticFields
+{
+	Guid_t ___Empty;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_StaticFields
+{
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___zeroMatrix;
+	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___identityMatrix;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___identityQuaternion;
+};
+struct Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticFields
+{
+	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___kZero;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___zeroVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___oneVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___upVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___downVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___leftVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___rightVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___positiveInfinityVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___negativeInfinityVector;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_StaticFields
+{
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___zeroVector;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___oneVector;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___positiveInfinityVector;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___negativeInfinityVector;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct ES3Type_Font_tBB4EA28B840654C77F9CA483649C2EA817EFB23B_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_GameObject_tC1960F2F6CCFE9F26418AD22D1D18870BE1DE6A4_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_GradientAlphaKeyArray_tD3BF6BC1FCF6CC2CF86F2A2A2E858C0C2C77E687_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_GradientColorKeyArray_t568E9AC1D7082D700EB5E88C9912192540A8AA98_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_Material_t60AA0029AE3738375B427D1D6C5004D0B4728BC6_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3Type_Sprite_t12CE66318CA9CEBA9F08514B630AE12F23266F10_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct Font_tC95270EA3198038970422D78B74A7F2E218A96B6_StaticFields
+{
+	Action_1_tD91E4D0ED3C2E385D3BDD4B3EA48B5F99D39F1DC* ___textureRebuilt;
+};
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_StaticFields
+{
+	int32_t ___k_ColorId;
+	int32_t ___k_MainTexId;
+};
+struct Type_t_StaticFields
+{
+	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder;
+	Il2CppChar ___Delimiter;
+	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___EmptyTypes;
+	RuntimeObject* ___Missing;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterAttribute;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase;
+};
+struct ES3Type_Image_tBEED0B311D283C92E02A6E7629ACAF4040D06386_StaticFields
+{
+	ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___Instance;
+};
+struct ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_StaticFields
+{
+	ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* ____current;
+	HashSet_1_t0158E5AAE7FB98897A8BB7020CDE5326B1451AF0* ___mgrs;
+	Random_t79716069EDE67D1D7734F60AE402D0CA3FB6B4C8* ___rng;
+};
+struct Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931_StaticFields
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___s_DefaultUI;
+	Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___s_WhiteTexture;
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___s_Mesh;
+	VertexHelper_tB905FCB02AE67CBEE5F265FE37A5938FC5D136FE* ___s_VertexHelper;
+};
+struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_StaticFields
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___s_ETC1DefaultUI;
+	SecondarySpriteTextureU5BU5D_tC322D73EA4B9A8B747013A3584DEFEAFC0D87192* ___s_TempNewSecondaryTextures;
+	List_1_tE6BB71ABF15905EFA2BE92C38A2716547AEADB19* ___m_TrackedTexturelessImages;
+	bool ___s_Initialized;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___s_VertScratch;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___s_UVScratch;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___s_Xy;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___s_Uv;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF  : public RuntimeArray
+{
+	ALIGN_FIELD (8) GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* m_Items[1];
+
+	inline GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline GameObject_t76FEDD663AB33C991A9C9A23129337651094216F** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline GameObject_t76FEDD663AB33C991A9C9A23129337651094216F** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct GradientColorKeyU5BU5D_tB8929E6EE130CA1F3C1664B300BE83A95A642C18  : public RuntimeArray
+{
+	ALIGN_FIELD (8) GradientColorKey_tBD03A613338639E3774A10265CC5F3619C13421A m_Items[1];
+
+	inline GradientColorKey_tBD03A613338639E3774A10265CC5F3619C13421A GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline GradientColorKey_tBD03A613338639E3774A10265CC5F3619C13421A* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, GradientColorKey_tBD03A613338639E3774A10265CC5F3619C13421A value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline GradientColorKey_tBD03A613338639E3774A10265CC5F3619C13421A GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline GradientColorKey_tBD03A613338639E3774A10265CC5F3619C13421A* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, GradientColorKey_tBD03A613338639E3774A10265CC5F3619C13421A value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct GradientAlphaKeyU5BU5D_tA5D7ED787780B5C01635C8C59B15B2BC01AEC50E  : public RuntimeArray
+{
+	ALIGN_FIELD (8) GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0 m_Items[1];
+
+	inline GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0 value)
+	{
+		m_Items[index] = value;
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* ES3Reader_ReadProperty_TisIl2CppSharedGenericObject_m1DB0D980D427A91DB19C62880481AE8CCAB762DF_gshared (ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* __this, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___0_type, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ES3Reader_ReadProperty_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m61C4943658D8B3FDA7FF458940ACA56A727031B3 (ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* __this, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___0_type, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ES3Reader_ReadProperty_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_mA0D5236E234ACE008B8E9189830C61FEDCFA5C24 (ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* __this, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___0_type, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExternalForcesModule_set_enabled_m95D5AECC489CCC7DF785B23B328A7C5ED09EA882 (ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExternalForcesModule_set_multiplier_mF4E7F376FB902BF006AB8889C2B3B1898868FDF9 (ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_set_hideFlags_mACB8BFC903FB3B01BBD427753E791BF28B5E33D4 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+inline String_t* ES3Reader_ReadProperty_TisString_t_m3F39A4B1CB3E98162E7636CBAB12F69DAE28E5F6 (ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* __this, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___0_type, const RuntimeMethod* method)
+{
+	return ((  String_t* (*) (ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE*, const RuntimeMethod*))ES3Reader_ReadProperty_TisIl2CppSharedGenericObject_m1DB0D980D427A91DB19C62880481AE8CCAB762DF_gshared)(__this, ___0_type, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Font__ctor_mEBD3D047AEAFE39BB56C9F71668EB626FED841C2 (Font_tC95270EA3198038970422D78B74A7F2E218A96B6* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Font_set_material_m5A40979A00FF8E5038A716D1BD30A0BBF781789A (Font_tC95270EA3198038970422D78B74A7F2E218A96B6* __this, Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3 (String_t* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForceOverLifetimeModule_set_enabled_mD838E60CDB55A367FC5D2956899314EFCBB20906 (ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForceOverLifetimeModule_set_x_m452BDF51A7878D84C62620D419259327B71BAC94 (ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976* __this, MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForceOverLifetimeModule_set_y_mA72BA03D839F032C54FD5D20A25C5676D934E8FA (ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976* __this, MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForceOverLifetimeModule_set_z_mA043C911ED6E9C0EFA9933A14D2FACEF44FB204D (ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976* __this, MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForceOverLifetimeModule_set_xMultiplier_mA46C1B75A82BB35332FB2DBF0C99299608BB81DF (ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForceOverLifetimeModule_set_yMultiplier_m4E10E99371C81EA8EEE75FE043046CC49E3A4490 (ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForceOverLifetimeModule_set_zMultiplier_m3C3DC1740A447AD506B14C97BCD49CEB81AFBD42 (ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForceOverLifetimeModule_set_space_m0828CB696A7BEAA8E22184BA945E935B2563F061 (ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForceOverLifetimeModule_set_randomized_mF3E5CE83D00615AE4CD6D8485C3BB6BD0732CFCE (ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* ES3ReferenceMgrBase_get_Current_m9248D94332DE1BC553FA33E0F12C97579DD9AFD3 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987 (String_t* ___0_format, RuntimeObject* ___1_arg0, RuntimeObject* ___2_arg1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162 (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ES3Type_ReadPropertyName_mC7476E38811641B7ACF0793AF323C8B4DB073F11 (ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* ES3Reader_ReadType_m683A53CDB896EFEC4B92AC2D40C7559B61260512 (ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ES3TypeMgr_GetOrCreateES3Type_mD222A5BD03D105BDA2580FF24D473B8EDDF350EE (Type_t* ___0_type, bool ___1_throwException, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ES3ReferenceMgrBase_Get_m6E6DFACA4BDCFC80CA61746A1ABCF56589560EF5 (ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* __this, int64_t ___0_id, bool ___1_suppressWarnings, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ES3Type_GameObject_CreateNewGameObject_mC3C09FD7C6A25A5E9CE1E280B9600F9F9E5CC96E (ES3Type_GameObject_tC1960F2F6CCFE9F26418AD22D1D18870BE1DE6A4* __this, ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* ___0_refMgr, int64_t ___1_id, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t ES3ReferenceMgrBase_Add_m25B484B12ABE61EADF526CBD7C1C072F7B439026 (ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* __this, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_obj, int64_t ___1_id, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3ReaderPropertyEnumerator_GetEnumerator_mB165F4C7E1D6CD13B2FD9BF8D8FD1094242E5A7F (ES3ReaderPropertyEnumerator_tF9A132CC74810289A45CB0F31DFD50B506CED09A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_set_layer_m6E1AF478A2CC86BD222B96317BEB78B7D89B18D0 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_set_tag_m0A41528AFD8C83E1CEC5D769921159897CDD2B24 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_set_name_mC79E6DC8FFD72479C90F0C4CC7F42A0FEAF5AE47 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_SetParent_m6677538B60246D958DD91F931C50F969CCBB5250 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_p, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ES3Type_GameObject_ReadComponents_m6F756D6B981AB53FA8FD9175A2EA645601AA7323 (ES3Type_GameObject_tC1960F2F6CCFE9F26418AD22D1D18870BE1DE6A4* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___1_go, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54 (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* __this, const RuntimeMethod* method) ;
+inline GradientColorKeyU5BU5D_tB8929E6EE130CA1F3C1664B300BE83A95A642C18* ES3Reader_ReadProperty_TisGradientColorKeyU5BU5D_tB8929E6EE130CA1F3C1664B300BE83A95A642C18_m54B71742779B9F9E65BE6EB051ED62877A2ED88A (ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* __this, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___0_type, const RuntimeMethod* method)
+{
+	return ((  GradientColorKeyU5BU5D_tB8929E6EE130CA1F3C1664B300BE83A95A642C18* (*) (ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE*, const RuntimeMethod*))ES3Reader_ReadProperty_TisIl2CppSharedGenericObject_m1DB0D980D427A91DB19C62880481AE8CCAB762DF_gshared)(__this, ___0_type, method);
+}
+inline GradientAlphaKeyU5BU5D_tA5D7ED787780B5C01635C8C59B15B2BC01AEC50E* ES3Reader_ReadProperty_TisGradientAlphaKeyU5BU5D_tA5D7ED787780B5C01635C8C59B15B2BC01AEC50E_mF242DF77FD3F7F1334F020B6FABE4A10E9D880C2 (ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* __this, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___0_type, const RuntimeMethod* method)
+{
+	return ((  GradientAlphaKeyU5BU5D_tA5D7ED787780B5C01635C8C59B15B2BC01AEC50E* (*) (ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE*, const RuntimeMethod*))ES3Reader_ReadProperty_TisIl2CppSharedGenericObject_m1DB0D980D427A91DB19C62880481AE8CCAB762DF_gshared)(__this, ___0_type, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gradient_SetKeys_mE03CE269C19C4F08F1ED57F7151082304DDBB5D8 (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* __this, GradientColorKeyU5BU5D_tB8929E6EE130CA1F3C1664B300BE83A95A642C18* ___0_colorKeys, GradientAlphaKeyU5BU5D_tA5D7ED787780B5C01635C8C59B15B2BC01AEC50E* ___1_alphaKeys, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gradient_set_mode_m4C84E6ABEFA6C11EE08E07A3969F9DC0AC579210 (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ES3Reader_ReadProperty_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m61C4943658D8B3FDA7FF458940ACA56A727031B3 (ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* __this, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___0_type, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GradientAlphaKey__ctor_m62D622565E6C8BF94E6E90A4CA6C866A5BC3B41B (GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0* __this, float ___0_alpha, float ___1_time, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ES3Reader_ReadProperty_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_mA0D5236E234ACE008B8E9189830C61FEDCFA5C24 (ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* __this, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* ___0_type, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GradientColorKey__ctor_mE26D7B8DA1283FDC3ADF628A3AC3E1B7246CD8A1 (GradientColorKey_tBD03A613338639E3774A10265CC5F3619C13421A* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_col, float ___1_time, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t Guid_Parse_mC068B0047F86921D817F600C75C6EBFE15A461D0 (String_t* ___0_input, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_type_mECB8D34772AA393FFBC867B03D18EA0F1A8546BF (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_preserveAspect_mF465AFD1313C0F002B37C8B86C75F98CB72A4098 (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_fillCenter_m3A5E856A3F877649590F678ED6DDE38B64B14FE4 (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_fillMethod_m5361D29BA950BEFE72E7270AC3BFA0B00AE7E294 (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_fillAmount_m8A9B55F47F966A3214EAC4ACBFE198776A98FAA7 (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_fillClockwise_mB5DBAFC66370F906EA2CC1D49D49FCC366B64646 (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_fillOrigin_m2D89BA820DABB26123A33059CA266212E7970B4E (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_useSpriteMesh_mFA81C2E108CEB33E5F92A9142B2C83B871C3A81B (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MaskableGraphic_set_onCullStateChanged_m4284F81D75D8F8293FE2FB5FC236FDF63579BBF7_inline (MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E* __this, CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MaskableGraphic_set_maskable_mC2486FDC0636C83AC3BDBFF11E6E85CC27F15689 (MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Reader_SetPrivateProperty_m4BB53D0FDFE00E7831F6E38076266682918C491A (ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* __this, String_t* ___0_name, RuntimeObject* ___1_value, RuntimeObject* ___2_objectContainingProperty, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour_set_useGUILayout_m56F0C62F4B6889D7472074ECCB56EBA462285134 (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A (Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InheritVelocityModule_set_enabled_mD23E89FDA334A1D780AB90B2633C46C83F7AD1C6 (InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InheritVelocityModule_set_mode_m3DEC423C2E3081C689AC96F943E85DE0293CBE0F (InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InheritVelocityModule_set_curve_m82A00968A9F6E1F2F4039100BD16614C05398192 (InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562* __this, MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InheritVelocityModule_set_curveMultiplier_m73D1FB6CA177CAD12A292A2A2A8A0A461D15BC8B (InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0 (int64_t ___0_value, const RuntimeMethod* method) ;
+// Method Definition Index: 100502
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ExternalForcesModule_Read_TisMinMaxGradient_tFF31B8EC2855D0074AB86E8B37BEA6609070AC69_mB9A1274F90656F4A827978290D1F011C7FE156DB (ES3Type_ExternalForcesModule_t3D5A7D401FE57983BC2743FC03F202A8666572E9* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ExternalForcesModule.cs:27>
+		il2cpp_codegen_initobj((&V_0), sizeof(ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ExternalForcesModule.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7 L_1 = V_0;
+		ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ExternalForcesModule.cs:29>
+		ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7 L_4 = V_0;
+		ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ES3Type_ExternalForcesModule_ReadInto_TisIl2CppFullySharedGenericAny_m81B77CB96B383D42F1C129D2F6C2F024BBFAA10E_fshared (ES3Type_ExternalForcesModule_t3D5A7D401FE57983BC2743FC03F202A8666572E9* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, RuntimeObject* ___1_obj, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m82389A988E440B10B0D4B846EAD361D5DB450E37_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD371FEA00B101AB2FB495A225FA5DA7018CDC09C);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF9D225733E1D10F9344C755C4A9C0870CD1DE97B);
+		s_Il2CppMethodInitialized = true;
+	}
+	ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	String_t* V_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ExternalForcesModule.cs:34>
+		RuntimeObject* L_0 = ___1_obj;
+		V_0 = ((*(ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7*)UnBox(L_0, ExternalForcesModule_t4494E21ECF96F072432EF4DDC5F84BAF84912FC7_il2cpp_TypeInfo_var)));
+		goto IL_0053;
+	}
+
+IL_0009:
+	{
+		String_t* L_1 = V_1;
+		bool L_2;
+		L_2 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_1, _stringLiteralF9D225733E1D10F9344C755C4A9C0870CD1DE97B, NULL);
+		if (L_2)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		String_t* L_3 = V_1;
+		bool L_4;
+		L_4 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_3, _stringLiteralD371FEA00B101AB2FB495A225FA5DA7018CDC09C, NULL);
+		if (L_4)
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		goto IL_004d;
+	}
+
+IL_0025:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ExternalForcesModule.cs:42>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_5 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_6 = ((ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_5);
+		bool L_7;
+		L_7 = GenericVirtualFuncInvoker1< bool, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var, L_5, L_6);
+		ExternalForcesModule_set_enabled_m95D5AECC489CCC7DF785B23B328A7C5ED09EA882((&V_0), L_7, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ExternalForcesModule.cs:43>
+		goto IL_0053;
+	}
+
+IL_0039:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ExternalForcesModule.cs:45>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_8 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_9 = ((ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_8);
+		float L_10;
+		L_10 = GenericVirtualFuncInvoker1< float, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m82389A988E440B10B0D4B846EAD361D5DB450E37_RuntimeMethod_var, L_8, L_9);
+		ExternalForcesModule_set_multiplier_mF4E7F376FB902BF006AB8889C2B3B1898868FDF9((&V_0), L_10, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ExternalForcesModule.cs:46>
+		goto IL_0053;
+	}
+
+IL_004d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ExternalForcesModule.cs:48>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_11 = ___0_reader;
+		NullCheck(L_11);
+		VirtualActionInvoker0::Invoke(41, L_11);
+	}
+
+IL_0053:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ExternalForcesModule.cs:36>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_12 = ___0_reader;
+		NullCheck(L_12);
+		String_t* L_13;
+		L_13 = VirtualFuncInvoker0< String_t* >::Invoke(21, L_12);
+		String_t* L_14 = L_13;
+		V_1 = L_14;
+		if (L_14)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ExternalForcesModule.cs:52>
+		return;
+	}
+}
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100503
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m1317744D91152BD826E660C1FA1D3B6AF5FA6195 (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisBounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3_m931BB8CD1FD5AF7BC1A0B125E56DCB6534F3F454 (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mD013B695B201EDA9033B279CC30E2959DF80DC4E (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_mAC17EBC3564E64C346C0DB10D1D3340D9DABF75A (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_m4B1474641BBC6C0E6EBC7FC2D6CD0C8CB72D9756 (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mD22D3C52D1B84EA0C6C3F83864D5827AAD0FDCF9 (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m3F5F22981A49D0922AA18C45BFADA1C68C893CBE (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisLayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB_mFED80ABAC693489104A45978E15D9A98285AF651 (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisMatrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_m8B5D435416480EFAC3678A6B9579A88EB94F7925 (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisQuaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_mCF22E39A84EFFE289713FF7176F905637BB8F323 (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisRect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_m4CF5567DB9C25592EA36E7E649B4257211D96DCA (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisRenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46_mC54507E9C0FC814F6B10E64B8FE5B0FB3F5A0901 (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m712E661C3F7AE82C039E181CDD1FE9BA7CF9542B (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m6B7712EBF601710E59FB29783ECBB7FA463E33A3 (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_mC76EC92ED43D8C3568E2CC0153EB672414BE4166 (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m393D4E41C18ACC911F0DA20711BD89C2FBEE0ABB (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisIl2CppSharedGenericObject_m8A50211353FFFA69A958A8BA24AAADE2960B52C6_gshared (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisIl2CppFullySharedGenericAny_mB7A7B5295032BD756DBB485E83AA8EF95F53DBD6_fshared (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_Tis__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_m6D937A6F91F93D7AB14AA2B128F276D04FF8215E_gshared (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisMinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_m30F44DCC67C92AEDD8F41147D4EAE2162CA75C1A (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100506
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Flare_Read_TisMinMaxGradient_tFF31B8EC2855D0074AB86E8B37BEA6609070AC69_m28E181034B9F93F3263D0FD4AF85EC74B64267C4 (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:26>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_0 = (Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)il2cpp_codegen_object_new(Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		Flare__ctor_m821D9EEF08A4CB3E32A6605EDAA0BB41959A539F(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:27>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:28>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ES3Type_Flare_ReadInto_TisIl2CppFullySharedGenericAny_mDF2D6EEC68FAE7A4C09C2282496C0FB061F450C2_fshared (ES3Type_Flare_tC10CEC7CCA932A1669997E03988B78031FE019B7* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, RuntimeObject* ___1_obj, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisHideFlags_tC514182ACEFD3B847988C45D5DB812FF6DB1BF4A_mAD145C79A94F1FF793F1788ECCFDAD436FAAF5B1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC220E5ABB03B498FA9E8AE08256C71E0C463D910);
+		s_Il2CppMethodInitialized = true;
+	}
+	Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* V_0 = NULL;
+	String_t* V_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:33>
+		RuntimeObject* L_0 = ___1_obj;
+		V_0 = ((Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8*)CastclassSealed((RuntimeObject*)L_0, Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8_il2cpp_TypeInfo_var));
+		goto IL_002a;
+	}
+
+IL_0009:
+	{
+		String_t* L_1 = V_1;
+		bool L_2;
+		L_2 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_1, _stringLiteralC220E5ABB03B498FA9E8AE08256C71E0C463D910, NULL);
+		if (!L_2)
+		{
+			goto IL_0024;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:41>
+		Flare_t9DCE15756AD8F104B1D9024509B30E46FEF124C8* L_3 = V_0;
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_4 = ___0_reader;
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = GenericVirtualFuncInvoker0< int32_t >::Invoke(ES3Reader_Read_TisHideFlags_tC514182ACEFD3B847988C45D5DB812FF6DB1BF4A_mAD145C79A94F1FF793F1788ECCFDAD436FAAF5B1_RuntimeMethod_var, L_4);
+		NullCheck(L_3);
+		Object_set_hideFlags_mACB8BFC903FB3B01BBD427753E791BF28B5E33D4(L_3, L_5, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:42>
+		goto IL_002a;
+	}
+
+IL_0024:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:44>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_6 = ___0_reader;
+		NullCheck(L_6);
+		VirtualActionInvoker0::Invoke(41, L_6);
+	}
+
+IL_002a:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_7 = ___0_reader;
+		NullCheck(L_7);
+		String_t* L_8;
+		L_8 = VirtualFuncInvoker0< String_t* >::Invoke(21, L_7);
+		String_t* L_9 = L_8;
+		V_1 = L_9;
+		if (L_9)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Flare.cs:48>
+		return;
+	}
+}
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100507
+// Method Definition Index: 100512
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Font_ReadUnityObject_TisIl2CppFullySharedGenericAny_m7392DA670E6A87A9D83168167231B28B0AC04FEB_fshared (ES3Type_Font_tBB4EA28B840654C77F9CA483649C2EA817EFB23B* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_ReadProperty_TisString_t_m3F39A4B1CB3E98162E7636CBAB12F69DAE28E5F6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_string_tEE4C8F55053F345064CB52CE0C28F6E31830D3D3_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Font_tC95270EA3198038970422D78B74A7F2E218A96B6_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Font.cs:42>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_1 = ((ES3Type_string_tEE4C8F55053F345064CB52CE0C28F6E31830D3D3_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_string_tEE4C8F55053F345064CB52CE0C28F6E31830D3D3_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_0);
+		String_t* L_2;
+		L_2 = ES3Reader_ReadProperty_TisString_t_m3F39A4B1CB3E98162E7636CBAB12F69DAE28E5F6(L_0, L_1, ES3Reader_ReadProperty_TisString_t_m3F39A4B1CB3E98162E7636CBAB12F69DAE28E5F6_RuntimeMethod_var);
+		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_3 = (Font_tC95270EA3198038970422D78B74A7F2E218A96B6*)il2cpp_codegen_object_new(Font_tC95270EA3198038970422D78B74A7F2E218A96B6_il2cpp_TypeInfo_var);
+		Font__ctor_mEBD3D047AEAFE39BB56C9F71668EB626FED841C2(L_3, L_2, NULL);
+		V_0 = L_3;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Font.cs:43>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_4 = ___0_reader;
+		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_5 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_4, L_5);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Font.cs:44>
+		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 100511
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ES3Type_Font_ReadUnityObject_TisIl2CppFullySharedGenericAny_mEFC54DBB350D5C54877CC9B2F444D2D3E74DC6FD_fshared (ES3Type_Font_tBB4EA28B840654C77F9CA483649C2EA817EFB23B* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, RuntimeObject* ___1_obj, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisMaterial_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_m7FEA24B84D907CF156B4011CB6208112FA4AFD52_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_Material_t60AA0029AE3738375B427D1D6C5004D0B4728BC6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Font_tC95270EA3198038970422D78B74A7F2E218A96B6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3450A2BB8216F70D528215A296AEDB3D212C7EED);
+		s_Il2CppMethodInitialized = true;
+	}
+	Font_tC95270EA3198038970422D78B74A7F2E218A96B6* V_0 = NULL;
+	String_t* V_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Font.cs:24>
+		RuntimeObject* L_0 = ___1_obj;
+		V_0 = ((Font_tC95270EA3198038970422D78B74A7F2E218A96B6*)CastclassSealed((RuntimeObject*)L_0, Font_tC95270EA3198038970422D78B74A7F2E218A96B6_il2cpp_TypeInfo_var));
+		goto IL_002f;
+	}
+
+IL_0009:
+	{
+		String_t* L_1 = V_1;
+		bool L_2;
+		L_2 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_1, _stringLiteral3450A2BB8216F70D528215A296AEDB3D212C7EED, NULL);
+		if (!L_2)
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Font.cs:31>
+		Font_tC95270EA3198038970422D78B74A7F2E218A96B6* L_3 = V_0;
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_4 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_5 = ((ES3Type_Material_t60AA0029AE3738375B427D1D6C5004D0B4728BC6_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_Material_t60AA0029AE3738375B427D1D6C5004D0B4728BC6_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_4);
+		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_6;
+		L_6 = GenericVirtualFuncInvoker1< Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisMaterial_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_m7FEA24B84D907CF156B4011CB6208112FA4AFD52_RuntimeMethod_var, L_4, L_5);
+		NullCheck(L_3);
+		Font_set_material_m5A40979A00FF8E5038A716D1BD30A0BBF781789A(L_3, L_6, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Font.cs:32>
+		goto IL_002f;
+	}
+
+IL_0029:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Font.cs:34>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_7 = ___0_reader;
+		NullCheck(L_7);
+		VirtualActionInvoker0::Invoke(41, L_7);
+	}
+
+IL_002f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Font.cs:26>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_8 = ___0_reader;
+		NullCheck(L_8);
+		String_t* L_9;
+		L_9 = VirtualFuncInvoker0< String_t* >::Invoke(21, L_8);
+		String_t* L_10 = L_9;
+		V_1 = L_10;
+		if (L_10)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Font.cs:38>
+		return;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m78F687B9FC4EC36C31741E143C270F2F2E40501C (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisBounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3_mE3F589F877A047EFA06F088F85C518890B8A05EA (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m4547F3478A1581A8286860793784F666F6BFD163 (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m643E3AAB67AD047B19E4BFA17B2EA22AC7D8AB15 (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_mCDBC81E315E5BD87861FF49C87410A64AD80F943 (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mDDF9AE4ACC62AF709ABBD1F6F32020D6D706BCB0 (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_mD45EB888197B581E2B460DD84B23E59C4B6BFF12 (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisLayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB_mD547B1DB66A2D7CA02305FFB95632735A71E58FD (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisMatrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_m7A712D47A73A7129E3DD5E7BFECEF1796D978F3B (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisQuaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_m5CEC6989EC0029F177B5599C43A08DAFCD906185 (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisRect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_m4688816AA18A96FC952DDC944CB9E3316E218A83 (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisRenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46_mBEC9D852936DCFD580D1367221F8F2DB871A9C2C (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m263AEC52E2857615F4619EF95D559FA2135F4408 (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_mA400A7DF87A56A5E3CDB352ACD25E451C39C0FD8 (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_m207AB2C244D0C9BCACFFBE9AEC5ECD58D32887AB (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m962C8B1FCFCEC53BA4F1D9656EDAC7D7C2D98E89 (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisIl2CppSharedGenericObject_m8362187126CAEDB7FA574CD688518D613B953F26_gshared (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisIl2CppFullySharedGenericAny_m8EE01E279CC4D089F749622B3908F13626D09A30_fshared (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_Tis__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_m4B94DADFF2303309DC55A7D107EA61955C327D32_gshared (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisMinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_mFEF39F690FF7D8841F1B8C55526763C20C4B4A6A (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100516
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_ForceOverLifetimeModule_Read_TisMinMaxGradient_tFF31B8EC2855D0074AB86E8B37BEA6609070AC69_mAE4D164DC146D47DBAE79F9167054905E58909D2 (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:34>
+		il2cpp_codegen_initobj((&V_0), sizeof(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:35>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_1 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_2 = L_1;
+		RuntimeObject* L_3 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:36>
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_4 = V_0;
+		ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 L_5 = L_4;
+		RuntimeObject* L_6 = Box(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ES3Type_ForceOverLifetimeModule_ReadInto_TisIl2CppFullySharedGenericAny_mFE517182D15FCD38818002CA05C4429A5C8605B3_fshared (ES3Type_ForceOverLifetimeModule_tEB39AA7CA8489DF9C2BC3DD1E5980D5D4226103D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, RuntimeObject* ___1_obj, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisMinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_mDE155EADAD2AF04ADBCFBD8333B8BDC21CCD4B3B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisParticleSystemSimulationSpace_tB3693D8A3C0FCE63D060546071006AC4ABC60B05_m053F1F4CA188B1945189ACC22015EDAB6E2C89E3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m82389A988E440B10B0D4B846EAD361D5DB450E37_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_MinMaxCurve_t46EA458CABE82AABDDFB4CA64BEB72718ABD10A2_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F8690361553406965679AEF125F896BC5FC61F5);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8C6F88DEE0DFE3513BB8B44A8CF0FEE437F4EFFB);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9E61658953B4F9BB4A05E3D2D2BC18990BADE934);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD89836A6E8D87268C1D78D21683335C964F2ECCB);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE1291C4D47635E327ECFE39842BD1A93F58C61A2);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF9D225733E1D10F9344C755C4A9C0870CD1DE97B);
+		s_Il2CppMethodInitialized = true;
+	}
+	ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	String_t* V_1 = NULL;
+	int32_t V_2 = 0;
+	Il2CppChar V_3 = 0x0;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:41>
+		RuntimeObject* L_0 = ___1_obj;
+		V_0 = ((*(ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976*)UnBox(L_0, ForceOverLifetimeModule_t4859776EAF945AEA86044CAB63CA7A8AC8C14976_il2cpp_TypeInfo_var)));
+		goto IL_01c0;
+	}
+
+IL_000c:
+	{
+		String_t* L_1 = V_1;
+		if (!L_1)
+		{
+			goto IL_01ba;
+		}
+	}
+	{
+		String_t* L_2 = V_1;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_2, NULL);
+		V_2 = L_3;
+		int32_t L_4 = V_2;
+		if ((((int32_t)L_4) == ((int32_t)1)))
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		int32_t L_5 = V_2;
+		switch (((int32_t)il2cpp_codegen_subtract(L_5, 5)))
+		{
+			case 0:
+			{
+				goto IL_00db;
+			}
+			case 1:
+			{
+				goto IL_01ba;
+			}
+			case 2:
+			{
+				goto IL_008a;
+			}
+			case 3:
+			{
+				goto IL_01ba;
+			}
+			case 4:
+			{
+				goto IL_01ba;
+			}
+			case 5:
+			{
+				goto IL_00f0;
+			}
+			case 6:
+			{
+				goto IL_0068;
+			}
+		}
+	}
+	{
+		goto IL_01ba;
+	}
+
+IL_0046:
+	{
+		String_t* L_6 = V_1;
+		NullCheck(L_6);
+		Il2CppChar L_7;
+		L_7 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_6, 0, NULL);
+		V_3 = L_7;
+		Il2CppChar L_8 = V_3;
+		switch (((int32_t)il2cpp_codegen_subtract((int32_t)L_8, ((int32_t)120))))
+		{
+			case 0:
+			{
+				goto IL_011c;
+			}
+			case 1:
+			{
+				goto IL_0133;
+			}
+			case 2:
+			{
+				goto IL_0147;
+			}
+		}
+	}
+	{
+		goto IL_01ba;
+	}
+
+IL_0068:
+	{
+		String_t* L_9 = V_1;
+		NullCheck(L_9);
+		Il2CppChar L_10;
+		L_10 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_9, 0, NULL);
+		V_3 = L_10;
+		Il2CppChar L_11 = V_3;
+		switch (((int32_t)il2cpp_codegen_subtract((int32_t)L_11, ((int32_t)120))))
+		{
+			case 0:
+			{
+				goto IL_009c;
+			}
+			case 1:
+			{
+				goto IL_00b1;
+			}
+			case 2:
+			{
+				goto IL_00c6;
+			}
+		}
+	}
+	{
+		goto IL_01ba;
+	}
+
+IL_008a:
+	{
+		String_t* L_12 = V_1;
+		bool L_13;
+		L_13 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_12, _stringLiteralF9D225733E1D10F9344C755C4A9C0870CD1DE97B, NULL);
+		if (L_13)
+		{
+			goto IL_0105;
+		}
+	}
+	{
+		goto IL_01ba;
+	}
+
+IL_009c:
+	{
+		String_t* L_14 = V_1;
+		bool L_15;
+		L_15 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_14, _stringLiteral8C6F88DEE0DFE3513BB8B44A8CF0FEE437F4EFFB, NULL);
+		if (L_15)
+		{
+			goto IL_015b;
+		}
+	}
+	{
+		goto IL_01ba;
+	}
+
+IL_00b1:
+	{
+		String_t* L_16 = V_1;
+		bool L_17;
+		L_17 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_16, _stringLiteral9E61658953B4F9BB4A05E3D2D2BC18990BADE934, NULL);
+		if (L_17)
+		{
+			goto IL_016f;
+		}
+	}
+	{
+		goto IL_01ba;
+	}
+
+IL_00c6:
+	{
+		String_t* L_18 = V_1;
+		bool L_19;
+		L_19 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_18, _stringLiteral2F8690361553406965679AEF125F896BC5FC61F5, NULL);
+		if (L_19)
+		{
+			goto IL_0183;
+		}
+	}
+	{
+		goto IL_01ba;
+	}
+
+IL_00db:
+	{
+		String_t* L_20 = V_1;
+		bool L_21;
+		L_21 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_20, _stringLiteralE1291C4D47635E327ECFE39842BD1A93F58C61A2, NULL);
+		if (L_21)
+		{
+			goto IL_0197;
+		}
+	}
+	{
+		goto IL_01ba;
+	}
+
+IL_00f0:
+	{
+		String_t* L_22 = V_1;
+		bool L_23;
+		L_23 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_22, _stringLiteralD89836A6E8D87268C1D78D21683335C964F2ECCB, NULL);
+		if (L_23)
+		{
+			goto IL_01a6;
+		}
+	}
+	{
+		goto IL_01ba;
+	}
+
+IL_0105:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:49>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_24 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_25 = ((ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_24);
+		bool L_26;
+		L_26 = GenericVirtualFuncInvoker1< bool, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var, L_24, L_25);
+		ForceOverLifetimeModule_set_enabled_mD838E60CDB55A367FC5D2956899314EFCBB20906((&V_0), L_26, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:50>
+		goto IL_01c0;
+	}
+
+IL_011c:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:52>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_27 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_28 = ((ES3Type_MinMaxCurve_t46EA458CABE82AABDDFB4CA64BEB72718ABD10A2_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_MinMaxCurve_t46EA458CABE82AABDDFB4CA64BEB72718ABD10A2_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_27);
+		MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 L_29;
+		L_29 = GenericVirtualFuncInvoker1< MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisMinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_mDE155EADAD2AF04ADBCFBD8333B8BDC21CCD4B3B_RuntimeMethod_var, L_27, L_28);
+		ForceOverLifetimeModule_set_x_m452BDF51A7878D84C62620D419259327B71BAC94((&V_0), L_29, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:53>
+		goto IL_01c0;
+	}
+
+IL_0133:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:55>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_30 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_31 = ((ES3Type_MinMaxCurve_t46EA458CABE82AABDDFB4CA64BEB72718ABD10A2_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_MinMaxCurve_t46EA458CABE82AABDDFB4CA64BEB72718ABD10A2_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_30);
+		MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 L_32;
+		L_32 = GenericVirtualFuncInvoker1< MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisMinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_mDE155EADAD2AF04ADBCFBD8333B8BDC21CCD4B3B_RuntimeMethod_var, L_30, L_31);
+		ForceOverLifetimeModule_set_y_mA72BA03D839F032C54FD5D20A25C5676D934E8FA((&V_0), L_32, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:56>
+		goto IL_01c0;
+	}
+
+IL_0147:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:58>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_33 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_34 = ((ES3Type_MinMaxCurve_t46EA458CABE82AABDDFB4CA64BEB72718ABD10A2_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_MinMaxCurve_t46EA458CABE82AABDDFB4CA64BEB72718ABD10A2_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_33);
+		MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 L_35;
+		L_35 = GenericVirtualFuncInvoker1< MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisMinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_mDE155EADAD2AF04ADBCFBD8333B8BDC21CCD4B3B_RuntimeMethod_var, L_33, L_34);
+		ForceOverLifetimeModule_set_z_mA043C911ED6E9C0EFA9933A14D2FACEF44FB204D((&V_0), L_35, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:59>
+		goto IL_01c0;
+	}
+
+IL_015b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:61>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_36 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_37 = ((ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_36);
+		float L_38;
+		L_38 = GenericVirtualFuncInvoker1< float, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m82389A988E440B10B0D4B846EAD361D5DB450E37_RuntimeMethod_var, L_36, L_37);
+		ForceOverLifetimeModule_set_xMultiplier_mA46C1B75A82BB35332FB2DBF0C99299608BB81DF((&V_0), L_38, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:62>
+		goto IL_01c0;
+	}
+
+IL_016f:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:64>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_39 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_40 = ((ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_39);
+		float L_41;
+		L_41 = GenericVirtualFuncInvoker1< float, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m82389A988E440B10B0D4B846EAD361D5DB450E37_RuntimeMethod_var, L_39, L_40);
+		ForceOverLifetimeModule_set_yMultiplier_m4E10E99371C81EA8EEE75FE043046CC49E3A4490((&V_0), L_41, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:65>
+		goto IL_01c0;
+	}
+
+IL_0183:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:67>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_42 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_43 = ((ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_42);
+		float L_44;
+		L_44 = GenericVirtualFuncInvoker1< float, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m82389A988E440B10B0D4B846EAD361D5DB450E37_RuntimeMethod_var, L_42, L_43);
+		ForceOverLifetimeModule_set_zMultiplier_m3C3DC1740A447AD506B14C97BCD49CEB81AFBD42((&V_0), L_44, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:68>
+		goto IL_01c0;
+	}
+
+IL_0197:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:70>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_45 = ___0_reader;
+		NullCheck(L_45);
+		int32_t L_46;
+		L_46 = GenericVirtualFuncInvoker0< int32_t >::Invoke(ES3Reader_Read_TisParticleSystemSimulationSpace_tB3693D8A3C0FCE63D060546071006AC4ABC60B05_m053F1F4CA188B1945189ACC22015EDAB6E2C89E3_RuntimeMethod_var, L_45);
+		ForceOverLifetimeModule_set_space_m0828CB696A7BEAA8E22184BA945E935B2563F061((&V_0), L_46, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:71>
+		goto IL_01c0;
+	}
+
+IL_01a6:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:73>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_47 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_48 = ((ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_47);
+		bool L_49;
+		L_49 = GenericVirtualFuncInvoker1< bool, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var, L_47, L_48);
+		ForceOverLifetimeModule_set_randomized_mF3E5CE83D00615AE4CD6D8485C3BB6BD0732CFCE((&V_0), L_49, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:74>
+		goto IL_01c0;
+	}
+
+IL_01ba:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:76>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_50 = ___0_reader;
+		NullCheck(L_50);
+		VirtualActionInvoker0::Invoke(41, L_50);
+	}
+
+IL_01c0:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:43>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_51 = ___0_reader;
+		NullCheck(L_51);
+		String_t* L_52;
+		L_52 = VirtualFuncInvoker0< String_t* >::Invoke(21, L_51);
+		String_t* L_53 = L_52;
+		V_1 = L_53;
+		if (L_53)
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_ForceOverLifetimeModule.cs:80>
+		return;
+	}
+}
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100517
+// Method Definition Index: 100520
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_GameObject_ReadObject_TisIl2CppSharedGenericObject_m2C5C8D49CDAF00A8A46A7560C35339A2C424AFEF_gshared (ES3Type_GameObject_tC1960F2F6CCFE9F26418AD22D1D18870BE1DE6A4* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_ReadInto_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m181EE4054D416078E82D9A47DC2A0AB4AC28E018_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m88F5AE4F47F57108F2D11503B0CF0F3A8B39DE95_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3TypeMgr_t2059E7C8FA1F7EAE15CE82B787581AA45D1BCC54_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral14726239567BD9C665FF32AAD1C578583B8D23E5);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4B289DF8867DF87B3704A5D40028776AE05B2CFB);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral61E82DA0446E729A1FD7BFC40790DE0A9C8C65EA);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral85548395928C7261DFC929F8E4DCA42310D46F8F);
+		il2cpp_rgctx_method_init(method);
+	}
+	CHECKED_LOCAL(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CHECKED_LOCAL(ES3TypeMgr_t2059E7C8FA1F7EAE15CE82B787581AA45D1BCC54_StaticInit);
+	CHECKED_LOCAL(ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9_StaticInit);
+	Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* V_0 = NULL;
+	ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* V_1 = NULL;
+	int64_t V_2 = 0;
+	String_t* V_3 = NULL;
+	int64_t V_4 = 0;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:89>
+		V_0 = (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:90>
+		CHECKED_LOCAL_INIT(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_StaticInit,(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_0;
+		L_0 = ES3ReferenceMgrBase_get_Current_m9248D94332DE1BC553FA33E0F12C97579DD9AFD3(NULL);
+		V_1 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:91>
+		int64_t L_1 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
+		V_2 = L_1;
+	}
+
+IL_000b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:96>
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_2 = V_1;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:97>
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_4 = V_0;
+		NullCheck(L_4);
+		Type_t* L_5;
+		L_5 = il2cpp_codegen_object_get_type(L_4);
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_6 = V_0;
+		NullCheck(L_6);
+		String_t* L_7;
+		L_7 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_6, NULL);
+		String_t* L_8;
+		L_8 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF900D2C2B9AD6C75C96601DCADFFB287B8ACB8EA)), L_5, L_7, NULL);
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_9 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_9, L_8, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_9, method);
+	}
+
+IL_0030:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:99>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_10 = ___0_reader;
+		String_t* L_11;
+		L_11 = ES3Type_ReadPropertyName_mC7476E38811641B7ACF0793AF323C8B4DB073F11(__this, L_10, NULL);
+		V_3 = L_11;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:101>
+		String_t* L_12 = V_3;
+		bool L_13;
+		L_13 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_12, _stringLiteral85548395928C7261DFC929F8E4DCA42310D46F8F, NULL);
+		if (!L_13)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:102>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_14 = ___0_reader;
+		NullCheck(L_14);
+		Type_t* L_15;
+		L_15 = ES3Reader_ReadType_m683A53CDB896EFEC4B92AC2D40C7559B61260512(L_14, NULL);
+		CHECKED_LOCAL_INIT(ES3TypeMgr_t2059E7C8FA1F7EAE15CE82B787581AA45D1BCC54_StaticInit,(ES3TypeMgr_t2059E7C8FA1F7EAE15CE82B787581AA45D1BCC54_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_16;
+		L_16 = ES3TypeMgr_GetOrCreateES3Type_mD222A5BD03D105BDA2580FF24D473B8EDDF350EE(L_15, (bool)1, NULL);
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_17 = ___0_reader;
+		NullCheck(L_16);
+		RuntimeObject* L_18;
+		L_18 = GenericVirtualFuncInvoker1< RuntimeObject*, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), L_16, L_17);
+		return L_18;
+	}
+
+IL_0058:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:103>
+		String_t* L_19 = V_3;
+		bool L_20;
+		L_20 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_19, _stringLiteral61E82DA0446E729A1FD7BFC40790DE0A9C8C65EA, NULL);
+		if (!L_20)
+		{
+			goto IL_0077;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:105>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_21 = ___0_reader;
+		NullCheck(L_21);
+		int64_t L_22;
+		L_22 = VirtualFuncInvoker0< int64_t >::Invoke(20, L_21);
+		V_2 = L_22;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:106>
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_23 = V_1;
+		int64_t L_24 = V_2;
+		NullCheck(L_23);
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_25;
+		L_25 = ES3ReferenceMgrBase_Get_m6E6DFACA4BDCFC80CA61746A1ABCF56589560EF5(L_23, L_24, (bool)1, NULL);
+		V_0 = L_25;
+		goto IL_000b;
+	}
+
+IL_0077:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:108>
+		String_t* L_26 = V_3;
+		bool L_27;
+		L_27 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_26, _stringLiteral14726239567BD9C665FF32AAD1C578583B8D23E5, NULL);
+		if (!L_27)
+		{
+			goto IL_00b7;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:111>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_28 = ___0_reader;
+		NullCheck(L_28);
+		int64_t L_29;
+		L_29 = VirtualFuncInvoker0< int64_t >::Invoke(20, L_28);
+		V_4 = L_29;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:112>
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_30 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_31;
+		L_31 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_30, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_31)
+		{
+			goto IL_009e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:113>
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_32 = V_1;
+		int64_t L_33 = V_2;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_34;
+		L_34 = ES3Type_GameObject_CreateNewGameObject_mC3C09FD7C6A25A5E9CE1E280B9600F9F9E5CC96E(__this, L_32, L_33, NULL);
+		V_0 = L_34;
+	}
+
+IL_009e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:114>
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_35 = V_1;
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_36 = V_0;
+		NullCheck(((GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)CastclassSealed((RuntimeObject*)L_36, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var)));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_37;
+		L_37 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(((GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)CastclassSealed((RuntimeObject*)L_36, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var)), NULL);
+		int64_t L_38 = V_4;
+		NullCheck(L_35);
+		int64_t L_39;
+		L_39 = ES3ReferenceMgrBase_Add_m25B484B12ABE61EADF526CBD7C1C072F7B439026(L_35, L_37, L_38, NULL);
+		goto IL_000b;
+	}
+
+IL_00b7:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:116>
+		String_t* L_40 = V_3;
+		bool L_41;
+		L_41 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_40, _stringLiteral4B289DF8867DF87B3704A5D40028776AE05B2CFB, NULL);
+		if (!L_41)
+		{
+			goto IL_0104;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:118>
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_42 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_43;
+		L_43 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_42, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_43)
+		{
+			goto IL_00da;
+		}
+	}
+	{
+		CHECKED_LOCAL_INIT(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_StaticInit,(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_44;
+		L_44 = ES3ReferenceMgrBase_get_Current_m9248D94332DE1BC553FA33E0F12C97579DD9AFD3(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_45;
+		L_45 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_44, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_45)
+		{
+			goto IL_00e6;
+		}
+	}
+
+IL_00da:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:120>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_46 = ___0_reader;
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_47 = V_0;
+		NullCheck(L_46);
+		GenericVirtualActionInvoker1< RuntimeObject* >::Invoke(ES3Reader_ReadInto_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m181EE4054D416078E82D9A47DC2A0AB4AC28E018_RuntimeMethod_var, L_46, L_47);
+		goto IL_000b;
+	}
+
+IL_00e6:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:124>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_48 = ___0_reader;
+		CHECKED_LOCAL_INIT(ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9_StaticInit,(ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_49 = ((ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_48);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_50;
+		L_50 = GenericVirtualFuncInvoker1< GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m88F5AE4F47F57108F2D11503B0CF0F3A8B39DE95_RuntimeMethod_var, L_48, L_49);
+		V_0 = L_50;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:125>
+		CHECKED_LOCAL_INIT(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_StaticInit,(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_51;
+		L_51 = ES3ReferenceMgrBase_get_Current_m9248D94332DE1BC553FA33E0F12C97579DD9AFD3(NULL);
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_52 = V_0;
+		int64_t L_53 = V_2;
+		NullCheck(L_51);
+		int64_t L_54;
+		L_54 = ES3ReferenceMgrBase_Add_m25B484B12ABE61EADF526CBD7C1C072F7B439026(L_51, L_52, L_53, NULL);
+		goto IL_000b;
+	}
+
+IL_0104:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:128>
+		String_t* L_55 = V_3;
+		if (L_55)
+		{
+			goto IL_0109;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:132>
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_56 = V_0;
+		return L_56;
+	}
+
+IL_0109:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:136>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_57 = ___0_reader;
+		String_t* L_58 = V_3;
+		NullCheck(L_57);
+		L_57->___overridePropertiesName = L_58;
+		Il2CppCodeGenWriteBarrier((void**)(&L_57->___overridePropertiesName), (void*)L_58);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:141>
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_59 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_60;
+		L_60 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_59, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_60)
+		{
+			goto IL_0122;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:142>
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_61 = V_1;
+		int64_t L_62 = V_2;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_63;
+		L_63 = ES3Type_GameObject_CreateNewGameObject_mC3C09FD7C6A25A5E9CE1E280B9600F9F9E5CC96E(__this, L_61, L_62, NULL);
+		V_0 = L_63;
+	}
+
+IL_0122:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:144>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_64 = ___0_reader;
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_65 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 1), __this, L_64, L_65);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:145>
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_66 = V_0;
+		return L_66;
+	}
+}
+// Method Definition Index: 100520
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_GameObject_ReadObject_TisIl2CppFullySharedGenericAny_mFEDDD69FA67A60E32D2E762ED4B103FE4F92F0E5_fshared (ES3Type_GameObject_tC1960F2F6CCFE9F26418AD22D1D18870BE1DE6A4* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_ReadInto_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m181EE4054D416078E82D9A47DC2A0AB4AC28E018_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m88F5AE4F47F57108F2D11503B0CF0F3A8B39DE95_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3TypeMgr_t2059E7C8FA1F7EAE15CE82B787581AA45D1BCC54_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral14726239567BD9C665FF32AAD1C578583B8D23E5);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4B289DF8867DF87B3704A5D40028776AE05B2CFB);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral61E82DA0446E729A1FD7BFC40790DE0A9C8C65EA);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral85548395928C7261DFC929F8E4DCA42310D46F8F);
+		il2cpp_rgctx_method_init(method);
+	}
+	CHECKED_LOCAL(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CHECKED_LOCAL(ES3TypeMgr_t2059E7C8FA1F7EAE15CE82B787581AA45D1BCC54_StaticInit);
+	CHECKED_LOCAL(ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9_StaticInit);
+	Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* V_0 = NULL;
+	ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* V_1 = NULL;
+	int64_t V_2 = 0;
+	String_t* V_3 = NULL;
+	int64_t V_4 = 0;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:89>
+		V_0 = (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:90>
+		CHECKED_LOCAL_INIT(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_StaticInit,(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_0;
+		L_0 = ES3ReferenceMgrBase_get_Current_m9248D94332DE1BC553FA33E0F12C97579DD9AFD3(NULL);
+		V_1 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:91>
+		int64_t L_1 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
+		V_2 = L_1;
+	}
+
+IL_000b:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:96>
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_2 = V_1;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:97>
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_4 = V_0;
+		NullCheck(L_4);
+		Type_t* L_5;
+		L_5 = il2cpp_codegen_object_get_type(L_4);
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_6 = V_0;
+		NullCheck(L_6);
+		String_t* L_7;
+		L_7 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_6, NULL);
+		String_t* L_8;
+		L_8 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF900D2C2B9AD6C75C96601DCADFFB287B8ACB8EA)), L_5, L_7, NULL);
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_9 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_9, L_8, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_9, method);
+	}
+
+IL_0030:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:99>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_10 = ___0_reader;
+		String_t* L_11;
+		L_11 = ES3Type_ReadPropertyName_mC7476E38811641B7ACF0793AF323C8B4DB073F11(__this, L_10, NULL);
+		V_3 = L_11;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:101>
+		String_t* L_12 = V_3;
+		bool L_13;
+		L_13 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_12, _stringLiteral85548395928C7261DFC929F8E4DCA42310D46F8F, NULL);
+		if (!L_13)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:102>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_14 = ___0_reader;
+		NullCheck(L_14);
+		Type_t* L_15;
+		L_15 = ES3Reader_ReadType_m683A53CDB896EFEC4B92AC2D40C7559B61260512(L_14, NULL);
+		CHECKED_LOCAL_INIT(ES3TypeMgr_t2059E7C8FA1F7EAE15CE82B787581AA45D1BCC54_StaticInit,(ES3TypeMgr_t2059E7C8FA1F7EAE15CE82B787581AA45D1BCC54_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_16;
+		L_16 = ES3TypeMgr_GetOrCreateES3Type_mD222A5BD03D105BDA2580FF24D473B8EDDF350EE(L_15, (bool)1, NULL);
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_17 = ___0_reader;
+		NullCheck(L_16);
+		RuntimeObject* L_18;
+		L_18 = GenericVirtualFuncInvoker1< RuntimeObject*, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), L_16, L_17);
+		return L_18;
+	}
+
+IL_0058:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:103>
+		String_t* L_19 = V_3;
+		bool L_20;
+		L_20 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_19, _stringLiteral61E82DA0446E729A1FD7BFC40790DE0A9C8C65EA, NULL);
+		if (!L_20)
+		{
+			goto IL_0077;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:105>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_21 = ___0_reader;
+		NullCheck(L_21);
+		int64_t L_22;
+		L_22 = VirtualFuncInvoker0< int64_t >::Invoke(20, L_21);
+		V_2 = L_22;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:106>
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_23 = V_1;
+		int64_t L_24 = V_2;
+		NullCheck(L_23);
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_25;
+		L_25 = ES3ReferenceMgrBase_Get_m6E6DFACA4BDCFC80CA61746A1ABCF56589560EF5(L_23, L_24, (bool)1, NULL);
+		V_0 = L_25;
+		goto IL_000b;
+	}
+
+IL_0077:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:108>
+		String_t* L_26 = V_3;
+		bool L_27;
+		L_27 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_26, _stringLiteral14726239567BD9C665FF32AAD1C578583B8D23E5, NULL);
+		if (!L_27)
+		{
+			goto IL_00b7;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:111>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_28 = ___0_reader;
+		NullCheck(L_28);
+		int64_t L_29;
+		L_29 = VirtualFuncInvoker0< int64_t >::Invoke(20, L_28);
+		V_4 = L_29;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:112>
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_30 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_31;
+		L_31 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_30, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_31)
+		{
+			goto IL_009e;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:113>
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_32 = V_1;
+		int64_t L_33 = V_2;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_34;
+		L_34 = ES3Type_GameObject_CreateNewGameObject_mC3C09FD7C6A25A5E9CE1E280B9600F9F9E5CC96E(__this, L_32, L_33, NULL);
+		V_0 = L_34;
+	}
+
+IL_009e:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:114>
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_35 = V_1;
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_36 = V_0;
+		NullCheck(((GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)CastclassSealed((RuntimeObject*)L_36, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var)));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_37;
+		L_37 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(((GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)CastclassSealed((RuntimeObject*)L_36, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var)), NULL);
+		int64_t L_38 = V_4;
+		NullCheck(L_35);
+		int64_t L_39;
+		L_39 = ES3ReferenceMgrBase_Add_m25B484B12ABE61EADF526CBD7C1C072F7B439026(L_35, L_37, L_38, NULL);
+		goto IL_000b;
+	}
+
+IL_00b7:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:116>
+		String_t* L_40 = V_3;
+		bool L_41;
+		L_41 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_40, _stringLiteral4B289DF8867DF87B3704A5D40028776AE05B2CFB, NULL);
+		if (!L_41)
+		{
+			goto IL_0104;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:118>
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_42 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_43;
+		L_43 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_42, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (L_43)
+		{
+			goto IL_00da;
+		}
+	}
+	{
+		CHECKED_LOCAL_INIT(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_StaticInit,(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_44;
+		L_44 = ES3ReferenceMgrBase_get_Current_m9248D94332DE1BC553FA33E0F12C97579DD9AFD3(NULL);
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_45;
+		L_45 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_44, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_45)
+		{
+			goto IL_00e6;
+		}
+	}
+
+IL_00da:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:120>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_46 = ___0_reader;
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_47 = V_0;
+		NullCheck(L_46);
+		GenericVirtualActionInvoker1< RuntimeObject* >::Invoke(ES3Reader_ReadInto_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m181EE4054D416078E82D9A47DC2A0AB4AC28E018_RuntimeMethod_var, L_46, L_47);
+		goto IL_000b;
+	}
+
+IL_00e6:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:124>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_48 = ___0_reader;
+		CHECKED_LOCAL_INIT(ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9_StaticInit,(ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_49 = ((ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_ES3PrefabInternal_t0A75647DEDA525454C3B32E42D439624650BCCF9_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_48);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_50;
+		L_50 = GenericVirtualFuncInvoker1< GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m88F5AE4F47F57108F2D11503B0CF0F3A8B39DE95_RuntimeMethod_var, L_48, L_49);
+		V_0 = L_50;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:125>
+		CHECKED_LOCAL_INIT(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_StaticInit,(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_51;
+		L_51 = ES3ReferenceMgrBase_get_Current_m9248D94332DE1BC553FA33E0F12C97579DD9AFD3(NULL);
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_52 = V_0;
+		int64_t L_53 = V_2;
+		NullCheck(L_51);
+		int64_t L_54;
+		L_54 = ES3ReferenceMgrBase_Add_m25B484B12ABE61EADF526CBD7C1C072F7B439026(L_51, L_52, L_53, NULL);
+		goto IL_000b;
+	}
+
+IL_0104:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:128>
+		String_t* L_55 = V_3;
+		if (L_55)
+		{
+			goto IL_0109;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:132>
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_56 = V_0;
+		return L_56;
+	}
+
+IL_0109:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:136>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_57 = ___0_reader;
+		String_t* L_58 = V_3;
+		NullCheck(L_57);
+		L_57->___overridePropertiesName = L_58;
+		Il2CppCodeGenWriteBarrier((void**)(&L_57->___overridePropertiesName), (void*)L_58);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:141>
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_59 = V_0;
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_60;
+		L_60 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_59, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_60)
+		{
+			goto IL_0122;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:142>
+		ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_61 = V_1;
+		int64_t L_62 = V_2;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_63;
+		L_63 = ES3Type_GameObject_CreateNewGameObject_mC3C09FD7C6A25A5E9CE1E280B9600F9F9E5CC96E(__this, L_61, L_62, NULL);
+		V_0 = L_63;
+	}
+
+IL_0122:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:144>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_64 = ___0_reader;
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_65 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 1), __this, L_64, L_65);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:145>
+		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_66 = V_0;
+		return L_66;
+	}
+}
+// Method Definition Index: 100521
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ES3Type_GameObject_ReadObject_TisIl2CppFullySharedGenericAny_mB3E00D8DF98C11577CFC90C01494382EB498A991_fshared (ES3Type_GameObject_tC1960F2F6CCFE9F26418AD22D1D18870BE1DE6A4* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, RuntimeObject* ___1_obj, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisGameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF_m34A1A8D80B254890396A8CFE24D06B5864CC1F96_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisHideFlags_tC514182ACEFD3B847988C45D5DB812FF6DB1BF4A_mAD145C79A94F1FF793F1788ECCFDAD436FAAF5B1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m08D298C3E1EAE20F03BD82E6186AE9BD49E6DBC1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisString_t_m8512BF9EA1392BE2CA7E9A116D833D533495E1D6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_int_tF162EC158F9804A932A1C53DBFDF1D16EBD94C24_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_string_tEE4C8F55053F345064CB52CE0C28F6E31830D3D3_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral00EE2035D1C1084808BE268F9D59D68FF8B3154B);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4B247C13053AB16D1668B60F2A407C881E8EEC64);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral61E82DA0446E729A1FD7BFC40790DE0A9C8C65EA);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral72A731D064EB75DC3D80E1718EA650C90C3D0EA9);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral734D834219E25F6AC949E3C4A33AA80BB578DC1A);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9FF7A8A0CF603B20A1F5510A7D95439FF5AF3A56);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC220E5ABB03B498FA9E8AE08256C71E0C463D910);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCE18B047107AA23D1AA9B2ED32D316148E02655F);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF7C03E97995F6950303A46C204A216735E6B4582);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_StaticInit);
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	String_t* V_2 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_3 = NULL;
+	int32_t V_4 = 0;
+	Il2CppChar V_5 = 0x0;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* V_6 = NULL;
+	RuntimeObject* V_7 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:150>
+		RuntimeObject* L_0 = ___1_obj;
+		V_0 = ((GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)CastclassSealed((RuntimeObject*)L_0, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:152>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		NullCheck(L_1);
+		ES3ReaderPropertyEnumerator_tF9A132CC74810289A45CB0F31DFD50B506CED09A* L_2;
+		L_2 = VirtualFuncInvoker0< ES3ReaderPropertyEnumerator_tF9A132CC74810289A45CB0F31DFD50B506CED09A* >::Invoke(39, L_1);
+		NullCheck(L_2);
+		RuntimeObject* L_3;
+		L_3 = ES3ReaderPropertyEnumerator_GetEnumerator_mB165F4C7E1D6CD13B2FD9BF8D8FD1094242E5A7F(L_2, NULL);
+		V_1 = L_3;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_01fc:
+			{
+				{
+					RuntimeObject* L_4 = V_1;
+					V_7 = ((RuntimeObject*)IsInst((RuntimeObject*)L_4, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var));
+					RuntimeObject* L_5 = V_7;
+					if (!L_5)
+					{
+						goto IL_020f;
+					}
+				}
+				{
+					RuntimeObject* L_6 = V_7;
+					NullCheck(L_6);
+					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_6);
+				}
+
+IL_020f:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			{
+				goto IL_01ef_1;
+			}
+
+IL_0018_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:152>
+				RuntimeObject* L_7 = V_1;
+				NullCheck(L_7);
+				RuntimeObject* L_8;
+				L_8 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(1, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_7);
+				V_2 = ((String_t*)CastclassSealed((RuntimeObject*)L_8, String_t_il2cpp_TypeInfo_var));
+				String_t* L_9 = V_2;
+				if (!L_9)
+				{
+					goto IL_01e9_1;
+				}
+			}
+			{
+				String_t* L_10 = V_2;
+				NullCheck(L_10);
+				int32_t L_11;
+				L_11 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_10, NULL);
+				V_4 = L_11;
+				int32_t L_12 = V_4;
+				switch (((int32_t)il2cpp_codegen_subtract(L_12, 3)))
+				{
+					case 0:
+					{
+						goto IL_00ce_1;
+					}
+					case 1:
+					{
+						goto IL_00e3_1;
+					}
+					case 2:
+					{
+						goto IL_00b9_1;
+					}
+					case 3:
+					{
+						goto IL_0060_1;
+					}
+					case 4:
+					{
+						goto IL_007a_1;
+					}
+					case 5:
+					{
+						goto IL_010d_1;
+					}
+					case 6:
+					{
+						goto IL_00f8_1;
+					}
+					case 7:
+					{
+						goto IL_0122_1;
+					}
+				}
+			}
+			{
+				goto IL_01e9_1;
+			}
+
+IL_0060_1:
+			{
+				String_t* L_13 = V_2;
+				NullCheck(L_13);
+				Il2CppChar L_14;
+				L_14 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_13, 0, NULL);
+				V_5 = L_14;
+				Il2CppChar L_15 = V_5;
+				if ((((int32_t)L_15) == ((int32_t)((int32_t)97))))
+				{
+					goto IL_00a4_1;
+				}
+			}
+			{
+				Il2CppChar L_16 = V_5;
+				if ((((int32_t)L_16) == ((int32_t)((int32_t)112))))
+				{
+					goto IL_008f_1;
+				}
+			}
+			{
+				goto IL_01e9_1;
+			}
+
+IL_007a_1:
+			{
+				String_t* L_17 = V_2;
+				bool L_18;
+				L_18 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_17, _stringLiteral61E82DA0446E729A1FD7BFC40790DE0A9C8C65EA, NULL);
+				if (L_18)
+				{
+					goto IL_0137_1;
+				}
+			}
+			{
+				goto IL_01e9_1;
+			}
+
+IL_008f_1:
+			{
+				String_t* L_19 = V_2;
+				bool L_20;
+				L_20 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_19, _stringLiteral4B247C13053AB16D1668B60F2A407C881E8EEC64, NULL);
+				if (L_20)
+				{
+					goto IL_01ef_1;
+				}
+			}
+			{
+				goto IL_01e9_1;
+			}
+
+IL_00a4_1:
+			{
+				String_t* L_21 = V_2;
+				bool L_22;
+				L_22 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_21, _stringLiteral734D834219E25F6AC949E3C4A33AA80BB578DC1A, NULL);
+				if (L_22)
+				{
+					goto IL_0198_1;
+				}
+			}
+			{
+				goto IL_01e9_1;
+			}
+
+IL_00b9_1:
+			{
+				String_t* L_23 = V_2;
+				bool L_24;
+				L_24 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_23, _stringLiteral72A731D064EB75DC3D80E1718EA650C90C3D0EA9, NULL);
+				if (L_24)
+				{
+					goto IL_014e_1;
+				}
+			}
+			{
+				goto IL_01e9_1;
+			}
+
+IL_00ce_1:
+			{
+				String_t* L_25 = V_2;
+				bool L_26;
+				L_26 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_25, _stringLiteral9FF7A8A0CF603B20A1F5510A7D95439FF5AF3A56, NULL);
+				if (L_26)
+				{
+					goto IL_0164_1;
+				}
+			}
+			{
+				goto IL_01e9_1;
+			}
+
+IL_00e3_1:
+			{
+				String_t* L_27 = V_2;
+				bool L_28;
+				L_28 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_27, _stringLiteralCE18B047107AA23D1AA9B2ED32D316148E02655F, NULL);
+				if (L_28)
+				{
+					goto IL_0177_1;
+				}
+			}
+			{
+				goto IL_01e9_1;
+			}
+
+IL_00f8_1:
+			{
+				String_t* L_29 = V_2;
+				bool L_30;
+				L_30 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_29, _stringLiteralC220E5ABB03B498FA9E8AE08256C71E0C463D910, NULL);
+				if (L_30)
+				{
+					goto IL_018a_1;
+				}
+			}
+			{
+				goto IL_01e9_1;
+			}
+
+IL_010d_1:
+			{
+				String_t* L_31 = V_2;
+				bool L_32;
+				L_32 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_31, _stringLiteral00EE2035D1C1084808BE268F9D59D68FF8B3154B, NULL);
+				if (L_32)
+				{
+					goto IL_01ab_1;
+				}
+			}
+			{
+				goto IL_01e9_1;
+			}
+
+IL_0122_1:
+			{
+				String_t* L_33 = V_2;
+				bool L_34;
+				L_34 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_33, _stringLiteralF7C03E97995F6950303A46C204A216735E6B4582, NULL);
+				if (L_34)
+				{
+					goto IL_01df_1;
+				}
+			}
+			{
+				goto IL_01e9_1;
+			}
+
+IL_0137_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:157>
+				CHECKED_LOCAL_INIT(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_StaticInit,(ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+				ES3ReferenceMgrBase_t587A48515469E73A9AA80F73449C45B15385F6A9* L_35;
+				L_35 = ES3ReferenceMgrBase_get_Current_m9248D94332DE1BC553FA33E0F12C97579DD9AFD3(NULL);
+				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_36 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_37 = ___0_reader;
+				NullCheck(L_37);
+				int64_t L_38;
+				L_38 = VirtualFuncInvoker0< int64_t >::Invoke(20, L_37);
+				NullCheck(L_35);
+				int64_t L_39;
+				L_39 = ES3ReferenceMgrBase_Add_m25B484B12ABE61EADF526CBD7C1C072F7B439026(L_35, L_36, L_38, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:158>
+				goto IL_01ef_1;
+			}
+
+IL_014e_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:162>
+				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_40 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_41 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_42 = ((ES3Type_int_tF162EC158F9804A932A1C53DBFDF1D16EBD94C24_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_int_tF162EC158F9804A932A1C53DBFDF1D16EBD94C24_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_41);
+				int32_t L_43;
+				L_43 = GenericVirtualFuncInvoker1< int32_t, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m08D298C3E1EAE20F03BD82E6186AE9BD49E6DBC1_RuntimeMethod_var, L_41, L_42);
+				NullCheck(L_40);
+				GameObject_set_layer_m6E1AF478A2CC86BD222B96317BEB78B7D89B18D0(L_40, L_43, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:163>
+				goto IL_01ef_1;
+			}
+
+IL_0164_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:165>
+				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_44 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_45 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_46 = ((ES3Type_string_tEE4C8F55053F345064CB52CE0C28F6E31830D3D3_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_string_tEE4C8F55053F345064CB52CE0C28F6E31830D3D3_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_45);
+				String_t* L_47;
+				L_47 = GenericVirtualFuncInvoker1< String_t*, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisString_t_m8512BF9EA1392BE2CA7E9A116D833D533495E1D6_RuntimeMethod_var, L_45, L_46);
+				NullCheck(L_44);
+				GameObject_set_tag_m0A41528AFD8C83E1CEC5D769921159897CDD2B24(L_44, L_47, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:166>
+				goto IL_01ef_1;
+			}
+
+IL_0177_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:168>
+				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_48 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_49 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_50 = ((ES3Type_string_tEE4C8F55053F345064CB52CE0C28F6E31830D3D3_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_string_tEE4C8F55053F345064CB52CE0C28F6E31830D3D3_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_49);
+				String_t* L_51;
+				L_51 = GenericVirtualFuncInvoker1< String_t*, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisString_t_m8512BF9EA1392BE2CA7E9A116D833D533495E1D6_RuntimeMethod_var, L_49, L_50);
+				NullCheck(L_48);
+				Object_set_name_mC79E6DC8FFD72479C90F0C4CC7F42A0FEAF5AE47(L_48, L_51, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:169>
+				goto IL_01ef_1;
+			}
+
+IL_018a_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:171>
+				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_52 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_53 = ___0_reader;
+				NullCheck(L_53);
+				int32_t L_54;
+				L_54 = GenericVirtualFuncInvoker0< int32_t >::Invoke(ES3Reader_Read_TisHideFlags_tC514182ACEFD3B847988C45D5DB812FF6DB1BF4A_mAD145C79A94F1FF793F1788ECCFDAD436FAAF5B1_RuntimeMethod_var, L_53);
+				NullCheck(L_52);
+				Object_set_hideFlags_mACB8BFC903FB3B01BBD427753E791BF28B5E33D4(L_52, L_54, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:172>
+				goto IL_01ef_1;
+			}
+
+IL_0198_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:174>
+				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_55 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_56 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_57 = ((ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_56);
+				bool L_58;
+				L_58 = GenericVirtualFuncInvoker1< bool, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var, L_56, L_57);
+				NullCheck(L_55);
+				GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_55, L_58, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:175>
+				goto IL_01ef_1;
+			}
+
+IL_01ab_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:177>
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_59 = ___0_reader;
+				NullCheck(L_59);
+				GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_60;
+				L_60 = GenericVirtualFuncInvoker0< GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* >::Invoke(ES3Reader_Read_TisGameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF_m34A1A8D80B254890396A8CFE24D06B5864CC1F96_RuntimeMethod_var, L_59);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:178>
+				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_61 = V_0;
+				NullCheck(L_61);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_62;
+				L_62 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_61, NULL);
+				V_3 = L_62;
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:180>
+				V_6 = L_60;
+				V_4 = 0;
+				goto IL_01d5_1;
+			}
+
+IL_01bf_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:180>
+				GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_63 = V_6;
+				int32_t L_64 = V_4;
+				NullCheck(L_63);
+				int32_t L_65 = L_64;
+				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_66 = (L_63)->GetAt(static_cast<il2cpp_array_size_t>(L_65));
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:181>
+				NullCheck(L_66);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_67;
+				L_67 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_66, NULL);
+				Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_68 = V_3;
+				NullCheck(L_67);
+				Transform_SetParent_m6677538B60246D958DD91F931C50F969CCBB5250(L_67, L_68, NULL);
+				int32_t L_69 = V_4;
+				V_4 = ((int32_t)il2cpp_codegen_add(L_69, 1));
+			}
+
+IL_01d5_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:180>
+				int32_t L_70 = V_4;
+				GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* L_71 = V_6;
+				NullCheck(L_71);
+				int32_t L_72 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_71)->max_length),NULL));
+				if ((((int32_t)L_70) < ((int32_t)L_72)))
+				{
+					goto IL_01bf_1;
+				}
+			}
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:182>
+				goto IL_01ef_1;
+			}
+
+IL_01df_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:184>
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_73 = ___0_reader;
+				GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_74 = V_0;
+				ES3Type_GameObject_ReadComponents_m6F756D6B981AB53FA8FD9175A2EA645601AA7323(__this, L_73, L_74, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:185>
+				goto IL_01ef_1;
+			}
+
+IL_01e9_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:187>
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_75 = ___0_reader;
+				NullCheck(L_75);
+				VirtualActionInvoker0::Invoke(41, L_75);
+			}
+
+IL_01ef_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:152>
+				RuntimeObject* L_76 = V_1;
+				NullCheck(L_76);
+				bool L_77;
+				L_77 = InterfaceFuncInvoker0< bool >::Invoke(0, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_76);
+				if (L_77)
+				{
+					goto IL_0018_1;
+				}
+			}
+			{
+				goto IL_0210;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0210:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:191>
+		return;
+	}
+}
+// Method Definition Index: 100527
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_GameObject_ReadUnityObject_TisIl2CppFullySharedGenericAny_m0636C8F4539BDAA7B4F16BE0312AF6145E20AF30_fshared (ES3Type_GameObject_tC1960F2F6CCFE9F26418AD22D1D18870BE1DE6A4* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:308>
+		return NULL;
+	}
+}
+// Method Definition Index: 100526
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ES3Type_GameObject_ReadUnityObject_TisIl2CppFullySharedGenericAny_mDCA1D3B7B528C52B8EADC853DFDA9F82126C97A9_fshared (ES3Type_GameObject_tC1960F2F6CCFE9F26418AD22D1D18870BE1DE6A4* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, RuntimeObject* ___1_obj, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GameObject.cs:307>
+		return;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m2484FDCC4A29DAB2FC73104A25FCE6EE41D6F41A (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisBounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3_mB411D1D87244B65E436A5D014DCF0980721211FE (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m21246EAAB288DE7023E8879B31A8DB01E71E3626 (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_mFDC8A688955EAB83CF8D99EA6F8BAF3E40EE888E (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_m2AD5EC31EA577EA17C580D5E7E25F5458DDEC84C (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m83C8B15C33D3C5E7E8EED1C7EF9659202E7E39E0 (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m35E4FC7E71046D090E8E60597A1D8BDB51069EF6 (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisLayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB_m4DFF4859EF9C52217021ABD240E7C79C3475CBAA (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisMatrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_mF9C667E2C43F3B94953B9E8C0AC3F294EC10FC9C (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisQuaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_m7E01B70C3C3574326175F7798D6170D75A2C477E (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisRect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_mEA86C09D7CB10AAEE034E1D3D389B749367F8BA1 (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisRenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46_m56ED69B853E221037DA451C9DF631EBFCF9B415C (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m3DA23EF8B0F901DD0018D7B6F8392EFDE692FC7F (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_mDEC5FDAE9653627D6AD249F388A6D566F5FCAB3F (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_m67417C530DF6B2063620C432F9B95323FD67082E (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m1B7742275375510EF9C60382535F24761C31CCBC (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisIl2CppSharedGenericObject_mA3F89EEA23DFBFB33B8C2BE984A86345FEDD6D42_gshared (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisIl2CppFullySharedGenericAny_mAE9916F0AAE9E05807437BAC98D6985F6B8B6A33_fshared (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_Tis__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_m4DE9EE5280A917646C9AFE8E12233E074630B412_gshared (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisMinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_m8079730B4177E538437A0ED2F32E9BCCCA0550AD (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100537
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Gradient_Read_TisMinMaxGradient_tFF31B8EC2855D0074AB86E8B37BEA6609070AC69_m5D7EEAC9FB23F174CE32E4410A316A6897C4DC02 (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:27>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_0 = (Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)il2cpp_codegen_object_new(Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		Gradient__ctor_m5EC470BB063D4831774C7CDA5D471EBEB5CE7B54(L_0, NULL);
+		V_0 = L_0;
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_2 = V_0;
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_1, L_2);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:29>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_3 = V_0;
+		return L_3;
+	}
+}
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ES3Type_Gradient_ReadInto_TisIl2CppFullySharedGenericAny_m6FCC46854005AF50FC01069A1EC2294086948762_fshared (ES3Type_Gradient_tF895A2109649EB2A9C445652CA8E4C98A66318E5* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, RuntimeObject* ___1_obj, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_ReadProperty_TisGradientAlphaKeyU5BU5D_tA5D7ED787780B5C01635C8C59B15B2BC01AEC50E_mF242DF77FD3F7F1334F020B6FABE4A10E9D880C2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_ReadProperty_TisGradientColorKeyU5BU5D_tB8929E6EE130CA1F3C1664B300BE83A95A642C18_m54B71742779B9F9E65BE6EB051ED62877A2ED88A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisGradientMode_t135269499DA9DDC9186011F26704EBCEE6E8033C_mFB0948FDC5873E5BE5687F54ABEF59744B4C7F2F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_GradientAlphaKeyArray_tD3BF6BC1FCF6CC2CF86F2A2A2E858C0C2C77E687_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_GradientColorKeyArray_t568E9AC1D7082D700EB5E88C9912192540A8AA98_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAF248E82BE9EBA1ADBF067429FAEE5A5B6E05A74);
+		s_Il2CppMethodInitialized = true;
+	}
+	Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* V_0 = NULL;
+	String_t* V_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:34>
+		RuntimeObject* L_0 = ___1_obj;
+		V_0 = ((Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E*)CastclassClass((RuntimeObject*)L_0, Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E_il2cpp_TypeInfo_var));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:35>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:36>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:37>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:38>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_1 = V_0;
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_2 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_3 = ((ES3Type_GradientColorKeyArray_t568E9AC1D7082D700EB5E88C9912192540A8AA98_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_GradientColorKeyArray_t568E9AC1D7082D700EB5E88C9912192540A8AA98_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_2);
+		GradientColorKeyU5BU5D_tB8929E6EE130CA1F3C1664B300BE83A95A642C18* L_4;
+		L_4 = ES3Reader_ReadProperty_TisGradientColorKeyU5BU5D_tB8929E6EE130CA1F3C1664B300BE83A95A642C18_m54B71742779B9F9E65BE6EB051ED62877A2ED88A(L_2, L_3, ES3Reader_ReadProperty_TisGradientColorKeyU5BU5D_tB8929E6EE130CA1F3C1664B300BE83A95A642C18_m54B71742779B9F9E65BE6EB051ED62877A2ED88A_RuntimeMethod_var);
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_5 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_6 = ((ES3Type_GradientAlphaKeyArray_tD3BF6BC1FCF6CC2CF86F2A2A2E858C0C2C77E687_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_GradientAlphaKeyArray_tD3BF6BC1FCF6CC2CF86F2A2A2E858C0C2C77E687_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_5);
+		GradientAlphaKeyU5BU5D_tA5D7ED787780B5C01635C8C59B15B2BC01AEC50E* L_7;
+		L_7 = ES3Reader_ReadProperty_TisGradientAlphaKeyU5BU5D_tA5D7ED787780B5C01635C8C59B15B2BC01AEC50E_mF242DF77FD3F7F1334F020B6FABE4A10E9D880C2(L_5, L_6, ES3Reader_ReadProperty_TisGradientAlphaKeyU5BU5D_tA5D7ED787780B5C01635C8C59B15B2BC01AEC50E_mF242DF77FD3F7F1334F020B6FABE4A10E9D880C2_RuntimeMethod_var);
+		NullCheck(L_1);
+		Gradient_SetKeys_mE03CE269C19C4F08F1ED57F7151082304DDBB5D8(L_1, L_4, L_7, NULL);
+		goto IL_0046;
+	}
+
+IL_0025:
+	{
+		String_t* L_8 = V_1;
+		bool L_9;
+		L_9 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_8, _stringLiteralAF248E82BE9EBA1ADBF067429FAEE5A5B6E05A74, NULL);
+		if (!L_9)
+		{
+			goto IL_0040;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:46>
+		Gradient_tA7FEBE2FDB4929FFF6C997134841046F713DAC1E* L_10 = V_0;
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_11 = ___0_reader;
+		NullCheck(L_11);
+		int32_t L_12;
+		L_12 = GenericVirtualFuncInvoker0< int32_t >::Invoke(ES3Reader_Read_TisGradientMode_t135269499DA9DDC9186011F26704EBCEE6E8033C_mFB0948FDC5873E5BE5687F54ABEF59744B4C7F2F_RuntimeMethod_var, L_11);
+		NullCheck(L_10);
+		Gradient_set_mode_m4C84E6ABEFA6C11EE08E07A3969F9DC0AC579210(L_10, L_12, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:47>
+		goto IL_0046;
+	}
+
+IL_0040:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:49>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_13 = ___0_reader;
+		NullCheck(L_13);
+		VirtualActionInvoker0::Invoke(41, L_13);
+	}
+
+IL_0046:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:41>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_14 = ___0_reader;
+		NullCheck(L_14);
+		String_t* L_15;
+		L_15 = VirtualFuncInvoker0< String_t* >::Invoke(21, L_14);
+		String_t* L_16 = L_15;
+		V_1 = L_16;
+		if (L_16)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Gradient.cs:53>
+		return;
+	}
+}
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100538
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_GradientAlphaKey_Read_TisIl2CppFullySharedGenericAny_m07915384CDE96117628B663CC659A0A69B75B4EB_fshared (ES3Type_GradientAlphaKey_t0212776FD0B7E7C3A18C21CE96AFAB85B1934AA1* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_ReadProperty_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m61C4943658D8B3FDA7FF458940ACA56A727031B3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GradientAlphaKey.cs:27>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GradientAlphaKey.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_1 = ((ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_0);
+		float L_2;
+		L_2 = ES3Reader_ReadProperty_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m61C4943658D8B3FDA7FF458940ACA56A727031B3(L_0, L_1, ES3Reader_ReadProperty_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m61C4943658D8B3FDA7FF458940ACA56A727031B3_RuntimeMethod_var);
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_3 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_4 = ((ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_3);
+		float L_5;
+		L_5 = ES3Reader_ReadProperty_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m61C4943658D8B3FDA7FF458940ACA56A727031B3(L_3, L_4, ES3Reader_ReadProperty_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m61C4943658D8B3FDA7FF458940ACA56A727031B3_RuntimeMethod_var);
+		GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0 L_6;
+		memset((&L_6), 0, sizeof(L_6));
+		GradientAlphaKey__ctor_m62D622565E6C8BF94E6E90A4CA6C866A5BC3B41B((&L_6), L_2, L_5, NULL);
+		GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0 L_7 = L_6;
+		RuntimeObject* L_8 = Box(GradientAlphaKey_tF469955E4BBAF1044320D956CD8D990F1A26EAA0_il2cpp_TypeInfo_var, &L_7);
+		return L_8;
+	}
+}
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100541
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_GradientColorKey_Read_TisIl2CppFullySharedGenericAny_m8D785047F28BA97CCDBEC1E1A362428E3EAFAD81_fshared (ES3Type_GradientColorKey_tB03021E575CD75D019172CE503F059182FBF6F10* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_ReadProperty_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_mA0D5236E234ACE008B8E9189830C61FEDCFA5C24_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_ReadProperty_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m61C4943658D8B3FDA7FF458940ACA56A727031B3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_Color_t60CD5EDAC4EDBF16914820CB856E256A44B01E41_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GradientColorKey_tBD03A613338639E3774A10265CC5F3619C13421A_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GradientColorKey.cs:27>
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_GradientColorKey.cs:28>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_1 = ((ES3Type_Color_t60CD5EDAC4EDBF16914820CB856E256A44B01E41_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_Color_t60CD5EDAC4EDBF16914820CB856E256A44B01E41_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_0);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_2;
+		L_2 = ES3Reader_ReadProperty_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_mA0D5236E234ACE008B8E9189830C61FEDCFA5C24(L_0, L_1, ES3Reader_ReadProperty_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_mA0D5236E234ACE008B8E9189830C61FEDCFA5C24_RuntimeMethod_var);
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_3 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_4 = ((ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_3);
+		float L_5;
+		L_5 = ES3Reader_ReadProperty_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m61C4943658D8B3FDA7FF458940ACA56A727031B3(L_3, L_4, ES3Reader_ReadProperty_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m61C4943658D8B3FDA7FF458940ACA56A727031B3_RuntimeMethod_var);
+		GradientColorKey_tBD03A613338639E3774A10265CC5F3619C13421A L_6;
+		memset((&L_6), 0, sizeof(L_6));
+		GradientColorKey__ctor_mE26D7B8DA1283FDC3ADF628A3AC3E1B7246CD8A1((&L_6), L_2, L_5, NULL);
+		GradientColorKey_tBD03A613338639E3774A10265CC5F3619C13421A L_7 = L_6;
+		RuntimeObject* L_8 = Box(GradientColorKey_tBD03A613338639E3774A10265CC5F3619C13421A_il2cpp_TypeInfo_var, &L_7);
+		return L_8;
+	}
+}
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100545
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_Guid_Read_TisIl2CppFullySharedGenericAny_m4BA55D5D8DCBEB95CB0946C0DF42D20DEBB5AC8F_fshared (ES3Type_Guid_t553F823E27702F70E75509526E62DA7260BC2104* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_ReadProperty_TisString_t_m3F39A4B1CB3E98162E7636CBAB12F69DAE28E5F6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_string_tEE4C8F55053F345064CB52CE0C28F6E31830D3D3_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_Guid.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_1 = ((ES3Type_string_tEE4C8F55053F345064CB52CE0C28F6E31830D3D3_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_string_tEE4C8F55053F345064CB52CE0C28F6E31830D3D3_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_0);
+		String_t* L_2;
+		L_2 = ES3Reader_ReadProperty_TisString_t_m3F39A4B1CB3E98162E7636CBAB12F69DAE28E5F6(L_0, L_1, ES3Reader_ReadProperty_TisString_t_m3F39A4B1CB3E98162E7636CBAB12F69DAE28E5F6_RuntimeMethod_var);
+		Guid_t L_3;
+		L_3 = Guid_Parse_mC068B0047F86921D817F600C75C6EBFE15A461D0(L_2, NULL);
+		Guid_t L_4 = L_3;
+		RuntimeObject* L_5 = Box(Guid_t_il2cpp_TypeInfo_var, &L_4);
+		return L_5;
+	}
+}
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100549
+// Method Definition Index: 100416
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ES3Type_Image_ReadComponent_TisIl2CppFullySharedGenericAny_m8332403C91DC8E1746D3B70DF5931F92F3EA0897_fshared (ES3Type_Image_tBEED0B311D283C92E02A6E7629ACAF4040D06386* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, RuntimeObject* ___1_obj, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m77227FA072C22A6F641058C12C51A665507C6B98_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m4F0C804BD0F5FA42269F9DBFA1860A6F17E8E780_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisCullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8_m73F51B57F02EAF4411CA7269B8B36FFB61A710E9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisFillMethod_t36837ED12068DF1582CC20489D571B0BCAA7AD19_mC7D08B29E57468299E9FC2AA0F6E2F38B46E2DE6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisHideFlags_tC514182ACEFD3B847988C45D5DB812FF6DB1BF4A_m4CE4E7FFBFD072F67381630FE2B482D488B7513D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m08D298C3E1EAE20F03BD82E6186AE9BD49E6DBC1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisMaterial_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_m7FEA24B84D907CF156B4011CB6208112FA4AFD52_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m82389A988E440B10B0D4B846EAD361D5DB450E37_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisSprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99_m57987108AA25694462069F74A68455A0721D37BC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisType_t81D6F138C2FC745112D5247CD91BD483EDFFC041_m770E52A527A852F2C3D2E60B61720529827C345F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_Color_t60CD5EDAC4EDBF16914820CB856E256A44B01E41_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_Material_t60AA0029AE3738375B427D1D6C5004D0B4728BC6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_Sprite_t12CE66318CA9CEBA9F08514B630AE12F23266F10_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_enum_tDDA9DC1B8A325D31B6542A0EC3D419A7E01C9FED_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_int_tF162EC158F9804A932A1C53DBFDF1D16EBD94C24_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0CC00500118DA98B6C014B8C1B86E718F29753C1);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral14D90B05F1E6A953500F5EA60AB1C8785F81FDC9);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2DF6BE039619B8C79CFE5623304A49915B93C4F8);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3450A2BB8216F70D528215A296AEDB3D212C7EED);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3D90276AC22457A8BF64ADE21D38391EA08E282A);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6BB583963232F37A0FF4AE07B9A25FBD839D39A3);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA7BDB785A56A806C6EBDCF6CE22AC54527D67A72);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA9413020658A8681359298E8E06E78CF41D9BEA0);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA98E672ED641AEA08A8850750D1C4209730D7A4B);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC08A81FD0B1F594C912F014D5D09A0BEB83D7C73);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC220E5ABB03B498FA9E8AE08256C71E0C463D910);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC2D2CD4FCE3637EFAB02ED989C6D1CD37B7FDC2F);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD42593B36009988B7DFCED5665C5E429C09E1B1B);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD6CDC595B4AC4C195FE6D150D773C11621CB1B0B);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDD0F04E0A3F0BA1F904E0E27720F367F4228C69D);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDDDFAED6662866BB4093459B94D0D0AFC4756ED6);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF9D225733E1D10F9344C755C4A9C0870CD1DE97B);
+		s_Il2CppMethodInitialized = true;
+	}
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	String_t* V_2 = NULL;
+	int32_t V_3 = 0;
+	Il2CppChar V_4 = 0x0;
+	RuntimeObject* V_5 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:50>
+		RuntimeObject* L_0 = ___1_obj;
+		V_0 = ((Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E*)CastclassClass((RuntimeObject*)L_0, Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_il2cpp_TypeInfo_var));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:51>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_1 = ___0_reader;
+		NullCheck(L_1);
+		ES3ReaderPropertyEnumerator_tF9A132CC74810289A45CB0F31DFD50B506CED09A* L_2;
+		L_2 = VirtualFuncInvoker0< ES3ReaderPropertyEnumerator_tF9A132CC74810289A45CB0F31DFD50B506CED09A* >::Invoke(39, L_1);
+		NullCheck(L_2);
+		RuntimeObject* L_3;
+		L_3 = ES3ReaderPropertyEnumerator_GetEnumerator_mB165F4C7E1D6CD13B2FD9BF8D8FD1094242E5A7F(L_2, NULL);
+		V_1 = L_3;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0410:
+			{
+				{
+					RuntimeObject* L_4 = V_1;
+					V_5 = ((RuntimeObject*)IsInst((RuntimeObject*)L_4, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var));
+					RuntimeObject* L_5 = V_5;
+					if (!L_5)
+					{
+						goto IL_0423;
+					}
+				}
+				{
+					RuntimeObject* L_6 = V_5;
+					NullCheck(L_6);
+					InterfaceActionInvoker0::Invoke(0, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_6);
+				}
+
+IL_0423:
+				{
+					return;
+				}
+			}
+		});
+		try
+		{
+			{
+				goto IL_0403_1;
+			}
+
+IL_0018_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:51>
+				RuntimeObject* L_7 = V_1;
+				NullCheck(L_7);
+				RuntimeObject* L_8;
+				L_8 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(1, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_7);
+				V_2 = ((String_t*)CastclassSealed((RuntimeObject*)L_8, String_t_il2cpp_TypeInfo_var));
+				String_t* L_9 = V_2;
+				if (!L_9)
+				{
+					goto IL_03fd_1;
+				}
+			}
+			{
+				String_t* L_10 = V_2;
+				NullCheck(L_10);
+				int32_t L_11;
+				L_11 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_10, NULL);
+				V_3 = L_11;
+				int32_t L_12 = V_3;
+				switch (((int32_t)il2cpp_codegen_subtract(L_12, 4)))
+				{
+					case 0:
+					{
+						goto IL_0129_1;
+					}
+					case 1:
+					{
+						goto IL_0225_1;
+					}
+					case 2:
+					{
+						goto IL_0114_1;
+					}
+					case 3:
+					{
+						goto IL_0264_1;
+					}
+					case 4:
+					{
+						goto IL_00f4_1;
+					}
+					case 5:
+					{
+						goto IL_0279_1;
+					}
+					case 6:
+					{
+						goto IL_008e_1;
+					}
+					case 7:
+					{
+						goto IL_03fd_1;
+					}
+					case 8:
+					{
+						goto IL_024f_1;
+					}
+					case 9:
+					{
+						goto IL_00cb_1;
+					}
+					case 10:
+					{
+						goto IL_013e_1;
+					}
+					case 11:
+					{
+						goto IL_03fd_1;
+					}
+					case 12:
+					{
+						goto IL_03fd_1;
+					}
+					case 13:
+					{
+						goto IL_03fd_1;
+					}
+					case 14:
+					{
+						goto IL_0210_1;
+					}
+					case 15:
+					{
+						goto IL_03fd_1;
+					}
+					case 16:
+					{
+						goto IL_03fd_1;
+					}
+					case 17:
+					{
+						goto IL_03fd_1;
+					}
+					case 18:
+					{
+						goto IL_03fd_1;
+					}
+					case 19:
+					{
+						goto IL_023a_1;
+					}
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_008e_1:
+			{
+				String_t* L_13 = V_2;
+				NullCheck(L_13);
+				Il2CppChar L_14;
+				L_14 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_13, 4, NULL);
+				V_4 = L_14;
+				Il2CppChar L_15 = V_4;
+				if ((!(((uint32_t)L_15) <= ((uint32_t)((int32_t)67)))))
+				{
+					goto IL_00b4_1;
+				}
+			}
+			{
+				Il2CppChar L_16 = V_4;
+				if ((((int32_t)L_16) == ((int32_t)((int32_t)65))))
+				{
+					goto IL_017d_1;
+				}
+			}
+			{
+				Il2CppChar L_17 = V_4;
+				if ((((int32_t)L_17) == ((int32_t)((int32_t)67))))
+				{
+					goto IL_0153_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_00b4_1:
+			{
+				Il2CppChar L_18 = V_4;
+				if ((((int32_t)L_18) == ((int32_t)((int32_t)77))))
+				{
+					goto IL_0168_1;
+				}
+			}
+			{
+				Il2CppChar L_19 = V_4;
+				if ((((int32_t)L_19) == ((int32_t)((int32_t)79))))
+				{
+					goto IL_0192_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_00cb_1:
+			{
+				String_t* L_20 = V_2;
+				NullCheck(L_20);
+				Il2CppChar L_21;
+				L_21 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_20, 0, NULL);
+				V_4 = L_21;
+				Il2CppChar L_22 = V_4;
+				if ((((int32_t)L_22) == ((int32_t)((int32_t)102))))
+				{
+					goto IL_01a7_1;
+				}
+			}
+			{
+				Il2CppChar L_23 = V_4;
+				if ((((int32_t)L_23) == ((int32_t)((int32_t)114))))
+				{
+					goto IL_01d1_1;
+				}
+			}
+			{
+				Il2CppChar L_24 = V_4;
+				if ((((int32_t)L_24) == ((int32_t)((int32_t)117))))
+				{
+					goto IL_01bc_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_00f4_1:
+			{
+				String_t* L_25 = V_2;
+				NullCheck(L_25);
+				Il2CppChar L_26;
+				L_26 = String_get_Chars_mC49DF0CD2D3BE7BE97B3AD9C995BE3094F8E36D3(L_25, 2, NULL);
+				V_4 = L_26;
+				Il2CppChar L_27 = V_4;
+				if ((((int32_t)L_27) == ((int32_t)((int32_t)115))))
+				{
+					goto IL_01fb_1;
+				}
+			}
+			{
+				Il2CppChar L_28 = V_4;
+				if ((((int32_t)L_28) == ((int32_t)((int32_t)116))))
+				{
+					goto IL_01e6_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_0114_1:
+			{
+				String_t* L_29 = V_2;
+				bool L_30;
+				L_30 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_29, _stringLiteralD42593B36009988B7DFCED5665C5E429C09E1B1B, NULL);
+				if (L_30)
+				{
+					goto IL_028e_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_0129_1:
+			{
+				String_t* L_31 = V_2;
+				bool L_32;
+				L_32 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_31, _stringLiteralF3C6C902DBF80139640F6554F0C3392016A8ADF7, NULL);
+				if (L_32)
+				{
+					goto IL_02a4_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_013e_1:
+			{
+				String_t* L_33 = V_2;
+				bool L_34;
+				L_34 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_33, _stringLiteralA98E672ED641AEA08A8850750D1C4209730D7A4B, NULL);
+				if (L_34)
+				{
+					goto IL_02b5_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_0153_1:
+			{
+				String_t* L_35 = V_2;
+				bool L_36;
+				L_36 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_35, _stringLiteral2DF6BE039619B8C79CFE5623304A49915B93C4F8, NULL);
+				if (L_36)
+				{
+					goto IL_02cb_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_0168_1:
+			{
+				String_t* L_37 = V_2;
+				bool L_38;
+				L_38 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_37, _stringLiteralA7BDB785A56A806C6EBDCF6CE22AC54527D67A72, NULL);
+				if (L_38)
+				{
+					goto IL_02e1_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_017d_1:
+			{
+				String_t* L_39 = V_2;
+				bool L_40;
+				L_40 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_39, _stringLiteralD6CDC595B4AC4C195FE6D150D773C11621CB1B0B, NULL);
+				if (L_40)
+				{
+					goto IL_02f2_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_0192_1:
+			{
+				String_t* L_41 = V_2;
+				bool L_42;
+				L_42 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_41, _stringLiteralC08A81FD0B1F594C912F014D5D09A0BEB83D7C73, NULL);
+				if (L_42)
+				{
+					goto IL_031e_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_01a7_1:
+			{
+				String_t* L_43 = V_2;
+				bool L_44;
+				L_44 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_43, _stringLiteralA9413020658A8681359298E8E06E78CF41D9BEA0, NULL);
+				if (L_44)
+				{
+					goto IL_0308_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_01bc_1:
+			{
+				String_t* L_45 = V_2;
+				bool L_46;
+				L_46 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_45, _stringLiteral6BB583963232F37A0FF4AE07B9A25FBD839D39A3, NULL);
+				if (L_46)
+				{
+					goto IL_0334_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_01d1_1:
+			{
+				String_t* L_47 = V_2;
+				bool L_48;
+				L_48 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_47, _stringLiteral0CC00500118DA98B6C014B8C1B86E718F29753C1, NULL);
+				if (L_48)
+				{
+					goto IL_0397_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_01e6_1:
+			{
+				String_t* L_49 = V_2;
+				bool L_50;
+				L_50 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_49, _stringLiteral3450A2BB8216F70D528215A296AEDB3D212C7EED, NULL);
+				if (L_50)
+				{
+					goto IL_034a_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_01fb_1:
+			{
+				String_t* L_51 = V_2;
+				bool L_52;
+				L_52 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_51, _stringLiteralC2D2CD4FCE3637EFAB02ED989C6D1CD37B7FDC2F, NULL);
+				if (L_52)
+				{
+					goto IL_0371_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_0210_1:
+			{
+				String_t* L_53 = V_2;
+				bool L_54;
+				L_54 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_53, _stringLiteral14D90B05F1E6A953500F5EA60AB1C8785F81FDC9, NULL);
+				if (L_54)
+				{
+					goto IL_0360_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_0225_1:
+			{
+				String_t* L_55 = V_2;
+				bool L_56;
+				L_56 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_55, _stringLiteralDD0F04E0A3F0BA1F904E0E27720F367F4228C69D, NULL);
+				if (L_56)
+				{
+					goto IL_0384_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_023a_1:
+			{
+				String_t* L_57 = V_2;
+				bool L_58;
+				L_58 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_57, _stringLiteral3D90276AC22457A8BF64ADE21D38391EA08E282A, NULL);
+				if (L_58)
+				{
+					goto IL_03aa_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_024f_1:
+			{
+				String_t* L_59 = V_2;
+				bool L_60;
+				L_60 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_59, _stringLiteralDDDFAED6662866BB4093459B94D0D0AFC4756ED6, NULL);
+				if (L_60)
+				{
+					goto IL_03c4_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_0264_1:
+			{
+				String_t* L_61 = V_2;
+				bool L_62;
+				L_62 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_61, _stringLiteralF9D225733E1D10F9344C755C4A9C0870CD1DE97B, NULL);
+				if (L_62)
+				{
+					goto IL_03d7_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_0279_1:
+			{
+				String_t* L_63 = V_2;
+				bool L_64;
+				L_64 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_63, _stringLiteralC220E5ABB03B498FA9E8AE08256C71E0C463D910, NULL);
+				if (L_64)
+				{
+					goto IL_03ea_1;
+				}
+			}
+			{
+				goto IL_03fd_1;
+			}
+
+IL_028e_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:57>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_65 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_66 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_67 = ((ES3Type_Sprite_t12CE66318CA9CEBA9F08514B630AE12F23266F10_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_Sprite_t12CE66318CA9CEBA9F08514B630AE12F23266F10_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_66);
+				Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_68;
+				L_68 = GenericVirtualFuncInvoker1< Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99*, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisSprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99_m57987108AA25694462069F74A68455A0721D37BC_RuntimeMethod_var, L_66, L_67);
+				NullCheck(L_65);
+				Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_65, L_68, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:58>
+				goto IL_0403_1;
+			}
+
+IL_02a4_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:60>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_69 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_70 = ___0_reader;
+				NullCheck(L_70);
+				int32_t L_71;
+				L_71 = GenericVirtualFuncInvoker0< int32_t >::Invoke(ES3Reader_Read_TisType_t81D6F138C2FC745112D5247CD91BD483EDFFC041_m770E52A527A852F2C3D2E60B61720529827C345F_RuntimeMethod_var, L_70);
+				NullCheck(L_69);
+				Image_set_type_mECB8D34772AA393FFBC867B03D18EA0F1A8546BF(L_69, L_71, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:61>
+				goto IL_0403_1;
+			}
+
+IL_02b5_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:63>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_72 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_73 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_74 = ((ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_73);
+				bool L_75;
+				L_75 = GenericVirtualFuncInvoker1< bool, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var, L_73, L_74);
+				NullCheck(L_72);
+				Image_set_preserveAspect_mF465AFD1313C0F002B37C8B86C75F98CB72A4098(L_72, L_75, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:64>
+				goto IL_0403_1;
+			}
+
+IL_02cb_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:66>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_76 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_77 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_78 = ((ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_77);
+				bool L_79;
+				L_79 = GenericVirtualFuncInvoker1< bool, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var, L_77, L_78);
+				NullCheck(L_76);
+				Image_set_fillCenter_m3A5E856A3F877649590F678ED6DDE38B64B14FE4(L_76, L_79, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:67>
+				goto IL_0403_1;
+			}
+
+IL_02e1_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:69>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_80 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_81 = ___0_reader;
+				NullCheck(L_81);
+				int32_t L_82;
+				L_82 = GenericVirtualFuncInvoker0< int32_t >::Invoke(ES3Reader_Read_TisFillMethod_t36837ED12068DF1582CC20489D571B0BCAA7AD19_mC7D08B29E57468299E9FC2AA0F6E2F38B46E2DE6_RuntimeMethod_var, L_81);
+				NullCheck(L_80);
+				Image_set_fillMethod_m5361D29BA950BEFE72E7270AC3BFA0B00AE7E294(L_80, L_82, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:70>
+				goto IL_0403_1;
+			}
+
+IL_02f2_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:72>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_83 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_84 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_85 = ((ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_84);
+				float L_86;
+				L_86 = GenericVirtualFuncInvoker1< float, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m82389A988E440B10B0D4B846EAD361D5DB450E37_RuntimeMethod_var, L_84, L_85);
+				NullCheck(L_83);
+				Image_set_fillAmount_m8A9B55F47F966A3214EAC4ACBFE198776A98FAA7(L_83, L_86, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:73>
+				goto IL_0403_1;
+			}
+
+IL_0308_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:75>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_87 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_88 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_89 = ((ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_88);
+				bool L_90;
+				L_90 = GenericVirtualFuncInvoker1< bool, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var, L_88, L_89);
+				NullCheck(L_87);
+				Image_set_fillClockwise_mB5DBAFC66370F906EA2CC1D49D49FCC366B64646(L_87, L_90, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:76>
+				goto IL_0403_1;
+			}
+
+IL_031e_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:78>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_91 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_92 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_93 = ((ES3Type_int_tF162EC158F9804A932A1C53DBFDF1D16EBD94C24_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_int_tF162EC158F9804A932A1C53DBFDF1D16EBD94C24_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_92);
+				int32_t L_94;
+				L_94 = GenericVirtualFuncInvoker1< int32_t, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m08D298C3E1EAE20F03BD82E6186AE9BD49E6DBC1_RuntimeMethod_var, L_92, L_93);
+				NullCheck(L_91);
+				Image_set_fillOrigin_m2D89BA820DABB26123A33059CA266212E7970B4E(L_91, L_94, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:79>
+				goto IL_0403_1;
+			}
+
+IL_0334_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:85>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_95 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_96 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_97 = ((ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_96);
+				bool L_98;
+				L_98 = GenericVirtualFuncInvoker1< bool, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var, L_96, L_97);
+				NullCheck(L_95);
+				Image_set_useSpriteMesh_mFA81C2E108CEB33E5F92A9142B2C83B871C3A81B(L_95, L_98, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:86>
+				goto IL_0403_1;
+			}
+
+IL_034a_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:89>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_99 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_100 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_101 = ((ES3Type_Material_t60AA0029AE3738375B427D1D6C5004D0B4728BC6_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_Material_t60AA0029AE3738375B427D1D6C5004D0B4728BC6_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_100);
+				Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_102;
+				L_102 = GenericVirtualFuncInvoker1< Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3*, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisMaterial_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_m7FEA24B84D907CF156B4011CB6208112FA4AFD52_RuntimeMethod_var, L_100, L_101);
+				NullCheck(L_99);
+				VirtualActionInvoker1< Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* >::Invoke(33, L_99, L_102);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:90>
+				goto IL_0403_1;
+			}
+
+IL_0360_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:92>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_103 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_104 = ___0_reader;
+				NullCheck(L_104);
+				CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8* L_105;
+				L_105 = GenericVirtualFuncInvoker0< CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8* >::Invoke(ES3Reader_Read_TisCullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8_m73F51B57F02EAF4411CA7269B8B36FFB61A710E9_RuntimeMethod_var, L_104);
+				NullCheck(L_103);
+				MaskableGraphic_set_onCullStateChanged_m4284F81D75D8F8293FE2FB5FC236FDF63579BBF7_inline(L_103, L_105, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:93>
+				goto IL_0403_1;
+			}
+
+IL_0371_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:95>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_106 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_107 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_108 = ((ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_107);
+				bool L_109;
+				L_109 = GenericVirtualFuncInvoker1< bool, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var, L_107, L_108);
+				NullCheck(L_106);
+				MaskableGraphic_set_maskable_mC2486FDC0636C83AC3BDBFF11E6E85CC27F15689(L_106, L_109, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:96>
+				goto IL_0403_1;
+			}
+
+IL_0384_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:98>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_110 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_111 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_112 = ((ES3Type_Color_t60CD5EDAC4EDBF16914820CB856E256A44B01E41_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_Color_t60CD5EDAC4EDBF16914820CB856E256A44B01E41_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_111);
+				Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_113;
+				L_113 = GenericVirtualFuncInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_m4F0C804BD0F5FA42269F9DBFA1860A6F17E8E780_RuntimeMethod_var, L_111, L_112);
+				NullCheck(L_110);
+				VirtualActionInvoker1< Color_tD001788D726C3A7F1379BEED0260B9591F440C1F >::Invoke(23, L_110, L_113);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:99>
+				goto IL_0403_1;
+			}
+
+IL_0397_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:101>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_114 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_115 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_116 = ((ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_115);
+				bool L_117;
+				L_117 = GenericVirtualFuncInvoker1< bool, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var, L_115, L_116);
+				NullCheck(L_114);
+				VirtualActionInvoker1< bool >::Invoke(25, L_114, L_117);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:102>
+				goto IL_0403_1;
+			}
+
+IL_03aa_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:104>
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_118 = ___0_reader;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_119 = ___0_reader;
+				NullCheck(L_119);
+				bool L_120;
+				L_120 = GenericVirtualFuncInvoker0< bool >::Invoke(ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m77227FA072C22A6F641058C12C51A665507C6B98_RuntimeMethod_var, L_119);
+				bool L_121 = L_120;
+				RuntimeObject* L_122 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_121);
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_123 = V_0;
+				NullCheck(L_118);
+				RuntimeObject* L_124;
+				L_124 = ES3Reader_SetPrivateProperty_m4BB53D0FDFE00E7831F6E38076266682918C491A(L_118, _stringLiteral3D90276AC22457A8BF64ADE21D38391EA08E282A, L_122, L_123, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:105>
+				goto IL_0403_1;
+			}
+
+IL_03c4_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:107>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_125 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_126 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_127 = ((ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_126);
+				bool L_128;
+				L_128 = GenericVirtualFuncInvoker1< bool, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var, L_126, L_127);
+				NullCheck(L_125);
+				MonoBehaviour_set_useGUILayout_m56F0C62F4B6889D7472074ECCB56EBA462285134(L_125, L_128, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:108>
+				goto IL_0403_1;
+			}
+
+IL_03d7_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:110>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_129 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_130 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_131 = ((ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_130);
+				bool L_132;
+				L_132 = GenericVirtualFuncInvoker1< bool, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var, L_130, L_131);
+				NullCheck(L_129);
+				Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(L_129, L_132, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:111>
+				goto IL_0403_1;
+			}
+
+IL_03ea_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:113>
+				Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_133 = V_0;
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_134 = ___0_reader;
+				ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_135 = ((ES3Type_enum_tDDA9DC1B8A325D31B6542A0EC3D419A7E01C9FED_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_enum_tDDA9DC1B8A325D31B6542A0EC3D419A7E01C9FED_il2cpp_TypeInfo_var))->___Instance;
+				NullCheck(L_134);
+				int32_t L_136;
+				L_136 = GenericVirtualFuncInvoker1< int32_t, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisHideFlags_tC514182ACEFD3B847988C45D5DB812FF6DB1BF4A_m4CE4E7FFBFD072F67381630FE2B482D488B7513D_RuntimeMethod_var, L_134, L_135);
+				NullCheck(L_133);
+				Object_set_hideFlags_mACB8BFC903FB3B01BBD427753E791BF28B5E33D4(L_133, L_136, NULL);
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:114>
+				goto IL_0403_1;
+			}
+
+IL_03fd_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:116>
+				ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_137 = ___0_reader;
+				NullCheck(L_137);
+				VirtualActionInvoker0::Invoke(41, L_137);
+			}
+
+IL_0403_1:
+			{
+				//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:51>
+				RuntimeObject* L_138 = V_1;
+				NullCheck(L_138);
+				bool L_139;
+				L_139 = InterfaceFuncInvoker0< bool >::Invoke(0, IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var, L_138);
+				if (L_139)
+				{
+					goto IL_0018_1;
+				}
+			}
+			{
+				goto IL_0424;
+			}
+		}
+		catch(Il2CppNativeThreadAbortException&)
+		{
+			__finallyBlock.SetNativeThreadAbortOccurred();
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0424:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/Component Types/ES3Type_Image.cs:120>
+		return;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m3547AA99B5A9AF4520AC4FEE2B0F87060D892A9D (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisBounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3_m23D6F61FE079B955ED28B69BEB89CA4EE471FA36 (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m5887F5FC168DCBC8F88ED1A12D42CA15808694B9 (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_mB2666A62BC1761A2E5D8D539F7246BB995A58AC8 (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_mBA4C49A811B6E57540F345407DA2A5A6D28DD32A (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m1321627B32A1BA577339B56EFFD47028E44ADBFD (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_mE9C56AFECB1296BC5F966E00EB1734BEA695189D (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisLayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB_m8A3D1CEC005B1CF6FA8BFEF67982EF9BA1287F35 (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisMatrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_m0324A9E58780399989ED2330BC179C7184C17296 (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisQuaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_mDA4F7DC7A1137015604116CB141663C3D85B754F (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisRect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_m224F60CA475EF3187D15FA6A94F366B5366C7B87 (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisRenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46_mE6C9DB945E864C80AE09333B96D077E09106413A (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m91C576D0561229114240783AFEBED350D856C666 (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m1B227CE2CE350F0C1DD7C34F689DBD8E78D9B6FE (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_m0A7A1463184AA5EAE65A82323226719E0CC3C95B (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m77BF875A8C0BF331782CA4DF06EA82E655186916 (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisIl2CppSharedGenericObject_m6464D2C3AF13BE0EC98F6CF749DE2575266C8DC7_gshared (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisIl2CppFullySharedGenericAny_m779CA256FD82559C2A859C20D063857A8D2D49A6_fshared (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_Tis__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_mDD6A6C9CA04DFEC9002A74B1EA3699D5A8A43849_gshared (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisMinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_mC93CD143BC02F1694373CD3E112C9DB9AC9B417B (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_InheritVelocityModule_Read_TisMinMaxGradient_tFF31B8EC2855D0074AB86E8B37BEA6609070AC69_m1367A1599DD73990F1B51F5A485B53D818786E24 (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	if (!il2cpp_rgctx_is_initialized(method))
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_rgctx_method_init(method);
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:29>
+		il2cpp_codegen_initobj((&V_0), sizeof(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562));
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:30>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_1 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_2 = L_1;
+		RuntimeObject* L_3 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_2);
+		GenericVirtualActionInvoker2< ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B*, RuntimeObject* >::Invoke(il2cpp_rgctx_method(method->rgctx_data, 0), __this, L_0, L_3);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:31>
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_4 = V_0;
+		InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 L_5 = L_4;
+		RuntimeObject* L_6 = Box(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var, &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ES3Type_InheritVelocityModule_ReadInto_TisIl2CppFullySharedGenericAny_m328EE7F535B20FA134DAD79825BCD87C24745326_fshared (ES3Type_InheritVelocityModule_t5611EF5B0259BD2B78373CA54A7C81BC0FD8995D* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, RuntimeObject* ___1_obj, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisMinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_mDE155EADAD2AF04ADBCFBD8333B8BDC21CCD4B3B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisParticleSystemInheritVelocityMode_tEFEBF61C842DBA3D2B2A02250E9342B9E9BB8550_mCF366260E58A77C2BB5842986A9297EEC0C94679_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Reader_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m82389A988E440B10B0D4B846EAD361D5DB450E37_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_MinMaxCurve_t46EA458CABE82AABDDFB4CA64BEB72718ABD10A2_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral227C22F51E4B6583CFC54387461605DDBBB00D14);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6C9DED8087C891AE33ACFFCE806DBFF63795F56F);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAF248E82BE9EBA1ADBF067429FAEE5A5B6E05A74);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF9D225733E1D10F9344C755C4A9C0870CD1DE97B);
+		s_Il2CppMethodInitialized = true;
+	}
+	InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	String_t* V_1 = NULL;
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:36>
+		RuntimeObject* L_0 = ___1_obj;
+		V_0 = ((*(InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562*)UnBox(L_0, InheritVelocityModule_tB71B2EDCAF328647DDB6BC79541D7C5E76C19562_il2cpp_TypeInfo_var)));
+		goto IL_0093;
+	}
+
+IL_000c:
+	{
+		String_t* L_1 = V_1;
+		bool L_2;
+		L_2 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_1, _stringLiteralF9D225733E1D10F9344C755C4A9C0870CD1DE97B, NULL);
+		if (L_2)
+		{
+			goto IL_0042;
+		}
+	}
+	{
+		String_t* L_3 = V_1;
+		bool L_4;
+		L_4 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_3, _stringLiteralAF248E82BE9EBA1ADBF067429FAEE5A5B6E05A74, NULL);
+		if (L_4)
+		{
+			goto IL_0056;
+		}
+	}
+	{
+		String_t* L_5 = V_1;
+		bool L_6;
+		L_6 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_5, _stringLiteral6C9DED8087C891AE33ACFFCE806DBFF63795F56F, NULL);
+		if (L_6)
+		{
+			goto IL_0065;
+		}
+	}
+	{
+		String_t* L_7 = V_1;
+		bool L_8;
+		L_8 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_7, _stringLiteral227C22F51E4B6583CFC54387461605DDBBB00D14, NULL);
+		if (L_8)
+		{
+			goto IL_0079;
+		}
+	}
+	{
+		goto IL_008d;
+	}
+
+IL_0042:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:44>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_9 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_10 = ((ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_bool_t994D7EB833640C4A25C4E318B2622CEA7F87C750_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_9);
+		bool L_11;
+		L_11 = GenericVirtualFuncInvoker1< bool, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m23F3EAA3E7E6547B57DF708EA50643BD46C9D99D_RuntimeMethod_var, L_9, L_10);
+		InheritVelocityModule_set_enabled_mD23E89FDA334A1D780AB90B2633C46C83F7AD1C6((&V_0), L_11, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:45>
+		goto IL_0093;
+	}
+
+IL_0056:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:47>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_12 = ___0_reader;
+		NullCheck(L_12);
+		int32_t L_13;
+		L_13 = GenericVirtualFuncInvoker0< int32_t >::Invoke(ES3Reader_Read_TisParticleSystemInheritVelocityMode_tEFEBF61C842DBA3D2B2A02250E9342B9E9BB8550_mCF366260E58A77C2BB5842986A9297EEC0C94679_RuntimeMethod_var, L_12);
+		InheritVelocityModule_set_mode_m3DEC423C2E3081C689AC96F943E85DE0293CBE0F((&V_0), L_13, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:48>
+		goto IL_0093;
+	}
+
+IL_0065:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:50>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_14 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_15 = ((ES3Type_MinMaxCurve_t46EA458CABE82AABDDFB4CA64BEB72718ABD10A2_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_MinMaxCurve_t46EA458CABE82AABDDFB4CA64BEB72718ABD10A2_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_14);
+		MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23 L_16;
+		L_16 = GenericVirtualFuncInvoker1< MinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisMinMaxCurve_t812D571297EED6498776CC58949A42B172E60E23_mDE155EADAD2AF04ADBCFBD8333B8BDC21CCD4B3B_RuntimeMethod_var, L_14, L_15);
+		InheritVelocityModule_set_curve_m82A00968A9F6E1F2F4039100BD16614C05398192((&V_0), L_16, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:51>
+		goto IL_0093;
+	}
+
+IL_0079:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:53>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_17 = ___0_reader;
+		ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* L_18 = ((ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_StaticFields*)il2cpp_codegen_static_fields_for(ES3Type_float_t20465061009CB845AF69C15BA7E279EE9EE6DEDB_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_17);
+		float L_19;
+		L_19 = GenericVirtualFuncInvoker1< float, ES3Type_tBCC2A6E84E9F0AA990B09B9751DEB7E3F07171FE* >::Invoke(ES3Reader_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m82389A988E440B10B0D4B846EAD361D5DB450E37_RuntimeMethod_var, L_17, L_18);
+		InheritVelocityModule_set_curveMultiplier_m73D1FB6CA177CAD12A292A2A2A8A0A461D15BC8B((&V_0), L_19, NULL);
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:54>
+		goto IL_0093;
+	}
+
+IL_008d:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:56>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_20 = ___0_reader;
+		NullCheck(L_20);
+		VirtualActionInvoker0::Invoke(41, L_20);
+	}
+
+IL_0093:
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:38>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_21 = ___0_reader;
+		NullCheck(L_21);
+		String_t* L_22;
+		L_22 = VirtualFuncInvoker0< String_t* >::Invoke(21, L_21);
+		String_t* L_23 = L_22;
+		V_1 = L_23;
+		if (L_23)
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Unity Types/ES3Type_InheritVelocityModule.cs:60>
+		return;
+	}
+}
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100554
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m786EDF9CCA9900AA78A59D9E8051D467607FB65D (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		bool L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(bool), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		bool L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisBounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3_m910B57A415D0FDECD7F58E061888AABAEB849EFB (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m38D72A5A0BCDABA2A0AFF218CFA1ED965D41468B (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		uint8_t L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(uint8_t), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		uint8_t L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisColor_tD001788D726C3A7F1379BEED0260B9591F440C1F_mBC9E92769361FD711BEFADF4E71FB5648EF5D4F7 (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(Color_tD001788D726C3A7F1379BEED0260B9591F440C1F), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisInt16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_mDF9A5308AC00534DBCD085AE9AB6535FB01C059A (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		int16_t L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(int16_t), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		int16_t L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m734A2C08E76584BE3B8572E7F7BC7BB53B7D8758 (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		int32_t L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(int32_t), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		int32_t L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m616ED3AF3F07CFDB41E4BB5E6DB7770DA756DB3A (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		int64_t L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(int64_t), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		int64_t L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisLayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB_mA0AFE6C6015EB966F6786A45D070A3C44DFF94E4 (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisMatrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_mAE9DF30CF934013CD8DE76600283769BDFA1CB28 (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisQuaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_m2C756F1EC4CCCE2F96008AD208BB53DE3FB7BA36 (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisRect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_m13D73C74BD7CC936F2866355BD3D92B448B90D68 (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisRenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46_mEC1E205D3AC5494CB29C2DC44D34286BA62F745B (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46 L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		RenderTextureDescriptor_t69845881CE6437E4E61F92074F2F84079F23FA46 L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mE983163D4F11A0519A42FF5F989D9DA3A9ED7510 (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		float L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(float), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		float L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m72874E15605888D0C5A33E6E9EDD7CC6741DA13E (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_m6F2EDC7E70FD288EB44C2C262046760B181D5ACA (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 100346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ES3Type_IntPtr_Read_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_mE1C16C00FFB98A51E8A01D7F7B3D6EF19862599C (ES3Type_IntPtr_tA72FE5646AD340362EBC590A60172FBBF3B3438C* __this, ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* ___0_reader, const RuntimeMethod* method) 
+{
+	il2cpp_rgctx_method_init(method);
+	{
+		//<source_info:C:/Users/campitos/Documents/unities/chikipoio/Assets/Plugins/Easy Save 3/Scripts/Types/Primitive Types/ES3Type_intptr.cs:24>
+		ES3Reader_t565FA63DEAB412997A1CA67A38C21BA843DABE0B* L_0 = ___0_reader;
+		NullCheck(L_0);
+		int64_t L_1;
+		L_1 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_0);
+		intptr_t L_2;
+		L_2 = IntPtr_op_Explicit_mDDF1A91C58AC17347D735651A0D830CA1E86D4B0(L_1, NULL);
+		intptr_t L_3 = L_2;
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_4;
+		il2cpp_codegen_box_unbox((&L_3), (&L_4), sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3), IntPtr_t_il2cpp_TypeInfo_var, il2cpp_rgctx_data(method->rgctx_data, 0));
+		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_rgctx_data(method->rgctx_data, 0), &L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 711
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	{
+		int32_t L_0 = __this->____stringLength;
+		return L_0;
+	}
+}
+// Method Definition Index: 105012
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MaskableGraphic_set_onCullStateChanged_m4284F81D75D8F8293FE2FB5FC236FDF63579BBF7_inline (MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E* __this, CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@ff4f88904a57/Runtime/UGUI/UI/Core/MaskableGraphic.cs:48>
+		CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8* L_0 = ___0_value;
+		__this->___m_OnCullStateChanged = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_OnCullStateChanged), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.ugui@ff4f88904a57/Runtime/UGUI/UI/Core/MaskableGraphic.cs:48>
+		return;
+	}
+}

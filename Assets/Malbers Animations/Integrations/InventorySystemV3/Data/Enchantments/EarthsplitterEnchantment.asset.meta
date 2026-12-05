@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8606c2a9e329dbf488c7ed2b9fbd57ca
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/EarthsplitterEnchantment.asset
+  uploadId: 1017690

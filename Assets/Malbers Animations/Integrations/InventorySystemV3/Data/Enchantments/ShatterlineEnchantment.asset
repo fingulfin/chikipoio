@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c999fb77fd5c69d44819b06fd6a87132, type: 3}
+  m_Name: ShatterlineEnchantment
+  m_EditorClassIdentifier: 
+  enchantmentId: malbers.v3.enchantment.shatterline
+  displayName: Shatterline
+  icon: {fileID: 21300000, guid: a8e5221dfdd6f1c4ba4cb5ba1886f663, type: 3}
+  description: 'A heavy blow splits the frost: ice spikes burst out of the ground
+    in a line, lifting enemies off their feet.'
+  tooltipNote: 
+  stats:
+    stats: []
+    combat: []
+  permanent: 1
+  maxUses: 20
+  validCategories: 02000000
+  materials:
+  - item: {fileID: 11400000, guid: 3f3410e49fb5cad48850618315005cd4, type: 2}
+    quantity: 4
+  currencyCosts:
+  - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+    amount: 120
+  requiredStationType: {fileID: 11400000, guid: 7a66b11297de6dc46a3a5ad0e1fa75f0, type: 2}
+  equippedEffect: {fileID: 0}
+  onHitEffects: []
+  grantsWhileEquipped: []
+  statusResistances: []
+  triggers: []
+  bonusDamage: []
+  chainTargets: 0
+  chainRadius: 5
+  projectilesPerShot: 1
+  extraProjectileDamage: 60
+  projectileSpread: 8
+  spell:
+    when: 3
+    spellName: Shatterline
+    chance: 1
+    cooldown: 2
+    everyNth: 1
+    healthPercent: 0
+    minFallHeight: 3
+    fullFallHeight: 8
+    damagePercent: 70
+    flatDamage: 14
+    damageType: Ice
+    hitInterval: 0.5
+    onHitEffects:
+    - effect: {fileID: 11400000, guid: dfee561edfbb2c94f95c36456032d379, type: 2}
+      chance: 1
+      durationOverride: 1.5
+      stacks: 1
+    endEffects: []
+    casterEffects: []
+    casterEffectsWhileInside: 0
+    radius: 1.2
+    pullRadius: 0
+    pullStrength: 0
+    pushStrength: 0
+    knockDown: 1
+    kind: 0
+    range: 8
+    lifetime: 0.9
+    speed: 18
+    count: 1
+    homing: 0
+    lob: 0
+    eruptions: 1
+    strikeNearest: 1
+    endRadius: 0
+    spacing: 1.4
+    delay: 0.5
+    patchSeconds: 0
+    endBlastPercent: 0
+    endBlastRadius: 3
+    look: {fileID: 3891420912971281984, guid: ce88ed258aff77b4fbac1df97f2394d3, type: 3}
+    lookScale: 1
+    impact: {fileID: 4026673193430616623, guid: 7b77644aad5b50f4895448498e9d2205, type: 3}
+    patchLook: {fileID: 0}
+    castSound: {fileID: 0}
+    hitSound: {fileID: 0}

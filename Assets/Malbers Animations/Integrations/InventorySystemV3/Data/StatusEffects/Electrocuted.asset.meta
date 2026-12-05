@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 26d1e08779826f74099b0cd3d19e9806
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/StatusEffects/Electrocuted.asset
+  uploadId: 1017690

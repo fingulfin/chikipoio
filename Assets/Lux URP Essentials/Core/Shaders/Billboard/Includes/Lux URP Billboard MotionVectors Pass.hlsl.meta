@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3c0ce615a515f2d4da66a13997b9c615
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 150355
+  packageName: Lux URP Essentials
+  packageVersion: 2.07
+  assetPath: Assets/Lux URP Essentials/Core/Shaders/Billboard/Includes/Lux URP Billboard MotionVectors Pass.hlsl
+  uploadId: 1022084

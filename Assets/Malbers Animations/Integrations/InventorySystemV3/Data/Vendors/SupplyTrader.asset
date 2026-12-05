@@ -1,0 +1,176 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 911db887ccc908a4f9daa4935d8f5579, type: 3}
+  m_Name: SupplyTrader
+  m_EditorClassIdentifier: 
+  vendorId: malbers.v3.vendor.supply-trader
+  displayName: Supply Trader
+  portrait: {fileID: 0}
+  stock:
+  - item: {fileID: 11400000, guid: 4c25a2d6c23132548aa7b1347949c826, type: 2}
+    initialStock: -1
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 25
+    - currency: {fileID: 11400000, guid: 21db3ab6eb8415b4c9e101b62d8c69bb, type: 2}
+      amount: 1000
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 0
+    restockMode: 0
+    restockAmount: 0
+  - item: {fileID: 11400000, guid: 3bbf76d4ca13d7a4182c1b5514a0b125, type: 2}
+    initialStock: 25
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d3f9e7bd288bec546b92a98f0556021a, type: 2}
+      amount: 80
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 0
+    restockMode: 0
+    restockAmount: 0
+  - item: {fileID: 11400000, guid: 3f3410e49fb5cad48850618315005cd4, type: 2}
+    initialStock: 30
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: 21db3ab6eb8415b4c9e101b62d8c69bb, type: 2}
+      amount: 120
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 0
+    restockMode: 0
+    restockAmount: 0
+  - item: {fileID: 11400000, guid: b88510f7ec94e514c868069c786c940a, type: 2}
+    initialStock: 10
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 30
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 3600
+    restockMode: 0
+    restockAmount: 1
+  - item: {fileID: 11400000, guid: 7caf036dbc5412f4daf39abbc3c9ecac, type: 2}
+    initialStock: 10
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 25
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 3600
+    restockMode: 0
+    restockAmount: 1
+  - item: {fileID: 11400000, guid: a839be1ca609c1e428e5c1e75553ad2b, type: 2}
+    initialStock: 10
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 20
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 3600
+    restockMode: 0
+    restockAmount: 1
+  - item: {fileID: 11400000, guid: 720f5f2a3f5cf9b47b3a7394e7e142cc, type: 2}
+    initialStock: 10
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 120
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 3600
+    restockMode: 0
+    restockAmount: 1
+  - item: {fileID: 11400000, guid: e520edbbf5650f4448e252c3592bb17a, type: 2}
+    initialStock: 10
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 60
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 3600
+    restockMode: 0
+    restockAmount: 1
+  - item: {fileID: 11400000, guid: d7a839585c77a734fb7e195b030f925e, type: 2}
+    initialStock: 1
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 15
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 3600
+    restockMode: 0
+    restockAmount: 1
+  - item: {fileID: 11400000, guid: d8963a6e02ec9364caea50f859b266b4, type: 2}
+    initialStock: 10
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 20
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 3600
+    restockMode: 0
+    restockAmount: 1
+  - item: {fileID: 11400000, guid: 9eb3b761c115bbf44a886ec1d575d0ec, type: 2}
+    initialStock: 10
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 80
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 3600
+    restockMode: 0
+    restockAmount: 1
+  - item: {fileID: 11400000, guid: 2500d9a9c2e00e146ba0e25346ac7c85, type: 2}
+    initialStock: 10
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 250
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 3600
+    restockMode: 0
+    restockAmount: 1
+  - item: {fileID: 11400000, guid: be7b8943c82d0e44aad144aee4385e09, type: 2}
+    initialStock: 10
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 35
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 3600
+    restockMode: 0
+    restockAmount: 1
+  - item: {fileID: 11400000, guid: faef3e98353f67e47897fe200b68d4ad, type: 2}
+    initialStock: 3
+    requirementMode: 0
+    prices:
+    - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+      amount: 5
+    sellPriceGold: 0
+    restock: 0
+    restockIntervalSeconds: 3600
+    restockMode: 0
+    restockAmount: 1
+  buyMarkupPercent: 0
+  sellRatePercent: 0

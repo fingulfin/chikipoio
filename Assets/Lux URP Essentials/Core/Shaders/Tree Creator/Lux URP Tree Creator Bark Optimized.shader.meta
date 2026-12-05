@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3e20f68de6aef4dd4bbb0ec35c2acd5c
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 150355
+  packageName: Lux URP Essentials
+  packageVersion: 2.07
+  assetPath: Assets/Lux URP Essentials/Core/Shaders/Tree Creator/Lux URP Tree Creator Bark Optimized.shader
+  uploadId: 1022084

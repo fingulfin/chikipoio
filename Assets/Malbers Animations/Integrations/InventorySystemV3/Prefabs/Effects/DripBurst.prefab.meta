@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1558d9621e1662f4a9a2f45f41fead4d
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/DripBurst.prefab
+  uploadId: 1017690

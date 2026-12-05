@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c999fb77fd5c69d44819b06fd6a87132, type: 3}
+  m_Name: VolleyEnchantment
+  m_EditorClassIdentifier: 
+  enchantmentId: malbers.v3.demo.enchantment.volley
+  displayName: Volley
+  icon: {fileID: 21300000, guid: 5e4b4daaca6e4be4b8d13f5945dd0c97, type: 3}
+  description: 'A rare enchantment: five arrows at once in a wide fan, the extra
+    four at 60% damage. One arrow a shot, and the extras can''t be picked up.'
+  tooltipNote: 
+  stats:
+    stats: []
+    combat: []
+  permanent: 1
+  maxUses: 1
+  validCategories: 02000000
+  materials:
+  - item: {fileID: 11400000, guid: 3f3410e49fb5cad48850618315005cd4, type: 2}
+    quantity: 6
+  currencyCosts:
+  - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+    amount: 120
+  requiredStationType: {fileID: 11400000, guid: 7a66b11297de6dc46a3a5ad0e1fa75f0, type: 2}
+  equippedEffect: {fileID: 1092142101212253385, guid: c72e6ee3bb49f6a4abe562633aad1d2d, type: 3}
+  onHitEffects: []
+  grantsWhileEquipped: []
+  statusResistances: []
+  triggers: []
+  bonusDamage: []
+  chainTargets: 0
+  chainRadius: 5
+  projectilesPerShot: 5
+  extraProjectileDamage: 60
+  projectileSpread: 12

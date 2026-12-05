@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7ceca02ecfc8934c8bb009ba4da9123, type: 3}
+  m_Name: InventoryV3SuperItemCatalog
+  m_EditorClassIdentifier: 
+  entries:
+  - inventoryItemId: malbers.v3.demo.woodcutter-axe
+    superItemPrefab: {fileID: 1682892958650256419, guid: 4afb4c90ffd30de4280b2a41a9c294cb, type: 3}
+    superItemId: {fileID: 0}
+    equipToHolsterFirst: 0
+    twoHanded: 0
+    equipPoint: {fileID: 0}
+    holster: {fileID: 0}
+  - inventoryItemId: malbers.v3.demo.hunter-bow
+    superItemPrefab: {fileID: 432494304626289489, guid: d8b5acba043f7a74ca5131a2f17d1eda, type: 3}
+    superItemId: {fileID: 0}
+    equipToHolsterFirst: 0
+    twoHanded: 1
+    equipPoint: {fileID: 0}
+    holster: {fileID: 0}
+  - inventoryItemId: malbers.v3.demo.iron-sword
+    superItemPrefab: {fileID: 7651798529052914290, guid: c05d3401c3f68274987d91a8bf59b69e, type: 3}
+    superItemId: {fileID: 0}
+    equipToHolsterFirst: 0
+    twoHanded: 0
+    equipPoint: {fileID: 0}
+    holster: {fileID: 0}
+  - inventoryItemId: 88768781dc6742fa8c3788b2432b8c8d
+    superItemPrefab: {fileID: 4403657260821237973, guid: bcede0e0f58b0fc42ae537894193109b, type: 3}
+    superItemId: {fileID: 0}
+    equipToHolsterFirst: 0
+    twoHanded: 0
+    equipPoint: {fileID: 0}
+    holster: {fileID: 0}
+  - inventoryItemId: ee52f0e504e54920852262aa793b2797
+    superItemPrefab: {fileID: 2583379226792144517, guid: d2854ae2e08261840a46cc5de17be9a7, type: 3}
+    superItemId: {fileID: 0}
+    equipToHolsterFirst: 0
+    twoHanded: 0
+    equipPoint: {fileID: 0}
+    holster: {fileID: 0}
+  - inventoryItemId: 8a144e3f19664681899dc555abfef431
+    superItemPrefab: {fileID: 4405284624773800847, guid: 85af9615e3106d54dbf4e09fdbd556f9, type: 3}
+    superItemId: {fileID: 0}
+    equipToHolsterFirst: 0
+    twoHanded: 0
+    equipPoint: {fileID: 0}
+    holster: {fileID: 0}
+  - inventoryItemId: 85d177d4296d4dae90d43a1438596024
+    superItemPrefab: {fileID: 7104000432250112945, guid: 5d469ad4baa83e04db976e5826e6fb5e, type: 3}
+    superItemId: {fileID: 0}
+    equipToHolsterFirst: 0
+    twoHanded: 1
+    equipPoint: {fileID: 0}
+    holster: {fileID: 0}
+  - inventoryItemId: ae3e293da3164069b6a2891aec7fd9ce
+    superItemPrefab: {fileID: 127115556299190192, guid: 655a857997abc904a911b73d3b56b8f3, type: 3}
+    superItemId: {fileID: 0}
+    equipToHolsterFirst: 0
+    twoHanded: 0
+    equipPoint: {fileID: 0}
+    holster: {fileID: 0}
+  - inventoryItemId: 6062a8f324fd4812bcab2852df2f77b7
+    superItemPrefab: {fileID: 7105808230240984184, guid: e8de0094ce471c74ca07e47f1fee5ad6, type: 3}
+    superItemId: {fileID: 0}
+    equipToHolsterFirst: 0
+    twoHanded: 0
+    equipPoint: {fileID: 0}
+    holster: {fileID: 0}
+  - inventoryItemId: 80ff103509454b1c9ed556480e40faa3
+    superItemPrefab: {fileID: 3622837478168425418, guid: f38ba29326dc0914cb160f2d27465840, type: 3}
+    superItemId: {fileID: 0}
+    equipToHolsterFirst: 0
+    twoHanded: 0
+    equipPoint: {fileID: 0}
+    holster: {fileID: 0}
+  - inventoryItemId: ce45964e01394e9da387b7ac354758e8
+    superItemPrefab: {fileID: 4163609747082734766, guid: 6601aa835ad972944aa79324c5f2bfc5, type: 3}
+    superItemId: {fileID: 0}
+    equipToHolsterFirst: 0
+    twoHanded: 0
+    equipPoint: {fileID: 0}
+    holster: {fileID: 0}
+  - inventoryItemId: 91fe63672dcc40fcb7539b3d6aa0c29f
+    superItemPrefab: {fileID: 6517965030826201092, guid: 83364d8ef3eed3744be88f6eaab08977, type: 3}
+    superItemId: {fileID: 0}
+    equipToHolsterFirst: 0
+    twoHanded: 0
+    equipPoint: {fileID: 0}
+    holster: {fileID: 0}
+  - inventoryItemId: 88562d5087814744889311a7169b99be
+    superItemPrefab: {fileID: 7816795250927400620, guid: 69c3c7af38d9ad6419e64b89cd716841, type: 3}
+    superItemId: {fileID: 0}
+    equipToHolsterFirst: 0
+    twoHanded: 0
+    equipPoint: {fileID: 0}
+    holster: {fileID: 0}
+  ammo:
+  - inventoryItemId: malbers.v3.demo.hunting-arrows
+    projectileId: {fileID: 11400000, guid: d91eabae4fa604247b8466f226037212, type: 2}
+    projectilePrefab: {fileID: 7673915500322034009, guid: 0523602d946930943b208e4cca0f6b0e, type: 3}
+  - inventoryItemId: malbers.v3.demo.broadhead-arrows
+    projectileId: {fileID: 11400000, guid: d91eabae4fa604247b8466f226037212, type: 2}
+    projectilePrefab: {fileID: 4253672163203531700, guid: deef40f40363447499fc9000dcc66d7f, type: 3}
+  - inventoryItemId: b1dba7b8256a40bab2c8ed0c94a7d916
+    projectileId: {fileID: 11400000, guid: d91eabae4fa604247b8466f226037212, type: 2}
+    projectilePrefab: {fileID: 7673915500322034009, guid: 0523602d946930943b208e4cca0f6b0e, type: 3}

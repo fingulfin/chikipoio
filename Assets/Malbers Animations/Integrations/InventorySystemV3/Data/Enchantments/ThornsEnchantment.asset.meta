@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a05c729701ec8394aa42bb5275510aed
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/ThornsEnchantment.asset
+  uploadId: 1017690

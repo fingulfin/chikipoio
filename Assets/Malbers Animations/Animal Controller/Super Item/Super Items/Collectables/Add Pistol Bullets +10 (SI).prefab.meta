@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: e32607a7bad4fa240be0f05155cca96b
+labels:
+- Pickup
+- Super
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 79902
+  packageName: Horse Animset Pro (Riding System)
+  packageVersion: 4.5.3c
+  assetPath: Assets/Malbers Animations/Animal Controller/Super Item/Super Items/Collectables/Add Pistol Bullets +10 (SI).prefab
+  uploadId: 1045408

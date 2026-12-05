@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a059d47dd3f28f489d7a860ee890c10, type: 3}
+  m_Name: InventoryV3_Prompts_Switch
+  m_EditorClassIdentifier: 
+  gamepadFamily: 5
+  fallbackSprite: {fileID: 0}
+  entries:
+  - controlPath: <Gamepad>/buttonSouth
+    label: B
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/buttonEast
+    label: A
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/buttonWest
+    label: Y
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/buttonNorth
+    label: X
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/leftShoulder
+    label: L
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/rightShoulder
+    label: R
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/leftTrigger
+    label: ZL
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/rightTrigger
+    label: ZR
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/leftStickPress
+    label: LS
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/rightStickPress
+    label: RS
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/start
+    label: +
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/select
+    label: "\u2212"
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/dpad/up
+    label: "D-pad \u2191"
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/dpad/down
+    label: "D-pad \u2193"
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/dpad/left
+    label: "D-pad \u2190"
+    sprite: {fileID: 0}
+  - controlPath: <Gamepad>/dpad/right
+    label: "D-pad \u2192"
+    sprite: {fileID: 0}

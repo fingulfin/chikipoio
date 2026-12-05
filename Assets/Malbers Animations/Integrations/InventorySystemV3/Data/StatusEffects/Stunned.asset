@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Stunned
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.stunned
+  displayName: Stunned
+  icon: {fileID: 21300000, guid: 89317e1f1f57a8047b647b9faf962719, type: 3}
+  color: {r: 1, g: 0.92, b: 0.35, a: 1}
+  description: 'Struck by lightning: cannot move or act for a moment.'
+  tooltipNote: 
+  category: 0
+  duration: 1.2
+  reapply: 2
+  maxStacks: 1
+  modifiers:
+  - kind: 7
+    value: 0
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+    tag: 
+    recharge: 0
+    timing: 0
+  damageType: Electric
+  tags:
+  - Shock
+  - Control
+  activeEffect: {fileID: 281922224456969623, guid: 1c4feb89d8014824caa7d4d9b722d608, type: 3}
+  appliedEffect: {fileID: 1130710481497352630, guid: ea3572aa8cbf9b74a979abffc34d4d99, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 0
+  endsAfter: 0
+  endsAfterHits: 1
+  curesOnApply: []
+  spreadOnDeath: 0
+  spreadRadius: 4

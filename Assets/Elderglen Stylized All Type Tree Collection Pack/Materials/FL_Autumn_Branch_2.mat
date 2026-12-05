@@ -1,0 +1,318 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: FL_Autumn_Branch_2
+  m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _ALPHATEST_ON
+  - _EMISSION
+  m_InvalidKeywords: []
+  m_LightmapFlags: 6
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 1
+  m_CustomRenderQueue: 2450
+  stringTagMap:
+    RenderType: TransparentCutout
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - Texture2D_42D2236F:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_A71F4110:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_B3BF4C07:
+        m_Texture: {fileID: 2800000, guid: 92c6d053cebaba04fb9a6e5bd1dcf861, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - Texture2D_F80FB81C:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 92c6d053cebaba04fb9a6e5bd1dcf861, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BaseTexture:
+        m_Texture: {fileID: 2800000, guid: 92c6d053cebaba04fb9a6e5bd1dcf861, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpSpecMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionRMetallicGSmoothnessB:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GroundTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 92c6d053cebaba04fb9a6e5bd1dcf861, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Maintexture:
+        m_Texture: {fileID: 2800000, guid: 92c6d053cebaba04fb9a6e5bd1dcf861, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NoisePerlinWindAndColor:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_f0f9ee7a3facd38a852ed8bed51b9753_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 11abd52544790fd48a90ee128741534e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_3df427bcc7f54085a761b2b11fc16952_Out_0_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 8490157df628e3046883eca7a93f59da, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_50b947465e3ff28da51de39e591d5002_Out_0_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 81941e35a4d7d6a4986eec5c4506564a, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_d3861793ebace5898879b40310390aeb_Out_0_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 5bd0c74a2b7cbd245a83a753db6334be, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TranslucencyMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - BOOLEAN_C40A8A6A: 0
+    - Boolean_130409CD: 1
+    - Boolean_48574962: 0
+    - Boolean_4BB3354C: 1
+    - Boolean_533B191F: 1
+    - Boolean_A2EF6C5: 0
+    - Boolean_A398D297: 1
+    - Boolean_A9FB5795: 0
+    - MOSSLAYER: 0
+    - Vector1_1F88D1B2: 0
+    - Vector1_279870F4: 0
+    - Vector1_350FAD01: -4.21
+    - Vector1_376C658A: 0
+    - Vector1_3939215C: 0
+    - Vector1_4AE6996D: 0.14
+    - Vector1_5C333B41: 0.787
+    - Vector1_621EE7C: 2.65
+    - Vector1_6240EB19: 0.38
+    - Vector1_62F4E2C4: 0.26
+    - Vector1_6A6B067B: 0
+    - Vector1_812BAC7A: 0
+    - Vector1_AF23D427: -0.78
+    - Vector1_B35216B0: 1.84
+    - Vector1_CFC4546D: 0
+    - Vector1_D5667990: 0.57
+    - Vector1_DB649701: 0
+    - Vector1_EA3C8950: 0.2
+    - Vector1_FC6DC03C: 0.258
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 1
+    - _AlphaClipThreshold: 0.184
+    - _AlphaCutoff: 0.5
+    - _AlphaToMask: 1
+    - _ApplyCookiesForTransmission: 0
+    - _ApplyNormal: 0
+    - _ApplyNormalDepthNormal: 1
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BumpScale: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _Coverage: 0
+    - _Cull: 0
+    - _Cutoff: 0.5
+    - _Debug: 0
+    - _DebugBrightness: 1
+    - _DebugVertexColor: 0
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _Displacement: 0
+    - _DisplacementSampleSize: 0.5
+    - _DisplacementStrength: 4
+    - _DisplacementStrengthVertical: 4
+    - _Distortion: 0.01
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EmissionStrength: 0
+    - _EnvironmentReflections: 1
+    - _GbufferLighting: 1
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _GroundFadeContrast: 0
+    - _GroundFadeHeight: -5
+    - _HelpA: 0
+    - _MaskByShadowStrength: 0
+    - _Metallic: 0
+    - _MotionVectorsVA: 0
+    - _NormalDisplacement: 1
+    - _NormalStrength: 1
+    - _OcclusionStrength: 1
+    - _OverrideTransmission: 0
+    - _Parallax: 0.005
+    - _PerInstanceVariation: 1
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _ReceiveDecals: 1
+    - _ReceiveShadows: 1
+    - _SampleSize: 0.5
+    - _ScreenSpaceReflections: 1
+    - _ScreenSpaceReflectionsContributeTransparent: 1
+    - _SecondaryUp: 0
+    - _ShadowRecievedStrength: 1
+    - _ShadowStrength: 0.7
+    - _Shininess: 0.078125
+    - _Smoothness: 0.127
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SquashAmount: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Stretchiness: 0
+    - _Surface: 0
+    - _TransAmbient: 0.1
+    - _TransDirect: 0.9
+    - _TransNormal: 0.433
+    - _TransScattering: 24.6
+    - _TransShadow: 0.5
+    - _TransStrength: 22.3
+    - _Translucency: 1
+    - _TranslucencyPower: 7
+    - _TranslucencyStrength: 1
+    - _Turbulence: 0
+    - _TurbulenceFrequency: 1
+    - _TurbulenceMask: 0
+    - _Wind: 0
+    - _WindFoliageAmplitude: 0
+    - _WindFoliageSpeed: 0
+    - _WindScale: 0.277
+    - _WindStrength: 0.014
+    - _WindTrunkAmplitude: 0
+    - _WindTrunkSpeed: 0
+    - _WorkflowMode: 1
+    - _XRMotionVectorsPass: 1
+    - _ZWrite: 1
+    - _colorVariationTiling: 0
+    - _cutout_Close: 0.99
+    - _cutout_FadeDistance: 11
+    - _cutout_Far: 0.5
+    - _dither: 0
+    - _isGrass: 0
+    - _windSpeed: 0
+    - _windTiling: 0
+    m_Colors:
+    - Color_847575A6: {r: 0.7296717, g: 0.9433962, b: 0.25364897, a: 0}
+    - Color_939F1194: {r: 0.1569017, g: 0.4528302, b: 0.13456745, a: 0}
+    - Color_AD284DAE: {r: 0.6226415, g: 0.60822356, b: 0.5433428, a: 0}
+    - Color_C83F0A37: {r: 0.26415086, g: 0.23798496, b: 0.20309716, a: 0}
+    - Color_DEA5C29B: {r: 0.6481606, g: 0.6698113, b: 0.43916875, a: 0}
+    - _BaseColor: {r: 0.8301887, g: 0.8301887, b: 0.8301887, a: 1}
+    - _Color: {r: 0.8301887, g: 0.8301887, b: 0.8301887, a: 1}
+    - _ColorVariation_A: {r: 0, g: 0, b: 0, a: 0}
+    - _ColorVariation_B: {r: 1, g: 1, b: 1, a: 0}
+    - _DistanceFade: {r: 2500, g: 0.001, b: 0, a: 0}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _GroundFadeColor: {r: 0.61506355, g: 0.745283, b: 0.2988163, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+    - _Tint: {r: 0.8018868, g: 0.8018868, b: 0.8018868, a: 0}
+    - _TransmissionColor: {r: 0.73, g: 0.85, b: 0.40999997, a: 1}
+    - _TreeInstanceColor: {r: 1, g: 1, b: 1, a: 1}
+    - _TreeInstanceScale: {r: 1, g: 1, b: 1, a: 1}
+    - _WindMultiplier: {r: 1, g: 2, b: 1, a: 0}
+    - _WindSpeed: {r: 0, g: 0, b: 0, a: 0}
+    - _windDirection: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &2061427896157179364
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10

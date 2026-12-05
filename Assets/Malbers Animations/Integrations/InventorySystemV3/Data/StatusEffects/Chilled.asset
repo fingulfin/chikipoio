@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Chilled
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.chilled
+  displayName: Chilled
+  icon: {fileID: 21300000, guid: d2c54504f56cc234092f63eda6b1710a, type: 3}
+  color: {r: 0.58, g: 0.86, b: 1, a: 1}
+  description: 'Cold slows the body: movement and attacks are slower.'
+  category: 0
+  duration: 2.5
+  reapply: 0
+  maxStacks: 1
+  modifiers:
+  - kind: 0
+    value: -40
+    statId: Health
+  damageType: Ice
+  tags:
+  - Cold
+  activeEffect: {fileID: 6434875826235297879, guid: c83e1ed577d697c458de18700400e404, type: 3}
+  appliedEffect: {fileID: 2747597689723444563, guid: f55c8ee68f2d1ea46a823aa93f9d3eb4, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1

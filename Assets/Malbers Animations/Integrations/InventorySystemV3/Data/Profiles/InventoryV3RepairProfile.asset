@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1e2c49dd521b7a47ac3129935e15225, type: 3}
+  m_Name: InventoryV3RepairProfile
+  m_EditorClassIdentifier: 
+  currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+  rates:
+  - rarity: 0
+    costPerPoint: 0.2
+  - rarity: 1
+    costPerPoint: 0.3
+  - rarity: 2
+    costPerPoint: 0.5
+  - rarity: 3
+    costPerPoint: 1
+  - rarity: 4
+    costPerPoint: 2
+  defaultCostPerPoint: 0.5
+  materials: []

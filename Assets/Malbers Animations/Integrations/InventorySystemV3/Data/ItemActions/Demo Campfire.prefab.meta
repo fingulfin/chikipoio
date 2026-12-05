@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7fc2c33c25899ff469c8262ce2909560
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/ItemActions/Demo Campfire.prefab
+  uploadId: 1017690

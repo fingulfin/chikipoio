@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 228aeb8b79ae0654b8be75e5787d394f, type: 3}
+  m_Name: Mystery Box
+  m_EditorClassIdentifier: 
+  mode: 1
+  chancePercent: 30
+  actions: []
+  outcomes:
+  - action: {fileID: 11400000, guid: f0025c3d51a558442bb9c98329940954, type: 2}
+    weight: 3
+  - action: {fileID: 11400000, guid: 97bd441cf00bb2a469355f464a46aa0b, type: 2}
+    weight: 3
+  - action: {fileID: 11400000, guid: 177d35ab9a6258743a81976b1d87b24b, type: 2}
+    weight: 1

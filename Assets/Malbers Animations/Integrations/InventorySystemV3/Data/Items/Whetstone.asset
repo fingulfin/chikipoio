@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f67cbf6759be86943b938c570b671534, type: 3}
+  m_Name: Whetstone
+  m_EditorClassIdentifier: 
+  itemId: malbers.v3.demo.whetstone
+  displayName: Whetstone
+  subtitle: 
+  description: Sharpens a weapon by one level.
+  icon: {fileID: 21300000, guid: 59ec4495fc8c6d54daa59685b881ac4c, type: 3}
+  category: 1
+  rarity: 1
+  stackable: 1
+  stackLimit: 10
+  weight: 0.5
+  usable: 1
+  consumeOnUse: 1
+  canUseOnHotbar: 1
+  droppable: 1
+  discardable: 1
+  sellable: 1
+  junk: 0
+  buyPriceGold: 60
+  sellPriceGold: 20
+  sellCurrency: {fileID: 0}
+  maxDurability: 0
+  equipmentSlot: 0
+  equipmentSlotDefinition: {fileID: 0}
+  twoHanded: 0
+  useDescription: 
+  worldPrefab: {fileID: 0}
+  equipmentPrefab: {fileID: 0}
+  recipeToLearn: {fileID: 0}
+  useActions:
+  - {fileID: 11400000, guid: 109993205eaf1c641b5874143a8b526a, type: 2}
+  equipActions: []
+  unequipActions: []
+  dropActions: []
+  removeActions: []
+  acquireActions: []
+  sellActions: []
+  buyActions: []
+  craftActions: []
+  breakActions: []
+  socketCount: 0
+  runeSlotCount: 0
+  canEnhance: 0
+  maxEnhancementLevel: 10
+  canEnchant: 0
+  startingEnchantment: {fileID: 0}
+  salvageable: 1
+  salvageYields: []
+  baseStats:
+    stats: []
+    combat: []
+  onHitEffects: []
+  grantsWhileEquipped: []
+  statusResistances: []

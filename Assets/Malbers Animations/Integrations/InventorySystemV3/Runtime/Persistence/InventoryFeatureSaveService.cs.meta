@@ -1,0 +1,9 @@
+fileFormatVersion: 2
+guid: 55e311fe59977d6418de2cb6a5ba2c6a
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Runtime/Persistence/InventoryFeatureSaveService.cs
+  uploadId: 1017690

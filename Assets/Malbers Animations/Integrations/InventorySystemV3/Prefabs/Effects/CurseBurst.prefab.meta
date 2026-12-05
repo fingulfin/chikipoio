@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f03aafc32bec1774b812eae6a03a2ec7
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/CurseBurst.prefab
+  uploadId: 1017690

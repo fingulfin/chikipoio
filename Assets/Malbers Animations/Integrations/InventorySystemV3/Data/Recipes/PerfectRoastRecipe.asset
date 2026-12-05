@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 806635c9c46071f4e879a6bbbf56ced6, type: 3}
+  m_Name: PerfectRoastRecipe
+  m_EditorClassIdentifier: 
+  recipeId: malbers.v3.demo.recipe.perfect-roast
+  displayName: Perfect Roast
+  description: A demanding roast whose quality depends on precise timing.
+  icon: {fileID: 21300000, guid: 58f9ecef08f7d404ca26619f5f800c9d, type: 3}
+  output: {fileID: 11400000, guid: 9a2f3abe675a0594e8c3f98f350c5142, type: 2}
+  perfectOutput: {fileID: 11400000, guid: 9a2f3abe675a0594e8c3f98f350c5142, type: 2}
+  outputQuantity: 1
+  ingredients:
+  - item: {fileID: 11400000, guid: 91814522722be0d43a4af49d09c3e699, type: 2}
+    quantity: 3
+  - item: {fileID: 11400000, guid: 3f3410e49fb5cad48850618315005cd4, type: 2}
+    quantity: 2
+  cookDuration: 3.5
+  learnedByDefault: 1
+  rarity: 3
+  difficulty: 3
+  cookingPolicy: 1
+  instantPerfectChance: 0.15
+  stationTypes:
+  - {fileID: 11400000, guid: 698ac96f2d1d3d248815e5c4fc6aa044, type: 2}
+  minimumStationTier: 1
+  presentation: 0
+  timedDuration: 0
+  currencyCosts: []
+  byproducts: []
+  preserveInstance: 0
+  firstPickupItem: {fileID: 0}
+  progressionDisciplineId: 
+  progressionXp: 0
+  craftedActions: []

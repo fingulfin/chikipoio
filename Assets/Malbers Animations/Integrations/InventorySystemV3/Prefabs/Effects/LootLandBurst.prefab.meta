@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 8126ed17f1814d243937207480c6c051
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/LootLandBurst.prefab
+  uploadId: 1017690

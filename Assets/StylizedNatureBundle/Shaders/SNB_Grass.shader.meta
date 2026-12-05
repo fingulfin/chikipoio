@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: f7835d26e94875f47848e4600cd0ab70
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  preprocessorOverride: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 135352
+  packageName: Stylized Nature Bundle
+  packageVersion: 1.4
+  assetPath: Assets/StylizedNatureBundle/Shaders/SNB_Grass.shader
+  uploadId: 456438

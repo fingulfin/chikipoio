@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ec7881d98b2556143af3e1721893c514
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Materials/SpellRangeStone.mat
+  uploadId: 1017690

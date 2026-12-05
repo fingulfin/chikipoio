@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 80d6b74e2068e06409d80182d27f6d21
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Actions/EquipDamageBonus.asset
+  uploadId: 1017690

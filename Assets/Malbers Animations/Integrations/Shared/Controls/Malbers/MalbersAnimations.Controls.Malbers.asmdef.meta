@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cd39a53baf243cd4488b9edea9b88e5c
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/Shared/Controls/Malbers/MalbersAnimations.Controls.Malbers.asmdef
+  uploadId: 1017690

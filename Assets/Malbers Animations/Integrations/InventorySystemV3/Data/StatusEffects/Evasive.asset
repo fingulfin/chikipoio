@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Evasive
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.evasive
+  displayName: Evasive
+  icon: {fileID: 21300000, guid: aca0a49a6ed418b4898a56d48d3bed59, type: 3}
+  color: {r: 0.7, g: 0.9, b: 0.86, a: 1}
+  description: 'Light on your feet: some hits miss you completely.'
+  tooltipNote: 
+  category: 1
+  duration: 30
+  reapply: 0
+  maxStacks: 1
+  modifiers:
+  - kind: 24
+    value: 15
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+    tag: 
+    recharge: 0
+    timing: 0
+  damageType: 
+  tags:
+  - Speed
+  activeEffect: {fileID: 879136573736152474, guid: a2d30f362b84d6246aded992ee04605a, type: 3}
+  appliedEffect: {fileID: 4028805579103220191, guid: 31cb8ee8d1f5c4541bbbf987a3ae76d0, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 0
+  endsAfter: 0
+  endsAfterHits: 1
+  curesOnApply: []
+  spreadOnDeath: 0
+  spreadRadius: 4

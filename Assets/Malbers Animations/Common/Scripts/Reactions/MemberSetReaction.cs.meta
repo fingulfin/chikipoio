@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 4657fb35baca3b9439ec7afafda96102
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 79902
+  packageName: Horse Animset Pro (Riding System)
+  packageVersion: 4.5.3c
+  assetPath: Assets/Malbers Animations/Common/Scripts/Reactions/MemberSetReaction.cs
+  uploadId: 1045408

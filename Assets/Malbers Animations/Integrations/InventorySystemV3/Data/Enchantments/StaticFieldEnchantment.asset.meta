@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c77465c649e5d344f951580fddac86ac
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/StaticFieldEnchantment.asset
+  uploadId: 1017690

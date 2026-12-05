@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 45b5dba95af551b4fa25047a45c451a9
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Prefabs/Effects/BloodAura.prefab
+  uploadId: 1017690

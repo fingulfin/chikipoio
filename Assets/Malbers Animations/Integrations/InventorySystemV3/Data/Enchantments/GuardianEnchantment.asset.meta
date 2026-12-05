@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 396400c31309cb74cae54489ec2a9121
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/GuardianEnchantment.asset
+  uploadId: 1017690

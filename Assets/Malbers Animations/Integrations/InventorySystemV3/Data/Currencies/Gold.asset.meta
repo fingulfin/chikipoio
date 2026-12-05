@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Currencies/Gold.asset
+  uploadId: 1017690

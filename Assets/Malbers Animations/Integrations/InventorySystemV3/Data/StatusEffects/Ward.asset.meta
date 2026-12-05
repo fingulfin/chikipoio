@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0e8a2f11a07f7fa4d83c51e266ee5ac6
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/StatusEffects/Ward.asset
+  uploadId: 1017690

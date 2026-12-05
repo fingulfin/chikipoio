@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: c1d0d478e8f17a54dac93a9d208179a7
+labels:
+- Super
+- Weapon
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 79902
+  packageName: Horse Animset Pro (Riding System)
+  packageVersion: 4.5.3c
+  assetPath: Assets/Malbers Animations/Animal Controller/Super Item/Super Items/Items/Spear (SI).prefab
+  uploadId: 1045408

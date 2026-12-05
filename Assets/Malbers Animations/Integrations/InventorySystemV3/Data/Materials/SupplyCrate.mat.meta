@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d5a6f56a6c1b09a418dc73bca58b0645
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Materials/SupplyCrate.mat
+  uploadId: 1017690

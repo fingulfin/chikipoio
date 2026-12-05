@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6d860831d1c104f439ec5ed717528548
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Materials/ChestBrass.mat
+  uploadId: 1017690

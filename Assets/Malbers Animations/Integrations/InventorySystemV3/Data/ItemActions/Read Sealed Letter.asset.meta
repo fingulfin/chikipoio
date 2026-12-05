@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5f56dd492245a674194aa53ebf43e5e2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/ItemActions/Read Sealed Letter.asset
+  uploadId: 1017690

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 61b430b07ad2bb0459a283248db65c82
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Actions/ApplyUnstoppableDraught.asset
+  uploadId: 1017690

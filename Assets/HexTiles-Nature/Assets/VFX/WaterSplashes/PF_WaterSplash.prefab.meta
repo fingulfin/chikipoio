@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: c8b34c8af31da9548b0e3420bd1323ea
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 185057
+  packageName: 'HexTile: Nature Pack - URP/Standard'
+  packageVersion: 1.3
+  assetPath: Assets/HexTiles-Nature/Assets/VFX/WaterSplashes/PF_WaterSplash.prefab
+  uploadId: 429761

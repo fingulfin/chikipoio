@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5ab2d5f1bb3c5b14db49899b89e113e7
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8574412962073106934
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 132243
+  packageName: Lowpoly Wasteland Outpost
+  packageVersion: 1.5
+  assetPath: Assets/Lowpoly Wasteland Outpost/Materials/Terrain Layers/Ground.terrainlayer
+  uploadId: 695802

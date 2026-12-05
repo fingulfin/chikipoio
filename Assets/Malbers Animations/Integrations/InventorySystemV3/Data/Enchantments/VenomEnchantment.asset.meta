@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1f071ffc76aa26a4488d7c4056b8cecb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/VenomEnchantment.asset
+  uploadId: 1017690

@@ -1,0 +1,50 @@
+﻿// Last Change: 11/7/2026 10:06am
+using MalbersAnimations.Scriptables;
+using UnityEngine;
+
+
+namespace MalbersAnimations.Controller.AI
+{
+    public enum CompareTransformVar { IsNull, IsCurrentTarget, IsInRuntimeSet }
+
+    [CreateAssetMenu(menuName = "Malbers Animations/Pluggable AI/Decision/Check Transform Var", order = 6)]
+    public class CheckTransformVar : MAIDecision
+    {
+        public override string DisplayName => "Variables/Check Transform Var";
+
+        public TransformVar Var;
+        public CompareTransformVar compare;
+        [Hide("compare", 2)]
+        public RuntimeGameObjects Set;
+
+        public override bool Decide(MAnimalBrain brain, int Index)
+        {
+            if (Var)
+            {
+                switch (compare)
+                {
+                    case CompareTransformVar.IsNull:
+                        return Var.Value == null;
+                    case CompareTransformVar.IsCurrentTarget:
+                        return Var.Value == brain.Target;
+                    case CompareTransformVar.IsInRuntimeSet:
+                        if (Set)
+                            return Var.Value != null && Set.items.Contains(Var.Value.gameObject); //MWC — threw when the Var was empty / destroyed
+                        else
+                            return false;
+                    default:
+                        break;
+                }
+            }
+            return false;
+        }
+
+        [SerializeField, HideInInspector] private bool showSet;
+        private void OnValidate()
+        {
+            showSet = compare == CompareTransformVar.IsInRuntimeSet;
+
+        }
+
+    }
+}

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 72ccd6ccfda48314b8aa29f56f252eca
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Stations/InventoryV3SmelterStation.asset
+  uploadId: 1017690

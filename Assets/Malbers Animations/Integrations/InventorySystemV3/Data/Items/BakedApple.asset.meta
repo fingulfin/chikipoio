@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 06ae4d33b747ae54fa3f61fac9e6c3b1
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Items/BakedApple.asset
+  uploadId: 1017690

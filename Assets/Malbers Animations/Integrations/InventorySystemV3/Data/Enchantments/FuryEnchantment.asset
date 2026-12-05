@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c999fb77fd5c69d44819b06fd6a87132, type: 3}
+  m_Name: FuryEnchantment
+  m_EditorClassIdentifier: 
+  enchantmentId: malbers.v3.demo.enchantment.fury
+  displayName: Fury
+  icon: {fileID: 21300000, guid: 21feac1643540014fabda4822dd32243, type: 3}
+  description: 'A blood-hungry weapon: while held you are Enraged, dealing 30% more
+    damage but taking 20% more.'
+  stats:
+    stats: []
+    combat: []
+  permanent: 1
+  maxUses: 1
+  validCategories: 02000000
+  materials:
+  - item: {fileID: 11400000, guid: 3f3410e49fb5cad48850618315005cd4, type: 2}
+    quantity: 2
+  currencyCosts:
+  - currency: {fileID: 11400000, guid: d1e2c6adad5aac644ba3f8dd8fa5ebe7, type: 2}
+    amount: 40
+  requiredStationType: {fileID: 11400000, guid: 7a66b11297de6dc46a3a5ad0e1fa75f0, type: 2}
+  equippedEffect: {fileID: 2924751411699187218, guid: f75cdc91a2866144c9f7554af5b863c6, type: 3}
+  onHitEffects: []
+  grantsWhileEquipped:
+  - effect: {fileID: 11400000, guid: dc409ef0018b80f4c88583a8249df8ca, type: 2}
+    chance: 1
+    durationOverride: 0
+    stacks: 1
+  statusResistances: []

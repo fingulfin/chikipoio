@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 408e9e74dd640c0408ab54cb2234c524
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Enchantments/PhoenixEnchantment.asset
+  uploadId: 1017690

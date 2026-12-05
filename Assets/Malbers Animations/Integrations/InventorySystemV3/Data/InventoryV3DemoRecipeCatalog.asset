@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea638770bd7b76247968af7b4845cafc, type: 3}
+  m_Name: InventoryV3DemoRecipeCatalog
+  m_EditorClassIdentifier: 
+  recipes:
+  - {fileID: 11400000, guid: 9129ed1c72c14af4d8e89aeae2698cc8, type: 2}
+  - {fileID: 11400000, guid: 22597d8f171a6fb4ab9e1d288141087e, type: 2}
+  - {fileID: 11400000, guid: 4608a28dce9476b4cade28f0ec1411a0, type: 2}
+  - {fileID: 11400000, guid: 97f2564bd07f0b44599da47fdb15fab3, type: 2}

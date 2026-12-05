@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a059d47dd3f28f489d7a860ee890c10, type: 3}
+  m_Name: InventoryV3_Prompts_KeyboardMouse
+  m_EditorClassIdentifier: 
+  gamepadFamily: 1
+  fallbackSprite: {fileID: 0}
+  entries:
+  - controlPath: <Keyboard>/enter
+    label: Enter
+    sprite: {fileID: 21300000, guid: 0f1ffe1a2c4e7e24e8d5a169d58db827, type: 3}
+  - controlPath: <Keyboard>/escape
+    label: Esc
+    sprite: {fileID: 21300000, guid: 26310019db3700747ad71665445ed910, type: 3}
+  - controlPath: <Keyboard>/space
+    label: Space
+    sprite: {fileID: 21300000, guid: 364bfffbdd2f8464e87ac4ad112a766c, type: 3}
+  - controlPath: <Keyboard>/tab
+    label: Tab
+    sprite: {fileID: 21300000, guid: 79c6d979c6fabfc428a35c2f2fcfdb2a, type: 3}
+  - controlPath: <Keyboard>/shift
+    label: Shift
+    sprite: {fileID: 21300000, guid: 86f62a25d6c0e7c4ca88b11ed1eacbe4, type: 3}
+  - controlPath: <Keyboard>/f1
+    label: F1
+    sprite: {fileID: 21300000, guid: b815771e2c4e6ec479a393e2a3fef2aa, type: 3}
+  - controlPath: <Keyboard>/e
+    label: E
+    sprite: {fileID: 21300000, guid: 6818e82546ffae9409b78a7b0d1a1778, type: 3}
+  - controlPath: <Keyboard>/q
+    label: Q
+    sprite: {fileID: 21300000, guid: 9378cb9ce074e274ca616e1ef0baec40, type: 3}
+  - controlPath: <Keyboard>/r
+    label: R
+    sprite: {fileID: 21300000, guid: 47755dc169c6c11499d6a56a089672cb, type: 3}
+  - controlPath: <Keyboard>/f
+    label: F
+    sprite: {fileID: 21300000, guid: 8642d511f8f7f6346b53219f13087ba8, type: 3}
+  - controlPath: <Keyboard>/g
+    label: G
+    sprite: {fileID: 21300000, guid: 066717aa73d1ae94ea6e8d40adc1e711, type: 3}
+  - controlPath: <Keyboard>/c
+    label: C
+    sprite: {fileID: 21300000, guid: 6e390c4208405324f84d77de2eec2a10, type: 3}
+  - controlPath: <Keyboard>/j
+    label: J
+    sprite: {fileID: 21300000, guid: 0db9db83d3b06cf4f9e3992d1eb70c20, type: 3}
+  - controlPath: <Keyboard>/m
+    label: M
+    sprite: {fileID: 21300000, guid: d8388d6bb25c20a44a413f28f77971b2, type: 3}
+  - controlPath: <Keyboard>/i
+    label: I
+    sprite: {fileID: 21300000, guid: a05519eb8487e9c4798a7b53daedb99d, type: 3}
+  - controlPath: <Keyboard>/w
+    label: W
+    sprite: {fileID: 21300000, guid: 589938d920929984c9e9e3ae15f243d2, type: 3}
+  - controlPath: <Keyboard>/a
+    label: A
+    sprite: {fileID: 21300000, guid: a560888833a320540a28701d25a84c66, type: 3}
+  - controlPath: <Keyboard>/s
+    label: S
+    sprite: {fileID: 21300000, guid: 8088998b5aa1f6d49aa386ab1743b462, type: 3}
+  - controlPath: <Keyboard>/d
+    label: D
+    sprite: {fileID: 21300000, guid: 1fd8b0ec112a7774ba18d4adb1194749, type: 3}
+  - controlPath: <Keyboard>/equals
+    label: =
+    sprite: {fileID: 0}
+  - controlPath: <Keyboard>/minus
+    label: '-'
+    sprite: {fileID: 21300000, guid: 90b0ceac50750e54da621201d5106221, type: 3}
+  - controlPath: <Keyboard>/leftBracket
+    label: '['
+    sprite: {fileID: 21300000, guid: d075d019f80ea5e47bccc19e392e3165, type: 3}
+  - controlPath: <Keyboard>/rightBracket
+    label: ']'
+    sprite: {fileID: 21300000, guid: 9f97c8719e2c1694dbfb221879f1d506, type: 3}
+  - controlPath: <Keyboard>/upArrow
+    label: Up
+    sprite: {fileID: 21300000, guid: f694bf716bd2edb448fa75fcf793ce5f, type: 3}
+  - controlPath: <Keyboard>/downArrow
+    label: Down
+    sprite: {fileID: 21300000, guid: d37689c7f027f9d45b60daa8ac126b66, type: 3}
+  - controlPath: <Keyboard>/leftArrow
+    label: Left
+    sprite: {fileID: 21300000, guid: 63552b714c1a0a0428b1083e23515170, type: 3}
+  - controlPath: <Keyboard>/rightArrow
+    label: Right
+    sprite: {fileID: 21300000, guid: 3f4b87ad60036784eaf8a22904bd70c1, type: 3}
+  - controlPath: <Mouse>/leftButton
+    label: LMB
+    sprite: {fileID: 21300000, guid: b6d171170573af048ae82d2b3105d950, type: 3}
+  - controlPath: <Mouse>/rightButton
+    label: RMB
+    sprite: {fileID: 21300000, guid: 6684710177fd970459c5cde2e45a1e6a, type: 3}
+  - controlPath: <Mouse>/middleButton
+    label: MMB
+    sprite: {fileID: 21300000, guid: dc5115d7b1c072749b04b89be03490c9, type: 3}
+  - controlPath: <Mouse>/scroll
+    label: Wheel
+    sprite: {fileID: 21300000, guid: 59d78c38c767de94cb290d65a810f017, type: 3}
+  - controlPath: <Keyboard>/t
+    label: T
+    sprite: {fileID: 21300000, guid: b201768eccb66924abe9f3b744441820, type: 3}
+  - controlPath: <Keyboard>/leftShift
+    label: Shift
+    sprite: {fileID: 21300000, guid: 86f62a25d6c0e7c4ca88b11ed1eacbe4, type: 3}
+  - controlPath: <Keyboard>/1
+    label: 1
+    sprite: {fileID: 21300000, guid: 5c945278b55f7264fb87d8025638c9ba, type: 3}
+  - controlPath: <Keyboard>/2
+    label: 2
+    sprite: {fileID: 21300000, guid: edd9f3facc207d04b8bbfd14e3e93f44, type: 3}
+  - controlPath: <Keyboard>/3
+    label: 3
+    sprite: {fileID: 21300000, guid: 3b08b21d81262034c92f63371b5627e4, type: 3}
+  - controlPath: <Keyboard>/4
+    label: 4
+    sprite: {fileID: 21300000, guid: a8632a2ab26185b46833112cde064fb6, type: 3}
+  - controlPath: <Keyboard>/5
+    label: 5
+    sprite: {fileID: 21300000, guid: f11c2ed5cb4c0ac44934e05e9bb13c28, type: 3}
+  - controlPath: <Keyboard>/6
+    label: 6
+    sprite: {fileID: 21300000, guid: 47a09a8a6895ec345bf8f64913e5ad57, type: 3}
+  - controlPath: <Keyboard>/7
+    label: 7
+    sprite: {fileID: 21300000, guid: aa93aaad3bad8ec489b5b7cccd11eeb2, type: 3}
+  - controlPath: <Keyboard>/8
+    label: 8
+    sprite: {fileID: 21300000, guid: 8c41c6e3f52afb847b20ae766def904e, type: 3}
+  - controlPath: <Keyboard>/9
+    label: 9
+    sprite: {fileID: 21300000, guid: 2d147b68f93e3a04fa5c06d4de65ade5, type: 3}
+  - controlPath: <Keyboard>/0
+    label: 0
+    sprite: {fileID: 21300000, guid: 582035c442afe5c4b93187881aa48312, type: 3}
+  - controlPath: <Keyboard>/x
+    label: X
+    sprite: {fileID: 21300000, guid: 240df711453edaa4bae6b179e16fdab9, type: 3}
+  - controlPath: <Mouse>/backButton
+    label: Mouse 4
+    sprite: {fileID: 0}
+  - controlPath: <Mouse>/forwardButton
+    label: Mouse 5
+    sprite: {fileID: 0}
+  - controlPath: <Keyboard>/leftAlt
+    label: Alt
+    sprite: {fileID: 21300000, guid: c2b23c0f1ec3464449c2e1b93aaa6311, type: 3}

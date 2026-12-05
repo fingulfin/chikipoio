@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f167ecefa2dea1c40b8b1a0d2605cee3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Vendors/WeaponSmith.asset
+  uploadId: 1017690

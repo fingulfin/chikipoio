@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f407a270a52d4034484112fc59512456, type: 3}
+  m_Name: Soaked
+  m_EditorClassIdentifier: 
+  effectId: malbers.v3.status.soaked
+  displayName: Soaked
+  icon: {fileID: 21300000, guid: f0049feaf469c1b4c9a125612d87470e, type: 3}
+  color: {r: 0.36, g: 0.62, b: 0.9, a: 1}
+  description: 'Soaked to the skin: a little slower, and ready to conduct lightning.'
+  tooltipNote: 
+  category: 0
+  duration: 8
+  reapply: 0
+  maxStacks: 1
+  modifiers:
+  - kind: 0
+    value: -10
+    statId: Health
+    screenStyle: 0
+    inputMode: 0
+    dropIntoWorld: 0
+    tag: 
+    recharge: 0
+    timing: 0
+  damageType: 
+  tags:
+  - Wet
+  activeEffect: {fileID: 4773540720985949300, guid: 8446981b11248114fb82c0a560074cff, type: 3}
+  appliedEffect: {fileID: 2808238477272092671, guid: 4c7ac36d2f4d4ee40a1839d0d45d9cd9, type: 3}
+  showOnTargets: 1
+  notifyPlayer: 1
+  burstScale: 1
+  pulseOnStack: 0
+  endsAfter: 0
+  endsAfterHits: 1
+  curesOnApply: []
+  spreadOnDeath: 0
+  spreadRadius: 4

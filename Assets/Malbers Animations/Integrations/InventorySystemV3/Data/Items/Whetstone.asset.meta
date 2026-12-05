@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e520edbbf5650f4448e252c3592bb17a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 268095
+  packageName: Malbers Inventory System
+  packageVersion: 3.0
+  assetPath: Assets/Malbers Animations/Integrations/InventorySystemV3/Data/Items/Whetstone.asset
+  uploadId: 1017690
