@@ -12,6 +12,7 @@ public class GeneracionPopups : MonoBehaviour
     public GameObject popupPrefab; // Prefab del popup
     public GameObject popupPrefabWin; // Prefab del popup
 
+public GameObject popupPrefabWinWin;
     public GameObject popupPrefabLose; // Prefab del popup
     [SerializeField] private GameObject frasePrefab;
     public float tiempoEspera = 5f; // Tiempo de espera antes de mostrar el popup
@@ -20,6 +21,7 @@ public class GeneracionPopups : MonoBehaviour
     private bool respuestaEvaluada;
     private bool popupWinMostrado;
     private bool popupLoseMostrado;
+    private bool popupWinWinMostrado;
     private MInputLink inputLink;
     private MAnimal animalController;
     private bool inputLinkWasEnabled;
@@ -242,7 +244,16 @@ public class GeneracionPopups : MonoBehaviour
                         textoAciertosTotales.text = $"Preguntas: {AdministracionCuestionario.aciertosTotales} Aciertos: {AdministracionCuestionario.aciertosActuales}";
                         Debug.Log($"Respuestas correctas: {aciertos}");
                         AgregarAciertoATexto(popup);
-                                MostrarPopupWin(popup);
+                        if (aciertos < AdministracionCuestionario.aciertosTotales){
+                            MostrarPopupWin(popup);
+                        }
+                        else
+                        {
+                            MostrarPopupWinWin(popup);
+                            //Reseteamoa aciertos a cero
+                            aciertos=0;
+                        }
+                                
                     }
 
                   
@@ -289,6 +300,94 @@ public class GeneracionPopups : MonoBehaviour
         popupWinMostrado = true;
         MostrarYDesconfinarCursor();
         StartCoroutine(CerrarPopupWinDespuesDeLaEspera(popupWinController));
+    }
+    private void MostrarPopupWinWin(GameObject popupActual)
+    {
+        if (popupPrefabWinWin == null)
+        {
+            Debug.LogError("GeneracionPopups necesita que se asigne popupPrefabWinWin.", this);
+            return;
+        }
+
+        var popupWinWin = Instantiate(popupPrefabWinWin, popupActual.transform.parent, false);
+        var popupWinWinController = popupWinWin.GetComponent<Popup>();
+        if (popupWinWinController == null)
+        {
+            Debug.LogError("popupPrefabWinWin debe contener el componente Popup.", popupWinWin);
+            Destroy(popupWinWin);
+            return;
+        }
+        MostrarYDesconfinarCursor();
+    
+        popupWinWinController.Open();
+              popupWinMostrado = true;
+
+       // StartCoroutine(CerrarPopupWinWinDespuesDeLaEspera(popupWinWinController));
+
+
+       //Configuramos el boton enviar del popup de ganar el cuestionario
+        foreach (var button in popupWinWin.GetComponentsInChildren<Button>(true))
+        {
+            if (button.gameObject.name == "BTNEnviar")
+            {
+                button.interactable = true;
+                button.onClick.AddListener(() =>
+                {
+                    button.interactable = false;
+                    //Aqui se puede agregar la logica para enviar los resultados del cuestionario
+                    Debug.Log("Se enviaron los resultados del cuestionario.");
+                    //Cerramos el popup de ganar el cuestionario
+                    popupWinWinController.Close();
+                    OcultarYConfinarCursor();
+                    HabilitarInputLink_AnimalController();
+                });
+                return;
+            }
+        }
+        // Configuramos el boton BTNReiniciar del popup de ganar el cuestionario
+        foreach (var button in popupWinWin.GetComponentsInChildren<Button>(true))
+        {
+            if (button.gameObject.name == "BTNReiniciar")
+            {
+                button.interactable = true;
+                button.onClick.AddListener(() =>
+                {
+                    button.interactable = false;
+                    //Aqui se puede agregar la logica para reiniciar el cuestionario
+                    Debug.Log("Se reinició el cuestionario.");
+                    //Cerramos el popup de ganar el cuestionario
+                    popupWinWinController.Close();
+                    OcultarYConfinarCursor();
+                    HabilitarInputLink_AnimalController();
+                    //Reiniciamos el nivel
+                    StartCoroutine(ReiniciarNivelDespuesDeLaEspera(0.5f));
+                });
+                return;
+            }
+        }
+        //Configuramos el boton BTNSalir del popup de ganar el cuestionario, este boton termina completamente el jeugoy sale de la aplicacion   
+        foreach (var button in popupWinWin.GetComponentsInChildren<Button>(true))
+        {
+            if (button.gameObject.name == "BTNSalir")
+            {
+                button.interactable = true;
+                button.onClick.AddListener(() =>
+                {
+                    button.interactable = false;
+                    //Aqui se puede agregar la logica para salir del juego
+                    Debug.Log("Se salió del juego.");
+                    //Cerramos el popup de ganar el cuestionario
+                    popupWinWinController.Close();
+                    OcultarYConfinarCursor();
+                    HabilitarInputLink_AnimalController();
+                    //Salimos de la aplicacion
+                    Application.Quit();
+                });
+                return;
+            }
+        }
+
+        Debug.LogError("El popup debe contener un Button llamado BTNEnviar.", popupWinWin);
     }
 
     private void MostrarPopupLose(GameObject popupActual)

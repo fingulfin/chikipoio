@@ -26,9 +26,6 @@ MonoBehaviour:
     m_path: Assets/Scenes/ComarcaPantanoBakery.unity
     m_guid: f039222be68f9b146870340e8409739f
   - m_enabled: 1
-    m_path: Assets/Scenes/Luchitas.unity
-    m_guid: 77ad2f529266a084db91ddec2aa85285
-  - m_enabled: 1
     m_path: Assets/Scenes/Inicio Malbers.unity
     m_guid: 345b906a9c9292b4b9e49e1acd892fc5
   - m_enabled: 1

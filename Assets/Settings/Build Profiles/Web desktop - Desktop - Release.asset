@@ -26,9 +26,6 @@ MonoBehaviour:
     m_path: Assets/Scenes/ComarcaPantanoBakery.unity
     m_guid: f039222be68f9b146870340e8409739f
   - m_enabled: 1
-    m_path: Assets/Scenes/Desierto.unity
-    m_guid: c44ab33cc15b16e479481082a8ed6fca
-  - m_enabled: 1
     m_path: Assets/Scenes/Inicio Malbers.unity
     m_guid: 345b906a9c9292b4b9e49e1acd892fc5
   - m_enabled: 1
@@ -49,7 +46,7 @@ MonoBehaviour:
     - line: '|   targetDevice: 2'
     - line: '|   useOnDemandResources: 0'
     - line: '|   accelerometerFrequency: 60'
-    - line: '|   companyName: DefaultCompany'
+    - line: '|   companyName: Educar VR'
     - line: '|   productName: chikipoio'
     - line: '|   defaultCursor: {instanceID: 0}'
     - line: '|   cursorHotspot: {x: 0, y: 0}'
@@ -536,6 +533,9 @@ MonoBehaviour:
     - line: '|   - m_BuildTarget: AndroidPlayer'
     - line: '|     m_APIs: 150000000b000000i'
     - line: '|     m_Automatic: 1'
+    - line: '|   - m_BuildTarget: WebGLSupport'
+    - line: '|     m_APIs: 1c0000000b000000i'
+    - line: '|     m_Automatic: 0'
     - line: '|   m_DefaultShaderChunkSizeInMB: 16'
     - line: '|   m_DefaultShaderChunkCount: 0'
     - line: '|   openGLRequireES31: 0'
@@ -822,8 +822,8 @@ MonoBehaviour:
     - line: '|   webGLWasmArithmeticExceptions: 0'
     - line: '|   webGLLinkerTarget: 1'
     - line: '|   webGLThreadsSupport: 0'
-    - line: '|   webGLDecompressionFallback: 1'
-    - line: '|   webGLInitialMemorySize: 32'
+    - line: '|   webGLDecompressionFallback: 0'
+    - line: '|   webGLInitialMemorySize: 512'
     - line: '|   webGLMaximumMemorySize: 2048'
     - line: '|   webGLMemoryGrowthMode: 2'
     - line: '|   webGLMemoryLinearGrowthStep: 16'
@@ -835,7 +835,7 @@ MonoBehaviour:
     - line: '|   webGLCloseOnQuit: 0'
     - line: '|   webWasm2023: 1'
     - line: '|   webEnableSubmoduleStrippingCompatibility: 0'
-    - line: '|   webProgressiveAssetLoading: 0'
+    - line: '|   webProgressiveAssetLoading: 1'
     - line: '|   scriptingDefineSymbols:'
     - line: '|     Android: UNITY_VISUAL_SCRIPTING;BAKERY_INCLUDED;BAKERY_NOREIMPORT'
     - line: '|     EmbeddedLinux: UNITY_VISUAL_SCRIPTING'
@@ -848,7 +848,7 @@ MonoBehaviour:
     - line: '|     Server: UNITY_VISUAL_SCRIPTING'
     - line: '|     Standalone: BAKERY_INCLUDED;BAKERY_NOREIMPORT;UNITY_VISUAL_SCRIPTING'
     - line: '|     VisionOS: UNITY_VISUAL_SCRIPTING'
-    - line: '|     WebGL: UNITY_VISUAL_SCRIPTING;BAKERY_INCLUDED;BAKERY_NOREIMPORT'
+    - line: '|     WebGL: UNITY_VISUAL_SCRIPTING;BAKERY_INCLUDED;BAKERY_NOREIMPORT;__MICROSPLAT__;SENTIS_ANALYTICS_ENABLED;APP_UI_EDITOR_ONLY'
     - line: '|     Windows Store Apps: UNITY_VISUAL_SCRIPTING'
     - line: '|     XboxOne: UNITY_VISUAL_SCRIPTING'
     - line: '|     iPhone: UNITY_VISUAL_SCRIPTING'

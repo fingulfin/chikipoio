@@ -43,7 +43,7 @@ public class AdministracionCuestionario : MonoBehaviour
             idmaestro = "rapidclimate@gmail.com",
             titulo = "Examen 1",
             preguntas = new[]
-            {
+            {/*
                 new Pregunta
                 {
                     id = "6af26c9336d3804afdcb54f5",
@@ -82,6 +82,7 @@ public class AdministracionCuestionario : MonoBehaviour
                     correctAnswer = "C",
                     imageUrl = ""
                 },
+                */
                 new Pregunta
                 {
                     id = "6af3bfbcf9ff66c68881f454",
