@@ -15,12 +15,12 @@
                 },
                 {
                     "p2":"¿Cuál es la raíz cuadrada de 16?",
-                    "intentos":2,
+                    "intentos":3,
                     "resuelto":false
                 },
                 {
                     "p3":"¿Cuál es el resultado de 5 * 3?",
-                    "intentos":1,
+                    "intentos":2,
                     "resuelto":false
                 }
             ]
