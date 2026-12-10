@@ -84,7 +84,7 @@ public class GeneracionAlumno : MonoBehaviour
     [Serializable]
     public class Pregunta
     {
-        public string p1;
+        public string titulo;
         public int intentos;
         public bool resuelto;
     }

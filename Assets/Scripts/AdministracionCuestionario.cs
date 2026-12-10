@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -20,6 +21,9 @@ public class AdministracionCuestionario : MonoBehaviour
             cuestionario = CrearCuestionario();
         }
 
+        if (cuestionario != null)
+            CopiarCuestionarioAAlumnoGenerado();
+
         Debug.Log($"Cuestionario recibido: {cuestionario.titulo}");
         Debug.Log($"Número de preguntas: {cuestionario.preguntas?.Length ?? 0}");
         //Asignar el valor de aciertosTotales al texto del TextMeshProUGUI
@@ -33,6 +37,37 @@ public class AdministracionCuestionario : MonoBehaviour
         {
             Debug.LogWarning("El TextMeshProUGUI 'textoAciertosTotales' no está asignado en el inspector.", this);
         }
+    }
+
+    private void CopiarCuestionarioAAlumnoGenerado()
+    {
+        var alumno = GeneracionAlumno.alumnoGenerado;
+        if (alumno == null)
+        {
+            Debug.LogWarning("No se recibió un alumno generado para asignarle el cuestionario.", this);
+            return;
+        }
+
+        if (alumno.cuestionario == null)
+            alumno.cuestionario = new GeneracionAlumno.Cuestionario();
+
+        alumno.cuestionario.titulo = cuestionario.titulo;
+        alumno.cuestionario.preguntas = new List<GeneracionAlumno.Pregunta>();
+
+        if (cuestionario.preguntas == null)
+            return;
+
+        foreach (var pregunta in cuestionario.preguntas)
+        {
+            alumno.cuestionario.preguntas.Add(new GeneracionAlumno.Pregunta
+            {
+                titulo = pregunta != null ? pregunta.question : "",
+                intentos = 0,
+                resuelto = false
+            });
+        }
+       //Imprimimos el Debug.Log el alumno generado con el cuestionario copiado
+        Debug.Log("Alumno generado con cuestionario copiado:\n" + JsonUtility.ToJson(alumno, true));
     }
 
     private Cuestionario CrearCuestionario()
