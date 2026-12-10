@@ -1,4 +1,6 @@
+using System;
 using System.Collections.Generic;
+using System.Globalization;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -44,9 +46,23 @@ public class AdministracionCuestionario : MonoBehaviour
         var alumno = GeneracionAlumno.alumnoGenerado;
         if (alumno == null)
         {
-            Debug.LogWarning("No se recibió un alumno generado para asignarle el cuestionario.", this);
-            return;
+            Debug.LogWarning("No se recibió un alumno generado. Se creará un alumno fake.", this);
+            alumno = new GeneracionAlumno.Alumno
+            {
+                id = "",
+                nombre = "fake",
+                fecha = "",
+                cuestionario = new GeneracionAlumno.Cuestionario
+                {
+                    titulo = "",
+                    terminado = false,
+                    preguntas = new List<GeneracionAlumno.Pregunta>()
+                }
+            };
+            GeneracionAlumno.alumnoGenerado = alumno;
         }
+
+        alumno.fecha = DateTime.Now.ToString("dd-MMM-yyyy-HH:mm", CultureInfo.GetCultureInfo("es-ES"));
 
         if (alumno.cuestionario == null)
             alumno.cuestionario = new GeneracionAlumno.Cuestionario();
